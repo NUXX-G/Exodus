@@ -6,7 +6,7 @@ trunk_level: 1
 prerequisites: [mat-sistema-decimal-operaciones]
 academic_sources:
   - "Lorente, A. Matemáticas 1.º de ESO (LOMLOE), capítulo 4: «Números enteros», secciones 1 (positivos, negativos y cero; dónde aparecen; valor absoluto; opuesto), 2 (representación en la recta y orden) y 3.1-3.7 (suma, resta, operaciones combinadas, producto, cociente, potencias, jerarquía y calculadora). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2004%20Numeros%20enteros.pdf"
-  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 2: «Números» (repaso y operaciones combinadas con enteros). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_02_Numeros.pdf"
+  - "Cuchillo, E.; Lorente, A.; Ramos, F. (revisora: P. Giménez). Matemáticas 2.º de ESO (LOMLOE), capítulo 2: «Números» (repaso y operaciones combinadas con enteros). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_02_Numeros.pdf"
 hints:
   - "Concepto: los enteros añaden a los naturales sus opuestos negativos. En la recta, a la derecha es mayor. Sumar un negativo es bajar; restar es sumar el opuesto. En productos y cocientes, signos iguales dan positivo y distintos, negativo."
   - "Herramienta: convierte cada resta en suma del opuesto, agrupa positivos y negativos por separado y resta los totales; para productos largos, cuenta cuántos factores son negativos (par: positivo; impar: negativo)."
@@ -45,7 +45,7 @@ exercises:
         answers: ["sha256:5ed2477411d5e96e7c63f6c15c987e9f1518d727111bbc617efac403098fb193","sha256:ce441b1930e39604e2f2755a99382d927cffa943be38f41a951541d89d4cb8d4","sha256:d12302a7a74f6d53edd064f9bf1a195cc7811034c783bc303f16a7f3085cb6b2"]
       - values: {"a":"(-15)","b":"(-6)"}
         answers: ["sha256:1a5964f2f619ed05c6c6f909a96c29314a9ff84141aae8cb4994fcdf69e81798","sha256:62afbdef1d09291f0120bc5038b2407c4ace577c24e79aa4b90da9673b5ffdf7","sha256:e7e4fad5c91db6f8fa218ce7130affec94d778664618c12ba81ad3300421b5a0"]
-      - values: {"a":"(+0)","b":"(+9)"}
+      - values: {"a":"0","b":"(+9)"}
         answers: ["sha256:74f4daa4f58a92441b029b5be1962369e96cf3ee86c48df5f8c3408a6cbae958","sha256:42080c349185655f574e76ba9c38f59d058a559a6966c29efd5e04a26a58e100","sha256:12b7079024058db0b2cadcbb409e91b311ebb5970bbdcf1e52c2b1abc0ddd245"]
       - values: {"a":"(-1)","b":"(+1)"}
         answers: ["sha256:ef289fc21aaea2411848b620f8a932c39187d953a2b74ca35020415598607efe","sha256:cef5621bda24f15e02dd2deeaaf71dc5eb4ad848202fea3816f51a2ef80c5a4b","sha256:c8e076931393e97c07225605f05ef3dc91df5755e8f3c3b268d3fea84caef786"]
@@ -241,6 +241,44 @@ exercises:
         answers: ["sha256:9a1a0382675c4ee59a8e764ebb1478b3e8b13b1031ddf2c5610ae427add45128"]
       - values: {"neg":9,"pos":4}
         answers: ["sha256:9a1a0382675c4ee59a8e764ebb1478b3e8b13b1031ddf2c5610ae427add45128"]
+  - id: temperatura-media
+    tier: 2
+    type: numero
+    sig: 8
+    prompt: |
+      Las temperaturas mínimas de una semana, en °C, fueron: ${{L}}$. ¿Cuál fue la mínima media (la suma de las siete dividida entre $7$)?
+    variants:
+      - values: {"L":"-3,\\ -5,\\ +2,\\ 0,\\ -4,\\ -1,\\ -3"}
+        answers: ["sha256:ce6e92c1bc85bb9c2da00e2666eeec985d618ede7ffdf71bfb58c29cf2f304ca","sha256:e6f5bbfd302d64c6054892ba540373520745eb5dbe1a6f7a8152b5f88e82bbad","sha256:4e0d8a4efa7b017c82f6cfe7a7ec6687c912485104460d4f0e6e89b6f8a26c85"]
+      - values: {"L":"+4,\\ -2,\\ -6,\\ +1,\\ -7,\\ 0,\\ +3"}
+        answers: ["sha256:4873823c2bafdbf486eec7cae8e620e935e1ece7d4460d0197f2637f6b091886","sha256:b9b265a18fb268b3cf76f07d7b03ed09450420f9033f14e3962d1691befdbf6c","sha256:09c7f2d48e280f3b0aff06c6e35c40db905fa527d3403016cd8b3eec70e9d844"]
+      - values: {"L":"-8,\\ -6,\\ -9,\\ -4,\\ -7,\\ -5,\\ -3"}
+        answers: ["sha256:e83e095c2a952a1ed122bc381e5e07bf047e7f0548fe671e11b5617f3863154f","sha256:5e2ee6374f6b9a85bfbe0b54abcefa42d9bc2ef4b1a32b074bc8b19dccca3c97","sha256:fced016ca1746440424080dfa4ebec001861da3f3fd054363dad3cdb7c8aee0b"]
+      - values: {"L":"+2,\\ +5,\\ -1,\\ -3,\\ +4,\\ +6,\\ +1"}
+        answers: ["sha256:2135eb9ab2df13e7dc0330ee1054c18fae507d27c64923bbaa5de5add8756791","sha256:321f9e0d6be85275b8954c4ff7a42cbf342f0cb1d00bbbbbc76186f5797444c4","sha256:7568ebf0bd23ea4649804d231c4216f08a6883b293e543772bcac5732d854321"]
+      - values: {"L":"-10,\\ -12,\\ -7,\\ -9,\\ -11,\\ -8,\\ -6"}
+        answers: ["sha256:87e6b65610a9b7359fee6bcc004cc7f4660d30876a34108026d4ffe9b21f80c9","sha256:e666853f197af19ed1206703e1038da97b56641207c4725174642ad3d05df2e7","sha256:43e5c076d61fb29e5513b225f602dbd8d0e9b08c463dcc141a9ad890c3e7d58a"]
+      - values: {"L":"0,\\ -1,\\ -3,\\ -4,\\ -2,\\ -2,\\ -9"}
+        answers: ["sha256:17b87356c4202b2dbf32f402aff191923cee2bde3799c8b1420d4737fc1df403","sha256:98b992d10318be36124e668f1b0c735ab62d3338fae3abc48ae9fe18a23b6faa","sha256:2b9e5e7d59d36592172aa3bf7eb5a7fb6683d6cf0f60167ac833e33150f6c3a7"]
+  - id: el-numero-que-falta
+    tier: 2
+    type: numero
+    sig: 8
+    prompt: |
+      ¿Qué número entero hay que poner en el hueco para que la igualdad sea cierta? ${{e}}$
+    variants:
+      - values: {"e":"\\square - (-6) = -2"}
+        answers: ["sha256:108fde45c9b3ab241b3455156caca673545f0daa32007b870dfb20b7edab8c25","sha256:ecd95e486bc35423df8f9cbf70d68a6afc020487c8739cef094a69456fa18fa6","sha256:0497946258473f486b369c2592a84f95ca7fc2b48f8bce92f170c9b5578aaf04"]
+      - values: {"e":"(-4) \\cdot \\square = 28"}
+        answers: ["sha256:edc8ae913b663c11a34d45a96b17e181cdbe357cee5581e1ffad285870604500","sha256:738c2b8c284a7017a53dc7a9c85a1136489be4d3423d366622216bb656d8cd22","sha256:3977a237b87e3f3e533cfdd74077098cb2d3e3cdde9ebe8b9480c15a68ea0c90"]
+      - values: {"e":"\\square : (-3) = 7"}
+        answers: ["sha256:825f1ff3cc1b0164b7e969142f587f39d9dc082d1fadacceb2dee498108e8929","sha256:1868c1b070461e8461b38b0b3c4f2ffed9cbf17cbf410747900c4fbe796bd0cc","sha256:ec0234f859a31adb1b7af9b763312c02c2ed5ab13c4bface19a4f1aa4201dc7c"]
+      - values: {"e":"-9 + \\square = -20"}
+        answers: ["sha256:ddfc572d385649b6db535564e88184117477768c7ceb96888b3141179a72b6e3","sha256:e5724605af24272e743c3bcfa1d5deeec0f9e29d6479bf299f4113f412f38901","sha256:71746896be2dc15f699d4dd45fe97966f9a237f6db992fa38b10123ff5d4c65d"]
+      - values: {"e":"\\square \\cdot (-6) = 54"}
+        answers: ["sha256:4286c54d0347a4474ba95835dfcbe6587c10b6dd2df4f2ba741adb3c54a9636e","sha256:0c1a07ee06bb8a179e93a9a54970326f074892d91730b99b0de1084e75e3b20c","sha256:1b8dea89dc80bb966439873259f6954fe36beddba5369a3d1e72a010c11c2037"]
+      - values: {"e":"13 - \\square = 19"}
+        answers: ["sha256:10adbb79aeec1375d61b4d860297f1151e102f7768d3682e8e29636137d0b845","sha256:1768621671cad11f12e67cdb92f0bfa099caf7481223864e90f49df773b37587","sha256:6a61fc90eadcf2d3febf21b1ff52bea6524af407e4ef9f7785df241082f2b71b"]
   - id: menos-por-menos
     tier: 2
     type: desarrollo
@@ -323,9 +361,10 @@ exercises:
 # Números enteros: negativos, recta numérica, valor absoluto y las cuatro operaciones con signos
 
 Con los naturales no se puede expresar «$5$ bajo cero», «debo $30$ euros» o «tres plantas por debajo de la calle». Para eso
-existen los **números negativos**. Juntos, los naturales, el cero y los negativos forman los **números enteros**. Este nodo explica
+existen los **números negativos**. Juntos, los naturales, el cero y los negativos forman los **números enteros**. Este tema explica
 cómo se representan, cómo se comparan y, sobre todo, cómo se opera con signos: por qué restar un negativo es sumar y por qué
-«menos por menos es más», sin trucos de memoria.
+«menos por menos es más». Nada de trucos de memoria: cada regla se justifica, y al final se ve que es la **única** posible si
+queremos que sigan valiendo las propiedades de siempre.
 
 ## Objetivos
 
@@ -333,13 +372,14 @@ Al terminar sabrás:
 
 1. Expresar situaciones reales con números enteros y representarlos en la recta.
 2. Comparar y ordenar enteros, y calcular su valor absoluto, su opuesto y la distancia entre dos de ellos.
-3. Sumar y restar enteros, también con paréntesis y corchetes.
-4. Multiplicar, dividir y elevar a potencias con la regla de los signos, y justificarla.
+3. Sumar y restar enteros, también con paréntesis y corchetes, y demostrar que restar es sumar el opuesto.
+4. Multiplicar, dividir y elevar a potencias con la regla de los signos, y deducirla de la propiedad distributiva.
 5. Resolver operaciones combinadas respetando la jerarquía.
 
 ## Qué debes dominar antes
 
-[[mat-sistema-decimal-operaciones]] (operaciones con naturales y jerarquía).
+[[mat-sistema-decimal-operaciones]] (operaciones con naturales, propiedades y jerarquía). En la sección 5 se usan potencias, que se
+estudian en [[mat-potencias-raices]]; allí mismo se recuerda lo necesario.
 
 > [!question] Test de entrada
 > 1. ¿Cuánto es $25 - 18$?
@@ -350,9 +390,9 @@ Al terminar sabrás:
 
 ## 1. Para qué sirve
 
-- **Temperaturas, altitudes y plantas**: $-5$ °C, el mar Muerto a unos $-430$ m, el sótano $-2$.
+- **Temperaturas, altitudes y plantas**: $-5$ °C; la orilla del mar Muerto, a unos $-430$ m (por debajo del nivel del mar); el sótano $-2$.
 - **Dinero**: saldos negativos (deudas), pérdidas, cargos en una cuenta.
-- **Tiempo histórico**: años antes de Cristo; **física**: velocidades con sentido (hacia delante o hacia atrás) ([[fis-cinematica-rectilinea]]).
+- **Tiempo histórico**: años antes de Cristo; **física**: velocidades con sentido, hacia delante o hacia atrás ([[fis-cinematica-rectilinea]]).
 - **Álgebra**: sin negativos no tiene respuesta una pregunta tan sencilla como «¿qué número sumado a $7$ da $3$?».
 
 ## 2. Los números enteros y la recta
@@ -362,79 +402,140 @@ Al terminar sabrás:
 > Cuanto más abajo, más frío: $-10$ °C es menos que $-3$ °C. Lo mismo en horizontal: en la recta, el número que está más a la
 > derecha es siempre el mayor.
 
-Los **números enteros** son $\dots, -3, -2, -1, 0, 1, 2, 3, \dots$ (el conjunto $\mathbb Z$). Los positivos se pueden escribir con signo
-($+3$) o sin él ($3$); el cero no es positivo ni negativo. Se representan en una recta con el cero en el centro, los positivos a la
-derecha y los negativos a la izquierda, a distancias iguales.
+**Definición.** Los **números enteros** son los naturales, el cero y, por cada natural $n \ge 1$, un número nuevo $-n$ («menos $n$»):
+$$
+\mathbb Z = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\} .
+$$
+Los positivos se pueden escribir con signo ($+3$) o sin él ($3$); el cero no es positivo ni negativo. Se representan en una recta con el
+cero en el centro, los positivos a la derecha y los negativos a la izquierda, todos a la misma distancia del siguiente.
 
 **Orden.** $a < b$ si $a$ está a la izquierda de $b$: $-10 < -3 < 0 < 2$. Cualquier negativo es menor que cualquier positivo, y de dos
-negativos es mayor el que está más cerca del cero.
+negativos es mayor el que está **más cerca del cero**: $-3 > -10$ (hace más calor a $-3$ °C que a $-10$ °C).
 
-**Opuesto.** El opuesto de $a$, $\operatorname{op}(a)$ o $-a$, es el que está a la misma distancia del cero al otro lado: $\operatorname{op}(5) = -5$,
-$\operatorname{op}(-7) = 7$. Un número y su opuesto suman $0$.
+**Opuesto.** El opuesto de $a$, que se escribe $-a$ (o $\operatorname{op}(a)$), es el número que está a la misma distancia del cero, al otro lado:
+el opuesto de $5$ es $-5$, y el de $-7$ es $7$, es decir, $-(-7) = 7$. El opuesto de $0$ es $0$.
 
-**Valor absoluto.** $|a|$ es la distancia de $a$ al cero, y nunca es negativa: $|-8| = 8$, $|8| = 8$, $|0| = 0$. La **distancia** entre
-dos enteros es $|a - b|$: entre $-2$ y $4$ hay $|-2 - 4| = 6$ unidades (de la planta $-2$ a la $4$ hay $6$ plantas).
+**Valor absoluto.** $|a|$ es la **distancia** de $a$ al cero, sin fijarse en el lado, y por eso nunca es negativa: $|-8| = 8$, $|8| = 8$,
+$|0| = 0$. Con palabras: si $a \ge 0$, $|a| = a$; si $a < 0$, $|a|$ es su opuesto.
+
+**Distancia entre dos enteros.** Es el número de pasos que los separan en la recta, $|a - b|$ (la resta se explica en la sección 3).
+Entre $-2$ y $4$ hay $6$ unidades: del sótano $-2$ a la planta $4$ hay $6$ plantas.
 
 ## 3. Suma y resta
 
 > [!practico]
 > Piensa en dinero: los positivos son lo que tienes y los negativos lo que debes. Si tienes $7$ € y debes $3$ €, en realidad
-> tienes $4$: $(+7) + (-3) = 4$. Y restar es «quitar»: si te perdonan una deuda de $9$ € ($-(-9)$), es como si te dieran $9$ €.
+> tienes $4$: $(+7) + (-3) = 4$. Si debes $5$ y luego debes $8$ más, debes $13$: $(-5) + (-8) = -13$. Y restar es «quitar»: si te
+> perdonan una deuda de $9$ €, es como si te dieran $9$ €.
 
-**Sumar con el mismo signo**: se suman los valores absolutos y se pone el signo común: $(-5) + (-8) = -13$.
-**Sumar con signos distintos**: se restan los valores absolutos y se pone el signo del que tiene mayor valor absoluto:
-$(+7) + (-3) = +4$; $(-9) + (+4) = -5$.
+**Sumar en la recta.** Sumar un positivo es avanzar hacia la derecha; sumar un negativo, retroceder hacia la izquierda. De ahí salen
+las dos reglas:
 
-**Restar es sumar el opuesto**: $a - b = a + \operatorname{op}(b)$. *Ejemplos:* $(-4) - (-9) = (-4) + 9 = 5$; $3 - 8 = 3 + (-8) = -5$.
+- **Mismo signo**: se suman los valores absolutos y se pone el signo común: $(-5) + (-8) = -13$.
+- **Signos distintos**: se restan los valores absolutos (el mayor menos el menor) y se pone el signo del que tiene mayor valor
+  absoluto: $(+7) + (-3) = +4$; $(-9) + (+4) = -5$. En particular, **un número y su opuesto suman $0$**: $a + (-a) = 0$.
 
-**Quitar paréntesis.** Un signo $+$ delante de un paréntesis lo deja igual; un signo $-$ cambia el signo de todo lo de dentro:
-$10 - (4 - 6) = 10 - 4 + 6 = 12$. Con corchetes se empieza por dentro:
+La suma de enteros conserva las propiedades de la suma de naturales: es **conmutativa** ($a + b = b + a$), **asociativa** ($(a + b) + c = a + (b + c)$)
+y $a + 0 = a$. Por eso, en una suma larga, se pueden reordenar y agrupar los sumandos como convenga.
+
+**Restar.** Igual que con los naturales, $a - b$ es el número que, sumado a $b$, da $a$: es la respuesta a «¿cuánto hay que añadir a $b$
+para llegar a $a$?». Con los enteros esa pregunta **siempre** tiene respuesta, y la regla para calcularla es:
+$$
+a - b = a + (-b) \qquad \text{(restar es sumar el opuesto).}
+$$
+
+> [!formal] Con rigor: restar es sumar el opuesto, y el resultado es único
+> **Funciona:** $\bigl(a + (-b)\bigr) + b = a + \bigl((-b) + b\bigr) = a + 0 = a$, usando la asociativa y que un número y su opuesto suman $0$. Así que
+> $a + (-b)$ es un número que, sumado a $b$, da $a$.
+>
+> **Es el único:** si $c + b = a$, sumando $-b$ a los dos lados, $(c + b) + (-b) = a + (-b)$, y el primer miembro es $c + \bigl(b + (-b)\bigr) = c + 0 = c$.
+> Luego $c = a + (-b)$. $\blacksquare$
+
+*Ejemplos.* $(-4) - (-9) = (-4) + 9 = 5$ (comprobación: $5 + (-9) = -4$ ✓); $3 - 8 = 3 + (-8) = -5$.
+
+**Quitar paréntesis.** Un signo $+$ delante de un paréntesis lo deja igual; un signo $-$ cambia el signo de **todo** lo de dentro, porque
+restar una suma es sumar el opuesto de cada sumando: $10 - (4 - 6) = 10 - 4 + 6 = 12$. Con corchetes se empieza por dentro:
 $15 - \left[4 - (-6)\right] = 15 - [4 + 6] = 15 - 10 = 5$.
 
-**Estrategia para sumas largas:** suma por un lado todos los positivos y por otro todos los negativos, y al final resta:
-$-12 + 5 - 3 + 20 - 7 = (5 + 20) - (12 + 3 + 7) = 25 - 22 = 3$.
+**Estrategia para sumas largas:** por la conmutativa y la asociativa, suma por un lado todos los positivos y por otro todos los
+negativos, y al final resta: $-12 + 5 - 3 + 20 - 7 = (5 + 20) - (12 + 3 + 7) = 25 - 22 = 3$.
 
-**Ejemplo resuelto 1.** A las $7$ h el termómetro marca $-3$ °C y a las $14$ h marca $+5$ °C. La variación es
+*Ejemplo resuelto 1.* A las $7$ h el termómetro marca $-3$ °C y a las $14$ h marca $+5$ °C. La variación es «final menos inicial»:
 $5 - (-3) = 8$ grados (ha subido $8$ °C). Un ascensor en el sótano $-2$ que sube a la planta $4$ sube $4 - (-2) = 6$ plantas.
+
+*Ejemplo resuelto 2 (años antes y después de Cristo).* El emperador Augusto gobernó desde el año $27$ a. C. hasta su muerte en el $14$ d. C.
+¿Cuántos años? Si se ponen los años a. C. como negativos, sale $14 - (-27) = 41$, pero **sobra uno**: en el calendario no existe el año $0$
+(después del $1$ a. C. viene el $1$ d. C.), así que la recta de los años tiene un hueco. Contando por tramos: del $27$ a. C. al $1$ a. C.
+pasan $26$ años; del $1$ a. C. al $1$ d. C., uno; del $1$ d. C. al $14$ d. C., $13$. En total, $26 + 1 + 13 = 40$ años, es decir, $27 + 14 - 1$.
+
+*Ejemplo resuelto 3 (media).* Las mínimas de cuatro días fueron $-7$, $2$, $-5$ y $-6$ °C. Su media es la suma entre el número de días:
+$(-7 + 2 - 5 - 6) : 4 = (-16) : 4 = -4$ °C (el cociente con signos se explica en la sección 4).
 
 ## 4. Producto y cociente: la regla de los signos
 
 > [!practico]
-> Multiplicar $(-3) \cdot 4$ es sumar cuatro veces una deuda de $3$: $-12$. ¿Y $(-3) \cdot (-4)$? Es «quitar cuatro deudas de $3$
-> euros», lo cual te deja $12$ euros mejor. Por eso dos signos negativos dan positivo.
+> Multiplicar $(-3) \cdot 4$ es sumar cuatro veces una deuda de $3$: $(-3) + (-3) + (-3) + (-3) = -12$. ¿Y $(-3) \cdot (-4)$? Si «multiplicar
+> por $-4$» es «quitar cuatro veces», es quitar cuatro deudas de $3$ euros, lo cual te deja $12$ euros mejor. Por eso dos signos
+> negativos dan positivo.
 
 | | positivo | negativo |
 | --- | :---: | :---: |
 | **positivo** | $+$ | $-$ |
 | **negativo** | $-$ | $+$ |
 
-Se multiplican (o dividen) los valores absolutos, y el signo es $+$ si los dos factores tienen el mismo signo y $-$ si lo tienen
-distinto: $(-3)\cdot(+5) = -15$; $(-12) : (-4) = +3$; $(+20) : (-5) = -4$. En un producto de muchos factores, el resultado es positivo si hay
-un número **par** de factores negativos y negativo si hay un número **impar**.
+**Regla.** Se multiplican los valores absolutos, y el signo es $+$ si los dos factores tienen el mismo signo y $-$ si lo tienen distinto:
+$(-3)\cdot(+5) = -15$; $(-6)\cdot(-7) = +42$. En un producto de muchos factores (ninguno $0$), el resultado es positivo si hay un número **par**
+de factores negativos y negativo si hay un número **impar**, porque los negativos se pueden agrupar de dos en dos y cada pareja da un positivo.
 
 > [!formal] Con rigor: por qué menos por menos es más
-> La regla no es un capricho: es la única que respeta la propiedad distributiva. Como $4 + (-4) = 0$, tiene que ser
-> $(-3)\cdot\bigl(4 + (-4)\bigr) = (-3)\cdot 0 = 0$. Si la distributiva vale, esto es $(-3)\cdot4 + (-3)\cdot(-4) = -12 + (-3)\cdot(-4)$. Para que sume
-> $0$, $(-3)\cdot(-4)$ tiene que ser el opuesto de $-12$, es decir $+12$. El mismo argumento sirve con cualquier par de números.
-> $\blacksquare$
+> Queremos que el producto de enteros siga cumpliendo las propiedades de siempre (conmutativa, asociativa, distributiva, $a \cdot 0 = 0$).
+> Veamos que entonces la regla de los signos es **obligatoria**.
+>
+> **Paso 1: $(-a) \cdot b = -(a \cdot b)$.** Como $a + (-a) = 0$, por la distributiva $a \cdot b + (-a) \cdot b = \bigl(a + (-a)\bigr) \cdot b = 0 \cdot b = 0$. Así que
+> $(-a) \cdot b$ es un número que sumado a $ab$ da $0$: es el opuesto de $ab$ (por la unicidad de la sección 3).
+>
+> **Paso 2: $(-a) \cdot (-b) = a \cdot b$.** Por el paso 1 aplicado a $-b$, $(-a)(-b) = -\bigl(a \cdot (-b)\bigr)$; y por el paso 1 otra vez (con la conmutativa),
+> $a \cdot (-b) = -(ab)$. Luego $(-a)(-b) = -\bigl(-(ab)\bigr) = ab$, porque el opuesto del opuesto es el número de partida. $\blacksquare$
+>
+> *Ejemplo:* $(-3)\cdot\bigl(4 + (-4)\bigr) = 0$ obliga a que $(-3)\cdot 4 + (-3)\cdot(-4) = 0$, es decir, $-12 + (-3)\cdot(-4) = 0$, y solo $(-3)\cdot(-4) = 12$ lo cumple.
+
+**Cociente.** Como con los naturales, $a : b$ es el número $c$ con $c \cdot b = a$. La regla de los signos es la misma, porque se deduce de
+la del producto: $(-12) : (-4) = 3$, ya que $3 \cdot (-4) = -12$; $(+20) : (-5) = -4$, ya que $(-4) \cdot (-5) = 20$. Dos avisos:
+
+- **No siempre es un entero**: $(-7) : 2$ no lo es (ningún entero por $2$ da $-7$); su valor, $-3{,}5$, vive en los decimales ([[mat-decimales]]).
+- **No se divide entre $0$**: $5 : 0$ pediría un $c$ con $c \cdot 0 = 5$, y $c \cdot 0$ es siempre $0$; y $0 : 0$ lo cumpliría cualquier $c$, así que no
+  daría un resultado concreto.
 
 ## 5. Potencias de números enteros
 
 > [!practico]
-> Elevar un negativo a una potencia es multiplicarlo varias veces, y cada par de negativos se convierte en positivo. Si quedan
+> Elevar un número a una potencia es multiplicarlo varias veces por sí mismo: $a^n$ son $n$ factores iguales a $a$ ($2^3 = 2 \cdot 2 \cdot 2 = 8$;
+> se estudia en [[mat-potencias-raices]]). Con un negativo, cada pareja de factores negativos se convierte en positivo. Si quedan
 > todos emparejados (exponente par), el resultado es positivo; si sobra uno (exponente impar), es negativo.
 
-$(-2)^4 = (-2)(-2)(-2)(-2) = +16$ y $(-2)^3 = -8$. **Atención a los paréntesis**: en $-2^4$ el exponente afecta solo al $2$, así que
-$-2^4 = -(2^4) = -16$. Las propiedades de [[mat-potencias-raices]] siguen valiendo: $(-3)^2 \cdot (-3)^3 = (-3)^5 = -243$.
+$(-2)^4 = (-2)(-2)(-2)(-2) = 4 \cdot 4 = +16$ y $(-2)^3 = 4 \cdot (-2) = -8$. **Atención a los paréntesis**: en $-2^4$ el exponente afecta solo al $2$
+(la potencia va antes que el signo), así que $-2^4 = -(2^4) = -16$. Las propiedades de [[mat-potencias-raices]] siguen valiendo, porque se
+demuestran contando factores: $(-3)^2 \cdot (-3)^3 = (-3)^5 = -243$.
 
 ## 6. Operaciones combinadas
 
 > [!practico]
-> Con negativos la jerarquía es la misma de siempre: paréntesis, potencias, productos y cocientes, y por último sumas y restas.
-> Lo que cambia es que hay que cuidar el signo en cada paso. Ir despacio y escribir cada paso evita casi todos los errores.
+> Con negativos la jerarquía es la misma de siempre: primero lo de dentro de los paréntesis, luego las potencias, después productos y
+> cocientes (de izquierda a derecha) y por último sumas y restas. Lo que cambia es que hay que cuidar el signo en cada paso. Ir
+> despacio y escribir cada paso evita casi todos los errores.
 
-**Ejemplo resuelto 2.** $5 - 3 \cdot (-2) = 5 - (-6) = 5 + 6 = 11$ (primero el producto).
-**Ejemplo resuelto 3.** $-2 \cdot \left[3 - (-4)\right]^2 + 10 : (-5) = -2 \cdot [7]^2 + (-2) = -2 \cdot 49 - 2 = -98 - 2 = -100$.
+*Ejemplo resuelto 4.* $5 - 3 \cdot (-2) = 5 - (-6) = 5 + 6 = 11$ (primero el producto).
+
+*Ejemplo resuelto 5.* $18 : (-3) - 2 \cdot (-5)^2$. Potencia: $(-5)^2 = 25$. Productos y cocientes: $18 : (-3) = -6$ y $2 \cdot 25 = 50$. Resta:
+$-6 - 50 = -56$.
+
+*Ejemplo resuelto 6.* $\left[-4 + 2 \cdot (-3)\right] \cdot (-2) - 5$. Dentro del corchete, primero el producto: $-4 + (-6) = -10$. Después,
+$(-10) \cdot (-2) = 20$, y $20 - 5 = 15$.
+
+*Ejemplo resuelto 7.* $-2 \cdot \left[3 - (-4)\right]^2 + 10 : (-5) = -2 \cdot 7^2 + (-2) = -2 \cdot 49 - 2 = -98 - 2 = -100$.
+
+*Ejemplo resuelto 8 (el número que falta).* ¿Qué entero cumple $\square + 5 = -3$? Es el que sumado a $5$ da $-3$: $-3 - 5 = -8$. ¿Y
+$(-6) \cdot \square = 30$? Es $30 : (-6) = -5$. Comprobación: $-8 + 5 = -3$ ✓ y $(-6)(-5) = 30$ ✓.
 
 **Con calculadora**: los números negativos se introducen con la tecla del signo (`(-)` o `+/-`), no con la de restar, y conviene
 poner paréntesis en las bases negativas: para $(-3)^2$ hay que escribir los paréntesis, o la calculadora calculará $-3^2 = -9$.
@@ -447,14 +548,15 @@ poner paréntesis en las bases negativas: para $(-3)^2$ hay que escribir los par
 - Confundir $(-2)^4 = 16$ con $-2^4 = -16$.
 - Calcular de izquierda a derecha sin respetar la jerarquía: $5 - 3 \cdot (-2)$ no es $2 \cdot (-2)$.
 - Contar mal los años entre fechas antes y después de Cristo (no existe el año $0$).
+- Dividir entre $0$, o dar por entero un cociente que no es exacto.
 
 ## 8. Resumen
 
-- $\mathbb Z = \{\dots, -2, -1, 0, 1, 2, \dots\}$; más a la derecha, mayor; opuesto y valor absoluto; distancia $|a - b|$.
-- Suma: mismo signo, se suman y se pone el signo; distinto signo, se restan y gana el signo del mayor valor absoluto.
-- Restar es sumar el opuesto; un $-$ delante de un paréntesis cambia todos los signos de dentro.
-- Producto y cociente: signos iguales, $+$; distintos, $-$ (la única regla compatible con la distributiva).
-- Potencias: exponente par, positivo; impar, el signo de la base; $(-a)^n \neq -a^n$.
+- $\mathbb Z = \{\dots, -2, -1, 0, 1, 2, \dots\}$; más a la derecha, mayor; opuesto $-a$ y valor absoluto $|a|$; distancia $|a - b|$.
+- Suma: mismo signo, se suman y se pone el signo; distinto signo, se restan y gana el signo del mayor valor absoluto; $a + (-a) = 0$.
+- Restar es sumar el opuesto (y el resultado es único); un $-$ delante de un paréntesis cambia todos los signos de dentro.
+- Producto y cociente: signos iguales, $+$; distintos, $-$; se deduce de la distributiva. No se divide entre $0$.
+- Potencias: exponente par, positivo; impar, el signo de la base; $(-a)^n$ y $-a^n$ no son lo mismo.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 

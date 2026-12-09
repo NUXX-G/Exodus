@@ -5,8 +5,8 @@ area: matematicas
 trunk_level: 2
 prerequisites: [mat-divisibilidad, mat-numeros-enteros]
 academic_sources:
-  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 5: «Fracciones», secciones 1 (interpretación y términos), 2.1-2.4 (suma y resta con igual y distinto denominador, fracciones equivalentes, propiedades), 3.1-3.4 (reducción, producto, propiedades y cociente) y 4.1-4.3 (comparación, representación, descomposición y fracciones negativas). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2005%20Fracciones.pdf"
-  - "Matemáticas 3.º de ESO (LOMLOE), capítulo 1: «Números racionales» (operaciones combinadas y problemas con fracciones). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/01%20Racionales%203.pdf"
+  - "Cuchillo, E. Matemáticas 1.º de ESO (LOMLOE), capítulo 5: «Fracciones», secciones 1 (interpretación y términos), 2.1-2.4 (suma y resta con igual y distinto denominador, fracciones equivalentes, propiedades), 3.1-3.4 (reducción, producto, propiedades y cociente) y 4.1-4.3 (comparación, representación, descomposición y fracciones negativas). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2005%20Fracciones.pdf"
+  - "Moya, P. Matemáticas 3.º de ESO (LOMLOE), capítulo 1: «Números racionales» (operaciones combinadas y problemas con fracciones). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/01%20Racionales%203.pdf"
 hints:
   - "Concepto: a/b son a partes de las b iguales en que se divide la unidad. Multiplicar arriba y abajo por el mismo número no cambia la fracción. Para sumar hace falta el mismo denominador (las partes deben ser del mismo tamaño); para multiplicar, se multiplica arriba por arriba y abajo por abajo; dividir es multiplicar por la inversa."
   - "Herramienta: busca el mcm de los denominadores para sumar; simplifica dividiendo por el mcd; en los problemas, dibuja una barra partida en partes y razona sobre lo que queda en cada paso."
@@ -366,18 +366,19 @@ exercises:
 
 Una fracción expresa una **parte** de algo: tres cuartos de pizza, dos tercios del trayecto, la mitad del sueldo. También es una
 **división** pendiente ($\frac34 = 3 : 4$) y una **razón** entre dos cantidades. Las fracciones son la primera gran dificultad de las
-matemáticas escolares y la causa de muchos atascos posteriores en álgebra; por eso este nodo va despacio y explica el porqué de
-cada regla: por qué para sumar hace falta el mismo denominador y por qué para dividir se multiplica por la inversa.
+matemáticas escolares y la causa de muchos atascos posteriores en álgebra; por eso este tema va despacio y explica el porqué de
+cada regla: por qué para sumar hace falta el mismo denominador, por qué se multiplica «en línea» y por qué para dividir se
+multiplica por la inversa.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Interpretar una fracción como parte de un todo, como división y como operador («$\frac23$ de $60$»).
-2. Reconocer y construir fracciones equivalentes y simplificarlas hasta la irreducible.
+2. Reconocer y construir fracciones equivalentes, demostrar el criterio de los productos cruzados y simplificar hasta la irreducible.
 3. Comparar, ordenar y representar fracciones en la recta, también negativas.
 4. Sumar, restar, multiplicar y dividir fracciones, justificando cada regla.
-5. Resolver operaciones combinadas y problemas de partes de partes y de «lo que queda».
+5. Resolver operaciones combinadas y problemas de partes de partes, de «lo que queda» y de diferencias entre fracciones.
 
 ## Qué debes dominar antes
 
@@ -405,11 +406,14 @@ Al terminar sabrás:
 > en cuántas partes iguales se ha cortado; el de arriba (**numerador**), cuántas se toman. Lo importante es que las partes sean
 > **iguales**: si cortas mal la pizza, «tres trozos» no son $\frac38$.
 
-En la fracción $\frac ab$ ($b \neq 0$), $b$ es el **denominador** y $a$ el **numerador**. Tiene tres lecturas:
+**Definición.** En la fracción $\frac ab$ ($a$ y $b$ enteros, $b \neq 0$), $b$ es el **denominador** y $a$ el **numerador**. Tiene tres lecturas,
+que dicen lo mismo de tres maneras:
 
-- **Parte de un todo**: la unidad se divide en $b$ partes iguales y se toman $a$. Si $a < b$ es una fracción **propia** (menor que $1$);
-  si $a > b$, **impropia** (mayor que $1$): $\frac73$ son siete tercios, dos unidades y un tercio, el **número mixto** $2\frac13$.
-- **Cociente**: $\frac ab = a : b$. Repartir $3$ pizzas entre $4$ personas da $\frac34$ de pizza a cada una.
+- **Parte de un todo**: la unidad se divide en $b$ partes iguales y se toman $a$. Si $a < b$ (con $a, b$ positivos) es una fracción
+  **propia**, menor que $1$; si $a > b$, **impropia**, mayor que $1$: $\frac73$ son siete tercios, es decir, dos unidades enteras ($\frac63$) y un
+  tercio, el **número mixto** $2\frac13$. (Para pasar a número mixto se hace la división entera: $7 = 3 \cdot 2 + 1$.)
+- **Cociente**: $\frac ab = a : b$. Repartir $3$ pizzas entre $4$ personas da $\frac34$ de pizza a cada una: se parte cada pizza en cuartos y a
+  cada persona le toca un cuarto de cada pizza.
 - **Operador**: «$\frac23$ de $60$» es dividir $60$ en $3$ partes ($20$ cada una) y tomar $2$: $40$. En general, $\frac ab$ de $N$ es $\frac{a \cdot N}{b}$.
 
 ## 3. Fracciones equivalentes y simplificación
@@ -418,34 +422,50 @@ En la fracción $\frac ab$ ($b \neq 0$), $b$ es el **denominador** y $a$ el **nu
 > Media pizza es lo mismo que dos cuartos o que cuatro octavos: el trozo es igual, solo que cortado en más pedazos. Multiplicar
 > numerador y denominador por el mismo número es cortar cada porción en más pedazos: la cantidad no cambia.
 
-Dos fracciones son **equivalentes** si representan la misma cantidad: $\frac ab = \frac cd$ si y solo si $a \cdot d = b \cdot c$ (productos
-cruzados). Se obtienen fracciones equivalentes multiplicando o dividiendo numerador y denominador por el mismo número distinto de
-cero: $\frac23 = \frac46 = \frac{10}{15}$.
+**Definición.** Dos fracciones son **equivalentes** si representan la misma cantidad. Se obtienen fracciones equivalentes multiplicando
+(o dividiendo) numerador y denominador por el mismo número distinto de cero: $\frac23 = \frac46 = \frac{10}{15}$. Si se parte cada uno de los
+$b$ trozos en $k$, hay $bk$ trozos, y lo que antes eran $a$ trozos ahora son $ak$: $\frac ab = \frac{ak}{bk}$.
+
+**Criterio de los productos cruzados.** $\dfrac ab = \dfrac cd$ si y solo si $a \cdot d = b \cdot c$. *Ejemplo:* $\frac{6}{14} = \frac{9}{21}$ porque $6 \cdot 21 = 126 = 14 \cdot 9$.
+
+> [!formal] Con rigor: por qué funciona el criterio
+> Llevemos las dos fracciones a porciones del mismo tamaño. Multiplicando arriba y abajo de $\frac ab$ por $d$, y de $\frac cd$ por $b$:
+> $$
+> \frac ab = \frac{ad}{bd}, \qquad \frac cd = \frac{bc}{bd} .
+> $$
+> Ahora las dos hablan de la misma porción, $\frac{1}{bd}$ de la unidad: la primera toma $ad$ porciones y la segunda $bc$. Son la misma cantidad
+> exactamente cuando toman el mismo número de porciones, es decir, cuando $ad = bc$. $\blacksquare$
+>
+> Una consecuencia: entre todas las fracciones equivalentes hay **una sola irreducible** con denominador positivo, y las demás se obtienen
+> de ella multiplicando arriba y abajo por un mismo entero ([[mat-conjuntos-numeros]] define así los números racionales).
 
 **Simplificar** es dividir los dos términos por un divisor común. Si se divide por el **máximo común divisor**, se obtiene la
-**fracción irreducible**, que ya no se puede simplificar: $\frac{12}{18}$, con $\operatorname{mcd}(12, 18) = 6$, es $\frac23$.
-
-> [!formal] Con rigor: el criterio de los productos cruzados
-> Si $\frac ab = \frac cd$ como números, multiplicando los dos lados por $bd$ (distinto de cero) queda $ad = bc$; y al revés, si $ad = bc$,
-> dividiendo entre $bd$ se recupera $\frac ab = \frac cd$. Cada número racional tiene una **única** representación irreducible con
-> denominador positivo, y todas las demás se obtienen de ella multiplicando arriba y abajo por un mismo entero
-> ([[mat-conjuntos-numeros]] construye así los racionales).
+**fracción irreducible**, que ya no se puede simplificar (numerador y denominador quedan primos entre sí): $\frac{12}{18}$, con
+$\operatorname{mcd}(12, 18) = 6$, es $\frac23$; $\frac{56}{72}$, con $\operatorname{mcd} = 8$, es $\frac79$. Se puede simplificar en varios pasos (dividir entre $2$, luego
+entre $3$…), pero dividir por el mcd lo hace de una vez.
 
 ## 4. Comparar y ordenar
 
 > [!practico]
-> ¿Qué es más, $\frac34$ o $\frac58$ de pizza? Si cortas la pizza de los dos en octavos, $\frac34$ son $6$ octavos, más que $5$.
-> Comparar fracciones es ponerlas en las mismas porciones.
+> ¿Qué es más, $\frac45$ o $\frac79$ de una tarta? A simple vista no se sabe. Si cortas las dos tartas en $45$ porciones iguales, $\frac45$ son $36$
+> porciones y $\frac79$ son $35$: gana $\frac45$, por poco. Comparar fracciones es ponerlas en las mismas porciones.
 
-- Con el **mismo denominador**, es mayor la de mayor numerador.
-- Con el **mismo numerador**, es mayor la de **menor** denominador (las partes son más grandes): $\frac35 > \frac37$.
-- En general, se pasan a **común denominador** (el mcm de los denominadores) o se comparan los productos cruzados:
-  $\frac ab < \frac cd$ (con denominadores positivos) si y solo si $ad < bc$. *Ejemplo:* $\frac34$ y $\frac58$: $3 \cdot 8 = 24 > 5 \cdot 4 = 20$, luego
-  $\frac34 > \frac58$.
-- También se puede pasar a decimal ($0{,}75 > 0{,}625$); se estudia en [[mat-decimales]].
+- Con el **mismo denominador**, es mayor la de mayor numerador (más porciones del mismo tamaño).
+- Con el **mismo numerador** (positivo), es mayor la de **menor** denominador, porque las partes son más grandes: $\frac35 > \frac37$.
+- En general, se pasan a **común denominador** (el mcm de los denominadores, o su producto) o se comparan los productos cruzados:
+  $$
+  \frac ab < \frac cd \iff ad < bc \qquad (b, d > 0).
+  $$
+  *Por qué:* como en la sección 3, $\frac ab = \frac{ad}{bd}$ y $\frac cd = \frac{bc}{bd}$, con $bd > 0$; con porciones iguales y positivas, tiene menos la que toma
+  menos porciones. Por eso hay que poner los denominadores **positivos** antes de aplicar la regla. *Ejemplo:* $\frac45$ y $\frac79$: $4 \cdot 9 = 36 > 7 \cdot 5 = 35$,
+  luego $\frac45 > \frac79$.
+- También se puede pasar a decimal ($0{,}8 > 0{,}777\ldots$); se estudia en [[mat-decimales]].
 
-**En la recta**: para colocar $\frac ab$ se divide cada unidad en $b$ partes iguales y se cuentan $a$. Las **fracciones negativas**
-($-\frac34 = \frac{-3}{4} = \frac{3}{-4}$) van a la izquierda del cero, y entre ellas el orden se invierte: $-\frac34 < -\frac58$.
+**En la recta**: para colocar $\frac ab$ (con $b > 0$) se divide cada unidad en $b$ partes iguales y se cuentan $a$ desde el cero. Las **fracciones
+negativas** van a la izquierda del cero; el signo se puede poner delante, arriba o abajo, $-\frac34 = \frac{-3}{4} = \frac{3}{-4}$, porque las tres
+dicen «tres cuartos al otro lado del cero» ($(-3) : 4 = 3 : (-4) = -(3 : 4)$, por la regla de los signos). Entre negativas el orden se invierte:
+como $\frac45 > \frac79$, $-\frac45 < -\frac79$ (está más lejos del cero, a la izquierda). Con productos cruzados, poniendo el signo arriba:
+$(-4) \cdot 9 = -36 < (-7) \cdot 5 = -35$ ✓.
 
 ## 5. Suma y resta
 
@@ -453,38 +473,63 @@ cero: $\frac23 = \frac46 = \frac{10}{15}$.
 > No se pueden sumar «tercios y cuartos» tal cual, igual que no se suman metros y centímetros sin pasarlos a la misma unidad.
 > Primero se cortan las dos fracciones en porciones del mismo tamaño (común denominador) y luego se cuentan las porciones.
 
-**Igual denominador**: se suman o restan los numeradores y se deja el denominador: $\frac27 + \frac37 = \frac57$.
+**Igual denominador**: se suman o restan los numeradores y se deja el denominador, porque son porciones iguales: $\frac27 + \frac37 = \frac57$.
 
-**Distinto denominador**: se pasan a fracciones equivalentes con un denominador común (el más cómodo es el **mcm** de los
-denominadores) y después se suman los numeradores.
+**Distinto denominador**: se pasan a fracciones equivalentes con un denominador común y después se suman los numeradores. El más
+cómodo es el **mcm** de los denominadores, porque da los números más pequeños; el producto de los denominadores sirve siempre:
+$$
+\frac ab + \frac cd = \frac{ad}{bd} + \frac{bc}{bd} = \frac{ad + bc}{bd} .
+$$
 
-**Ejemplo resuelto 1.** $\frac14 + \frac26$: $\operatorname{mcm}(4, 6) = 12$; $\frac14 = \frac{3}{12}$ y $\frac26 = \frac{4}{12}$; la suma es $\frac{7}{12}$.
+*Ejemplo resuelto 1.* $\frac14 + \frac26$: $\operatorname{mcm}(4, 6) = 12$; $\frac14 = \frac{3}{12}$ y $\frac26 = \frac{4}{12}$; la suma es $\frac{7}{12}$.
 (Simplificar antes, $\frac26 = \frac13$, también vale.)
+
+*Ejemplo resuelto 2.* $\frac56 - \frac38$: $\operatorname{mcm}(6, 8) = 24$; $\frac{20}{24} - \frac{9}{24} = \frac{11}{24}$. Con la fórmula general:
+$\frac{5 \cdot 8 - 6 \cdot 3}{48} = \frac{22}{48} = \frac{11}{24}$, lo mismo tras simplificar.
 
 **El error más común** es sumar numeradores y denominadores: $\frac12 + \frac13 \neq \frac25$. Basta pensar que $\frac25$ es **menos** que $\frac12$, y
 al añadirle algo no puede bajar. Lo correcto es $\frac36 + \frac26 = \frac56$.
 
 La suma de fracciones es conmutativa y asociativa, el $0$ es el elemento neutro y cada fracción tiene su opuesta ($\frac ab$ y $-\frac ab$
-suman $0$).
+suman $0$): las mismas propiedades que la suma de enteros, porque al pasar a común denominador se están sumando enteros (los numeradores).
 
 ## 6. Producto y cociente
 
 > [!practico]
-> Multiplicar por una fracción es «tomar una parte»: $\frac23 \cdot \frac34$ es tomar dos tercios de tres cuartos de pizza. Si dibujas
-> la pizza dividida en $4$ franjas, coges $3$, y esas tres las divides en $3$ y coges $2$, te queda $\frac{6}{12} = \frac12$. Dividir
-> pregunta «cuántas veces cabe»: ¿cuántos octavos caben en tres cuartos? Seis.
+> Multiplicar por una fracción es «tomar una parte»: $\frac12 \cdot \frac34$ es tomar la mitad de tres cuartos de pizza. Si la pizza está
+> dividida en $4$ franjas y tienes $3$, y cada una la partes por la mitad y te quedas con una mitad de cada, tienes $3$ trozos de
+> octavo: $\frac38$. Dividir pregunta «cuántas veces cabe»: ¿cuántos sextos caben en dos tercios? Cuatro.
 
-**Producto**: numerador por numerador y denominador por denominador: $\dfrac ab \cdot \dfrac cd = \dfrac{a\cdot c}{b\cdot d}$. Conviene simplificar
-antes de multiplicar: $\frac35 \cdot \frac{10}{9} = \frac{3 \cdot 10}{5 \cdot 9} = \frac{30}{45} = \frac23$ (o cancelando el $3$ con el $9$ y el $5$ con el $10$
-antes).
+**Producto**: numerador por numerador y denominador por denominador:
+$$
+\frac ab \cdot \frac cd = \frac{a\cdot c}{b\cdot d} .
+$$
 
-**Inversa**: la inversa de $\frac ab$ ($a \neq 0$) es $\frac ba$, porque su producto es $1$.
+> [!formal] Con rigor: el modelo del área
+> Tomemos un cuadrado de lado $1$ (área $1$). Se divide el lado horizontal en $b$ partes iguales y el vertical en $d$: el cuadrado queda
+> partido en $b \cdot d$ rectángulos iguales, cada uno de área $\frac{1}{bd}$. El rectángulo de lados $\frac ab$ y $\frac cd$ (área: base por altura,
+> $\frac ab \cdot \frac cd$) ocupa $a$ columnas y $c$ filas, es decir, $a \cdot c$ de esos rectángulos: su área es $\frac{ac}{bd}$. $\blacksquare$
+>
+> La misma cuenta dice que «$\frac ab$ de $\frac cd$» es $\frac ab \cdot \frac cd$: tomar $a$ de las $b$ partes de una cantidad que ya son $c$ porciones de $d$.
 
-**Cociente**: dividir es multiplicar por la inversa: $\dfrac ab : \dfrac cd = \dfrac ab \cdot \dfrac dc$. *Ejemplo:* $\frac47 : \frac23 = \frac47 \cdot \frac32 = \frac{12}{14} = \frac67$.
-(El porqué se explica en el ejercicio de desarrollo.)
+Conviene simplificar antes de multiplicar: $\frac35 \cdot \frac{10}{9} = \frac{3 \cdot 10}{5 \cdot 9} = \frac{30}{45} = \frac23$, o mejor, tachando antes el $3$ con el $9$
+y el $5$ con el $10$: $\frac{1 \cdot 2}{1 \cdot 3}$. Otro: $\frac47 \cdot \frac{21}{8} = \frac{1 \cdot 3}{1 \cdot 2} = \frac32$ ($4$ con $8$, $7$ con $21$).
 
-**Multiplicar por una fracción propia hace más pequeño**: $20 \cdot \frac35 = 12 < 20$. Y dividir entre una fracción propia hace más
-grande: $3 : \frac12 = 6$ (en $3$ pizzas caben $6$ medias pizzas).
+**Inversa.** La inversa de $\frac ab$ ($a \neq 0$) es $\frac ba$, porque su producto es $\frac{ab}{ba} = 1$. El $0$ no tiene inversa: nada multiplicado por
+$0$ da $1$.
+
+**Cociente.** Dividir es multiplicar por la inversa:
+$$
+\frac ab : \frac cd = \frac ab \cdot \frac dc .
+$$
+*Por qué, contando porciones:* con común denominador, $\frac ab = \frac{ad}{bd}$ y $\frac cd = \frac{bc}{bd}$. Preguntar cuántas veces cabe la segunda en la
+primera es preguntar cuántas veces caben $bc$ porciones en $ad$ porciones del mismo tamaño: $ad : bc = \frac{ad}{bc}$, que es justo
+$\frac ab \cdot \frac dc$. (En el ejercicio de desarrollo se demuestra de otra manera, con la definición de la división.)
+
+*Ejemplos.* $\frac47 : \frac23 = \frac47 \cdot \frac32 = \frac{12}{14} = \frac67$; $\frac23 : \frac16 = \frac23 \cdot 6 = 4$ (en dos tercios caben cuatro sextos).
+
+**Multiplicar un número positivo por una fracción propia lo hace más pequeño** (se toma una parte): $20 \cdot \frac35 = 12 < 20$. Y dividir
+entre una fracción propia lo hace más grande: $3 : \frac12 = 6$ (en $3$ pizzas caben $6$ medias pizzas).
 
 ## 7. Operaciones combinadas y problemas
 
@@ -494,27 +539,33 @@ grande: $3 : \frac12 = 6$ (en $3$ pizzas caben $6$ medias pizzas).
 
 La jerarquía es la de siempre: paréntesis, productos y cocientes, sumas y restas.
 
-**Ejemplo resuelto 2.** $\frac12 + \frac23 \cdot \frac34 = \frac12 + \frac12 = 1$, pero $\left(\frac12 + \frac23\right) \cdot \frac34 = \frac76 \cdot \frac34 = \frac78$.
+*Ejemplo resuelto 3.* $\frac13 + \frac12 \cdot \frac45 = \frac13 + \frac25 = \frac{5}{15} + \frac{6}{15} = \frac{11}{15}$, pero
+$\left(\frac13 + \frac12\right) \cdot \frac45 = \frac56 \cdot \frac45 = \frac{20}{30} = \frac23$. Los paréntesis cambian el resultado.
 
-**Ejemplo resuelto 3 (lo que queda).** Luis gasta $\frac14$ de su paga y después $\frac23$ de lo que le queda. Le quedan $10$ €. ¿Cuánto era la paga?
-Tras gastar $\frac14$ le queda $\frac34$. De eso gasta $\frac23$ y le queda $\frac13$ de $\frac34$, es decir $\frac14$ de la paga. Si $\frac14$ son
-$10$ €, la paga es $40$ €. *Comprobación:* gasta $10$, quedan $30$; gasta $\frac23$ de $30 = 20$, quedan $10$ ✓.
+*Ejemplo resuelto 4 (lo que queda).* Luis gasta $\frac14$ de su paga y después $\frac23$ de lo que le queda. Le quedan $10$ €. ¿Cuánto era la paga?
+Tras gastar $\frac14$ le queda $\frac34$. De eso gasta $\frac23$ y le queda $\frac13$ de $\frac34$, es decir, $\frac13 \cdot \frac34 = \frac14$ de la paga. Si $\frac14$
+son $10$ €, la paga es $40$ €. *Comprobación:* gasta $10$, quedan $30$; gasta $\frac23$ de $30 = 20$, quedan $10$ ✓.
+
+*Ejemplo resuelto 5 (una diferencia que es una cantidad).* Un depósito estaba lleno hasta $\frac15$ y, tras echar $55$ litros, llega a $\frac34$.
+¿Qué capacidad tiene? Los $55$ litros son la diferencia: $\frac34 - \frac15 = \frac{15}{20} - \frac{4}{20} = \frac{11}{20}$ del depósito. Si $11$ veintavos son
+$55$ L, un veintavo son $5$ L y el depósito, $20 \cdot 5 = 100$ L. *Comprobación:* $\frac15$ de $100$ es $20$ L, y $20 + 55 = 75$ L, que son $\frac34$ de $100$ ✓.
 
 ## 8. Errores típicos
 
 - Sumar numeradores y denominadores ($\frac12 + \frac13 \neq \frac25$).
 - Olvidar que las partes deben ser iguales al interpretar una fracción.
-- Comparar mirando solo los numeradores o solo los denominadores.
+- Comparar mirando solo los numeradores o solo los denominadores, o usar productos cruzados con un denominador negativo.
 - Al dividir, invertir la primera fracción en vez de la segunda.
 - No simplificar el resultado final, o simplificar sumandos («tachar» en una suma: $\frac{2 + 3}{2 + 5} \neq \frac35$).
 - En los problemas, aplicar una fracción al total cuando se refiere a lo que queda.
 
 ## 9. Resumen
 
-- $\frac ab$: $a$ partes de $b$ iguales; también $a : b$ y operador ($\frac ab$ de $N = \frac{aN}{b}$).
-- Equivalentes si $ad = bc$; simplificar dividiendo por el mcd hasta la irreducible.
-- Comparar con común denominador o productos cruzados; negativas a la izquierda del cero.
-- Suma y resta con común denominador (mcm); producto en línea; cociente por la inversa.
+- $\frac ab$: $a$ partes de $b$ iguales; también $a : b$ y operador ($\frac ab$ de $N$ es $\frac{aN}{b}$).
+- Equivalentes si $ad = bc$ (mismas porciones con denominador $bd$); simplificar dividiendo por el mcd hasta la irreducible.
+- Comparar con común denominador o productos cruzados ($\frac ab < \frac cd \iff ad < bc$ con $b, d > 0$); negativas a la izquierda del cero.
+- Suma y resta con común denominador ($\frac ab + \frac cd = \frac{ad + bc}{bd}$; mejor con el mcm); producto en línea (modelo del área);
+  cociente por la inversa (cuántas porciones caben).
 - Problemas: identificar de qué cantidad es cada fracción; dibujar barras.
 
 ## Repaso: lo que debe quedarte dentro de un mes
