@@ -7,6 +7,7 @@ prerequisites: [mat-sistema-decimal-operaciones]
 academic_sources:
   - "Ramos, F. Matemáticas 1.º de ESO (LOMLOE), capítulo 2: «Números naturales. Divisibilidad», secciones 2.1-2.3 (múltiplos y divisores, criterios de divisibilidad por 2, 3, 4, 5, 6, 9, 10 y 11, obtención de todos los divisores) y 3.1-3.6 (primos y compuestos, criba de Eratóstenes, descomposición en factores primos, máximo común divisor, mínimo común múltiplo). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2002%20DIVISIBILIDAD.pdf"
   - "Euclides. Elementos, libros VII (algoritmo para el máximo común divisor, proposiciones 1-2) y IX (proposición 20: hay infinitos primos). Edición de D. E. Joyce, https://mathcs.clarku.edu/~djoyce/java/elements/elements.html"
+  - "Ramos, F. (revisores: S. Hernández, M. Latasa y N. Zuasti). Matemáticas 2.º de ESO (LOMLOE), capítulo 4: «Divisibilidad», secciones 1.1-1.3 (múltiplos, divisores y criterios) y 2.1-2.5 (primos y compuestos, criba de Eratóstenes, descomposición en factores primos, máximo común divisor y mínimo común múltiplo; el problema de las visitas a la abuela). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_04_Divisibilidad.pdf"
 hints:
   - "Concepto: a es divisor de b (y b múltiplo de a) si la división b : a es exacta. Un primo tiene exactamente dos divisores. Todo número se descompone de una única manera en producto de primos, y con esa descomposición salen el mcd (primos comunes con el menor exponente) y el mcm (todos los primos con el mayor exponente)."
   - "Herramienta: para encontrar divisores, busca por parejas (1 y n, 2 y n/2, …) hasta la raíz cuadrada; para factorizar, divide por 2, 3, 5, 7… mientras se pueda; para el mcd de números grandes, el algoritmo de Euclides (mcd(a, b) = mcd(b, resto de a entre b))."
@@ -357,7 +358,7 @@ exercises:
       Se quiere cubrir un suelo de $360 \times 240$ cm con baldosas cuadradas iguales, lo más grandes posible y sin cortar. ¿Qué se calcula?
     options:
       - |
-        mcd, porque se busca algo común
+        mcm, porque las baldosas deben caber en las dos medidas
       - |
         mcm, porque se busca el mayor tamaño
       - |
@@ -378,25 +379,28 @@ exercises:
 # Divisibilidad: múltiplos, divisores, criterios, números primos, factorización, mcd y mcm
 
 La tabla de multiplicar esconde mucha más estructura de la que parece. Hay números que se pueden partir en grupos iguales de
-muchas formas ($12$ en $2, 3, 4$ o $6$ grupos) y otros que no se dejan partir de ninguna ($13$). Este nodo estudia esa estructura:
-cuándo un número cabe exactamente en otro, cómo saberlo rápido, qué son los números primos (los «átomos» de la multiplicación) y
-cómo se usan para resolver problemas de **repartir sin que sobre** (mcd) y de **coincidir otra vez** (mcm). Es también la base de
-las fracciones y de la criptografía.
+muchas formas ($12$ caramelos se reparten sin que sobre entre $2$, $3$, $4$ o $6$ niños) y otros que no se dejan partir de ninguna
+($13$). Este tema estudia esa estructura: cuándo un número cabe exactamente en otro, cómo saberlo rápido sin dividir, qué son los
+números primos (los «átomos» de la multiplicación) y cómo se usan para resolver problemas de **repartir sin que sobre** (el máximo
+común divisor) y de **volver a coincidir** (el mínimo común múltiplo). Es la base de las fracciones y de la criptografía con la que
+se protegen hoy las compras por internet.
 
 ## Objetivos
 
 Al terminar sabrás:
 
-1. Decidir si un número es múltiplo o divisor de otro y hacer la lista de todos los divisores de un número.
-2. Aplicar los criterios de divisibilidad por $2, 3, 4, 5, 6, 9, 10$ y $11$, y entender por qué funcionan.
-3. Distinguir primos y compuestos, usar la criba de Eratóstenes y saber que hay infinitos primos.
-4. Descomponer un número en factores primos y contar sus divisores.
-5. Calcular el máximo común divisor y el mínimo común múltiplo (por factorización y por el algoritmo de Euclides) y elegir
-   cuál de los dos resuelve cada problema.
+1. Decidir si un número es múltiplo o divisor de otro, contar los múltiplos que hay en un tramo y hacer la lista de todos los
+   divisores de un número.
+2. Aplicar los criterios de divisibilidad por $2, 3, 4, 5, 6, 8, 9, 10$ y $11$, y **demostrar** por qué funcionan.
+3. Distinguir primos y compuestos, usar la criba de Eratóstenes, saber hasta dónde hay que probar y demostrar que hay infinitos primos.
+4. Descomponer un número en factores primos, entender por qué esa descomposición es única y usarla para contar divisores.
+5. Calcular el máximo común divisor y el mínimo común múltiplo (por factorización y por el algoritmo de Euclides), demostrar que
+   $\operatorname{mcd} \cdot \operatorname{mcm} = a \cdot b$ y elegir cuál de los dos resuelve cada problema.
 
 ## Qué debes dominar antes
 
-[[mat-sistema-decimal-operaciones]] (división entera, $D = d \cdot c + r$; propiedad distributiva).
+[[mat-sistema-decimal-operaciones]] (la división entera, $D = d \cdot c + r$ con $r < d$; la propiedad distributiva; el valor de
+posición de las cifras).
 
 > [!question] Test de entrada
 > 1. ¿Es exacta la división $84 : 7$?
@@ -407,36 +411,62 @@ Al terminar sabrás:
 
 ## 1. Para qué sirve
 
-- **Repartos y medidas**: cortar sin que sobre, hacer grupos iguales, cubrir un suelo con baldosas enteras (mcd).
-- **Calendarios y ciclos**: cuándo vuelven a coincidir dos autobuses, dos turnos o dos planetas (mcm).
-- **Fracciones**: simplificar es dividir por el mcd, y sumar fracciones exige un denominador común, el mcm
-  ([[mat-fracciones]]).
-- **Criptografía**: el cifrado RSA se apoya en que multiplicar dos primos grandes es fácil y factorizar el resultado, no.
+- **Repartos y medidas**: cortar cuerdas o telas en trozos iguales sin que sobre, hacer grupos iguales, cubrir un suelo con
+  baldosas enteras (máximo común divisor).
+- **Calendarios y ciclos**: cuándo vuelven a coincidir dos autobuses, dos turnos de trabajo o dos engranajes (mínimo común múltiplo).
+- **Fracciones**: simplificar una fracción es dividir arriba y abajo por el máximo común divisor, y sumar fracciones exige un
+  denominador común, el mínimo común múltiplo ([[mat-fracciones]]).
+- **Criptografía**: el sistema RSA, que protege buena parte de las comunicaciones en internet, se apoya en un hecho de este tema:
+  multiplicar dos primos grandes es fácil, pero, dado el resultado, encontrar esos dos primos es tan lento que en la práctica no se puede.
 
 ## 2. Múltiplos y divisores
 
 > [!practico]
 > Si tienes $35$ caramelos y puedes hacer bolsas de $7$ sin que sobre ninguno, se dice que $7$ es **divisor** de $35$ y que $35$ es
-> **múltiplo** de $7$. Los múltiplos de un número son su tabla de multiplicar, que sigue para siempre; los divisores son los
-> tamaños de grupo con los que el reparto sale exacto, y son pocos.
+> **múltiplo** de $7$. Los múltiplos de un número son su tabla de multiplicar, que sigue para siempre ($7, 14, 21, 28, \dots$); los
+> divisores son los tamaños de bolsa con los que el reparto sale exacto, y son pocos.
 
-$a$ es **divisor** de $b$ (y $b$ es **múltiplo** de $a$, o **divisible** por $a$) si $b = a \cdot k$ para algún natural $k$, es decir, si
-la división $b : a$ es exacta. Se escribe $a \mid b$. *Ejemplo:* $7 \mid 35$ porque $35 = 7 \cdot 5$; $6 \nmid 35$ porque el resto es $5$.
+**Definición.** Dados dos números naturales $a$ y $b$, se dice que $a$ es **divisor** de $b$ (y que $b$ es **múltiplo** de $a$, o
+**divisible** por $a$) si existe un natural $k$ con $b = a \cdot k$. Si $a \neq 0$, eso es lo mismo que decir que la división $b : a$ es
+exacta (resto $0$). Se escribe $a \mid b$ («$a$ divide a $b$»), y $a \nmid b$ si no lo divide.
 
-- Todo número es múltiplo y divisor de sí mismo, y $1$ es divisor de todos.
-- Un número tiene **infinitos** múltiplos ($a, 2a, 3a, \dots$) y **finitos** divisores (todos están entre $1$ y él).
-- Si $a$ divide a dos números, divide a su suma y a su diferencia: $a \mid b$ y $a \mid c$ implican $a \mid b + c$.
+*Ejemplos.* $7 \mid 35$ porque $35 = 7 \cdot 5$. $6 \nmid 35$, porque $35 = 6 \cdot 5 + 5$ deja resto $5$. Todo número divide a $0$, porque
+$0 = a \cdot 0$; por eso, cuando se hable de «los múltiplos» de un número se entenderá, salvo que se diga, los distintos de $0$.
 
-**Todos los divisores, por parejas.** Los divisores van emparejados: si $d$ divide a $n$, también $n : d$. Basta probar hasta que
-las parejas se crucen (hasta la raíz cuadrada). *Ejemplo:* divisores de $54$: $1 \cdot 54$, $2 \cdot 27$, $3 \cdot 18$, $6 \cdot 9$
-(el $4$ y el $5$ no dividen, y en el $7$ ya nos hemos pasado de $\sqrt{54} \approx 7{,}3$). Son $1, 2, 3, 6, 9, 18, 27, 54$.
+**Propiedades.** Para naturales cualesquiera:
+
+1. $1 \mid b$ y $b \mid b$: el $1$ y el propio número son siempre divisores.
+2. Si $a \mid b$ y $b \neq 0$, entonces $a \le b$. Por eso un número distinto de $0$ tiene **finitos** divisores (todos entre $1$ y él) e
+   **infinitos** múltiplos ($a, 2a, 3a, \dots$).
+3. Si $a \mid b$, entonces $a$ divide a cualquier múltiplo de $b$.
+4. Si $a \mid b$ y $b \mid c$, entonces $a \mid c$ (los divisores de un divisor también son divisores).
+5. Si $a \mid b$ y $a \mid c$, entonces $a \mid b + c$ y, si $b \ge c$, también $a \mid b - c$.
+
+> [!formal] Con rigor: demostración de las propiedades
+> Todas salen de escribir la definición. (2) Si $b = ak$ con $b \neq 0$, entonces $k \ge 1$, y $b = ak \ge a \cdot 1 = a$. (3) Si $b = ak$, un
+> múltiplo de $b$ es $bm = a(km)$, múltiplo de $a$. (4) Si $b = ak$ y $c = bm$, entonces $c = a(km)$. (5) Si $b = ak$ y $c = al$, por la
+> propiedad distributiva $b + c = a(k + l)$ y $b - c = a(k - l)$ (si $b \ge c$, también $k \ge l$). $\blacksquare$
+>
+> La propiedad 5 es la herramienta de casi todo el tema: **si un número divide a dos, divide a lo que sale de sumarlos o restarlos**.
+> Una consecuencia que se usa sin parar: si $a \mid b$ y $a \nmid c$, entonces $a \nmid b + c$ (si dividiera a $b + c$, dividiría a
+> $(b + c) - b = c$).
+
+**Contar múltiplos en un tramo.** Los múltiplos de $a$ que hay entre $1$ y $N$ son $a, 2a, \dots, qa$, donde $q$ es el **cociente** de la
+división entera $N : a$ (el último múltiplo que no se pasa). *Ejemplo:* ¿cuántos múltiplos de $6$ hay entre $40$ y $100$, ambos incluidos?
+Hasta $100$ hay $16$ ($100 = 6 \cdot 16 + 4$); hasta $39$ hay $6$ ($39 = 6 \cdot 6 + 3$); entre $40$ y $100$ quedan $16 - 6 = 10$. Comprobación: son
+$42, 48, 54, 60, 66, 72, 78, 84, 90, 96$. (Se resta lo que hay hasta $39$, y no hasta $40$, para no quitar el propio $40$ si fuera múltiplo.)
+
+**Todos los divisores, por parejas.** Los divisores van emparejados: si $d \mid n$, también $(n : d) \mid n$, porque $n = d \cdot (n : d)$. Se
+prueba con $d = 1, 2, 3, \dots$ y se para en cuanto $d \cdot d$ pasa de $n$: a partir de ahí, el compañero de cada divisor sería menor que
+él y ya habría salido. *Ejemplo:* divisores de $54$: $1 \cdot 54$, $2 \cdot 27$, $3 \cdot 18$, $6 \cdot 9$; el $4$, el $5$ y el $7$ no dividen, y con
+$8$ ya $8 \cdot 8 = 64 > 54$: se para. Son $1, 2, 3, 6, 9, 18, 27, 54$.
 
 ## 3. Criterios de divisibilidad
 
 > [!practico]
 > Para saber si $7\,560$ se puede repartir en $9$ grupos iguales no hace falta dividir: basta sumar sus cifras ($7 + 5 + 6 + 0 = 18$,
-> que está en la tabla del $9$). Los criterios son atajos de este tipo, que funcionan por la manera en que escribimos los
-> números en base diez.
+> que está en la tabla del $9$). Los criterios son atajos de este tipo. No son magia: funcionan por la manera en que escribimos
+> los números, con unidades, decenas, centenas…, y se pueden demostrar todos con la propiedad 5.
 
 | divisible por | si… | ejemplo |
 | --- | --- | --- |
@@ -445,115 +475,251 @@ las parejas se crucen (hasta la raíz cuadrada). *Ejemplo:* divisores de $54$: $
 | $4$ | el número formado por las dos últimas cifras es múltiplo de $4$ (o son $00$) | $7\,316$: $16$ |
 | $5$ | termina en $0$ o en $5$ | $1\,235$ |
 | $6$ | es divisible por $2$ y por $3$ a la vez | $1\,302$ |
+| $8$ | el número formado por las tres últimas cifras es múltiplo de $8$ | $5\,136$: $136 = 8 \cdot 17$ |
 | $9$ | la suma de las cifras es múltiplo de $9$ | $7\,560$: $18$ |
 | $10$ | termina en $0$ | $930$ |
-| $11$ | la diferencia entre la suma de las cifras de lugar impar y la de lugar par (contando desde la derecha) es múltiplo de $11$ (incluido el $0$) | $918\,082$: $(2 + 0 + 1) - (8 + 8 + 9) = -22$ |
+| $11$ | sumando por un lado las cifras de lugar impar y por otro las de lugar par (contando desde la derecha), la suma mayor menos la menor es múltiplo de $11$ (el $0$ también lo es) | $918\,082$: $(8 + 8 + 9) - (2 + 0 + 1) = 22$ |
 
-Para números que son producto de dos que **no comparten divisores** (como $6 = 2 \cdot 3$ o $15 = 3 \cdot 5$) basta comprobar los dos
-criterios. Para el $12 = 3 \cdot 4$ también; pero no para el $8 = 2 \cdot 4$ ($12$ es divisible por $2$ y por $4$ y no por $8$).
+> [!formal] Con rigor: los criterios que miran las últimas cifras (2, 4, 5, 8, 10)
+> Todo número se escribe $N = 10q + c$, donde $c$ es su última cifra y $q$ el número que queda al quitarla ($7\,316 = 10 \cdot 731 + 6$). Como
+> $10 = 2 \cdot 5$, el sumando $10q$ es múltiplo de $2$, de $5$ y de $10$. Por la propiedad 5 (y su consecuencia), $N$ es múltiplo de $2$ si y
+> solo si lo es $c$; lo mismo con $5$ y con $10$. Con las dos últimas cifras, $N = 100q + u$, y $100 = 4 \cdot 25$ es múltiplo de $4$: $4 \mid N$ si y
+> solo si $4 \mid u$. Con las tres últimas, $N = 1\,000q + u$ y $1\,000 = 8 \cdot 125$: $8 \mid N$ si y solo si $8 \mid u$. $\blacksquare$
 
-> [!formal] Con rigor: por qué funciona el criterio del 4 (y el del 2 y el 10)
-> Todo número se escribe $N = 100\,q + u$, donde $u$ es el número formado por sus dos últimas cifras. Como $100 = 4 \cdot 25$, el
-> sumando $100q$ es múltiplo de $4$, así que $N$ es múltiplo de $4$ si y solo si lo es $u$. Con $N = 10q + c$ ($c$ la última cifra) y
-> $10 = 2 \cdot 5$ sale igual el criterio del $2$, del $5$ y del $10$. El del $3$ y el del $9$ se demuestran en el ejercicio de desarrollo
-> (usan que $10 = 9 + 1$), y el del $11$ usa que $10 = 11 - 1$. $\blacksquare$
+El criterio del $9$ se basa en otra idea: $10 = 9 + 1$, $100 = 99 + 1$, $1\,000 = 999 + 1$… Cada unidad, decena, centena o millar es «un
+múltiplo de $9$ más $1$». Así, $7\,560 = 7 \cdot (999 + 1) + 5 \cdot (99 + 1) + 6 \cdot (9 + 1) + 0 = \underbrace{7 \cdot 999 + 5 \cdot 99 + 6 \cdot 9}_{\text{múltiplo de } 9} + (7 + 5 + 6 + 0)$.
+
+> [!formal] Con rigor: el criterio del 9 (y el resto de dividir entre 9)
+> Un número de $k + 1$ cifras es $N = c_k \cdot 1\underbrace{0\ldots0}_{k} + \dots + c_2 \cdot 100 + c_1 \cdot 10 + c_0$, donde $c_0$ es la cifra de las unidades, $c_1$ la de
+> las decenas, y así. Cada $1\underbrace{0\ldots0}_{j}$ (un $1$ seguido de $j$ ceros) es $\underbrace{9\ldots9}_{j} + 1$, y $\underbrace{9\ldots9}_{j} = 9 \cdot \underbrace{1\ldots1}_{j}$ es múltiplo
+> de $9$. Agrupando,
+> $$
+> N = 9 \cdot M + (c_k + \dots + c_1 + c_0)
+> $$
+> para cierto natural $M$. Por la propiedad 5, $9 \mid N$ si y solo si $9$ divide a la suma de las cifras $S$. Y hay más: si $S = 9t + r$ con
+> $r < 9$, entonces $N = 9(M + t) + r$, así que **$N$ y la suma de sus cifras dan el mismo resto al dividir entre $9$**. *Ejemplo:* $4\,517$
+> tiene suma $17 = 9 + 8$; resto $8$. En efecto, $4\,517 = 9 \cdot 501 + 8$. $\blacksquare$
+>
+> El criterio del $3$ se demuestra igual (porque $9\ldots9$ también es múltiplo de $3$); hazlo tú en el ejercicio de desarrollo.
+
+El criterio del $11$ usa que las potencias de diez se quedan **a uno** de un múltiplo de $11$, alternando por arriba y por abajo:
+$10 = 11 - 1$, $100 = 99 + 1 = 11 \cdot 9 + 1$, $1\,000 = 1\,001 - 1 = 11 \cdot 91 - 1$, $10\,000 = 9\,999 + 1 = 11 \cdot 909 + 1$…
+
+> [!formal] Con rigor: el criterio del 11
+> **Paso 1: el patrón sigue siempre.** Si un $1$ seguido de $j$ ceros es $11m + 1$, al multiplicar por $10$ queda $110m + 10 = 11(10m + 1) - 1$;
+> y si es $11m - 1$, queda $110m - 10 = 11(10m - 1) + 1$. Así que, empezando por $1 = 11 \cdot 0 + 1$, las cifras de lugar impar contando
+> desde la derecha (unidades, centenas, decenas de millar…) valen «múltiplo de $11$ más $1$», y las de lugar par (decenas, millares…),
+> «múltiplo de $11$ menos $1$».
+>
+> **Paso 2.** Llamemos $I$ a la suma de las cifras de lugar impar y $P$ a la de las de lugar par. Por el paso 1, sumando,
+> $N + P = 11Q + I$ para cierto natural $Q$. *Ejemplo con cuatro cifras:* $1\,000a + 100b + 10c + d = (1\,001a - a) + (99b + b) + (11c - c) + d$, es
+> decir, $N + (a + c) = 11(91a + 9b + c) + (b + d)$.
+>
+> **Paso 3.** Si $I \ge P$, entonces $N = 11Q + (I - P)$, y por la propiedad 5, $11 \mid N \iff 11 \mid I - P$. Si $P > I$, entonces
+> $N + (P - I) = 11Q$, y de nuevo $11 \mid N \iff 11 \mid P - I$. En los dos casos: $N$ es múltiplo de $11$ exactamente cuando lo es la
+> suma mayor menos la menor. $\blacksquare$
+
+*Ejemplo resuelto 1.* ¿Es $3\,581$ múltiplo de $11$? Lugares impares (desde la derecha): $1 + 5 = 6$; pares: $8 + 3 = 11$. $11 - 6 = 5$, que
+no es múltiplo de $11$: no lo es. (En efecto, $3\,581 = 11 \cdot 325 + 6$.)
+
+**Criterios compuestos.** Para el $6 = 2 \cdot 3$ basta comprobar el del $2$ y el del $3$; para el $12 = 3 \cdot 4$, el del $3$ y el del $4$.
+Funciona cuando los dos números **no tienen ningún divisor común salvo el $1$** (se demuestra en la sección 5). Si lo tienen, falla: $12$ es
+divisible por $2$ y por $4$, pero no por $8$.
 
 ## 4. Números primos
 
 > [!practico]
 > Un número primo es uno que no se puede partir en grupos iguales salvo de la forma tonta: un grupo con todo, o grupos de uno.
 > $13$ caramelos no se reparten exactamente entre $2, 3, 4, \dots, 12$ niños. Los primos son las piezas básicas: igual que todas
-> las palabras se escriben con letras, todos los números se fabrican multiplicando primos.
+> las palabras se escriben con letras, todos los números se fabrican multiplicando primos (sección 5).
 
-Un número natural mayor que $1$ es **primo** si sus únicos divisores son $1$ y él mismo, y **compuesto** si tiene algún otro. El $1$
-no es primo ni compuesto (tiene un solo divisor). Los primeros primos son $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \dots$; el $2$ es el
-único primo par.
+**Definición.** Un número natural mayor que $1$ es **primo** si sus únicos divisores son $1$ y él mismo, y **compuesto** si tiene algún
+otro. El $1$ no es primo ni compuesto: tiene un solo divisor. Los primeros primos son $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \dots$; el $2$ es el
+único primo par (cualquier otro par tiene el divisor $2$).
 
-**La criba de Eratóstenes.** Para encontrar todos los primos hasta $N$: escribe los números de $2$ a $N$; el primero ($2$) es primo:
-tacha sus múltiplos; el siguiente sin tachar ($3$) es primo: tacha sus múltiplos; y así. Basta llegar a primos cuyo cuadrado
-no pase de $N$: hasta $50$ se tachan los múltiplos de $2, 3, 5$ y $7$ ($7^2 = 49$) y quedan los $15$ primos
-$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47$.
+**Propiedad clave.** Todo número $n > 1$ tiene algún divisor primo: **su menor divisor mayor que $1$ es primo.**
 
-**Para saber si un número es primo** basta dividir por los primos hasta su raíz cuadrada: si $n = a \cdot b$ con $a \le b$, entonces
-$a \cdot a \le n$, así que el factor pequeño no pasa de $\sqrt n$.
+> [!formal] Con rigor: el menor divisor es primo
+> Sea $d$ el menor divisor de $n$ mayor que $1$ (existe, porque $n$ mismo lo es). Si $d$ no fuera primo, tendría un divisor $a$ con
+> $1 < a < d$; por la propiedad 4, $a$ también dividiría a $n$, y sería un divisor de $n$ mayor que $1$ y menor que $d$: imposible, porque
+> $d$ era el menor. $\blacksquare$
 
-> [!formal] Con rigor: hay infinitos números primos (Euclides)
-> Supongamos que hubiera solo un número finito de primos, $p_1, p_2, \dots, p_k$. El número $N = p_1 p_2 \cdots p_k + 1$ es mayor que $1$, así
-> que tiene algún divisor primo $p$, que tendría que ser uno de los $p_i$. Pero $p_i$ divide a $p_1 \cdots p_k$ y a $N$, así que divide a
-> su diferencia, que es $1$: imposible. Luego la lista no puede contener todos los primos. $\blacksquare$
+**¿Hasta dónde hay que probar?** Para saber si $n$ es primo basta dividirlo por los primos $p$ con $p \cdot p \le n$. *Por qué:* si $n$ es
+compuesto, $n = a \cdot b$ con $1 < a \le b < n$; entonces $a \cdot a \le a \cdot b = n$, así que $n$ tiene un divisor $a$ con $a \cdot a \le n$, y el menor
+divisor primo de $a$ también divide a $n$ y también cumple esa condición. Si ningún primo así divide a $n$, es primo. (El número $r$ con
+$r \cdot r = n$ se llama **raíz cuadrada** de $n$; se estudia en [[mat-potencias-raices]]. La regla dice: probar hasta la raíz cuadrada.)
+
+*Ejemplo resuelto 2.* ¿Es primo $199$? Como $13 \cdot 13 = 169 \le 199$ y $17 \cdot 17 = 289 > 199$, basta probar $2, 3, 5, 7, 11, 13$. No es par;
+sus cifras suman $19$ (no es múltiplo de $3$); no termina en $0$ ni en $5$; $199 = 7 \cdot 28 + 3$, $199 = 11 \cdot 18 + 1$ y $199 = 13 \cdot 15 + 4$.
+Ninguno divide: **$199$ es primo**. En cambio, $187$: con $11$, $187 = 11 \cdot 17$; es compuesto.
+
+**La criba de Eratóstenes** (siglo III a. C.). Para encontrar todos los primos hasta $N$: escribe los números de $2$ a $N$; el primero ($2$)
+es primo: tacha sus múltiplos; el siguiente sin tachar ($3$) es primo: tacha sus múltiplos; y así. Cada número que queda sin tachar es
+primo, porque ningún primo menor lo divide. Basta llegar a los primos $p$ con $p \cdot p \le N$ (por la regla anterior): hasta $50$ se tachan
+los múltiplos de $2, 3, 5$ y $7$ ($7 \cdot 7 = 49$) y quedan los $15$ primos $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47$.
+
+> [!formal] Con rigor: hay infinitos números primos (Euclides, *Elementos*, IX.20)
+> **Cualquier lista finita de primos $p_1, p_2, \dots, p_k$ se puede ampliar con un primo nuevo.** Sea $N = p_1 p_2 \cdots p_k + 1$, mayor que $1$.
+> Por la propiedad clave, $N$ tiene un divisor primo $p$. Ese $p$ no está en la lista: si fuera uno de los $p_i$, dividiría a $p_1 \cdots p_k$ y a
+> $N$, y por la propiedad 5 dividiría a su diferencia, que es $1$; pero ningún primo divide a $1$. Como toda lista finita se queda corta,
+> los primos son infinitos. $\blacksquare$
+>
+> Dos matices. El número $N$ **no tiene por qué ser primo**: con $2, 3, 5, 7, 11, 13$ sale $30\,031 = 59 \cdot 509$; lo que se garantiza es que
+> sus divisores primos ($59$ y $509$) son nuevos. Y Euclides lo enunció así, como una construcción («los primos son más que cualquier
+> cantidad dada de primos»), sin suponer de entrada que hubiera un número finito de ellos.
 
 ## 5. Descomposición en factores primos
 
 > [!practico]
 > Descomponer un número es desmontarlo en sus piezas primas: se divide entre el primo más pequeño posible, y luego otra vez, hasta
-> llegar a $1$. Lo sorprendente es que, empieces como empieces, salen siempre las mismas piezas.
+> llegar a $1$. Lo sorprendente es que, empieces como empieces ($360 = 10 \cdot 36$ o $360 = 8 \cdot 45$), al final salen siempre las mismas
+> piezas: tres doses, dos treses y un cinco.
 
-Se divide sucesivamente entre $2$ mientras se pueda, después entre $3$, entre $5$, $7$, … y se anotan los primos usados:
-$$
-360 = 2 \cdot 180 = 2 \cdot 2 \cdot 90 = \dots = 2^3 \cdot 3^2 \cdot 5 .
-$$
-**Teorema fundamental de la aritmética** (un **teorema** es una afirmación que se ha demostrado): todo número mayor que $1$ se descompone en producto de primos, y esa descomposición es
-**única** salvo el orden de los factores. (La existencia se ve por el procedimiento; la unicidad se demuestra en
-[[mat-matematica-discreta]].)
+**Notación.** Para no escribir $2 \cdot 2 \cdot 2$ se escribe $2^3$ («dos al cubo»): el número pequeño de arriba, el **exponente**, dice cuántas
+veces se multiplica el factor por sí mismo; $3^2 = 3 \cdot 3$ («tres al cuadrado»), y $5^1 = 5$. (Las potencias se estudian a fondo en
+[[mat-potencias-raices]]; aquí solo se usan como abreviatura.)
 
-**Contar divisores.** Un divisor de $2^3 \cdot 3^2 \cdot 5$ es un producto $2^a 3^b 5^c$ con $a \in \{0, 1, 2, 3\}$, $b \in \{0, 1, 2\}$,
-$c \in \{0, 1\}$. Hay $4 \cdot 3 \cdot 2 = 24$ elecciones: $360$ tiene $24$ divisores. En general, se suma $1$ a cada exponente y se
-multiplica.
+**Procedimiento.** Se divide entre $2$ mientras se pueda, después entre $3$, entre $5$, $7$, $11$… y se anotan los primos usados, en columna:
+
+| número | primo |
+| ---: | ---: |
+| $360$ | $2$ |
+| $180$ | $2$ |
+| $90$ | $2$ |
+| $45$ | $3$ |
+| $15$ | $3$ |
+| $5$ | $5$ |
+| $1$ | |
+
+Así, $360 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 \cdot 5 = 2^3 \cdot 3^2 \cdot 5$. *Más ejemplos:* $2\,310 = 2 \cdot 3 \cdot 5 \cdot 7 \cdot 11$ (los cinco primeros primos, una vez
+cada uno); $4\,900 = 49 \cdot 100 = 7^2 \cdot 2^2 \cdot 5^2 = 2^2 \cdot 5^2 \cdot 7^2$.
+
+**Teorema fundamental de la aritmética** (un **teorema** es una afirmación que se ha demostrado). Todo número mayor que $1$ se escribe
+como producto de primos, y esa escritura es **única** salvo el orden de los factores.
+
+> [!formal] Con rigor: existencia y unicidad de la descomposición
+> **Existencia.** Es el procedimiento: por la propiedad clave, $n$ tiene un divisor primo $p_1$; se divide, $n = p_1 n_1$ con $n_1 < n$. Si
+> $n_1 = 1$, hemos terminado; si no, se repite con $n_1$. Los cocientes $n > n_1 > n_2 > \dots$ van bajando, así que en un número finito de pasos
+> se llega a $1$, y $n$ queda como producto de los primos usados.
+>
+> **Unicidad.** Supongamos que algún número tuviera dos descomposiciones distintas; entre todos esos números habría uno que sería el
+> **menor**; llamémoslo $n$, con $n = p_1 p_2 \cdots p_r = q_1 q_2 \cdots q_s$ (primos ordenados de menor a mayor, y las dos listas distintas).
+> - Ningún primo está en las dos listas: si lo estuviera, al dividir $n$ entre él quedaría un número menor con dos descomposiciones distintas.
+> - Las dos listas tienen al menos dos primos: si $n$ fuera primo, su única descomposición sería él mismo.
+> - Digamos que $p_1 < q_1$ (si no, se cambian los nombres). Sea $m = n - p_1 q_2 \cdots q_s = (q_1 - p_1)\, q_2 \cdots q_s$. Es menor que $n$ y, como
+>   $q_1 - p_1 \ge 1$, es al menos $q_2 \ge 2$. Como $p_1$ divide a $n$ y a $p_1 q_2 \cdots q_s$, divide a su diferencia $m$: $m = p_1 k$, y descomponiendo $k$ se obtiene una
+>   descomposición de $m$ en la que **está** $p_1$.
+> - Descomponiendo $q_1 - p_1$ (si vale $1$, no aporta nada) y añadiendo $q_2, \dots, q_s$ sale otra descomposición de $m$. En ella **no está**
+>   $p_1$: no es ninguno de los $q_j$, y si dividiera a $q_1 - p_1$, dividiría a $(q_1 - p_1) + p_1 = q_1$, que es primo y distinto de $p_1$.
+>
+> Así, $m < n$ tendría dos descomposiciones distintas, en contra de que $n$ era el menor. Luego no hay ninguno. $\blacksquare$
+
+Del teorema salen tres consecuencias que se usan continuamente:
+
+1. **Lema de Euclides.** Si un primo $p$ divide a un producto $a \cdot b$, divide a $a$ o a $b$. *Por qué:* $a \cdot b = p \cdot k$; descomponiendo $a$,
+   $b$ y $k$, el producto de las descomposiciones de $a$ y $b$ y la de $p \cdot k$ son dos descomposiciones del mismo número, que por la
+   unicidad coinciden; como en la segunda está $p$, también está en la primera, es decir, en la de $a$ o en la de $b$. *Cuidado:* para
+   un divisor no primo es falso: $6 \mid 4 \cdot 9$, pero $6 \nmid 4$ y $6 \nmid 9$.
+2. **Los divisores se ven en la descomposición.** $d \mid n$ si y solo si en $d$ solo aparecen primos de $n$, cada uno con exponente **no
+   mayor** que en $n$. *Por qué:* si $n = d \cdot k$, juntando las descomposiciones de $d$ y de $k$ sale la de $n$ (única), así que todo lo que
+   lleva $d$ está en $n$; y al revés, si los exponentes de $d$ no pasan de los de $n$, los factores que sobran forman un $k$ con $n = dk$.
+   *Ejemplo:* $2^2 \cdot 5 = 20$ divide a $360 = 2^3 \cdot 3^2 \cdot 5$, y $2^4 = 16$ no.
+3. **Contar divisores.** Por lo anterior, un divisor de $360 = 2^3 \cdot 3^2 \cdot 5$ es un producto $2^a \cdot 3^b \cdot 5^c$ con $a$ entre $0$ y $3$, $b$ entre $0$ y
+   $2$ y $c$ entre $0$ y $1$ (con exponente $0$ el primo no aparece). Hay $4 \cdot 3 \cdot 2 = 24$ elecciones, todas distintas por la unicidad:
+   $360$ tiene $24$ divisores. **En general, se suma $1$ a cada exponente y se multiplica.**
+
+Y queda demostrado el criterio compuesto de la sección 3: si $a$ y $b$ no comparten primos, $a \mid n$ y $b \mid n$, en la descomposición de
+$n$ están los primos de $a$ con exponentes suficientes y los de $b$ también, y como son primos distintos, $a \cdot b \mid n$. Con $2$ y $4$ falla
+porque los dos usan el mismo primo: $2^1$ y $2^2$ caben en $2^2$, pero $8 = 2^3$ no.
 
 ## 6. Máximo común divisor y mínimo común múltiplo
 
 > [!practico]
-> Tienes una cinta de $48$ cm y otra de $60$ cm y quieres cortarlas en trozos iguales, lo más largos posible, sin que sobre nada:
-> el trozo debe caber exactamente en las dos, así que buscas el **mayor divisor común** ($12$ cm). En cambio, si un autobús pasa
-> cada $12$ minutos y otro cada $18$, y acaban de coincidir, la próxima coincidencia será en el **menor múltiplo común** ($36$
-> minutos). Preguntarse «¿busco algo que quepa en todos o algo en lo que quepan todos?» decide cuál usar.
+> Tienes una cinta de $42$ cm y otra de $70$ cm y quieres cortarlas en trozos iguales, lo más largos posible, sin que sobre nada:
+> el trozo debe caber exactamente en las dos, así que buscas el **mayor divisor común** ($14$ cm). En cambio, si un autobús pasa
+> cada $20$ minutos y otro cada $25$, y acaban de coincidir, volverán a coincidir en el **menor múltiplo común** ($100$ minutos).
+> Preguntarse «¿busco algo que quepa en todos o algo en lo que quepan todos?» decide cuál usar.
 
-El **máximo común divisor** $\operatorname{mcd}(a, b)$ es el mayor número que divide a ambos; el **mínimo común múltiplo**
-$\operatorname{mcm}(a, b)$, el menor número (distinto de $0$) que es múltiplo de ambos. Con la factorización:
+**Definiciones.** El **máximo común divisor** $\operatorname{mcd}(a, b)$ de dos naturales distintos de $0$ es el mayor número que divide a ambos;
+el **mínimo común múltiplo** $\operatorname{mcm}(a, b)$, el menor número distinto de $0$ que es múltiplo de ambos. Los dos existen: el $1$ es siempre
+divisor común (y ninguno pasa del menor de los dos), y $a \cdot b$ es siempre múltiplo común. Se definen igual para tres o más números.
+
+**Con la factorización:**
 
 - **mcd**: los primos **comunes**, cada uno con el **menor** exponente.
 - **mcm**: **todos** los primos que aparezcan, cada uno con el **mayor** exponente.
 
-**Ejemplo resuelto 1.** $84 = 2^2 \cdot 3 \cdot 7$ y $120 = 2^3 \cdot 3 \cdot 5$. $\operatorname{mcd} = 2^2 \cdot 3 = 12$;
-$\operatorname{mcm} = 2^3 \cdot 3 \cdot 5 \cdot 7 = 840$. Comprobación: $12 \cdot 840 = 10\,080 = 84 \cdot 120$.
+*Por qué:* por la consecuencia 2, un divisor común solo puede llevar primos que estén en los dos, y con exponente que no pase de
+ninguno de los dos: el mayor posible es el que toma justo el menor de los exponentes. Un múltiplo común tiene que llevar todos los
+primos de los dos con exponente al menos el de cada uno: el menor posible toma justo el mayor.
 
-**Ejemplo resuelto 2 (la abuela).** Jaime visita a su abuela cada $2$ días, María cada $4$ y Raquel cada $7$. Si hoy coinciden, vuelven
-a coincidir dentro de $\operatorname{mcm}(2, 4, 7) = 28$ días.
+*Ejemplo resuelto 3.* $154 = 2 \cdot 7 \cdot 11$ y $220 = 2^2 \cdot 5 \cdot 11$. $\operatorname{mcd} = 2 \cdot 11 = 22$; $\operatorname{mcm} = 2^2 \cdot 5 \cdot 7 \cdot 11 = 1\,540$.
+Comprobación: $22 \cdot 1\,540 = 33\,880 = 154 \cdot 220$.
 
-**Algoritmo de Euclides** (sin factorizar, útil con números grandes; un **algoritmo** es una receta de pasos precisos que siempre termina): $\operatorname{mcd}(a, b) = \operatorname{mcd}(b, r)$, siendo $r$ el
-resto de $a : b$, y se repite hasta que el resto sea $0$. *Ejemplo:* $\operatorname{mcd}(120, 84)$: $120 = 84 \cdot 1 + 36$;
-$84 = 36 \cdot 2 + 12$; $36 = 12 \cdot 3 + 0$. El mcd es el último resto no nulo, $12$.
+*Ejemplo resuelto 4 (la abuela, de Marea Verde, 2.º ESO).* Jaime visita a su abuela cada $2$ días, María cada $4$ y Raquel cada $7$. Si hoy
+coinciden, vuelven a coincidir dentro de $\operatorname{mcm}(2, 4, 7) = 2^2 \cdot 7 = 28$ días.
+
+**Algoritmo de Euclides** (un **algoritmo** es una receta de pasos precisos que siempre termina). Sirve sin factorizar, y es lo que se
+usa con números grandes: $\operatorname{mcd}(a, b) = \operatorname{mcd}(b, r)$, siendo $r$ el resto de $a : b$; se repite hasta que el resto sea $0$, y el mcd es el
+**último resto distinto de $0$**.
+
+*Ejemplo resuelto 5.* $\operatorname{mcd}(1\,071, 462)$: $1\,071 = 462 \cdot 2 + 147$; $462 = 147 \cdot 3 + 21$; $147 = 21 \cdot 7 + 0$. El mcd es $21$. Comprobación
+con la factorización: $1\,071 = 3^2 \cdot 7 \cdot 17$ y $462 = 2 \cdot 3 \cdot 7 \cdot 11$; comunes con el menor exponente, $3 \cdot 7 = 21$ ✓.
 
 > [!formal] Con rigor: por qué funciona Euclides y por qué mcd · mcm = a · b
-> Si $a = b\,q + r$, todo divisor común de $a$ y $b$ divide a $r = a - bq$, y todo divisor común de $b$ y $r$ divide a $a = bq + r$: las dos
-> parejas tienen **los mismos** divisores comunes, luego el mismo máximo. Los restos disminuyen, así que el proceso termina.
-> Para la segunda propiedad, en cada primo el exponente del mcd es el menor de los dos y el del mcm el mayor; como
-> $\min(x, y) + \max(x, y) = x + y$, el producto $\operatorname{mcd} \cdot \operatorname{mcm}$ tiene los mismos exponentes que $a \cdot b$. $\blacksquare$
+> **Euclides.** Si $a = b\,q + r$, todo divisor común de $a$ y $b$ divide a $r = a - bq$, y todo divisor común de $b$ y $r$ divide a $a = bq + r$
+> (propiedades 3 y 5): las dos parejas tienen **exactamente los mismos** divisores comunes, luego el mismo máximo. Como cada resto es menor
+> que el divisor anterior ($r < b$), los restos van bajando y en algún paso llegan a $0$; si $b = r \cdot q'$ con resto $0$, entonces
+> $\operatorname{mcd}(b, r) = r$.
+>
+> **Producto.** En cada primo, el exponente del mcd es el menor de los exponentes en $a$ y en $b$, y el del mcm el mayor. Como el menor
+> de dos números más el mayor es su suma ($\min(x, y) + \max(x, y) = x + y$), el producto $\operatorname{mcd} \cdot \operatorname{mcm}$ lleva cada primo con el
+> mismo exponente que $a \cdot b$; por la unicidad de la descomposición, son el mismo número. $\blacksquare$
 
-Dos números con $\operatorname{mcd} = 1$ se llaman **primos entre sí** (o coprimos), aunque ninguno de los dos sea primo: $8$ y $15$.
+Dos números con $\operatorname{mcd} = 1$ se llaman **primos entre sí** (o coprimos), aunque ninguno de los dos sea primo: $9$ y $35$. Para ellos,
+$\operatorname{mcm} = a \cdot b$ ($\operatorname{mcm}(9, 35) = 315$).
 
-## 7. Errores típicos
+## 7. Problemas
+
+*Ejemplo resuelto 6 (baldosas).* Un suelo mide $330 \times 270$ cm y se quiere cubrir con baldosas cuadradas iguales, lo más grandes
+posible y sin cortar ninguna. El lado tiene que dividir a $330$ y a $270$, y ser el mayor posible: $\operatorname{mcd}(330, 270)$. Por Euclides,
+$330 = 270 \cdot 1 + 60$, $270 = 60 \cdot 4 + 30$, $60 = 30 \cdot 2$: el lado es $30$ cm. Caben $11$ baldosas a lo largo y $9$ a lo ancho: $99$ baldosas.
+
+*Ejemplo resuelto 7 (engranajes).* Dos ruedas dentadas engranan: una tiene $16$ dientes y la otra $40$. Se marca el par de dientes que se
+tocan. ¿Cuántas vueltas da cada rueda hasta que vuelven a tocarse esos dos dientes? Hace falta que pase un número de dientes que sea
+múltiplo de $16$ y de $40$, el menor posible: $\operatorname{mcm}(16, 40) = 2^4 \cdot 5 = 80$ dientes, es decir, $80 : 16 = 5$ vueltas de la pequeña y
+$80 : 40 = 2$ de la grande.
+
+*Ejemplo resuelto 8 (con resto).* Un grupo de menos de $700$ excursionistas se cuenta de $7$ en $7$, de $8$ en $8$ y de $9$ en $9$, y siempre
+sobra $1$. ¿Cuántos son? Quitando ese $1$, el número es múltiplo de $7$, de $8$ y de $9$, es decir, de $\operatorname{mcm}(7, 8, 9) = 7 \cdot 2^3 \cdot 3^2 = 504$
+(no comparten primos). Los candidatos son $505$, $1\,009$… y con menos de $700$ solo queda **$505$**. Comprobación: $505 = 7 \cdot 72 + 1 = 8 \cdot 63 + 1 = 9 \cdot 56 + 1$ ✓.
+
+## 8. Errores típicos
 
 - Decir que el $1$ es primo, o que todos los impares lo son ($9$, $15$, $21$ no lo son).
 - Confundir múltiplo con divisor ($35$ es múltiplo de $7$, no divisor).
 - Aplicar el criterio del $4$ mirando solo la última cifra ($14$ termina en $4$ y no es múltiplo de $4$).
 - Combinar criterios de números que comparten factores ($2$ y $4$ no bastan para el $8$).
+- Usar el lema de Euclides con un divisor que no es primo ($6 \mid 4 \cdot 9$ y no divide a ninguno).
+- Creer que $p_1 \cdots p_k + 1$ es siempre primo ($30\,031 = 59 \cdot 509$).
 - En el mcd, coger primos no comunes; en el mcm, olvidar alguno o no tomar el mayor exponente.
 - Usar el mcm cuando el problema pide repartir sin que sobre (es el mcd), o al revés.
 
-## 8. Resumen
+## 9. Resumen
 
-- $a \mid b$ si la división es exacta; infinitos múltiplos, finitos divisores; divisores por parejas hasta $\sqrt n$.
-- Criterios del $2, 3, 4, 5, 6, 9, 10, 11$ (y por qué funcionan: $100 = 4 \cdot 25$, $10 = 9 + 1$, $10 = 11 - 1$).
-- Primos: exactamente dos divisores; criba de Eratóstenes; basta probar hasta $\sqrt n$; hay infinitos (Euclides).
-- Factorización única; número de divisores = producto de (exponentes $+ 1$).
-- mcd: comunes con el menor exponente; mcm: todos con el mayor; Euclides; $\operatorname{mcd}\cdot\operatorname{mcm} = a \cdot b$.
+- $a \mid b$ si $b = a \cdot k$; si divide a dos números, divide a su suma y a su diferencia. Infinitos múltiplos, finitos divisores; divisores
+  por parejas hasta que $d \cdot d$ pase de $n$; múltiplos de $a$ hasta $N$: el cociente de $N : a$.
+- Criterios del $2, 3, 4, 5, 6, 8, 9, 10, 11$, todos demostrados con la escritura decimal ($10 = 2 \cdot 5$, $100 = 4 \cdot 25$, $1\,000 = 8 \cdot 125$,
+  $9\ldots9 = 9 \cdot 1\ldots1$, potencias de diez a uno de un múltiplo de $11$).
+- Primos: exactamente dos divisores; el menor divisor de $n > 1$ es primo; basta probar hasta $p \cdot p \le n$; criba; hay infinitos (Euclides).
+- Factorización única (teorema fundamental de la aritmética); lema de Euclides; número de divisores = producto de (exponentes $+ 1$).
+- mcd: comunes con el menor exponente; mcm: todos con el mayor; algoritmo de Euclides; $\operatorname{mcd}\cdot\operatorname{mcm} = a \cdot b$.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. La diferencia entre múltiplo y divisor, y cómo se hacen los divisores por parejas.
-2. Los criterios del $3$, el $4$, el $9$ y el $11$.
-3. Por qué el $1$ no es primo y por qué basta probar hasta la raíz cuadrada.
+2. Los criterios del $3$, el $4$, el $9$ y el $11$, y la idea de su demostración.
+3. Por qué el $1$ no es primo, por qué basta probar hasta la raíz cuadrada y por qué hay infinitos primos.
 4. mcd para «repartir sin que sobre», mcm para «volver a coincidir».
 5. El algoritmo de Euclides.
 

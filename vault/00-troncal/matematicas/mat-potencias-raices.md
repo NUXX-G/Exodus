@@ -6,8 +6,9 @@ trunk_level: 1
 prerequisites: [mat-sistema-decimal-operaciones]
 academic_sources:
   - "Lorente, A. Matemáticas 1.º de ESO (LOMLOE), capítulo 3: «Potencias y raíces», secciones 1.1-1.5 (concepto, cuadrados y cubos, potencias de 1, de 0 y de 10), 2.1-2.3 (producto, cociente y potencia de potencias) y 3.1-3.6 (cuadrados perfectos, raíz cuadrada, raíz n-ésima, introducir y extraer factores, suma de radicales). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2003%20Potencias.pdf"
-  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 3: «Potencias y raíces», secciones 1.5 (notación científica) y 2.4-2.6 (potencia de un producto y de un cociente, potencias de números enteros). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_03_Potencias.pdf"
-  - "Matemáticas 3.º de ESO (LOMLOE), capítulo 2: «Potencias y raíces», secciones 2.1 (exponente negativo), 3 (notación científica de números grandes y pequeños) y 4.6 (raíces cuadradas). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/02%20potencias%203.pdf"
+  - "Lorente, A. (revisora: I. García Saavedra). Matemáticas 2.º de ESO (LOMLOE), capítulo 3: «Potencias y raíces», secciones 1.5 (notación científica) y 2.4-2.6 (potencia de un producto y de un cociente, potencias de números enteros). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_03_Potencias.pdf"
+  - "Garmendia, Á. Matemáticas 3.º de ESO (LOMLOE), capítulo 2: «Potencias y raíces», secciones 2.1 (exponente negativo), 3 (notación científica de números grandes y pequeños) y 4.6 (raíces cuadradas). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/02%20potencias%203.pdf"
+  - "IEC 80000-13:2008, «Quantities and units — Part 13: Information science and technology»: prefijos binarios (kibi, mebi…; 1 KiB = 1 024 bytes) frente a los decimales del SI (1 kB = 1 000 bytes)."
 hints:
   - "Concepto: una potencia es un producto de factores iguales; las propiedades salen de contar factores (al multiplicar con la misma base se suman los exponentes; al dividir, se restan; al elevar una potencia, se multiplican). La raíz cuadrada pregunta lo contrario: qué número multiplicado por sí mismo da el radicando."
   - "Herramienta: escribe las potencias como productos si dudas; para extraer factores de una raíz, factoriza el radicando y saca de dos en dos los primos repetidos; para estimar una raíz, busca los cuadrados perfectos que la rodean y prueba decimales."
@@ -151,8 +152,8 @@ exercises:
       Escribe ${{n}}$ en notación científica, $c \cdot 10^{e}$ con $1 \le c < 10$. Respuesta: `c;e` (con punto decimal, por ejemplo
       `2.5;6`).
     variants:
-      - values: {"n":"149\\,600\\,000"}
-        answers: ["sha256:02e09db04748e23051feba88584a0f0b8a0f1a5bc4033e9f4e9ff6d3fb4cc4dc"]
+      - values: {"n":"227\\,900\\,000"}
+        answers: ["sha256:e59ec97de7f5afcafe285d878f71fb9b3ae2008a23914a3bfe836c075007b776"]
       - values: {"n":"6\\,022"}
         answers: ["sha256:e3cd90c9cc25ad60364338625c5a56ac1eeb3eb030612454f755cfd156e51634"]
       - values: {"n":"7\\,800\\,000\\,000"}
@@ -162,7 +163,7 @@ exercises:
       - values: {"n":"93\\,000\\,000"}
         answers: ["sha256:63b87789a8c7e7fa26c36f0c545f139c39fd4824949b3e817f780bea10c0aac5"]
       - values: {"n":"1\\,000\\,000\\,000\\,000"}
-        answers: ["sha256:425c64be92149e8d7d3e11c5b69e5eb60bf5ef284298ce4cf301d99370d320cf"]
+        answers: ["sha256:425c64be92149e8d7d3e11c5b69e5eb60bf5ef284298ce4cf301d99370d320cf","sha256:28e9f6d9a44aad2272a5e831ae9bd288419fb9bad0d7f1970f23d17a5c45573e"]
   - id: producto-notacion-cientifica
     tier: 2
     type: numero
@@ -442,8 +443,8 @@ exercises:
 
 Multiplicar muchas veces un número por sí mismo es tan frecuente (áreas, volúmenes, intereses, bacterias que se duplican,
 distancias astronómicas) que tiene su propia notación: la **potencia**. Y su operación contraria, la **raíz**, responde a
-preguntas como «¿cuánto mide el lado de un cuadrado de $49$ m² de área?». Este nodo explica las dos, sus reglas (que salen de
-contar factores, no hay que memorizarlas a ciegas) y la notación científica con la que se escriben los números muy grandes y muy
+preguntas como «¿cuánto mide el lado de un cuadrado de $49$ m² de área?». Este tema explica las dos, sus reglas (que salen de
+contar factores: no hay que memorizarlas a ciegas) y la notación científica con la que se escriben los números muy grandes y muy
 pequeños.
 
 ## Objetivos
@@ -451,16 +452,17 @@ pequeños.
 Al terminar sabrás:
 
 1. Leer y calcular potencias, incluidos cuadrados, cubos, potencias de $10$, de base negativa y de exponente $0$.
-2. Aplicar y justificar las propiedades: producto, cociente y potencia de potencias de igual base, potencia de un producto.
-3. Entender qué significa un exponente negativo.
-4. Escribir y operar números en notación científica.
-5. Calcular raíces cuadradas exactas, enteras (con resto) y aproximadas, y raíces de índice $3$, $4$, …
-6. Extraer e introducir factores en un radical y sumar radicales semejantes.
+2. Enunciar y **demostrar** las propiedades: producto, cociente y potencia de potencias de igual base, potencia de un producto y de un cociente.
+3. Entender qué significa un exponente negativo y comprobar que las propiedades siguen valiendo con él.
+4. Escribir, comparar y operar números en notación científica.
+5. Calcular raíces cuadradas exactas, enteras (con resto) y aproximadas con decimales, y raíces de índice $3$, $4$, …
+6. Extraer e introducir factores en un radical, sumar radicales semejantes y demostrar que $\sqrt{ab} = \sqrt a\,\sqrt b$.
 
 ## Qué debes dominar antes
 
 [[mat-sistema-decimal-operaciones]] (multiplicación y división, valor de posición). La factorización de [[mat-divisibilidad]]
-ayuda en la sección 7.
+se usa en la sección 7. Aquí aparecen por primera vez algunos números negativos, fracciones y decimales sencillos: se explica en
+cada sitio lo justo para usarlos, y se estudian a fondo en [[mat-numeros-enteros]], [[mat-fracciones]] y [[mat-decimales]].
 
 > [!question] Test de entrada
 > 1. ¿Cuánto es $4 \cdot 4 \cdot 4$?
@@ -471,31 +473,44 @@ ayuda en la sección 7.
 
 ## 1. Para qué sirve
 
-- **Geometría**: el área de un cuadrado es $l^2$ y el volumen de un cubo $l^3$ (de ahí los nombres «cuadrado» y «cubo»).
-- **Ciencia**: la distancia de la Tierra al Sol ($1{,}496 \cdot 10^8$ km) o la masa de un electrón ($9{,}11 \cdot 10^{-31}$ kg) solo se
+- **Geometría**: el área de un cuadrado de lado $l$ es $l \cdot l$ y el volumen de un cubo $l \cdot l \cdot l$ (de ahí los nombres «al cuadrado» y «al cubo»).
+- **Ciencia**: la distancia media de la Tierra al Sol (unos $150$ millones de km) o la masa de un electrón ($9{,}109 \cdot 10^{-31}$ kg) solo se
   manejan con notación científica ([[fis-magnitudes-medida]]).
-- **Crecimiento**: una bacteria que se divide cada hora da $2^{24} \approx 16$ millones en un día; el interés compuesto y los
-  virus siguen la misma ley ([[mat-porcentajes-finanzas]]).
-- **Informática**: un byte son $2^3$ bits y un kilobyte binario $2^{10} = 1\,024$ bytes.
+- **Crecimiento**: una bacteria que se divide cada hora da $2^{24} = 16\,777\,216$ bacterias en un día; el interés compuesto y los
+  contagios al principio de una epidemia siguen la misma ley ([[mat-porcentajes-finanzas]]).
+- **Informática**: un byte son $2^3 = 8$ bits, y un **kibibyte** (KiB) son $2^{10} = 1\,024$ bytes (norma IEC 80000-13; el kilobyte, kB, son
+  $1\,000$ bytes).
 
 ## 2. Qué es una potencia
 
 > [!practico]
-> Si una noticia se reenvía a $3$ amigos, cada uno la reenvía a otros $3$, y así, en la quinta ronda la reciben
-> $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3$ personas. Escribirlo así es pesado: se escribe $3^5$ («tres elevado a cinco»). El número de
+> Si una noticia se reenvía a $3$ amigos, cada uno la reenvía a otros $3$, y así, en la séptima ronda la reciben
+> $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 = 2\,187$ personas. Escribirlo así es pesado: se escribe $3^7$ («tres elevado a siete»). El número de
 > abajo es el que se multiplica y el de arriba dice cuántas veces aparece.
 
-Una **potencia** $a^n$ (con $n$ natural mayor que $1$) es el producto de $n$ factores iguales a $a$: $a^n = a \cdot a \cdots a$. $a$ es la
-**base** y $n$ el **exponente**. Se lee «$a$ elevado a $n$»; $a^2$ es «$a$ al cuadrado» y $a^3$ «$a$ al cubo». *Ejemplo:*
-$2^5 = 2\cdot2\cdot2\cdot2\cdot2 = 32$. Además se conviene que $a^1 = a$.
+**Definición.** Para un número $a$ y un natural $n \ge 2$, la **potencia** $a^n$ es el producto de $n$ factores iguales a $a$:
+$$
+a^n = \underbrace{a \cdot a \cdots a}_{n \text{ factores}} .
+$$
+$a$ es la **base** y $n$ el **exponente**. Se lee «$a$ elevado a $n$»; $a^2$ es «$a$ al cuadrado» y $a^3$, «$a$ al cubo». Además se
+conviene que $a^1 = a$ (un solo factor). *Ejemplo:* $2^5 = 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 = 32$.
 
-- **Potencias de $1$ y de $0$**: $1^n = 1$ y $0^n = 0$ (para $n \ge 1$).
-- **Potencias de $10$**: $10^n$ es un $1$ seguido de $n$ ceros: $10^6 = 1\,000\,000$. Por eso
-  $4\,652\,031 = 4\cdot10^6 + 6\cdot10^5 + \dots$ ([[mat-sistema-decimal-operaciones]]).
-- **Base negativa**: $(-2)^3 = (-2)(-2)(-2) = -8$ y $(-2)^4 = 16$. Con exponente par el resultado es positivo; con impar, conserva
-  el signo de la base. Cuidado: $-2^4 = -(2^4) = -16$, no es lo mismo que $(-2)^4$. (Los números negativos se estudian en
-  [[mat-numeros-enteros]].)
-- **No confundas** $a^n$ con $a \cdot n$: $3^4 = 81$, mientras que $3 \cdot 4 = 12$.
+- **No confundas** $a^n$ con $a \cdot n$: $3^4 = 3 \cdot 3 \cdot 3 \cdot 3 = 81$, mientras que $3 \cdot 4 = 3 + 3 + 3 + 3 = 12$. La potencia repite una
+  multiplicación igual que la multiplicación repite una suma.
+- **Potencias de $1$ y de $0$**: $1^n = 1$ y $0^n = 0$ para $n \ge 1$.
+- **Potencias de $10$**: $10^n$ es un $1$ seguido de $n$ ceros: $10^6 = 1\,000\,000$ (cada factor $10$ añade un cero). Por eso un número se
+  descompone en potencias de diez según el valor de sus cifras: $4\,652 = 4 \cdot 10^3 + 6 \cdot 10^2 + 5 \cdot 10 + 2$ ([[mat-sistema-decimal-operaciones]]).
+
+**Base negativa.** Los **números negativos** sirven para contar por debajo de cero: $-5$ °C son cinco grados bajo cero, y una deuda de
+$2$ € se puede anotar como $-2$ €. Para multiplicarlos hace falta una regla que se justifica en [[mat-numeros-enteros]]: **multiplicar
+por un negativo cambia el signo**, así que $(-2) \cdot 3 = -6$ (tres deudas de $2$ €) y $(-2) \cdot (-2) = 4$ (cambiar el signo de $-2$
+da $+2$, y luego se multiplica por $2$). Con esa regla:
+$$
+(-2)^3 = (-2)(-2)(-2) = 4 \cdot (-2) = -8, \qquad (-2)^4 = (-2)(-2)(-2)(-2) = 4 \cdot 4 = 16 .
+$$
+**Con exponente par el resultado es positivo; con impar, tiene el signo de la base.** *Por qué:* los factores negativos se agrupan
+de dos en dos, y cada pareja da un positivo; si el exponente es impar, sobra uno. Cuidado con los paréntesis: $-2^4$ significa
+$-(2^4) = -16$ (la potencia se calcula antes que el signo), que no es $(-2)^4 = 16$.
 
 ## 3. Propiedades de las potencias
 
@@ -508,50 +523,92 @@ Para cualquier base $a$ y exponentes naturales $m, n$:
 | propiedad | regla | ejemplo |
 | --- | --- | --- |
 | producto de igual base | $a^m \cdot a^n = a^{m+n}$ | $3^4 \cdot 3^2 = 3^6$ |
-| cociente de igual base ($a \neq 0$, $m \ge n$) | $a^m : a^n = a^{m-n}$ | $5^7 : 5^4 = 5^3 = 125$ |
+| cociente de igual base ($a \neq 0$, $m > n$) | $a^m : a^n = a^{m-n}$ | $5^7 : 5^4 = 5^3 = 125$ |
 | potencia de una potencia | $\left(a^m\right)^n = a^{m\cdot n}$ | $\left(2^3\right)^2 = 2^6 = 64$ |
 | potencia de un producto | $(a \cdot b)^n = a^n \cdot b^n$ | $(2 \cdot 5)^3 = 2^3 \cdot 5^3 = 1\,000$ |
 | potencia de un cociente ($b \neq 0$) | $(a : b)^n = a^n : b^n$ | $(12 : 4)^2 = 144 : 16 = 9$ |
 
-**Exponente cero.** Para que la regla del cociente valga también si $m = n$ (y $a^m : a^m = 1$), se define $a^0 = 1$ para $a \neq 0$.
+> [!formal] Con rigor: las demostraciones son contar factores
+> **Producto.** $a^m \cdot a^n$ es un producto de $m$ factores $a$ seguido de otro de $n$ factores $a$; por la propiedad asociativa se pueden
+> quitar los paréntesis, y queda un producto de $m + n$ factores $a$: $a^{m+n}$.
+>
+> **Cociente.** Por la regla del producto, $a^{m-n} \cdot a^n = a^{(m - n) + n} = a^m$. Dividir es buscar el número que multiplicado por el
+> divisor da el dividendo ([[mat-sistema-decimal-operaciones]]), así que $a^m : a^n = a^{m-n}$.
+>
+> **Potencia de una potencia.** $\left(a^m\right)^n$ son $n$ bloques de $m$ factores $a$: en total $m \cdot n$ factores.
+>
+> **Potencia de un producto.** $(ab)^n = (ab)(ab)\cdots(ab)$, con $n$ parejas; por las propiedades conmutativa y asociativa se reordena
+> como $(a \cdots a)(b \cdots b) = a^n b^n$. **De un cociente:** si $c = a : b$, entonces $a = c \cdot b$ y $a^n = c^n b^n$ por lo anterior, así que
+> $c^n = a^n : b^n$. $\blacksquare$
 
-**Lo que NO se puede hacer:** no hay regla para sumar potencias: $2^3 + 2^4 = 8 + 16 = 24$, que no es $2^7 = 128$. Y no se pueden
-juntar potencias de distinta base y distinto exponente: $2^3 \cdot 3^2 = 8 \cdot 9 = 72$.
+**Exponente cero.** ¿Cuánto debería valer $5^0$? Si queremos que la regla del cociente valga también cuando $m = n$, tiene que ser
+$5^3 : 5^3 = 5^0$; y $5^3 : 5^3 = 1$. Por eso **se define** $a^0 = 1$ para $a \neq 0$: es la única definición compatible con las reglas.
+También se ve en la escalera $5^3 = 125$, $5^2 = 25$, $5^1 = 5$: cada escalón divide entre $5$, y el siguiente es $5 : 5 = 1$. ($0^0$ se deja
+sin definir aquí: la escalera del $0$ no sirve, porque no se puede dividir entre $0$.)
 
-> [!formal] Con rigor: la demostración es contar factores
-> $a^m \cdot a^n$ es un producto de $m$ factores $a$ seguido de otro de $n$ factores $a$; por la asociatividad del producto, es un
-> producto de $m + n$ factores $a$, es decir $a^{m+n}$. Del mismo modo, $\left(a^m\right)^n$ son $n$ bloques de $m$ factores, en total
-> $mn$ factores; y $(ab)^n = (ab)(ab)\cdots(ab)$, que por la conmutatividad se reordena como $(a\cdots a)(b\cdots b) = a^nb^n$. La regla del
-> cociente sale de simplificar $n$ factores iguales arriba y abajo. $\blacksquare$
+**Lo que NO se puede hacer.** No hay regla para sumar potencias: $2^3 + 2^4 = 8 + 16 = 24$, que no es $2^7 = 128$. Y no se pueden
+juntar potencias de distinta base y distinto exponente: $2^3 \cdot 3^2 = 8 \cdot 9 = 72$ se queda así.
+
+*Ejemplo resuelto 1.* $\dfrac{2^{10} \cdot 2^3}{\left(2^2\right)^5} = \dfrac{2^{13}}{2^{10}} = 2^3 = 8$. Y $6^4 : 3^4 = (6 : 3)^4 = 2^4 = 16$ (comprobación: $1\,296 : 81 = 16$ ✓).
 
 ## 4. Exponentes negativos
 
 > [!practico]
-> Bajar un escalón en las potencias de $2$ es dividir entre $2$: $2^3 = 8$, $2^2 = 4$, $2^1 = 2$, $2^0 = 1$… Si se sigue bajando,
-> $2^{-1} = \frac12$, $2^{-2} = \frac14$, $2^{-3} = \frac18$. Un exponente negativo no hace el número negativo: indica que el factor está
-> dividiendo.
+> Bajar un escalón en las potencias de $2$ es dividir entre $2$: $2^3 = 8$, $2^2 = 4$, $2^1 = 2$, $2^0 = 1$… Si se sigue bajando, sale
+> la mitad de $1$, la mitad de la mitad… Un exponente negativo no hace el número negativo: indica que el factor está **dividiendo**.
 
-Para $a \neq 0$ y $n$ natural, se define $a^{-n} = \dfrac{1}{a^n}$. Con esta definición, todas las propiedades de la sección 3 siguen
-valiendo con exponentes enteros cualesquiera, y la del cociente ya no necesita $m \ge n$: $5^2 : 5^4 = 5^{-2} = \frac{1}{25}$. Las
-fracciones se estudian en [[mat-fracciones]]; aquí basta saber leer $a^{-n}$ como «uno entre $a^n$». Con base $10$:
-$10^{-1} = 0{,}1$, $10^{-2} = 0{,}01$, $10^{-3} = 0{,}001$.
+Para entenderlo hace falta una idea de las **fracciones** ([[mat-fracciones]]): $\frac1n$ es cada una de las $n$ partes iguales en que se
+divide la unidad ($\frac12$ es media pizza; $\frac18$, una de ocho porciones). Y multiplicar dos de ellas es tomar una parte de una parte:
+$\frac12 \cdot \frac14 = \frac18$ (la mitad de un cuarto), en general $\frac1x \cdot \frac1y = \frac{1}{xy}$.
+
+**Definición.** Para $a \neq 0$ y $n$ natural, $a^{-n} = \dfrac{1}{a^n}$. Así $2^{-1} = \frac12$, $2^{-2} = \frac14$, $2^{-3} = \frac18$. Con base $10$, usando los
+**decimales** ([[mat-decimales]]: $0{,}1$ es una décima, la unidad partida en $10$; $0{,}01$, una centésima): $10^{-1} = 0{,}1$, $10^{-2} = 0{,}01$,
+$10^{-3} = 0{,}001$; el exponente negativo dice cuántos lugares hay detrás de la coma hasta el $1$.
+
+Con esta definición, **todas las propiedades de la sección 3 siguen valiendo con exponentes enteros cualesquiera**, y la del cociente
+ya no necesita $m > n$: $5^2 : 5^4 = 5^{-2} = \frac{1}{25}$.
+
+> [!formal] Con rigor: las reglas con exponentes negativos
+> **Producto.** $a^m \cdot a^{-n} = \dfrac{a^m}{a^n}$. Si $m \ge n$, eso es $a^{m-n}$ (sección 3). Si $m < n$, simplificando los $m$ factores comunes
+> queda $\dfrac{1}{a^{n-m}} = a^{-(n-m)} = a^{m-n}$. En los dos casos, $a^m \cdot a^{-n} = a^{m + (-n)}$. Con dos exponentes negativos,
+> $a^{-m} \cdot a^{-n} = \frac{1}{a^m} \cdot \frac{1}{a^n} = \frac{1}{a^{m+n}} = a^{-(m+n)}$.
+>
+> **Potencia de potencia.** $\left(a^{-n}\right)^k = \left(\frac{1}{a^n}\right)^k = \frac{1}{a^{nk}} = a^{-nk}$, multiplicando $k$ fracciones de numerador $1$; y
+> $\left(a^{n}\right)^{-k} = \frac{1}{a^{nk}} = a^{-nk}$. Las demás reglas se comprueban igual. $\blacksquare$
+
+*Ejemplo resuelto 2.* $3^{-2} \cdot 3^5 = 3^3 = 27$; $\left(2^{-1}\right)^3 = 2^{-3} = \frac18$; $10^{-2} \cdot 10^{-3} = 10^{-5} = 0{,}000\,01$.
 
 ## 5. Notación científica
 
 > [!practico]
-> Escribir $300\,000\,000$ (la velocidad de la luz en m/s) o $0{,}000\,25$ (el grosor de un pelo en metros) con todos sus ceros es
-> incómodo y fácil de equivocar. La notación científica separa «las cifras que importan» de «cuántas posiciones se corre la
-> coma»: $3 \cdot 10^8$ y $2{,}5 \cdot 10^{-4}$.
+> Escribir $300\,000\,000$ (la velocidad de la luz, en metros por segundo, redondeada) o $0{,}000\,07$ (el grosor de un pelo, en metros)
+> con todos sus ceros es incómodo y fácil de equivocar. La notación científica separa «las cifras que importan» de «cuántas posiciones
+> se corre la coma»: $3 \cdot 10^8$ y $7 \cdot 10^{-5}$.
 
-Un número está en **notación científica** si se escribe como $c \cdot 10^{e}$ con $1 \le c < 10$ (una sola cifra no nula antes de la
-coma) y $e$ entero. Para números grandes, $e$ es el número de posiciones que se corre la coma hacia la izquierda:
-$300\,000\,000 = 3 \cdot 10^8$; $149\,600\,000 = 1{,}496 \cdot 10^8$. Para números pequeños, el exponente es negativo:
-$0{,}000\,25 = 2{,}5 \cdot 10^{-4}$.
+**Definición.** Un número está en **notación científica** si se escribe como $c \cdot 10^{e}$ con $1 \le c < 10$ (una sola cifra distinta de $0$
+antes de la coma) y $e$ un número entero. $c$ se llama **mantisa** y $e$, **exponente** u **orden de magnitud**.
 
-**Operar.** Para multiplicar se multiplican las mantisas y se suman los exponentes, y después se ajusta:
-$(4 \cdot 10^5)\cdot(3 \cdot 10^2) = 12 \cdot 10^7 = 1{,}2 \cdot 10^8$. Para dividir, se dividen las mantisas y se restan los exponentes. Para
-sumar hay que poner antes el mismo exponente: $3 \cdot 10^5 + 2 \cdot 10^4 = 3 \cdot 10^5 + 0{,}2 \cdot 10^5 = 3{,}2 \cdot 10^5$. Las
-calculadoras muestran la notación científica como `1.2E8` o $1{,}2 \times 10^8$.
+- **Números grandes**: $e$ es el número de posiciones que se corre la coma hacia la izquierda. La velocidad de la luz es exactamente
+  $299\,792\,458$ m/s (el metro se define a partir de ella): $2{,}997\,924\,58 \cdot 10^8$, unos $3 \cdot 10^8$ m/s. La distancia media de la Tierra
+  al Sol, unos $149\,600\,000$ km, es $1{,}496 \cdot 10^8$ km.
+- **Números pequeños**: el exponente es negativo y dice cuántas posiciones se corre la coma hacia la derecha. Un pelo humano de unas
+  $70$ milésimas de milímetro de grosor mide $0{,}000\,07$ m $= 7 \cdot 10^{-5}$ m; $0{,}000\,325 = 3{,}25 \cdot 10^{-4}$.
+
+**Comparar.** Entre dos números positivos en notación científica, es mayor el de **mayor exponente**; si el exponente es el mismo, el de
+mayor mantisa. $9{,}9 \cdot 10^5 < 1{,}1 \cdot 10^6$, porque el primero no llega a un millón y el segundo pasa.
+
+**Operar.**
+
+- *Multiplicar:* se multiplican las mantisas y se suman los exponentes (propiedades conmutativa y asociativa y regla del producto), y
+  después se ajusta: $(4 \cdot 10^5)\cdot(3 \cdot 10^2) = 12 \cdot 10^7 = 1{,}2 \cdot 10^8$ (pasar $12$ a $1{,}2$ es dividir entre $10$, y se compensa
+  sumando $1$ al exponente).
+- *Dividir:* se dividen las mantisas y se restan los exponentes: $(6 \cdot 10^9) : (2 \cdot 10^4) = 3 \cdot 10^5$.
+- *Sumar o restar:* antes hay que poner el mismo exponente: $3 \cdot 10^5 + 2 \cdot 10^4 = 3 \cdot 10^5 + 0{,}2 \cdot 10^5 = 3{,}2 \cdot 10^5$.
+
+*Ejemplo resuelto 3.* ¿Cuántos segundos tarda la luz del Sol en llegar a la Tierra? Tiempo $=$ distancia $:$ velocidad, con la distancia en
+metros: $1{,}496 \cdot 10^8$ km $= 1{,}496 \cdot 10^{11}$ m. $(1{,}496 \cdot 10^{11}) : (3 \cdot 10^8) \approx 0{,}499 \cdot 10^3 = 499$ s, algo más de $8$ minutos.
+
+Las calculadoras muestran la notación científica como `1.2E8` o $1{,}2 \times 10^8$.
 
 ## 6. Raíces
 
@@ -560,25 +617,41 @@ calculadoras muestran la notación científica como `1.2E8` o $1{,}2 \times 10^8
 > $7$. Eso es la **raíz cuadrada**. Si la superficie es $50$ m², el lado no es exacto: está entre $7$ y $8$ metros, y se puede
 > afinar con decimales.
 
-La **raíz cuadrada** de un número $N \ge 0$ es el número $r \ge 0$ tal que $r^2 = N$; se escribe $\sqrt N$ ($N$ es el **radicando**).
-$\sqrt{49} = 7$ porque $7^2 = 49$. Los números como $1, 4, 9, 16, 25, \dots$ (cuadrados de naturales) son los **cuadrados perfectos**, y
-solo ellos tienen raíz cuadrada natural.
+**Definición.** La **raíz cuadrada** de un número $N \ge 0$ es el número $r \ge 0$ tal que $r^2 = N$; se escribe $\sqrt N$ ($N$ es el **radicando**).
+$\sqrt{49} = 7$ porque $7^2 = 49$. Los números $1, 4, 9, 16, 25, \dots$ (cuadrados de naturales) son los **cuadrados perfectos**, y son los únicos
+naturales con raíz cuadrada natural.
 
-**Raíz entera y resto.** Si $N$ no es cuadrado perfecto, su **raíz entera** es el mayor $r$ con $r^2 \le N$, y el **resto** es
-$N - r^2$. *Ejemplo:* para $50$, $7^2 = 49 \le 50 < 64 = 8^2$: raíz entera $7$ y resto $1$. Así $7 < \sqrt{50} < 8$.
+> [!formal] Con rigor: la raíz cuadrada es una sola
+> Si $r$ y $s$ son dos números $\ge 0$ distintos, por ejemplo $r < s$, entonces $r \cdot r < s \cdot s$ (multiplicar por un número mayor da más): sus
+> cuadrados son distintos. Por tanto **no puede haber dos números no negativos con el mismo cuadrado**, y la definición de $\sqrt N$ no es
+> ambigua. Consecuencias: $\left(\sqrt N\right)^2 = N$, y $\sqrt{r^2} = r$ si $r \ge 0$. $\blacksquare$
+>
+> Con negativos hay que tener cuidado: $(-3)^2 = 9$ también, pero $\sqrt 9 = 3$, no $-3$. Por eso $\sqrt{(-3)^2} = 3$, y en general
+> $\sqrt{r^2} = |r|$, el **valor absoluto** de $r$ (su distancia al $0$, sin signo: $|-3| = |3| = 3$). Los dos números cuyo cuadrado es $9$ son
+> $3$ y $-3$, pero «la raíz cuadrada de $9$» es solo $3$.
 
-**Aproximar con decimales.** Se prueban décimas: $7{,}0^2 = 49$; $7{,}1^2 = 50{,}41 > 50$. Así $\sqrt{50} \approx 7{,}0$ por defecto con una
-cifra decimal; con dos: $7{,}07^2 = 49{,}98$ y $7{,}08^2 = 50{,}13$, luego $\sqrt{50} \approx 7{,}07$. Las raíces de los números que no son
-cuadrados perfectos tienen infinitas cifras decimales sin repetición: son **irracionales** ([[mat-numeros-reales]]).
+**Raíz entera y resto.** Si $N$ no es cuadrado perfecto, su **raíz entera** es el mayor $r$ con $r^2 \le N$, y el **resto** es $N - r^2$.
+*Ejemplos:* para $50$, $7^2 = 49 \le 50 < 64 = 8^2$: raíz entera $7$, resto $1$, y $7 < \sqrt{50} < 8$. Para $300$: $17^2 = 289 \le 300 < 324 = 18^2$:
+raíz entera $17$, resto $11$. Para $3\,000$: $54^2 = 2\,916 \le 3\,000 < 3\,025 = 55^2$: raíz entera $54$, resto $84$. (Para acertar rápido:
+$50^2 = 2\,500$ y $60^2 = 3\,600$ dicen que está entre $50$ y $60$, y se afina.)
 
-**Raíz $n$-ésima.** $\sqrt[n]{N}$ es el número que elevado a $n$ da $N$: $\sqrt[3]{125} = 5$ (raíz **cúbica**) porque $5^3 = 125$;
-$\sqrt[4]{81} = 3$. Las raíces de índice par de números negativos no existen en los reales ($\sqrt{-4}$ no es un número real,
-porque ningún cuadrado es negativo); las de índice impar sí: $\sqrt[3]{-8} = -2$.
+**Aproximar con decimales.** Se prueban décimas. Multiplicar decimales es multiplicar como si no hubiera coma y luego separar tantas
+cifras decimales como tengan entre los dos factores: $7{,}1 \cdot 7{,}1$ es $71 \cdot 71 = 5\,041$ con dos decimales, $50{,}41$. Así,
+$7{,}0^2 = 49 < 50$ y $7{,}1^2 = 50{,}41 > 50$: $\sqrt{50}$ está entre $7{,}0$ y $7{,}1$, y $7{,}0$ es su aproximación **por defecto** con una cifra
+decimal. Con dos: $7{,}07^2 = 49{,}984\,9$ y $7{,}08^2 = 50{,}126\,4$, luego $\sqrt{50} \approx 7{,}07$.
 
-> [!formal] Con rigor: raíz y potencia son operaciones inversas
-> Para $N \ge 0$, $\left(\sqrt N\right)^2 = N$ y $\sqrt{r^2} = r$ si $r \ge 0$. Pero $\sqrt{(-3)^2} = \sqrt 9 = 3$, no $-3$: en general
-> $\sqrt{r^2} = |r|$, el valor absoluto ([[mat-numeros-enteros]]). Por eso hay dos números cuyo cuadrado es $9$, $x = 3$ y
-> $x = -3$, mientras que $\sqrt 9$ es solo $3$: la raíz cuadrada se define como la **no negativa**.
+> [!formal] Con rigor: $\sqrt N$ no es una fracción si $N$ no es cuadrado perfecto
+> Las cifras decimales de $\sqrt{50}$ no se acaban ni se repiten nunca. La razón es que **la raíz cuadrada de un natural que no es cuadrado
+> perfecto no se puede escribir como una fracción** $\frac pq$ de naturales. Para $\sqrt 2$: si fuera $\sqrt 2 = \frac pq$, elevando al cuadrado
+> $2 = \frac{p^2}{q^2}$, es decir, $p^2 = 2q^2$. Descomponiendo en primos ([[mat-divisibilidad]]), en $p^2$ el primo $2$ aparece un número **par**
+> de veces (el doble que en $p$), y en $2q^2$ un número **impar** (el doble que en $q$, más uno). Dos descomposiciones distintas del mismo
+> número contradicen la unicidad: no hay tal fracción. $\blacksquare$ (El mismo argumento sirve para cualquier $N$ no cuadrado perfecto,
+> mirando un primo con exponente impar en $N$.) A estos números se les llama **irracionales** ([[mat-numeros-reales]]).
+
+**Raíz $n$-ésima.** $\sqrt[n]{N}$ es el número que elevado a $n$ da $N$: $\sqrt[3]{125} = 5$ (raíz **cúbica**) porque $5^3 = 125$; $\sqrt[4]{81} = 3$.
+Las raíces de índice par de números negativos **no existen** entre los números que se usan aquí ($\sqrt{-4}$ no existe, porque ningún
+cuadrado es negativo: por la regla de los signos, positivo por positivo y negativo por negativo dan positivo); las de índice impar sí:
+$\sqrt[3]{-8} = -2$, porque $(-2)^3 = -8$.
 
 ## 7. Operaciones con radicales
 
@@ -586,33 +659,48 @@ porque ningún cuadrado es negativo); las de índice impar sí: $\sqrt[3]{-8} = 
 > $\sqrt{72}$ parece difícil, pero $72 = 36 \cdot 2$ y $\sqrt{36} = 6$: así que $\sqrt{72} = 6\sqrt 2$. Sacar del radical los cuadrados
 > perfectos es como sacar de una caja los objetos que vienen en parejas: lo que no tiene pareja se queda dentro.
 
-**Raíz de un producto.** $\sqrt{a \cdot b} = \sqrt a \cdot \sqrt b$ (para $a, b \ge 0$), porque
-$\left(\sqrt a\sqrt b\right)^2 = \left(\sqrt a\right)^2\left(\sqrt b\right)^2 = ab$.
+**Raíz de un producto.** Para $a, b \ge 0$, $\sqrt{a \cdot b} = \sqrt a \cdot \sqrt b$.
 
-**Extraer factores.** Se factoriza el radicando y se sacan los primos que aparecen dos veces (cada pareja sale como un solo
-factor): $\sqrt{72} = \sqrt{2^3 \cdot 3^2} = \sqrt{2^2 \cdot 3^2 \cdot 2} = 2 \cdot 3\sqrt 2 = 6\sqrt 2$. **Introducir factores** es lo contrario:
-$3\sqrt 5 = \sqrt{9 \cdot 5} = \sqrt{45}$.
+> [!formal] Con rigor: demostración
+> El número $\sqrt a \cdot \sqrt b$ es $\ge 0$ (producto de dos números $\ge 0$) y su cuadrado es
+> $\left(\sqrt a\sqrt b\right)^2 = \left(\sqrt a\right)^2\left(\sqrt b\right)^2 = ab$ (potencia de un producto). Es, por tanto, un número no negativo cuyo cuadrado
+> es $ab$, y por la unicidad de la sección 6 es **la** raíz cuadrada de $ab$. $\blacksquare$
+>
+> Hacen falta las dos partes: sin «$\ge 0$», el razonamiento valdría también para $-\sqrt a\sqrt b$, que tiene el mismo cuadrado.
 
-**Sumar radicales.** Solo se pueden sumar radicales **semejantes** (mismo índice y mismo radicando), sumando sus coeficientes:
-$2\sqrt 3 + 5\sqrt 3 = 7\sqrt 3$. A veces hay que extraer factores primero: $\sqrt{12} + \sqrt{27} = 2\sqrt 3 + 3\sqrt 3 = 5\sqrt 3$. Pero
-$\sqrt 2 + \sqrt 3$ **no** se simplifica, y $\sqrt{9 + 16} = 5$ no es $\sqrt 9 + \sqrt{16} = 7$: la raíz **no** se reparte en sumas.
+**Extraer factores.** Se factoriza el radicando y se sacan los primos que aparecen dos veces (cada pareja sale como un solo factor):
+$\sqrt{72} = \sqrt{2^3 \cdot 3^2} = \sqrt{2^2 \cdot 3^2 \cdot 2} = 2 \cdot 3\sqrt 2 = 6\sqrt 2$.
+
+*Ejemplo resuelto 4.* $\sqrt{288} = \sqrt{2^5 \cdot 3^2} = \sqrt{2^4 \cdot 3^2 \cdot 2} = 2^2 \cdot 3\sqrt 2 = 12\sqrt 2$; $\sqrt{1\,200} = \sqrt{400 \cdot 3} = 20\sqrt 3$;
+$\sqrt{864} = \sqrt{144 \cdot 6} = 12\sqrt 6$. Comprobación del primero: $12^2 \cdot 2 = 144 \cdot 2 = 288$ ✓.
+
+**Introducir factores** es lo contrario: $3\sqrt 5 = \sqrt{9}\sqrt 5 = \sqrt{45}$. Sirve para comparar: $3\sqrt 5 = \sqrt{45}$ y $4\sqrt 3 = \sqrt{48}$, así
+que $4\sqrt 3$ es mayor.
+
+**Sumar radicales.** Solo se pueden sumar radicales **semejantes** (mismo índice y mismo radicando), sumando sus coeficientes, igual que
+$2$ manzanas y $5$ manzanas son $7$ manzanas: $2\sqrt 3 + 5\sqrt 3 = 7\sqrt 3$ (propiedad distributiva). A veces hay que extraer factores
+primero: $\sqrt{12} + \sqrt{27} = 2\sqrt 3 + 3\sqrt 3 = 5\sqrt 3$. Pero $\sqrt 2 + \sqrt 3$ **no** se simplifica, y $\sqrt{9 + 16} = \sqrt{25} = 5$ no es
+$\sqrt 9 + \sqrt{16} = 7$: la raíz **no** se reparte en sumas.
 
 ## 8. Errores típicos
 
 - Calcular $a^n$ como $a \cdot n$ ($2^5 = 32$, no $10$).
 - Sumar exponentes al sumar potencias ($2^3 + 2^4 \neq 2^7$) o multiplicar bases distintas juntando exponentes.
 - Confundir $(-2)^4 = 16$ con $-2^4 = -16$.
-- Creer que $a^0 = 0$ (vale $1$) o que $a^{-n}$ es negativo (es $1/a^n$).
-- En notación científica, dejar una mantisa mayor que $10$ ($12 \cdot 10^7$ debe pasar a $1{,}2 \cdot 10^8$).
+- Creer que $a^0 = 0$ (vale $1$) o que $a^{-n}$ es negativo (es $\frac{1}{a^n}$).
+- En notación científica, dejar una mantisa mayor que $10$ ($12 \cdot 10^7$ debe pasar a $1{,}2 \cdot 10^8$) o comparar por la mantisa
+  antes que por el exponente.
 - Escribir $\sqrt{a + b} = \sqrt a + \sqrt b$, o sumar radicales que no son semejantes.
-- Decir que $\sqrt 9 = \pm 3$ (la raíz cuadrada es $3$; las soluciones de $x^2 = 9$ son $\pm3$).
+- Decir que $\sqrt 9 = \pm 3$ (la raíz cuadrada es $3$; los números cuyo cuadrado es $9$ son $3$ y $-3$).
 
 ## 9. Resumen
 
-- $a^n$: $n$ factores iguales a $a$; $a^1 = a$, $a^0 = 1$, $a^{-n} = 1/a^n$.
-- Igual base: el producto suma exponentes, el cociente los resta, la potencia de potencia los multiplica; $(ab)^n = a^nb^n$.
-- Notación científica $c \cdot 10^e$ con $1 \le c < 10$; para operar se tratan aparte mantisa y exponente.
-- $\sqrt N$ es el $r \ge 0$ con $r^2 = N$; raíz entera y resto; aproximaciones decimales; $\sqrt[n]{N}$.
+- $a^n$: $n$ factores iguales a $a$; $a^1 = a$, $a^0 = 1$, $a^{-n} = \frac{1}{a^n}$; base negativa: par da positivo, impar conserva el signo.
+- Igual base: el producto suma exponentes, el cociente los resta, la potencia de potencia los multiplica; $(ab)^n = a^nb^n$. Todo se
+  demuestra contando factores, y sigue valiendo con exponentes negativos.
+- Notación científica $c \cdot 10^e$ con $1 \le c < 10$; se compara por el exponente y se opera tratando aparte mantisa y exponente.
+- $\sqrt N$ es el único $r \ge 0$ con $r^2 = N$; $\sqrt{r^2} = |r|$; raíz entera y resto; aproximaciones decimales; si $N$ no es cuadrado
+  perfecto, $\sqrt N$ no es una fracción.
 - $\sqrt{ab} = \sqrt a\sqrt b$; extraer factores de dos en dos; solo se suman radicales semejantes.
 
 ## Repaso: lo que debe quedarte dentro de un mes
