@@ -5,13 +5,15 @@ area: matematicas
 trunk_level: 3
 prerequisites: [mat-proporcionalidad, mat-potencias-raices]
 academic_sources:
-  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 10: «Magnitudes proporcionales. Porcentajes», secciones 2.3 (porcentajes) y 3.1-3.4 (interés simple y compuesto, hoja de cálculo). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2010%20Proporciones.pdf"
-  - "Matemáticas 3.º de ESO (LOMLOE), capítulo 6: «Proporcionalidad», secciones 1.4-1.6 (porcentajes, incremento y descuento porcentual), y capítulo 7: «Educación financiera», secciones 1.1-1.4 (intereses), 2.1-2.5 (préstamos, amortización con cuotas constantes, comisiones, medios de pago, banca ética) y 3 (divisas). Apuntes Marea Verde, rev. 27/08/2022 y 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/07%20Educacion%20financiera%203.pdf"
-  - "Banco de España, Portal del Cliente Bancario: «¿Qué es la TAE?» y simuladores de préstamos y depósitos. https://clientebancario.bde.es"
+  - "Zuasti Soravilla, N. y Vidal, M. M. A. Matemáticas 1.º de ESO (LOMLOE), capítulo 10: «Magnitudes proporcionales. Porcentajes», secciones 2.3 (porcentajes) y 3.1-3.4 (interés simple y compuesto, hoja de cálculo). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2010%20Proporciones.pdf"
+  - "Zuasti, N. Matemáticas 3.º de ESO (LOMLOE), capítulo 6: «Proporcionalidad», secciones 1.4-1.6 (porcentajes, incremento y descuento porcentual). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/06%20proporciones%203.pdf"
+  - "Vidal, M. M. A. Matemáticas 3.º de ESO (LOMLOE), capítulo 7: «Educación financiera», secciones 1.1-1.4 (interés simple y compuesto, capitalización mensual) y 2.1-2.3 (préstamos, amortización con cuotas de amortización constantes, comisiones bancarias). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/07%20Educacion%20financiera%203.pdf"
+  - "Banco de España, Portal del Cliente Bancario: «TAE de un depósito o producto de ahorro» (TIN frente a TAE, gastos y comisiones, reinversión de los intereses). https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/tiposinteres/guia_textual/latae/tae_deposito.html"
+  - "Circular 5/2012, de 27 de junio, del Banco de España, a entidades de crédito y proveedores de servicios de pago, sobre transparencia de los servicios bancarios y responsabilidad en la concesión de préstamos, norma decimotercera y anejo 7 (cálculo de la TAE). BOE núm. 161, de 6 de julio de 2012. https://www.boe.es/buscar/act.php?id=BOE-A-2012-9058"
 hints:
   - "Concepto: un porcentaje es una fracción con denominador 100. Aumentar un p % es multiplicar por 1 + p/100 y disminuirlo, por 1 − p/100 (índice de variación); varias variaciones seguidas se multiplican, no se suman. En el interés compuesto los intereses se suman al capital y generan intereses."
-  - "Herramienta: para el compuesto, C·(1 + r/100)^t; para la TAE, (1 + r/k/100)^k − 1; para duplicar, prueba años o usa la regla del 72 como estimación. Si dudas, simula año a año en una tabla."
-  - "Documentación: Marea Verde 3.º ESO, cap. 7; Banco de España, Portal del Cliente Bancario (TAE)."
+  - "Herramienta: para el compuesto, C·(1 + r/100)^t; para la TAE sin comisiones, [(1 + r/(100k))^k − 1]·100 %; con comisiones, compara lo que se recibe con lo que se devuelve; para duplicar, prueba años o usa la regla del 72 como estimación. Si dudas, simula año a año en una tabla."
+  - "Documentación: Marea Verde 3.º ESO, caps. 6 y 7; Banco de España, Portal del Cliente Bancario, «TAE de un depósito o producto de ahorro»; Circular 5/2012, norma 13.ª."
 exercises:
   - id: porcentaje-de-una-cantidad
     tier: 1
@@ -85,8 +87,8 @@ exercises:
         answers: ["sha256:53a6e8eeae553db65784abca77476c8ae8f62e1781b4832b3b46e39f5b97c15e","sha256:2f3ae97d845a91a0ef3b0a5a779555eee411efb17d11fcf3c20641e9ad7866ab","sha256:20aef3c879b4de2a55ae37743358e44a14a971a34bc19628fbc700f33719f0ea"]
       - values: {"P":"64","op":"baja","p":25}
         answers: ["sha256:e0bedc9d150a11f65f97d634936fa5decc329c9f2748ea2a8dc8d8db8b36175d","sha256:42adc24a47c63c371e2e158c5b62bb16808771562715d7dbee95bdd44a0cb2be","sha256:a9018c76aac4cdc2649fa801fe00569798d6109596efc8a37f34199663e4f2d9"]
-      - values: {"P":"39{,}9","op":"sube","p":4}
-        answers: ["sha256:708d20fa2a452413d844d92c2ceee5040456fbcf8db6287c4e9b99dc8342be77","sha256:3262af8d5e38f087fd3bc533b527696123f26eb62324779e3c269fc519997732","sha256:26d6e8b335f873baf5e44e79cdf22ca7d21975586b8da3844e2771857796c16f"]
+      - values: {"P":"39{,}5","op":"sube","p":4}
+        answers: ["sha256:66153572fdda1efe8b04e2a651e1fc487518611357c27368efc041f977143741","sha256:98b10d7279a338276ba780f05ea4e8e349d6eb4db34d910d30b080c9a8a24273","sha256:b4df053eb02e82f124ad4d27bd5e8d94e4267684e9f9abd13df8a28ac55108b5"]
       - values: {"P":"250","op":"baja","p":30}
         answers: ["sha256:13ec4716814060a33d483c4b19fee065e79681cc34a6608759c7acad9302c99c","sha256:98a4eb4040776394d75073faa373f3ec49571f1e78c53a69ba287728bd5f2d76","sha256:7e0ab140c86dc2de2e2c6931f4661c2730a8c1f7684d8c82fab99c0edd0c39d1"]
   - id: precio-original
@@ -171,8 +173,9 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Un depósito ofrece un interés nominal anual del ${{r}}\,\%$ con capitalización ${{k}}$ veces al año (cada periodo se aplica el
-      ${{r}}/{{k}}\,\%$). ¿Cuál es la TAE (el porcentaje que crece de verdad en un año)? Respuesta en porcentaje con dos decimales.
+      Un depósito sin comisiones ofrece un TIN (tipo de interés nominal) anual del ${{r}}\,\%$ con liquidación ${{k}}$ veces al año (cada
+      periodo se aplica el ${{r}}/{{k}}\,\%$). ¿Cuál es la TAE (el porcentaje que crece de verdad en un año)? Respuesta en porcentaje con dos
+      decimales; no redondees los pasos intermedios.
     variants:
       - values: {"r":12,"k":12}
         answers: ["sha256:582392ccef932b3ff72b3a5bbbe126062659cab77cb40f28351f0eba7ef2b311","sha256:90ba22ad1590378a2b18c564ed5422495e9051736de154b2a0558340dc266c82","sha256:d297ddcbe19df0121ef0edca9e6c2e0cab2557431e8b9915add8a94dd55bb06b"]
@@ -180,8 +183,8 @@ exercises:
         answers: ["sha256:5116c783089f48991d4e374eca20f023439341d91f97adf19bdd99cb178744ba","sha256:c7100867530f115527963d92705aea6a50a6bfa600a5e7d2cf61c262ae040004","sha256:77f1aaa26d7e59b2d0f73d80c18038dd795acdfa565fb3ec9d3354affb7a9a86"]
       - values: {"r":6,"k":2}
         answers: ["sha256:92ba35f35f3ccd7566f7d1bf8a233cf96b8a951fe5256fc546f3dd5d08b238f4","sha256:7828b3b12e1d8764ae4ee2e2bbf780b61bc6d0fe913a3749112adb64bd3dff95","sha256:f355acb38c09f0d2516bdd161e505534db54b6b5c1c9e7ed83f8588229994d6d"]
-      - values: {"r":8,"k":12}
-        answers: ["sha256:6f810f9fd6cc56e21ff00252e3f7c87fdeb6208dbd4161a53a8369af537bf8a2","sha256:09572db29b8bd625b7bc0e3cd98cd254a277194a2d24f9106b46bf569079830a","sha256:ac36f713859ac6c5bcbe94bb1b3c9510264fc92b4eb9f7e5a177a867c6b7d05b"]
+      - values: {"r":9,"k":12}
+        answers: ["sha256:99c8cc0a1bd0289226f0d6b7c624999192966f7d2807133845759c45973eda6c","sha256:00aa71f64c94ed5f63156ea21c9f54277c56dbd25795758da906a4fb89d39741","sha256:5f55f90daacfcc7f1aea725484ab7e9860056913d42784087fa3c5c847b1e573"]
       - values: {"r":3,"k":365}
         answers: ["sha256:b4621d9ddd50dcf735009889cc692ae5e52f8dd46ca3259d6271112019a455a1","sha256:c028f81e3391b9116ae94bb417dec0b79def998e3455398b18a7d7c8c7b6de7b","sha256:b4d488384b0668266a750a63c33eca7ecaacba5700b39f043d780c4b7e160a18"]
       - values: {"r":10,"k":4}
@@ -201,8 +204,8 @@ exercises:
         answers: ["sha256:128f714c86f12de816d7f4a785f6434844884eabc1cc66ff9d320625ca69da08","sha256:e6ea31f716c4dc18bb993735c3977f949070f81a8739112b750231afe059855c","sha256:6118cdd71a6e11c73ccb9fb84fa5fa0d258d057a3468deb1b122aa234aba0ac4"]
       - values: {"r":10}
         answers: ["sha256:c91863bdf39b439db89f1ba5351ec59b7b267a2765e04c8d6e95cc55ee439405","sha256:48301a1f5ff630328a1a8b507b333e1182d0c97e50b86fd2456c8eaf80da86b7","sha256:a5c19e8e3584914986230d81d0a4eae61bc9c54818cdcf91c749ce426705c9e7"]
-      - values: {"r":2}
-        answers: ["sha256:4621da88e7aefb1337d244f6490ea1c6a3cae7a096a353ff68807d2b3abfb07e","sha256:217ecb8c34b5291832f2e69e9896b0aeff46911e17000789c5439aec734a4917","sha256:3fbf61a66c3e3c1e1f2f139c7f7451f430c6c23916d1d87905e9ace3e4228d5f"]
+      - values: {"r":4}
+        answers: ["sha256:917b43e22ed57b9a76e2db01c01c78a36bb88bb5f27c23ceea08ad74653e33d0","sha256:4ca04fca71087375fdb6efdc5b5e62b3e8905f8fac308294fca86c2dc5d49017","sha256:7a7f78077556ce879472cd92fbf4ebc3c626a9fb07f3a3aa6dc16648707572ef"]
       - values: {"r":12}
         answers: ["sha256:359905a8e777dc4e422e7b3db91f7258a01993d05c04a2f84a781361a8661960","sha256:501942ae50e668afb6e8f99fa2780d5e620a5a4e9bcc03ed2fc02435a335c988","sha256:1d449872492d4399772c0f0f526b30f6c70d1a63049d89b6f8b01740e35ce4a0"]
   - id: intereses-de-un-prestamo
@@ -246,6 +249,45 @@ exercises:
         answers: ["sha256:933a468f48402cbddc337c54b3f18967675655858ed705f263faf1684e072aa2","sha256:614ac2f3a0ce046b086c16a94b6a2604305a71d5edc7d1fb2b74e3a5fbb80f71","sha256:5ba871d80bf0b174bd85fe6d9614dc107a29872be7fd2c895e6014a61bf1be83"]
       - values: {"Q":50000,"p":"0{,}1","m":30}
         answers: ["sha256:b61d6e7f707bd239cf0f3ee2bd4537743b1aa4e4e2a5583c1fc95b00a62378b6","sha256:22656630b74d16a3c7fdbc88e6b271777c24a1a53d8aec11e66551205b8e1042","sha256:afeded901d63d6e8d7a6acf9d0afc4c78b35b09dd57ed8d954b52ae0e7402270"]
+  - id: interes-por-meses
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Se dejan ${{C}}$ € al ${{r}}\,\%$ de interés simple **anual** durante ${{m}}$ meses. ¿Cuántos euros de intereses se cobran?
+    variants:
+      - values: {"C":3600,"r":"4","m":9}
+        answers: ["sha256:833b99bb4fd0bbb81c934baafc4288973ab172440dbdf309b4e721dc3ce004b9","sha256:8fa666962400577a4dab32c8f635b1a9aa37a4467a708b058d8560f8ad07439b","sha256:fbcaab5ad7c63db48be6eb6c6fe1f51a35340732db65f2ab3a44c5cd5a3553ab"]
+      - values: {"C":1800,"r":"5","m":4}
+        answers: ["sha256:142f84440da0c7f4074d9699612fb60b4f641de81c4c68564faa6f279373f632","sha256:c5e28fca3e08c8186cb3da14a7fd9e31f93ca35ed41e3c91861e7bc42b0abe23","sha256:af471597db8e11a4902bc37374bc0196a78700127b1ef03da9f6b58355667a7e"]
+      - values: {"C":5000,"r":"2{,}4","m":6}
+        answers: ["sha256:ba7dbc8297ede3369f4d40011e23ac6e1d9fb5448a515716ecd8fe275aa85fc9","sha256:8bd7688cc0b069da0d28f068badb42a0877c781e99ec530a96616c9b13b6ce2a","sha256:c5266324a51fb50f8a7afd774fa439b1e16ed53a3326552efce9ea9e9ab33929"]
+      - values: {"C":12000,"r":"3","m":7}
+        answers: ["sha256:285e6a72e50a6f10a763fda57c78992d0c49e67e36a23cb4fdc3a21f0bccc2be","sha256:ab8789df926e275b7812672a1c0033f3c8e18cb5617d83e593b245d94d9d9949","sha256:e4d2d48955cdde3a3a4488ebb748f8e4fe7a0d2e5d5c80126df64a270bdd4fa7"]
+      - values: {"C":900,"r":"6","m":8}
+        answers: ["sha256:15828164809723ff359127de9eab334a6ac5980d835c9257dcc60fea35fb6b41","sha256:4731ec8a55f0473bb0c04016308d548a7ebbd795960615f4f82d1936fc9e05d8","sha256:c108626dd962bf780c7486e1c775992023ab87b6e0495b74f91364fa2302a6fa"]
+      - values: {"C":7200,"r":"2{,}5","m":3}
+        answers: ["sha256:1367e454a7dc025852ee56add8411794476553e9127ef2397b35453b98f26ba4","sha256:b2f7ffe25eff6d27dfea9d40c17d55f507055014ba983909358669e6244862a7","sha256:02a265e1ca447c56af1381ad3a5a51f564d0fc8c5139897bd537abbbe69f6693"]
+  - id: tae-con-comision
+    tier: 3
+    type: numero
+    sig: 4
+    prompt: |
+      Un banco presta $1\,000$ € a devolver de una vez dentro de un año, con un TIN del ${{r}}\,\%$ y una comisión de apertura del ${{c}}\,\%$ que
+      se descuenta al entregar el dinero. ¿Cuál es la TAE del préstamo? Respuesta en porcentaje con dos decimales.
+    variants:
+      - values: {"r":5,"c":"1"}
+        answers: ["sha256:292450601a3a15297a3b7940917f96c7d717aacab06bf87074a9025e0aca10ae","sha256:4f09a29f2938d39b3bd8136da8402c4a2caee3828f9a0723b25bb8a583a73055","sha256:e5dc5af6de7fc43543feb0bddde3a83e667600ff3e67efd95bc1f0f7f90a68fc"]
+      - values: {"r":4,"c":"2"}
+        answers: ["sha256:c511bde7c2b42fc1632a2b4934fbbbbd9ada60e38dfb3857878791b4b2a0f1a0","sha256:785edc862ba75e4e1f65bd8b82e679a391d5ba9ee7978ac68b5c94339570d6f8","sha256:ca0d8db5341ecfa6bc1d8c3eb10839d3ea15c4d9a38cbcaa966eba0d48007108"]
+      - values: {"r":8,"c":"0{,}5"}
+        answers: ["sha256:b94762d74b340b151dc44d82c72417db224b03bf87105e69e430331cfb3bac6c","sha256:d947bc38e6e56d15a3287bb9d7b7bb8e6493573c9cc11511d851fa5145a27d6a","sha256:28c0526a8ec0ae40a5a4c1a4ab7df68f440614f059023968daaeb3d05bb6777e"]
+      - values: {"r":3,"c":"1{,}5"}
+        answers: ["sha256:1af75a44d794ab441f39241bdc75c94bddbef4254aaf470009548c1d81cc7c52","sha256:624640d38658f7f65596c1eab6774a6e8bf00e2c37fdddf2c4623bc3af0f2df5","sha256:6a26e1a1e60386580be7532926a034b015742f470fef837815770b4bf0e55628"]
+      - values: {"r":7,"c":"1"}
+        answers: ["sha256:f1d6bf8e2a543be5c92fe8ad9f0fe4f03ddd0bced0064678a9b41da85c519f16","sha256:e0b01e27e2a3528ed922db959c8c299d63713e0f56920988b906d5a6a4c85812","sha256:c25d7b629f3197d809ee21aacc038434d63ce64fe70dfa2b03fa6214a75ac1b1"]
+      - values: {"r":6,"c":"2"}
+        answers: ["sha256:e3456a9ab65a0786fb6ec7b0e2d1d9a470e6e7254b8704ec7f33332b04249517","sha256:a150661077a82159de620362e7d5631dc030cdde33adb0eb89ff174f6064195b","sha256:f5179f9127884d9d560d7d867a828f210f22b7d0480a8465d45c1ecd7d507ade"]
   - id: por-que-no-se-anulan
     tier: 2
     type: desarrollo
@@ -328,23 +370,23 @@ exercises:
 # Porcentajes y educación financiera: aumentos, descuentos, interés simple y compuesto, TAE, préstamos y comisiones
 
 «Rebajas del $30\,\%$», «IVA del $21\,\%$», «TAE del $3{,}5\,\%$», «comisión del $0{,}5\,\%$»: los porcentajes están en cada etiqueta, cada
-contrato y cada noticia económica, y entenderlos bien protege el bolsillo. Este nodo parte de lo que es un porcentaje (una
-proporción sobre $100$) y llega a las decisiones financieras básicas: cuánto rinde un ahorro, cuánto cuesta de verdad un préstamo y
-por qué dos subidas y bajadas del mismo porcentaje no se anulan.
+contrato y cada noticia económica, y entenderlos bien protege el bolsillo. Este tema parte de lo que es un porcentaje (una
+proporción sobre $100$) y llega a las decisiones financieras básicas: cuánto rinde un ahorro, cuánto cuesta de verdad un préstamo,
+cómo se lee un anuncio de un banco y por qué una subida y una bajada del mismo porcentaje no se anulan.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Calcular el porcentaje de una cantidad, qué porcentaje es una cantidad de otra y el total a partir de un porcentaje.
-2. Aplicar aumentos y descuentos con el índice de variación, encadenarlos y deshacerlos.
-3. Calcular intereses simples y compuestos y comparar ofertas con la TAE.
-4. Entender la tabla de amortización de un préstamo y el coste de las comisiones.
-5. Leer críticamente un anuncio financiero.
+2. Aplicar aumentos y descuentos con el índice de variación, encadenarlos y deshacerlos, y **demostrar** por qué se multiplican.
+3. Calcular intereses simples (por años o por meses) y compuestos, y estimar el tiempo de duplicación con la regla del $72$.
+4. Distinguir el TIN de la TAE, calcular la TAE con y sin comisiones y leer un anuncio financiero.
+5. Construir la tabla de amortización de un préstamo sencillo y calcular comisiones con mínimo.
 
 ## Qué debes dominar antes
 
-[[mat-proporcionalidad]] (proporciones, reparto, regla de tres) y [[mat-potencias-raices]] (potencias, para el interés compuesto).
+[[mat-proporcionalidad]] (proporciones, regla de tres) y [[mat-potencias-raices]] (potencias, para el interés compuesto).
 
 > [!question] Test de entrada
 > 1. ¿Cuánto es $\frac{1}{4}$ de $80$?
@@ -367,14 +409,21 @@ Al terminar sabrás:
 > «El $15\,\%$» quiere decir «$15$ de cada $100$». Si en un pueblo de $100$ personas $15$ van en bici, es el $15\,\%$; si el pueblo tiene
 > $2\,000$ habitantes y la proporción es la misma, son $300$. Un porcentaje es una fracción disfrazada: $15\,\% = \frac{15}{100} = 0{,}15$.
 
-El **$p\,\%$** de una cantidad $N$ es $\frac{p}{100} \cdot N$. Hay tres preguntas típicas, todas con la misma proporción
-$\frac{\text{parte}}{\text{total}} = \frac{p}{100}$:
+**Definición.** El **$p\,\%$** de una cantidad $N$ es $\frac{p}{100} \cdot N$. Un porcentaje es una proporción directa entre la parte y el total, con
+el total puesto en $100$:
+$$
+\frac{\text{parte}}{\text{total}} = \frac{p}{100} .
+$$
+De esa única proporción salen las tres preguntas típicas, según cuál sea el dato desconocido:
 
 - **Parte**: el $15\,\%$ de $80$ es $0{,}15 \cdot 80 = 12$.
-- **Porcentaje**: $18$ de $72$ es $\frac{18}{72} = 0{,}25$, el $25\,\%$.
-- **Total**: si el $30\,\%$ de un número es $45$, el número es $45 : 0{,}30 = 150$.
+- **Porcentaje**: $18$ de $72$ es $\frac{18}{72} = 0{,}25 = \frac{25}{100}$, el $25\,\%$.
+- **Total**: si el $30\,\%$ de un número es $45$, por la proporción $\frac{45}{N} = \frac{30}{100}$, $N = 45 : 0{,}30 = 150$.
 
 Un porcentaje puede pasar de $100$: el $150\,\%$ de $40$ es $60$ (una vez y media).
+
+**Puntos porcentuales.** Si el paro baja del $10\,\%$ al $8\,\%$, ha bajado $2$ **puntos porcentuales** (la resta de los porcentajes), pero
+ha bajado un $20\,\%$ (porque $2$ es el $20\,\%$ de $10$). Son dos cosas distintas y los medios las confunden a menudo.
 
 ## 3. Aumentos y descuentos: el índice de variación
 
@@ -383,11 +432,12 @@ Un porcentaje puede pasar de $100$: el $150\,\%$ de $40$ es $60$ (una vez y medi
 > un $30\,\%$, pagas el $70\,\%$: multiplicas por $0{,}70$. Ese número por el que se multiplica es el **índice de variación**, y con él
 > todo se resuelve en una sola multiplicación.
 
-Aumentar un $p\,\%$ es multiplicar por $I = 1 + \frac{p}{100}$; disminuir un $p\,\%$, por $I = 1 - \frac{p}{100}$. *Ejemplos:* un artículo de $50$ € más
-el $21\,\%$ de IVA cuesta $50 \cdot 1{,}21 = 60{,}50$ €; una rebaja del $30\,\%$ sobre $80$ € deja $80 \cdot 0{,}70 = 56$ €.
+Aumentar un $p\,\%$ es multiplicar por $I = 1 + \frac{p}{100}$; disminuir un $p\,\%$, por $I = 1 - \frac{p}{100}$. *Por qué:* $C + \frac{p}{100} C = C\left(1 + \frac{p}{100}\right)$
+(se saca factor común). *Ejemplos:* un artículo de $50$ € más el $21\,\%$ de IVA cuesta $50 \cdot 1{,}21 = 60{,}50$ €; una rebaja del $30\,\%$ sobre
+$80$ € deja $80 \cdot 0{,}70 = 56$ €.
 
-**Deshacer una variación**: se **divide** por el índice. Si con IVA cuesta $60{,}50$ €, sin IVA cuesta $60{,}50 : 1{,}21 = 50$ € (y no
-$60{,}50 \cdot 0{,}79$, que da otra cosa).
+**Deshacer una variación**: se **divide** por el índice. Si con IVA cuesta $60{,}50$ €, sin IVA cuesta $60{,}50 : 1{,}21 = 50$ €, y no
+$60{,}50 \cdot 0{,}79 = 47{,}795$ €: el $21\,\%$ se calculó sobre el precio sin IVA, no sobre el precio con IVA.
 
 **Variaciones encadenadas**: los índices se **multiplican**. Una subida del $50\,\%$ y una bajada del $50\,\%$ dan $1{,}5 \cdot 0{,}5 = 0{,}75$: en
 total, una **bajada del $25\,\%$**. Los porcentajes no se suman porque cada uno se aplica sobre una cantidad distinta.
@@ -395,8 +445,8 @@ total, una **bajada del $25\,\%$**. Los porcentajes no se suman porque cada uno 
 > [!formal] Con rigor: por qué los índices se multiplican
 > Si una cantidad $C$ sufre una variación de índice $I_1$, pasa a ser $C I_1$; si después sufre otra de índice $I_2$, aplicada sobre la
 > nueva cantidad, pasa a ser $(C I_1) I_2 = C (I_1 I_2)$. La variación total tiene índice $I_1 I_2$ y su porcentaje es $(I_1 I_2 - 1)\cdot 100$.
-> Solo si las dos variaciones son pequeñas, $I_1 I_2 = (1 + a)(1 + b) = 1 + a + b + ab \approx 1 + a + b$ y «casi» se suman (el término
-> $ab$ es despreciable). $\blacksquare$
+> Si las variaciones son $a = \frac{p_1}{100}$ y $b = \frac{p_2}{100}$, $I_1 I_2 = (1 + a)(1 + b) = 1 + a + b + ab$: los porcentajes se sumarían solo si
+> el término $ab$ fuese $0$. Cuando las dos son pequeñas, $ab$ es muy pequeño y «casi» se suman ($+2\,\%$ y $+3\,\%$ dan $+5{,}06\,\%$). $\blacksquare$
 
 ## 4. Interés simple y compuesto
 
@@ -406,32 +456,64 @@ total, una **bajada del $25\,\%$**. Los porcentajes no se suman porque cada uno 
 > «intereses de los intereses». Al principio la diferencia es pequeña, pero con los años se dispara: es la bola de nieve que hace
 > crecer los ahorros (y las deudas).
 
-**Interés simple**: un capital $C$ al $r\,\%$ anual durante $t$ años produce $I = \dfrac{C \cdot r \cdot t}{100}$. *Ejemplo:* $1\,000$ € al $3\,\%$
-durante $2$ años producen $60$ €.
+**Interés simple.** Un capital $C$ al $r\,\%$ anual produce cada año $\frac{C \cdot r}{100}$; en $t$ años, $I = \dfrac{C \cdot r \cdot t}{100}$. *Ejemplo:* $1\,000$ €
+al $3\,\%$ durante $2$ años producen $60$ €. Si el plazo se da en **meses**, como el tipo es anual, se toma $t = \frac{m}{12}$ años:
+$I = \dfrac{C \cdot r \cdot m}{1\,200}$. *Ejemplo:* $2\,400$ € al $3\,\%$ durante $8$ meses: $\frac{2\,400 \cdot 3 \cdot 8}{1\,200} = 48$ €.
 
-**Interés compuesto**: cada año el capital se multiplica por $1 + \frac{r}{100}$, así que tras $t$ años es
+**Interés compuesto.** Al final de cada año los intereses se suman al capital: un capital $C$ se convierte en $C\left(1 + \frac{r}{100}\right)$, que es
+una subida del $r\,\%$ (sección 3). El año siguiente se aplica la misma subida al capital nuevo, y así sucesivamente: $t$ subidas
+encadenadas, cuyo índice total es el producto de $t$ índices iguales,
 $$
 C_t = C \left(1 + \frac{r}{100}\right)^{t} .
 $$
-*Ejemplo:* $1\,000$ € al $5\,\%$ compuesto durante $3$ años: $1\,000 \cdot 1{,}05^3 = 1\,157{,}63$ € (en simple serían $1\,150$).
+*Ejemplo:* $1\,000$ € al $5\,\%$ compuesto durante $3$ años: $1\,000 \cdot 1{,}05^3 = 1\,157{,}63$ € (en simple serían $1\,150$). Si los intereses se
+**liquidan** (se pagan y se suman al capital) varias veces al año, se aplica en cada periodo la parte proporcional del tipo: $1\,000$ € al
+$6\,\%$ anual con liquidación mensual durante $2$ años crecen al $6 : 12 = 0{,}5\,\%$ cada mes durante $24$ meses, $1\,000 \cdot 1{,}005^{24} = 1\,127{,}16$ €.
 
-**¿Cuánto tarda en duplicarse?** La **regla del $72$** da una estimación rápida: unos $72 : r$ años (al $6\,\%$, unos $12$). Para saberlo
-exactamente se prueba año a año (o con la herramienta d[[mat-exponenciales-logaritmos]]).
+**¿Cuánto tarda en duplicarse?** Hay que encontrar el primer $t$ con $\left(1 + \frac{r}{100}\right)^t \ge 2$; se puede probar año a año. La **regla del
+$72$** da una estimación rápida: unos $72 : r$ años (al $6\,\%$, unos $12$). *Por qué funciona.* Si el tipo se duplica, el tiempo se reduce
+casi a la mitad, porque para $x$ pequeño $(1 + x)^2 = 1 + 2x + x^2$ es casi $1 + 2x$: dos años al $r\,\%$ equivalen casi a uno al $2r\,\%$. Así,
+años $\times$ tipo es casi constante, y probando se ve que esa constante está cerca de $70$:
 
-## 5. La TAE
+| tipo $r$ | $2$ | $3$ | $4$ | $6$ | $8$ | $9$ | $12$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $\left(1 + \frac{r}{100}\right)^{72/r}$ | $2{,}04$ | $2{,}03$ | $2{,}03$ | $2{,}01$ | $2{,}00$ | $1{,}99$ | $1{,}97$ |
+
+(La constante exacta para tipos muy pequeños es $69{,}3\ldots$, y se entiende en [[mat-exponenciales-logaritmos]]; se usa $72$ porque es
+más precisa para tipos habituales, del $6$ al $10\,\%$, y porque se divide exactamente entre $2, 3, 4, 6, 8, 9$ y $12$.) Es una estimación:
+para la respuesta exacta hay que comprobar con la fórmula, sin redondear (al $2\,\%$, $1{,}02^{35} = 1{,}99989\ldots$, que **no** llega a $2$).
+
+## 5. El TIN y la TAE
 
 > [!practico]
 > Dos bancos anuncian un $6\,\%$ anual, pero uno abona los intereses una vez al año y el otro cada mes. El segundo te da más,
-> porque los intereses de enero ya producen intereses en febrero. La **TAE** (tasa anual equivalente) traduce cualquier oferta a
-> «cuánto crece de verdad el dinero en un año», para poder comparar.
+> porque los intereses de enero ya producen intereses en febrero. Además, uno puede cobrarte comisiones y el otro no. La **TAE**
+> (tasa anual equivalente) resume todo eso en un solo número: cuánto crece de verdad el dinero en un año (o cuánto cuesta de verdad
+> un préstamo), para poder comparar ofertas distintas.
 
-Si el interés nominal anual es $r\,\%$ y se capitaliza $k$ veces al año (cada periodo, al $\frac rk\,\%$), en un año el capital se
-multiplica por $\left(1 + \frac{r}{100k}\right)^k$, y la **TAE** es
+**TIN** (tipo de interés nominal) es el porcentaje anual que el banco aplica, repartido entre los periodos de liquidación: un TIN del $6\,\%$
+con liquidación mensual aplica un $0{,}5\,\%$ cada mes. La **TAE**, según el Banco de España, a diferencia del TIN, que solo recoge la
+retribución por el dinero, tiene en cuenta además los gastos y comisiones, y supone que los intereses se reinvierten al mismo tipo.
+
+**TAE sin comisiones.** Con un TIN del $r\,\%$ y $k$ liquidaciones al año, en un año el capital se multiplica por $\left(1 + \frac{r}{100k}\right)^k$ (son $k$
+subidas del $\frac rk\,\%$), así que
 $$
 \text{TAE} = \left[\left(1 + \frac{r}{100\,k}\right)^{k} - 1\right] \cdot 100\ \% .
 $$
-*Ejemplo:* $6\,\%$ nominal con capitalización mensual: $1{,}005^{12} = 1{,}0617$, TAE del $6{,}17\,\%$. En España la TAE legal incluye
-además las comisiones y gastos obligatorios, y por eso es el dato que hay que comparar entre productos (Banco de España).
+*Ejemplo:* TIN del $6\,\%$ con liquidación mensual: $1{,}005^{12} = 1{,}0617$, TAE del $6{,}17\,\%$. Para que el resultado sea fiable no hay que
+redondear los pasos intermedios.
+
+**Leer un anuncio.** «Depósito: TIN $3\,\%$, liquidación mensual, TAE $3{,}04\,\%$». Comprobación: cada mes se aplica $3 : 12 = 0{,}25\,\%$, y
+$1{,}0025^{12} = 1{,}030416\ldots$, una TAE del $3{,}04\,\%$ ✓. Como no hay más diferencia entre TIN y TAE que la debida a la liquidación
+mensual, el depósito no cobra comisiones. Si dos ofertas tienen el mismo TIN, la de TAE mayor es mejor para ahorrar; en un préstamo,
+la de TAE menor es más barata.
+
+**TAE con comisiones.** En España, la Circular 5/2012 del Banco de España (norma 13.ª y anejo 7) obliga a incluir en la TAE los intereses,
+las comisiones y los demás gastos que el cliente esté obligado a pagar **a la entidad** (y algunos más que la norma añade, como los seguros
+que exige el banco para garantizarse el cobro); los pagos a otros, como los gastos de notaría, no forman parte de la TAE.
+*Ejemplo:* un préstamo de $1\,000$ € a devolver de una vez dentro de un año, con TIN del $6\,\%$ y una comisión de apertura del $1\,\%$ que se
+descuenta al entregar el dinero. El cliente **recibe** $1\,000 - 10 = 990$ € y **devuelve** $1\,060$ €: por cada euro recibido devuelve
+$\frac{1\,060}{990} = 1{,}0707\ldots$, una TAE del $7{,}07\,\%$, bastante más que el $6\,\%$ del TIN.
 
 ## 6. Préstamos y comisiones
 
@@ -440,7 +522,7 @@ además las comisiones y gastos obligatorios, y por eso es el dato que hay que c
 > más tardas en devolverlo, más intereses pagas en total, aunque cada cuota sea más pequeña.
 
 **Amortización con cuotas de capital constantes.** Si se piden $C$ euros a devolver en $n$ años, cada año se devuelve $\frac Cn$ de
-capital más los intereses del capital **pendiente**. *Ejemplo:* $3\,000$ € al $5\,\%$ en $3$ años:
+capital (la **amortización**) más los intereses del capital que aún se debe (el **capital pendiente**). *Ejemplo:* $3\,000$ € al $5\,\%$ en $3$ años:
 
 | año | capital pendiente | intereses | amortización | cuota |
 | ---: | ---: | ---: | ---: | ---: |
@@ -451,23 +533,28 @@ capital más los intereses del capital **pendiente**. *Ejemplo:* $3\,000$ € al
 Se pagan $300$ € de intereses en total. (Muchos préstamos reales usan cuotas **totales** iguales, el sistema francés; se calcula
 con una fórmula que verás en [[mat-sucesiones-progresiones]].)
 
-**Comisiones**: un porcentaje del importe, a menudo con un mínimo («$0{,}5\,\%$, mínimo $3$ €»). En pagos con tarjeta en el extranjero o
-retiradas de efectivo pueden encarecer mucho una operación: conviene leer la letra pequeña.
+**Comisiones con mínimo.** Muchas comisiones son un porcentaje del importe con un mínimo: «$0{,}5\,\%$, mínimo $3$ €» quiere decir que se
+cobra el mayor de los dos números, el $0{,}5\,\%$ del importe o $3$ €. Por $500$ €, el $0{,}5\,\%$ es $2{,}50$ €, menos que el mínimo: se cobran $3$ €
+(¡un $0{,}6\,\%$ real!). Por $1\,000$ €, el $0{,}5\,\%$ es $5$ €, más que el mínimo: se cobran $5$ €. En importes pequeños, el mínimo encarece mucho
+la operación; conviene leer la letra pequeña, también en pagos con tarjeta en el extranjero o retiradas de efectivo.
 
 ## 7. Errores típicos
 
 - Sumar porcentajes encadenados ($+20\,\%$ y $-20\,\%$ no dejan el precio igual).
 - Quitar el IVA restando el $21\,\%$ del precio final (hay que dividir entre $1{,}21$).
-- Confundir el porcentaje de la parte con el porcentaje de cambio («bajar del $10\,\%$ al $8\,\%$» es bajar $2$ **puntos**, un $20\,\%$).
-- Usar la fórmula del interés simple cuando los intereses se acumulan.
-- Comparar préstamos o depósitos por el interés nominal en vez de por la TAE.
+- Confundir puntos porcentuales con porcentaje de cambio («del $10\,\%$ al $8\,\%$» son $2$ puntos, un $20\,\%$ menos).
+- Usar la fórmula del interés simple cuando los intereses se acumulan, o usar meses con un tipo anual sin dividir entre $12$.
+- Comparar préstamos o depósitos por el TIN en vez de por la TAE.
+- Fiarse de la regla del $72$ cuando se pide el número exacto de años, o redondear los pasos intermedios.
 
 ## 8. Resumen
 
-- $p\,\% = \frac{p}{100}$; parte, porcentaje y total con la misma proporción.
-- Índice de variación $1 \pm \frac{p}{100}$; deshacer dividiendo; encadenar multiplicando.
-- Interés simple $\frac{Crt}{100}$; compuesto $C(1 + \frac r{100})^t$; regla del $72$.
-- TAE $= (1 + \frac{r}{100k})^k - 1$; préstamos: intereses sobre el capital pendiente; comisiones con mínimos.
+- $p\,\% = \frac{p}{100}$; parte, porcentaje y total con la misma proporción $\frac{\text{parte}}{\text{total}} = \frac{p}{100}$; puntos porcentuales.
+- Índice de variación $1 \pm \frac{p}{100}$; deshacer dividiendo; encadenar multiplicando (demostrado).
+- Interés simple $\frac{Crt}{100}$ (en meses, $\frac{Crm}{1\,200}$); compuesto $C(1 + \frac r{100})^t$; regla del $72$ como estimación.
+- TIN: el tipo anual que se reparte entre las liquidaciones; TAE sin comisiones $= [(1 + \frac{r}{100k})^k - 1] \cdot 100\,\%$; la TAE legal
+  incluye además comisiones y gastos obligatorios con la entidad.
+- Préstamos: intereses sobre el capital pendiente; comisiones: el mayor entre el porcentaje y el mínimo.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
@@ -475,7 +562,7 @@ retiradas de efectivo pueden encarecer mucho una operación: conviene leer la le
 2. El índice de variación y por qué dos variaciones no se suman.
 3. Cómo se quita el IVA de un precio.
 4. La diferencia entre interés simple y compuesto, y la fórmula del compuesto.
-5. Qué es la TAE y por qué se usa para comparar.
+5. La diferencia entre TIN y TAE, y por qué se compara con la TAE.
 
 ## Siguiente
 

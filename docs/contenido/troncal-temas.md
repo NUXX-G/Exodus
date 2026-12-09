@@ -241,4 +241,25 @@ Un subagente revisor por bloque, sin acceso a la redacción, que recalcula con `
 
 **Bloque 1, aritmética (temas 1-10)** (2026-12-09; revisión hecha, aplicación en curso): 830 respuestas de variantes, 73 sin variantes y unos 115 ejemplos recalculados, todos correctos; 3 graves y numerosos medios de enunciado, escalera y profundidad.
 - Aplicado: `mat-resolucion-problemas` (cuerpo reescrito con un ejemplo por estrategia, prueba del mínimo de Hanoi, palomar, invariantes, bloqueos; variantes de edades y de la próxima revisión corregidas) y `mat-sistema-decimal-operaciones` (cuerpo reescrito: escritura única, romanos, binario, justificación de las propiedades, operaciones inversas, división larga, por qué no se divide entre 0).
-- Pendiente: temas 3-10 (divisibilidad, potencias, enteros, fracciones, decimales, sistema métrico, proporcionalidad, porcentajes). La «escalera circular» (temas 3-7 usan ideas de temas posteriores) se resuelve explicando cada idea donde se usa, sin cambiar prerrequisitos.
+- Aplicado también en los temas 3-10, con el cuerpo reescrito y 15 ejercicios graduados en cada uno:
+  - `mat-divisibilidad`: criterios y factorización única demostrados, Euclides IX.20.
+  - `mat-potencias-raices`: propiedades demostradas, √2 irracional, notación científica con datos del SI.
+  - `mat-numeros-enteros`: regla de los signos deducida; +2 ejercicios.
+  - `mat-fracciones`: productos cruzados, modelo de área, división contando porciones.
+  - `mat-decimales`:
+    - Cambios: criterio exacto/puro/mixto demostrado, división larga de 5/7, generatriz general.
+    - Variantes: 0,45(9) → 0,45(6); truncar y redondear ahora difieren.
+    - +1 ejercicio (periodo por división larga).
+  - `mat-sistema-metrico`:
+    - Cambios: forma compleja; resta, producto y división sexagesimales; ángulos; áreas a escala; definición del SI por constantes.
+    - +2 ejercicios (restar tiempos, área con escala).
+  - `mat-proporcionalidad`:
+    - Cambios: propiedad fundamental demostrada, reparto justificado, compuesta directa-directa y mixta, media ponderada definida, porcentajes y potencias explicados donde se usan.
+    - Variantes: el ejemplo del reparto inverso cambiado (era el del desarrollo); r-no-proporcional corregido (grave); la compuesta incluye una magnitud directa.
+  - `mat-porcentajes-finanzas`:
+    - Cambios: TIN frente a TAE (Banco de España y Circular 5/2012, norma 13.ª, comprobados en sus textos), TAE con comisión, anuncio real, interés por meses, liquidación mensual, comisión con mínimo, regla del 72 justificada.
+    - Variantes: duplicar r = 2 → 4; TAE r = 8 → 9; 39,9 → 39,5.
+    - +2 ejercicios.
+- Autores de Marea Verde comprobados en los PDF y añadidos a las fuentes.
+- La «escalera circular» (temas 3-7 usan ideas de temas posteriores) se resuelve explicando cada idea donde se usa, sin cambiar prerrequisitos (decisión 27).
+- Pendiente: segunda revisión independiente del bloque reescrito.

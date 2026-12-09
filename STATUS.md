@@ -28,14 +28,12 @@ registro de sesiones (una línea) o a `docs/`.
 - **Estado al 2026-12-09 (léelo primero)**:
   1. ✅ **Bloque 2 (álgebra, temas 11-17) cerrado** el 2026-12-09: cuerpos reescritos, dos revisiones independientes
      aplicadas, anotado en `docs/contenido/troncal-temas.md` §f.
-  2. **Bloques revisados en 9B d**: 2 y 4 cerrados. **Bloque 1 (aritmética) en curso**: revisión hecha; aplicados y
-     reescritos los temas 1-2 (`mat-resolucion-problemas`, `mat-sistema-decimal-operaciones`); faltan los temas 3-10
-     (divisibilidad, potencias, enteros, fracciones, decimales, sistema métrico, proporcionalidad, porcentajes), que hay
-     que **reescribir** con la escalera completa y aplicar sus hallazgos, y llegar a ≥ 15 ejercicios (enteros +2,
-     decimales +1, métrico +2, porcentajes +2). Los hallazgos están en `.soluciones/revision-9b/` (no versionado, porque
-     traen respuestas): `hallazgos-bloque-aritmetica.md`; también está ya hecha la revisión del bloque de funciones y
-     estadística (`hallazgos-bloque-funciones-estadistica.md`) y la plantilla del revisor (`revisor-plantilla.md`).
-     Después: bloques 3 y 5-12.
+  2. **Bloques revisados en 9B d**: 2 y 4 cerrados. **Bloque 1 (aritmética)**:
+     - Los 10 temas están reescritos con la escalera completa y tienen 15 ejercicios cada uno; los hallazgos de la primera revisión están aplicados.
+     - **Falta**: la segunda revisión independiente y aplicar lo que encuentre, como en el bloque 2.
+     - Los hallazgos están en `.soluciones/revision-9b/`, sin versionar porque traen respuestas: `hallazgos-bloque-aritmetica.md`.
+     - En la misma carpeta están la revisión del bloque de funciones y estadística (`hallazgos-bloque-funciones-estadistica.md`, sin aplicar) y la plantilla del revisor (`revisor-plantilla.md`).
+     - Después: bloques 3 y 5-12.
   3. ✅ (reparado el 2026-12-09) **`STATUS.md` estaba estropeado** desde la fase 8B (un reemplazo con `$` en la decisión 20): la decisión 20 está
      cortada, §7, §8 y §9 aparecen dos veces (la primera copia, dentro de §6) y el registro de sesiones (§9) perdió
      las filas de las fases 9, 10 y 9B. Repáralo **antes de nada**: reconstruye la decisión 20 a partir de un commit

@@ -5,8 +5,9 @@ area: matematicas
 trunk_level: 2
 prerequisites: [mat-fracciones, mat-decimales]
 academic_sources:
-  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 10: «Magnitudes proporcionales. Porcentajes», secciones 1.1-1.2 (razón y proporción), 2.1-2.2 (proporcionalidad directa y regla de tres directa), 4 (cambios de divisas) y 5 (escalas). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2010%20Proporciones.pdf"
-  - "Matemáticas 3.º de ESO (LOMLOE), capítulo 6: «Proporcionalidad», secciones 1.1-1.3 y 1.7 (directa, regla de tres simple y compuesta, escalas), 2.1-2.3 (inversa y regla de tres simple y compuesta inversa) y 3.1-3.3 (repartos directo e inverso, mezclas y aleaciones). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/06%20proporciones%203.pdf"
+  - "Zuasti Soravilla, N. y Vidal, M. M. A. Matemáticas 1.º de ESO (LOMLOE), capítulo 10: «Magnitudes proporcionales. Porcentajes», secciones 1.1-1.2 (razón y proporción), 2.1-2.2 (proporcionalidad directa y regla de tres directa), 4 (cambios de divisas) y 5 (escalas). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2010%20Proporciones.pdf"
+  - "Zuasti, N. Matemáticas 3.º de ESO (LOMLOE), capítulo 6: «Proporcionalidad», secciones 1.1-1.3 y 1.7 (directa, regla de tres simple y compuesta, escalas), 2.1-2.3 (inversa y regla de tres simple y compuesta inversa) y 3.1-3.3 (repartos directo e inverso, mezclas y aleaciones). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/06%20proporciones%203.pdf"
+  - "Zuasti Soravilla, N. Matemáticas 2.º de ESO (LOMLOE), capítulo 9: «Magnitudes proporcionales. Porcentajes» (proporcionalidad directa e inversa, regla de tres compuesta, repartos). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_09_Proporciones.pdf"
 hints:
   - "Concepto: dos magnitudes son directamente proporcionales si su cociente es constante (al doble, el doble) e inversamente proporcionales si su producto es constante (al doble, la mitad). Antes de hacer cuentas, decide cuál de las dos es."
   - "Herramienta: reduce a la unidad (cuánto corresponde a 1) o escribe la proporción y usa que el producto de medios es igual al de extremos; en las compuestas, analiza cada magnitud por separado frente a la incógnita."
@@ -147,21 +148,21 @@ exercises:
     type: numero
     sig: 10
     prompt: |
-      ${{o}}$ operarios, trabajando ${{h}}$ horas al día, hacen un trabajo en ${{d}}$ días. ¿Cuántos días tardarán ${{O}}$ operarios
-      trabajando ${{H}}$ horas al día?
+      ${{o}}$ operarios, trabajando ${{h}}$ horas al día, abren ${{m}}$ metros de zanja en ${{d}}$ días. ¿Cuántos días tardarán
+      ${{O}}$ operarios, trabajando ${{H}}$ horas al día, en abrir ${{M}}$ metros de la misma zanja?
     variants:
-      - values: {"o":8,"h":6,"d":15,"O":10,"H":8}
-        answers: ["sha256:3052e0eaf8b6770e94a9e364a75c549e1568b1bdac1236cfbe43a2fed31f756d","sha256:529ab1d6af7acc542d361dd438225941d6673093395b8c21b866e5d239f57962","sha256:36530d493d78975ef38fdd250b27cca4ab4a290fae8f4100c77a740e6d910b80"]
-      - values: {"o":5,"h":8,"d":12,"O":4,"H":8}
-        answers: ["sha256:0d5190137f1faca55d6abfdfda15a28306569cd55340040fd85c0fd99858d479","sha256:5d5e2dfe85ffce328e1e23e455443f7b6ac0decef0d27a1d53cbd1a7e862deaa","sha256:cd5f7adfcec7249ea967698d98546172a1a0367f376b914d7e1ffdb20b5258cd"]
-      - values: {"o":12,"h":7,"d":10,"O":8,"H":7}
-        answers: ["sha256:6fe9b94d1b523ab53545172332d75bebe5d7eaa5657d6f5b250e5ec68cb6dc6b","sha256:f63a436b3fd685163ac5130616f915863a73f75ea907c3cb5d8f27f8a1c37229","sha256:ba4533be0211741939fe15074d238662a187df8bc8c81d6d2e916991d177f28b"]
-      - values: {"o":6,"h":9,"d":20,"O":9,"H":8}
-        answers: ["sha256:17a69ddf3dda8a846b3d3e0d97a42450ff9a4cc585cbaeb113a9965bfa7b2e41","sha256:41bb0d63e966a4c2db479c5e465ad610fa6afd01121d4b3db62bd67bfa61d68f","sha256:153860ac9337216e6da2a54d5071540d1b38184786ed3e9e7a309265b7f5abb5"]
-      - values: {"o":8,"h":6,"d":18,"O":9,"H":4}
-        answers: ["sha256:1f8e94ef7eb2e8b746f5eb41cb3d5add61017dc0d031e009f43ce6f8c9bf70a4","sha256:b680a8f042ccd30a17ad357266164e100274218802550b4839be5450ee2fcdd3","sha256:3c1a08f90cc1a76f90edcd94c1423e2ae14dac1e23085bd4999b9974fb4ff1a6"]
-      - values: {"o":4,"h":10,"d":21,"O":7,"H":8}
-        answers: ["sha256:20cb3cdea1a9b2315efec9cafb9f59f31587e8d9d74e3ba2493db33af7e50cb0","sha256:798f900407e36ac324e3cc6d3cbb947040b96978b9af4218817b4d093dc18040","sha256:66c82e47a66daf203372468c04e7978c96c59072b985bde735ff26f985680f78"]
+      - values: {"o":8,"h":6,"m":120,"d":15,"O":10,"H":8,"M":280}
+        answers: ["sha256:cde420c96101675e6f1e3d683f8a6eed403c3ad2fe749ef48b4425d009d2e263","sha256:9cd8ec87a9950c316c50394c27575f6fd7b9186dd14673a883769347bfdce665","sha256:580bd5ae2b5fd1f693ff23d040a784229029c3467e1166ccb96c18964378deee"]
+      - values: {"o":5,"h":8,"m":300,"d":12,"O":4,"H":8,"M":360}
+        answers: ["sha256:a807f2fee4f25bbb587d7032a6001c61e4a91def02bceebbb7115dc7315763a8","sha256:3be3f3c9d9f1433bcbd8d5411dd3df495ff73b968289165a62edea0f6c2a6cec","sha256:0af2f474fc3a4dbb7295e05b5f4366c2c5d9a748a78ec24db30867320957844f"]
+      - values: {"o":12,"h":7,"m":240,"d":10,"O":8,"H":7,"M":400}
+        answers: ["sha256:399f8e0cd1fe2be277018a38a27180cc97f888912faf08063d966dc45b0e886b","sha256:aba0303067e61003520f56b2ab47eb00a90dd410544a5e5feaaa2050481196cc","sha256:fc5bd8f3e30d2ba90e60b7f8a546f214a4be47550ca0047360b335e4142cf8fc"]
+      - values: {"o":6,"h":9,"m":90,"d":20,"O":9,"H":8,"M":72}
+        answers: ["sha256:ab9ef95d30b1c852ef68fdb40e5d5538b889aa49a87e903ec2e5608bd3b361ec","sha256:6fc11f5d7587c12da62c7fb931d0301f1f5c574770d8dcab59d696069318594d","sha256:9921ebaa6d92c90c7e90f101e6f9cee1b843524103b8207a5c7728c06a6b5d21"]
+      - values: {"o":8,"h":6,"m":500,"d":18,"O":9,"H":4,"M":625}
+        answers: ["sha256:8702bd8503226a2556d119a0d9f9980d49dc528973b9611bddf359b0e6541dff","sha256:c0377c5251f8003f611cc44da1c035de24e324cf7ec23998995c64cc15a1e567","sha256:23e5879efd6b1bb4d95a8f6d8520e9adff7fbac2d4cb97b15eacb46cbf28ed61"]
+      - values: {"o":4,"h":10,"m":150,"d":21,"O":7,"H":8,"M":240}
+        answers: ["sha256:b4e585877163978d85ab0dad3e5df1909b7fd4031b8d4073aefaa22ea607fbfc","sha256:e94f18e27d05a8f9bb0fe873d0fda8ea4fc0be89563724a49e21e29613cbb756","sha256:5056cb1672935f92caffdabaafe291684bbf7e80a013a79e3e940b4501944406"]
   - id: reparto-directo
     tier: 2
     prompt: |
@@ -243,8 +244,8 @@ exercises:
     type: numero
     sig: 10
     prompt: |
-      Una casa de cambio da ${{t}}$ dólares por euro y cobra una comisión del ${{c}}\,\%$ sobre los euros entregados. ¿Cuántos dólares se
-      obtienen por ${{E}}$ €?
+      Una casa de cambio da ${{t}}$ dólares por euro y, antes de cambiar, se queda ${{c}}$ céntimos de cada euro entregado como comisión.
+      ¿Cuántos dólares se obtienen por ${{E}}$ €?
     variants:
       - values: {"E":500,"t":"1{,}1","c":2}
         answers: ["sha256:16758682dbc560ad91c4f56ec995fa877dad37628db7b1ee643fe4f6e0eb99bc","sha256:3ac46a26b09c43ebddc28dcc2170ae5056a3003fde0ea5e8385246cc00af3fd1","sha256:ef06530e4077f8b8a1708b89fbd31d2a95c2d25cf839cadc3f541cc3d54fc98c"]
@@ -311,9 +312,9 @@ exercises:
       - |
         Kilos de fruta y precio
       - |
-        Litros de gasolina y kilómetros recorridos por un coche
+        Litros de gasolina y kilómetros recorridos, con un consumo constante
       - |
-        Horas de trabajo y sueldo por horas
+        Horas trabajadas y sueldo cobrado, a $12$ € la hora
       - |
         Edad y estatura de una persona
     answers: ["sha256:e90c532d46a9dd932bf00b65f458c87f00e3117a3242579064a1cee49db8fe18"]
@@ -370,23 +371,24 @@ exercises:
 
 Si $3$ kg de naranjas cuestan $6$ €, $6$ kg cuestan $12$ €: el doble de kilos, el doble de precio. Si $4$ obreros tardan $15$ días en
 una obra, $8$ obreros tardan $7{,}5$: el doble de obreros, la mitad de días. Muchísimos problemas de la vida diaria, de la ciencia y
-de la economía son de este tipo: magnitudes que cambian **en proporción**. Este nodo enseña a reconocer cuándo dos magnitudes son
-proporcionales, de qué tipo, y a resolver cualquier problema de proporciones con un método seguro (no con una regla de tres
-aplicada a ciegas).
+de la economía son de este tipo: magnitudes que cambian **en proporción**. Este tema enseña a reconocer cuándo dos magnitudes son
+proporcionales y de qué tipo, a justificar cada paso y a resolver cualquier problema de proporciones con un método seguro (no con
+una regla de tres aplicada a ciegas).
 
 ## Objetivos
 
 Al terminar sabrás:
 
-1. Usar razones y proporciones y sus propiedades (cuarto y medio proporcional).
+1. Usar razones y proporciones y **demostrar** su propiedad fundamental; hallar cuartos y medios proporcionales.
 2. Distinguir magnitudes directa e inversamente proporcionales, y las que no son proporcionales.
-3. Resolver problemas de regla de tres directa, inversa y compuesta, también por reducción a la unidad.
-4. Hacer repartos directa e inversamente proporcionales.
-5. Calcular precios de mezclas, la ley de una aleación, cambios de divisas y medidas a escala.
+3. Resolver problemas de regla de tres directa, inversa y compuesta (con magnitudes directas, inversas o mezcladas), también por
+   reducción a la unidad.
+4. Hacer repartos directa e inversamente proporcionales y justificar por qué funcionan.
+5. Calcular precios de mezclas (media ponderada), la ley de una aleación, cambios de divisas y medidas a escala.
 
 ## Qué debes dominar antes
 
-[[mat-fracciones]] (fracciones equivalentes, productos cruzados) y [[mat-decimales]].
+[[mat-fracciones]] (fracciones equivalentes, productos cruzados, inverso de un número) y [[mat-decimales]] (operar con decimales).
 
 > [!question] Test de entrada
 > 1. ¿Son equivalentes $\frac{6}{8}$ y $\frac{9}{12}$?
@@ -408,31 +410,46 @@ Al terminar sabrás:
 > [!practico]
 > Una **razón** compara dos cantidades dividiéndolas: si en una clase hay $12$ chicas y $15$ chicos, la razón chicas/chicos es
 > $\frac{12}{15} = \frac45$, «cuatro chicas por cada cinco chicos». Una **proporción** dice que dos razones son iguales: «la receta
-> lleva $2$ huevos por cada $3$ vasos de harina, así que con $6$ vasos hacen falta $4$ huevos».
+> lleva $2$ huevos por cada $3$ vasos de harina, así que con $6$ vasos hacen falta $4$ huevos»: $\frac23 = \frac46$.
 
-Una **razón** entre $a$ y $b$ es el cociente $\frac ab$. Una **proporción** es una igualdad de dos razones, $\frac ab = \frac cd$ ($a$ y $d$ son los
-**extremos**, $b$ y $c$ los **medios**). **Propiedad fundamental:** el producto de los extremos es igual al de los medios, $a \cdot d = b \cdot c$
-(son los productos cruzados de las fracciones equivalentes).
+Una **razón** entre $a$ y $b$ (con $b \neq 0$) es el cociente $\frac ab$. Una **proporción** es una igualdad de dos razones, $\frac ab = \frac cd$; $a$ y $d$
+son los **extremos**, $b$ y $c$ los **medios**.
 
-- **Cuarto proporcional**: el término desconocido de una proporción: $\frac{3}{4} = \frac{9}{x}$ da $x = \frac{4 \cdot 9}{3} = 12$.
-- **Medio proporcional**: el $x$ de $\frac ax = \frac xb$, es decir $x^2 = ab$: el medio proporcional entre $4$ y $9$ es $6$.
+**Propiedad fundamental:** en una proporción, el producto de los extremos es igual al de los medios: $\frac ab = \frac cd \iff a \cdot d = b \cdot c$.
+*Demostración.* Si $\frac ab = \frac cd$, multiplicando los dos lados por $b \cdot d$ (que no es $0$): $\frac ab \cdot bd = a \cdot d$ y $\frac cd \cdot bd = c \cdot b$, luego
+$ad = bc$. Al revés, si $ad = bc$, dividiendo los dos lados entre $b \cdot d$ se vuelve a $\frac ab = \frac cd$. $\blacksquare$ (Es el criterio de los
+productos cruzados de [[mat-fracciones]].)
+
+- **Cuarto proporcional**: el término desconocido de una proporción. En $\frac{3}{4} = \frac{9}{x}$, la propiedad da $3 \cdot x = 4 \cdot 9 = 36$, así que
+  $x = 12$.
+- **Medio proporcional** entre $a$ y $b$: el número $x$ que ocupa los dos medios, $\frac ax = \frac xb$. La propiedad da $x \cdot x = a \cdot b$: hay
+  que buscar un número que multiplicado por sí mismo dé $ab$ (su **cuadrado**, $x \cdot x$, se escribe $x^2$). *Ejemplo:* entre $4$ y $9$, $x \cdot x = 36$
+  y $x = 6$, porque $6 \cdot 6 = 36$. Comprobación: $\frac46 = \frac69$ (las dos valen $\frac23$).
 
 ## 3. Proporcionalidad directa
 
 > [!practico]
 > Dos magnitudes son **directamente proporcionales** si al multiplicar una por un número, la otra queda multiplicada por el
 > mismo número: el doble de kilos, el doble de precio; la mitad de tiempo, la mitad de distancia (a velocidad constante). Ojo:
-> que las dos «crezcan juntas» no basta; la edad y la estatura crecen juntas y no son proporcionales.
+> que las dos «crezcan juntas» no basta. La edad y la estatura crecen juntas y no son proporcionales: con $20$ años no mides el doble
+> que con $10$.
 
-Las magnitudes $x$ e $y$ son **directamente proporcionales** si el cociente $\frac yx$ es siempre el mismo número $k$, la **constante de
-proporcionalidad** (en una tabla, todas las columnas dan el mismo cociente). Entonces $y = k \cdot x$: la gráfica es una recta que pasa
-por el origen ([[mat-funciones-lineales-cuadraticas]]).
+**Definición.** Las magnitudes $x$ e $y$ son **directamente proporcionales** si el cociente $\frac yx$ es siempre el mismo número $k$, la
+**constante de proporcionalidad**. Entonces $y = k \cdot x$. En una tabla de valores, todas las columnas dan el mismo cociente:
+
+| kilos $x$ | $1$ | $2$ | $3$ | $5$ |
+| --- | --- | --- | --- | --- |
+| euros $y$ | $2{,}5$ | $5$ | $7{,}5$ | $12{,}5$ |
+
+Aquí $k = 2{,}5$ €/kg, el **precio por unidad**. Dibujada en unos ejes, la tabla da puntos sobre una recta que pasa por el origen
+([[mat-funciones-lineales-cuadraticas]]).
 
 **Regla de tres directa.** *Ejemplo resuelto 1.* Si $3$ kg cuestan $7{,}50$ €, ¿cuánto cuestan $8$ kg?
-- *Reducción a la unidad:* $1$ kg cuesta $7{,}50 : 3 = 2{,}50$ €; $8$ kg cuestan $8 \cdot 2{,}50 = 20$ €.
-- *Proporción:* $\frac{3}{7{,}50} = \frac{8}{x}$, de donde $x = \frac{7{,}50 \cdot 8}{3} = 20$ €.
+- *Reducción a la unidad:* $1$ kg cuesta $7{,}50 : 3 = 2{,}50$ € (eso es $k$); $8$ kg cuestan $8 \cdot 2{,}50 = 20$ €.
+- *Proporción:* el cociente euros/kilos es el mismo, $\frac{7{,}50}{3} = \frac{x}{8}$, y por la propiedad fundamental $3x = 7{,}50 \cdot 8 = 60$, $x = 20$ €.
 
-La reducción a la unidad es la más segura: obliga a pensar qué significa cada paso.
+Los dos métodos son el mismo: la proporción dice que $k$ no cambia. La reducción a la unidad es la más segura, porque obliga a
+pensar qué significa cada número.
 
 ## 4. Proporcionalidad inversa
 
@@ -441,27 +458,42 @@ La reducción a la unidad es la más segura: obliga a pensar qué significa cada
 > **inversamente proporcionales**: al doble de una, la mitad de la otra. Lo que se mantiene es el **producto**: $4$ obreros por
 > $15$ días son $60$ «jornadas de trabajo», las hagan como las hagan.
 
-$x$ e $y$ son **inversamente proporcionales** si el producto $x \cdot y$ es constante. *Ejemplo resuelto 2.* $4$ obreros tardan $15$ días;
-¿cuánto tardan $6$? El trabajo total es $4 \cdot 15 = 60$ jornadas; con $6$ obreros, $60 : 6 = 10$ días. (Con la regla de tres
-inversa: $4 \cdot 15 = 6 \cdot x$.) Otros ejemplos: velocidad y tiempo de un mismo trayecto, número de grifos y tiempo de llenado,
-número de personas y días que dura una despensa.
+**Definición.** $x$ e $y$ (positivas) son **inversamente proporcionales** si el producto $x \cdot y$ es siempre el mismo número $k$ (que no es $0$).
+*Ejemplo resuelto 2.* $4$ obreros tardan $15$ días; ¿cuánto tardan $6$? El trabajo total es $4 \cdot 15 = 60$ jornadas; con $6$ obreros,
+$60 : 6 = 10$ días. (Con la regla de tres inversa: $4 \cdot 15 = 6 \cdot x$.) Otros ejemplos: velocidad y tiempo de un mismo trayecto, número
+de grifos iguales y tiempo de llenado, número de personas y días que dura una despensa.
 
 > [!formal] Con rigor: qué es exactamente «proporcional»
-> $y$ es directamente proporcional a $x$ si existe $k \neq 0$ con $y = kx$ para todos los pares de valores; inversamente si existe $k$
-> con $y = \frac kx$ (es decir, $xy = k$). En el primer caso, si $x$ se multiplica por $\lambda$, $y$ también: $k(\lambda x) = \lambda(kx)$; en el segundo,
-> $y$ queda dividido por $\lambda$: $\frac{k}{\lambda x} = \frac1\lambda \cdot \frac kx$. Por eso «crecer a la vez» no basta: $y = x + 5$ crece con $x$ pero al doblar
-> $x$ no se dobla $y$. $\blacksquare$
+> $y$ es directamente proporcional a $x$ si existe un número $k \neq 0$ con $y = kx$ para todos los pares de valores; inversamente si existe
+> $k \neq 0$ con $y = \frac kx$ (es decir, $xy = k$). En el primer caso, si $x$ se multiplica por un número $t$, $y$ también: $k(tx) = t(kx)$; en el
+> segundo, $y$ queda dividido por $t$: $\frac{k}{tx} = \frac1t \cdot \frac kx$. Por eso «crecer a la vez» no basta: con $y = x + 5$, $y$ crece con $x$, pero al
+> doblar $x$ no se dobla $y$ (de $x = 1$ a $x = 2$, $y$ pasa de $6$ a $7$). Tampoco es proporcional el precio de un taxi con bajada de bandera,
+> $y = 3 + 1{,}2x$: viajar el doble no cuesta el doble. $\blacksquare$
 
 ## 5. Regla de tres compuesta
 
 > [!practico]
-> Cuando intervienen más de dos magnitudes (obreros, horas al día y días), se estudia cada una **por separado** frente a lo que
-> se busca, imaginando que las demás no cambian: más obreros, menos días (inversa); más horas al día, menos días (inversa).
-> Luego se combinan.
+> Cuando intervienen más de dos magnitudes (obreros, horas al día, metros de obra y días), se estudia cada una **por separado**
+> frente a lo que se busca, imaginando que las demás no cambian: más obreros, menos días (inversa); más horas al día, menos días
+> (inversa); más metros que hacer, más días (directa). Luego se combinan los efectos multiplicando.
 
-*Ejemplo resuelto 3.* $6$ obreros, trabajando $8$ horas al día, tardan $10$ días. ¿Cuánto tardarán $4$ obreros trabajando $6$ horas
-al día? El trabajo total es $6 \cdot 8 \cdot 10 = 480$ horas-obrero. Con $4$ obreros a $6$ horas, cada día se hacen $24$ horas-obrero: hacen
-falta $480 : 24 = 20$ días. (Las dos magnitudes son inversas a los días, por eso se multiplica y se divide así.)
+**Método.** Se parte del dato conocido de la magnitud buscada y se multiplica por una fracción por cada otra magnitud: si es
+**directa**, por $\frac{\text{nuevo}}{\text{viejo}}$; si es **inversa**, por $\frac{\text{viejo}}{\text{nuevo}}$. *Por qué funciona:* se cambia una magnitud cada vez, dejando
+las demás fijas; cada cambio es una regla de tres simple, que multiplica el resultado por esa fracción, y al encadenar los cambios
+las fracciones se multiplican.
+
+*Ejemplo resuelto 3 (dos inversas).* $6$ obreros, trabajando $8$ horas al día, tardan $10$ días. ¿Cuánto tardarán $4$ obreros trabajando
+$6$ horas al día? Obreros, inversa: $\frac64$; horas, inversa: $\frac86$. Días $= 10 \cdot \frac64 \cdot \frac86 = 20$. *Comprobación con el producto:* el
+trabajo total es $6 \cdot 8 \cdot 10 = 480$ horas-obrero; con $4$ obreros a $6$ horas se hacen $24$ al día, y $480 : 24 = 20$ días ✓.
+
+*Ejemplo resuelto 4 (dos directas).* $5$ máquinas fabrican $400$ piezas en $8$ días. ¿Cuántas piezas fabrican $8$ máquinas en $9$ días? Más
+máquinas, más piezas (directa: $\frac85$); más días, más piezas (directa: $\frac98$). Piezas $= 400 \cdot \frac85 \cdot \frac98 = 720$. *Comprobación por la
+unidad:* $1$ máquina en $1$ día hace $400 : (5 \cdot 8) = 10$ piezas; $8$ máquinas en $9$ días, $10 \cdot 72 = 720$ ✓.
+
+*Ejemplo resuelto 5 (mixta).* $12$ obreros abren $600$ m de zanja en $10$ días. ¿Cuántos días tardarán $8$ obreros en abrir $400$ m? Obreros,
+inversa: $\frac{12}{8}$; metros, directa: $\frac{400}{600}$. Días $= 10 \cdot \frac{12}{8} \cdot \frac{400}{600} = 10 \cdot \frac32 \cdot \frac23 = 10$ días: hay menos obreros, pero
+también menos zanja, y los dos efectos se compensan. *Comprobación:* cada obrero abre $600 : (12 \cdot 10) = 5$ m al día; $8$ obreros abren $40$ m
+al día, y $400 : 40 = 10$ ✓.
 
 ## 6. Repartos proporcionales
 
@@ -470,51 +502,68 @@ falta $480 : 24 = 20$ días. (Las dos magnitudes son inversas a los días, por e
 > uno: el premio se divide en $2 + 3 + 5 = 10$ partes y a cada uno le tocan tantas partes como euros puso. Eso es un reparto
 > **directamente proporcional**.
 
-**Reparto directo**: se suman los números de partes, se divide el total entre esa suma (valor de una parte) y se multiplica.
-*Ejemplo:* $900$ € en $2$, $3$ y $5$: una parte vale $90$ €; reciben $180$, $270$ y $450$ €.
+**Reparto directo.** Repartir $T$ en partes $x$, $y$, $z$ directamente proporcionales a $a$, $b$, $c$ quiere decir que $\frac xa = \frac yb = \frac zc$: llamemos $k$
+a ese valor común, el valor de **una parte**. Entonces $x = ka$, $y = kb$, $z = kc$, y sumando, $T = x + y + z = k(a + b + c)$, así que
+$$
+k = \frac{T}{a + b + c}.
+$$
+Por eso el método es: sumar los números de partes, dividir el total entre esa suma y multiplicar. *Ejemplo:* $900$ € en $2$, $3$ y $5$:
+$k = 900 : 10 = 90$ €; reciben $180$, $270$ y $450$ €. Comprobación: $180 + 270 + 450 = 900$ ✓.
 
-**Reparto inverso**: se reparte de forma directamente proporcional a los **inversos**. *Ejemplo:* una prima de $1\,200$ € inversamente
-proporcional a las faltas $2$, $3$ y $6$: inversos $\frac12, \frac13, \frac16$, que multiplicados por $6$ son $3, 2, 1$; se reparte en $6$ partes de
-$200$ €: $600$, $400$ y $200$ € (quien menos faltó, más recibe).
+**Reparto inverso.** Repartir de forma inversamente proporcional a $a$, $b$, $c$ (más a quien tiene el número **menor**) se hace repartiendo de
+forma directamente proporcional a los **inversos** $\frac1a, \frac1b, \frac1c$; para no trabajar con fracciones, se multiplican todos los inversos por
+el mcm de $a$, $b$, $c$, lo que no cambia las proporciones. (Por qué es lo mismo lo demuestras en el ejercicio de desarrollo.)
+*Ejemplo:* una prima de $1\,600$ € inversamente proporcional a las faltas $2$, $5$ y $10$: inversos $\frac12, \frac15, \frac1{10}$; multiplicados por $10$, quedan
+$5, 2, 1$; se reparte en $8$ partes de $200$ €: $1\,000$, $400$ y $200$ € (quien menos faltó, más recibe). Comprobación: los productos
+$1\,000 \cdot 2 = 400 \cdot 5 = 200 \cdot 10 = 2\,000$ son iguales, como debe ocurrir en una proporción inversa.
 
 ## 7. Mezclas, aleaciones, divisas y escalas
 
 > [!practico]
-> Si mezclas café caro y café barato, el precio de la mezcla queda entre los dos, más cerca del que pongas en mayor cantidad: es
-> una media ponderada. Lo mismo pasa con el oro de una joya o con un cambio de moneda: todo es proporcionalidad.
+> Si mezclas café caro y café barato, el precio de la mezcla queda entre los dos, más cerca del que pongas en mayor cantidad. Lo
+> mismo pasa con el oro de una joya o con un cambio de moneda: todo es proporcionalidad.
 
-- **Mezclas**: precio medio $= \dfrac{\text{coste total}}{\text{cantidad total}}$. *Ejemplo:* $30$ kg de café a $8$ €/kg con $10$ kg a $12$ €/kg cuestan
-  $240 + 120 = 360$ € por $40$ kg: $9$ €/kg.
-- **Aleaciones**: la **ley** es la proporción de metal precioso. El oro se mide en **quilates**: $24$ quilates es oro puro y $18$ quilates
-  significa $18$ partes de oro de cada $24$ ($75\,\%$).
-- **Divisas**: un tipo de cambio es una constante de proporcionalidad; si $1$ € equivale a $1{,}08$ dólares, entonces $250$ € son $270$ dólares. Las comisiones
-  se descuentan aparte.
-- **Escalas**: en $1 : E$, las longitudes reales son las del plano por $E$ y las superficies, por $E^2$ ([[mat-sistema-metrico]]).
+- **Mezclas.** El precio de la mezcla es el coste total entre la cantidad total:
+  $$
+  \text{precio medio} = \frac{a \cdot p_a + b \cdot p_b}{a + b},
+  $$
+  donde $a$ y $b$ son las cantidades y $p_a$, $p_b$ los precios por unidad. Es una **media ponderada**: una media en la que cada valor
+  cuenta tantas veces como indica su «peso» (aquí, su cantidad), en lugar de contar todos igual. *Ejemplo:* $30$ kg de café a $8$ €/kg con
+  $10$ kg a $12$ €/kg cuestan $240 + 120 = 360$ € por $40$ kg: $9$ €/kg, más cerca de $8$ que de $12$. (La media simple, $10$ €/kg, estaría mal.)
+- **Aleaciones.** La **ley** es la proporción de metal precioso en la mezcla. El oro se mide en **quilates**: $24$ quilates es oro puro y $18$
+  quilates significa $18$ partes de oro de cada $24$, es decir, $\frac{18}{24} = \frac34$: tres cuartas partes de la joya son oro.
+- **Divisas.** Un tipo de cambio es una constante de proporcionalidad: si $1$ € equivale a $1{,}08$ dólares, $250$ € son $250 \cdot 1{,}08 = 270$
+  dólares. Las comisiones se descuentan aparte (por ejemplo, unos céntimos por cada euro, antes de cambiar).
+- **Escalas.** En un plano a escala $1 : E$, las longitudes reales son las del plano multiplicadas por $E$. Las superficies, en cambio, por
+  $E \cdot E$ (que se escribe $E^2$): un rectángulo del plano tiene sus **dos** lados multiplicados por $E$. Y para pasar de $\mathrm{cm}^2$ a $\mathrm m^2$ hay
+  que dividir entre $100 \cdot 100 = 10\,000$, porque un cuadrado de $1$ m de lado tiene $100$ cm por $100$ cm ([[mat-sistema-metrico]]).
 
 ## 8. Errores típicos
 
 - Aplicar una regla de tres directa a magnitudes inversas (más obreros no tardan más).
 - Tratar como proporcionales magnitudes que no lo son (edad y estatura, el precio de un taxi con bajada de bandera).
-- En la compuesta, no analizar cada magnitud por separado frente a lo que se busca.
+- En la compuesta, no analizar cada magnitud por separado frente a lo que se busca, o tomar como inversa una directa (más obra,
+  más días).
 - En el reparto inverso, repartir directamente a los números en lugar de a sus inversos.
 - Hacer la media simple en una mezcla con cantidades distintas.
-- Olvidar que las áreas a escala van con el cuadrado de la escala.
+- Olvidar que las áreas a escala van con $E \cdot E$, no con $E$.
 
 ## 9. Resumen
 
-- Proporción $\frac ab = \frac cd \iff ad = bc$; cuarto proporcional; medio proporcional $x^2 = ab$.
-- Directa: $\frac yx = k$ constante; inversa: $xy = k$ constante; comprobar antes de calcular.
-- Reducción a la unidad; regla de tres directa, inversa y compuesta (cada magnitud por separado).
-- Reparto directo (partes proporcionales) e inverso (proporcional a los inversos).
-- Mezclas (media ponderada), quilates, divisas y escalas.
+- Proporción $\frac ab = \frac cd \iff ad = bc$ (demostrado); cuarto proporcional; medio proporcional $x \cdot x = ab$.
+- Directa: $\frac yx = k$ constante; inversa: $xy = k$ constante ($k \neq 0$); comprobar antes de calcular.
+- Reducción a la unidad; regla de tres directa, inversa y compuesta: por cada magnitud, $\frac{\text{nuevo}}{\text{viejo}}$ si es directa y
+  $\frac{\text{viejo}}{\text{nuevo}}$ si es inversa.
+- Reparto directo: valor de una parte $k = \frac{T}{a + b + c}$; inverso: directo a los inversos.
+- Mezclas (media ponderada), quilates ($\frac{q}{24}$ de oro), divisas y escalas (áreas por $E^2$).
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Cómo distinguir proporcionalidad directa, inversa o ninguna.
 2. La reducción a la unidad.
 3. El producto constante de la proporcionalidad inversa.
-4. Cómo se hace un reparto inversamente proporcional.
-5. El precio de una mezcla es una media ponderada.
+4. Cómo se combina una regla de tres compuesta con magnitudes directas e inversas.
+5. Cómo se hace un reparto inversamente proporcional, y por qué el precio de una mezcla es una media ponderada.
 
 ## Siguiente
 
