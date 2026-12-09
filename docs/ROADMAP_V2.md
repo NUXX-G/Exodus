@@ -69,6 +69,17 @@ graduados (con variantes comprobadas dos veces), desarrollo con rúbrica y banco
 - Vale para todas las fases de contenido que quedan (9B, 10-17).
 - Orden: primero el troncal por temas (FASE 9B), porque es lo que el usuario estudia primero; después se retoma la FASE 10.
 
+## Ampliación del 2026-12-09 (pedida por el usuario; manda sobre lo anterior si choca)
+
+1. **Calidad de las explicaciones, sin rebajas**: todo nodo empieza en lenguaje llano (que lo entienda cualquiera, con
+   ejemplos de la vida real) y sube peldaño a peldaño, de forma gradual y bien explicada, hasta el registro matemático o
+   técnico completo (definiciones formales, demostraciones, notación de la rama). El objetivo es un aprendizaje profundo y
+   verdadero, no un resumen. Reglas que mandan: `docs/PEDAGOGIA.md` (escalera, plantilla de nodo, criterios de calidad,
+   niveles), `docs/contenido/troncal.md` §d y `docs/contenido/troncal-temas.md` §f (método de revisión), y la
+   «Ampliación del 2026-11-21» (un nodo por tema, extenso). Toda cifra, cita o dato, contrastado con fuente real.
+2. **Trabajo autónomo**: sigue en vigor la ampliación del 2026-11-20 (no preguntar; decidir lo más seguro y anotarlo).
+3. **Demo para el portfolio** (modo invitado): nueva FASE 9C, que va justo después de cerrar la FASE 9B.
+
 ## PASO 0 — Preparación
 
 - [x] Leer `CLAUDE.md`, `STATUS.md`, `FASE_1.md` y `docs/AMPLIAR.md`.
@@ -248,6 +259,40 @@ Ciclo por cada área (una fase por área), con estas tareas:
 - [ ] d) Revisión independiente (subagente), por bloques
 - [ ] e) Reportes «creo que esto está mal» del área
 - [ ] f) Cierre (checks, cobertura, `STATUS.md`, commit `v2: fase 9B completada`)
+
+## FASE 9C — Demo pública para el portfolio (pedida por el usuario el 2026-12-09)
+
+Objetivo: una parte de invitado, sin cuenta, que el usuario pueda enlazar desde su portfolio. Explica qué es Exodus y
+deja probar una demostración pequeña. Debe decir claramente que **lo que se ve es literalmente una demo** y que, para
+usarlo con todas las funciones, hay que **descargar el código y hospedarlo uno mismo** (Exodus es autohospedado: tu
+servidor, tu progreso, tus notas en Obsidian; esa es la idea del proyecto).
+
+- [ ] a) Diseño (anotar en `STATUS.md` §6). Decisiones de seguridad ya tomadas para no tocar cuentas ni progreso:
+      - **Va en la misma instancia y el mismo enlace público del usuario** (su VPS, decisión del usuario del 2026-12-09).
+        La pantalla de entrada ofrece dos caminos: **«Entrar como invitado (demo)»** y el **acceso normal** con cuenta
+        (el usuario y sus amigos, sin ningún cambio para ellos). Se puede apagar con una variable de entorno
+        (p. ej. `EXODUS_DEMO=0`) por si hiciera falta, pero en esta instancia va encendida.
+      - Al convivir con cuentas reales, el aislamiento es obligatorio y se prueba: el invitado no tiene sesión de
+        usuario, ni cookie de cuenta, ni acceso a ninguna página o API de las cuentas (Libreta, progreso, reportes,
+        invitaciones, administración). Solo ve las páginas de la demo.
+      - El invitado **no escribe en la base de datos**: sin cuenta, sin sesión, sin progreso en el servidor. Lo que
+        responda se guarda solo en su navegador (`localStorage`) o no se guarda. Ninguna ruta de la demo puede leer datos
+        de usuarios reales. Limitador de peticiones en las rutas públicas.
+      - Sin llamadas a IA, como el resto de Exodus.
+- [ ] b) Página de presentación (`/demo` o similar, enlazada desde la pantalla de acceso): qué es Exodus y para qué
+      sirve (estudiar de 1.º de ESO a fin de máster, por cuenta propia, sin IA durante el estudio); cómo se estructura
+      (troncal → ramas; áreas → nodos por tema; escalera práctico → formal; ejercicios verificados con variantes; pistas
+      en 3 niveles; repaso espaciado y diario de errores; simulacros; Libreta y Obsidian); stack y arquitectura en breve;
+      capturas o vídeo corto; enlace al repositorio y a las instrucciones de instalación (README).
+- [ ] c) Demostración interactiva acotada: 2-4 nodos de ejemplo (p. ej. un tema del troncal de matemáticas, uno de física
+      y uno técnico con flag o código), con su teoría en escalera, ejercicios que se comprueban de verdad, pistas y
+      conmutador práctico/formal. Banda fija visible en toda la demo: «Esto es una demo. Para usar Exodus completo,
+      descarga el código y hospédalo tú» con el enlace.
+- [ ] d) Pruebas: e2e con Playwright (la demo funciona sin cuenta; el acceso normal sigue igual; un invitado no puede
+      abrir ninguna página ni API de cuentas; ninguna ruta de la demo escribe en la base; con `EXODUS_DEMO=0`, la
+      demo no existe), presupuesto de rendimiento (§6.7 de `STATUS.md`: el VPS es pequeño y la demo es pública, así
+      que limitador de peticiones y nada pesado por visita), checks en verde.
+- [ ] e) Cierre: README con una sección «Demo», `STATUS.md`, commit `v2: fase 9C completada`.
 
 ## FASE 10 — Contenido: matemáticas (doble grado UNED completo y máster)
 

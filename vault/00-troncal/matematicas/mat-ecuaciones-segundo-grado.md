@@ -15,7 +15,7 @@ exercises:
   - id: ecuacion-completa
     tier: 1
     prompt: |
-      Resuelve ${{p}} = 0$. Escribe las soluciones de menor a mayor separadas por `;` (con punto decimal si hace falta).
+      Resuelve ${{p}} = 0$. Escribe las soluciones de menor a mayor separadas por `;` (con coma decimal si hace falta).
     variants:
       - values: {"p":"x^{2} - 7x + 10"}
         answers: ["sha256:e9cc9ba12e19f3d98eadee95dca279f4062d8d873e1c9b10318c20b91a718d73"]
@@ -85,7 +85,7 @@ exercises:
   - id: suma-y-producto
     tier: 2
     prompt: |
-      Sin resolver la ecuación ${{p}} = 0$, calcula la suma y el producto de sus soluciones. Respuesta: `suma;producto`.
+      Sin resolver la ecuación ${{p}} = 0$, calcula la suma y el producto de sus soluciones. Respuesta: `suma;producto` (si no son enteros, en decimal, no como fracción).
     variants:
       - values: {"p":"2x^{2} - 10x + 12"}
         answers: ["sha256:fd784e5ada599c9e961ab94431c8551d642c33df00ddaebee2d9fb8a152123e0"]
@@ -102,7 +102,7 @@ exercises:
   - id: ecuacion-con-raices-dadas
     tier: 2
     prompt: |
-      Escribe una ecuación $x^2 + bx + c = 0$ cuyas soluciones sean ${{r}}$ y ${{s}}$. Respuesta: `b;c`.
+      Escribe una ecuación $x^2 + bx + c = 0$ cuyas soluciones sean ${{r}}$ y ${{s}}$. Respuesta: `b;c` (si no son enteros, en decimal, no como fracción).
     variants:
       - values: {"r":"3","s":"8"}
         answers: ["sha256:35af0ba70b5f4fae5259ecf0df0b1f98cdc818fea53196de6f5c6f70b2700435"]
@@ -169,6 +169,60 @@ exercises:
         answers: ["sha256:583c12aae4e6d48b8f11ffb94cdbe8bd5cc05249d4c97508d43dae91200296f8"]
       - values: {"k":"- \\dfrac{12}{x}","m":1}
         answers: ["sha256:682acd6a9ce15dbd8c553f8124cb22bf0afa570b2f9f7b716c37452b819298ab"]
+  - id: racional-con-descarte
+    tier: 3
+    prompt: |
+      Resuelve $\dfrac{{{num}}}{{{den}}} = \dfrac{{{q}}}{{{den}}}$. Comprueba qué valores tienen sentido en la ecuación de partida y escribe solo las
+      soluciones válidas, de menor a mayor separadas por `;`, o `ninguna`.
+    variants:
+      - values: {"num":"x^2","q":"9","den":"x - 3"}
+        answers: ["sha256:615bdd17c2556f82f384392ea8557f8cc88b03501c759e23093ab0b2a9b5cd48"]
+      - values: {"num":"x^2 - 7x","q":"-10","den":"x - 2"}
+        answers: ["sha256:ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"]
+      - values: {"num":"x^2 - 5x","q":"14","den":"x + 2"}
+        answers: ["sha256:7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"]
+      - values: {"num":"x^2 - 2x","q":"8","den":"x - 4"}
+        answers: ["sha256:cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873"]
+      - values: {"num":"x^2 + 8x","q":"-15","den":"x + 3"}
+        answers: ["sha256:37aa1ccf80e481832b2db282d4d4f895ee1e31219b7d0f6aee8dc8968828341b"]
+      - values: {"num":"x^2 - 7x","q":"-6","den":"x - 1"}
+        answers: ["sha256:e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"]
+  - id: sistema-no-lineal
+    tier: 2
+    prompt: |
+      Dos números suman ${{s}}$ y su producto es ${{p}}$. Plantea el sistema $x + y = {{s}}$, $xy = {{p}}$, resuélvelo por sustitución y di
+      cuáles son los dos números. Respuesta: `menor;mayor` (si son iguales, repítelo).
+    variants:
+      - values: {"s":"13","p":"40"}
+        answers: ["sha256:ddc5f07acffc1086adab714f524fce9c0a6e827245d94d29e14c56f1d1820838"]
+      - values: {"s":"3","p":"-28"}
+        answers: ["sha256:8584eb7ce977d25064dccf4eacf0a6805319ee97ebae3ec4762579391f417f3e"]
+      - values: {"s":"-9","p":"14"}
+        answers: ["sha256:6d4b49853a03c44780078d35858b99ce2335a4a4590e41afe888950666320d9b"]
+      - values: {"s":"10","p":"25"}
+        answers: ["sha256:98b6417c1c7ba8003e9b2fbd5443a10c00f801f5215e2d7ee13d2543f03a7024"]
+      - values: {"s":"2{,}5","p":"1"}
+        answers: ["sha256:234b2c367de9aa8a8e70b0ee764f8d9db5a4c13a46ef7dd42cc1eb178996c8fe"]
+      - values: {"s":"17","p":"60"}
+        answers: ["sha256:fadf064a1cbeb0c0c2636d3829683d8a29136054ed441b5dc0ae00892b4021b9"]
+  - id: grado-superior-factorizando
+    tier: 2
+    prompt: |
+      Resuelve ${{e}} = 0$ factorizando (saca factor común o usa que un producto es $0$ si lo es algún factor). Escribe todas las soluciones
+      reales distintas, de menor a mayor separadas por `;`.
+    variants:
+      - values: {"e":"x^3 - 9x"}
+        answers: ["sha256:5dd99d95dcdb05ce144cdf1b04588f1817d7c0cbab58c3e2f00a0ec3eda3d813"]
+      - values: {"e":"x^3 - 5x^2 + 6x"}
+        answers: ["sha256:c79e4aef393efad4c162d6a38818cb07187683c722369d1cd9d27fe816273cb9"]
+      - values: {"e":"x^3 + x^2 - 12x"}
+        answers: ["sha256:8ca758143e0d79f0f2f2b3ac408301a6df6b077f3b9f18e303e60d0841843719"]
+      - values: {"e":"(x + 2)(x^2 - 25)"}
+        answers: ["sha256:2cffd5aabe52cee77cbcfe6b8f854ea5e333399604897373986eb4e8e01a5b29"]
+      - values: {"e":"x^3 + 4x"}
+        answers: ["sha256:5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"]
+      - values: {"e":"x^4 - 16x^2"}
+        answers: ["sha256:d47ff1e35d5a9afbd2f536e66e0fbcc4caf2516556c0746ef51f938188b51a3c"]
   - id: ecuacion-radical
     tier: 3
     prompt: |
@@ -227,7 +281,7 @@ exercises:
     type: numero
     sig: 10
     prompt: |
-      Se lanza una pelota hacia arriba; su altura en metros a los $t$ segundos es $h = {{v}}t - 5t^2$. ¿En qué instante (en segundos) alcanza
+      Se lanza una pelota hacia arriba; tomando la gravedad como $10$ m/s², su altura en metros a los $t$ segundos es $h = {{v}}t - 5t^2$. ¿En qué instante (en segundos) alcanza
       por **primera** vez los ${{H}}$ m de altura?
     variants:
       - values: {"v":30,"H":40}
@@ -342,18 +396,19 @@ exercises:
 «Un terreno rectangular mide $15$ m² y su perímetro es $16$ m. ¿Cuánto miden sus lados?» Al plantearlo aparece $x(8 - x) = 15$, es decir
 $x^2 - 8x + 15 = 0$: la incógnita está **al cuadrado** y las reglas de las ecuaciones de primer grado ya no bastan para despejarla. Este
 nodo enseña a resolver cualquier ecuación de segundo grado (con una fórmula que se deduce, no solo se memoriza), a saber cuántas
-soluciones tiene sin resolverla, y a reducir a ella otras ecuaciones más complicadas: bicuadradas, con la incógnita en el
-denominador o dentro de una raíz.
+soluciones tiene sin resolverla, a reducir a ella otras ecuaciones más complicadas (bicuadradas, con la incógnita en el denominador o
+dentro de una raíz, y sistemas sencillos que no son lineales) y a plantear problemas con ella.
 
 ## Objetivos
 
 Al terminar sabrás:
 
-1. Resolver ecuaciones de segundo grado incompletas sin fórmula y completas con la fórmula general.
-2. Usar el discriminante para saber el número de soluciones reales.
-3. Usar las relaciones de suma y producto de las soluciones.
-4. Resolver ecuaciones bicuadradas, racionales y radicales, comprobando las soluciones cuando hace falta.
-5. Plantear y resolver problemas que llevan a una ecuación de segundo grado, descartando soluciones sin sentido.
+1. Resolver ecuaciones de segundo grado incompletas sin fórmula, y completas completando el cuadrado o con la fórmula general.
+2. Deducir la fórmula general y usar el discriminante para saber el número de soluciones reales, también con un parámetro.
+3. Usar las relaciones de suma y producto de las soluciones y escribir una ecuación conociendo sus soluciones.
+4. Resolver ecuaciones bicuadradas, racionales y radicales, sabiendo por qué y cuándo hay que comprobar las soluciones.
+5. Resolver sistemas sencillos en los que una ecuación es de segundo grado.
+6. Plantear y resolver problemas que llevan a una ecuación de segundo grado, descartando las soluciones sin sentido.
 
 ## Qué debes dominar antes
 
@@ -371,131 +426,270 @@ los productos notables de [[mat-expresiones-algebraicas]].
 
 - **Geometría**: áreas de rectángulos, cuadrados y triángulos con un lado desconocido; el teorema de Pitágoras con una incógnita
   ([[mat-triangulos-pitagoras]]).
-- **Física**: un objeto lanzado hacia arriba sigue $h = v t - 5t^2$; saber cuándo está a cierta altura es una ecuación de segundo grado
-  ([[fis-medida-movimiento]]).
-- **Economía**: beneficios que primero crecen y luego bajan con el precio; puntos de equilibrio.
+- **Física**: un objeto lanzado hacia arriba a $v$ m/s está, a los $t$ segundos, a una altura de aproximadamente $h = vt - 5t^2$ metros (el
+  $5$ sale de la gravedad terrestre, que frena el objeto restándole unos $10$ m/s de velocidad cada segundo); saber cuándo pasa por cierta altura es una ecuación de
+  segundo grado ([[fis-medida-movimiento]]).
+- **Economía**: ingresos que primero crecen y luego bajan al subir el precio, porque se vende menos.
 - **Matemáticas posteriores**: factorizar polinomios, estudiar parábolas, resolver inecuaciones y sistemas no lineales.
 
 ## 2. La idea clave: un producto que vale cero
 
 > [!practico]
 > Si multiplicas dos números y te da $0$, uno de los dos tiene que ser $0$: no hay otra forma. Por eso, si consigues escribir una
-> ecuación como «algo por algo $= 0$», la partes en dos ecuaciones fáciles. Es el truco que hay detrás de casi todo este nodo.
+> ecuación como «algo por algo $= 0$», la partes en dos ecuaciones fáciles. Es el truco que hay detrás de casi todo este nodo. Ojo: solo
+> funciona con el $0$. Si un producto vale $6$, los factores pueden ser $2$ y $3$, $1$ y $6$, $12$ y $\frac12$…: infinitas posibilidades.
 
-**Propiedad:** $A \cdot B = 0 \iff A = 0$ o $B = 0$. *Ejemplo:* $(x - 3)(x + 5) = 0$ da $x = 3$ o $x = -5$.
+**Propiedad del producto nulo:** $A \cdot B = 0 \iff A = 0$ o $B = 0$. *Ejemplo:* $(x - 3)(x + 5) = 0$ da $x = 3$ o $x = -5$.
 
-Una **ecuación de segundo grado** es la que se puede escribir como $ax^2 + bx + c = 0$ con $a \neq 0$. Si falta $b$ o falta $c$, es
-**incompleta**; si están los tres coeficientes, **completa**.
+> [!formal] Con rigor: demostración de la propiedad del producto nulo
+> Si $A = 0$ o $B = 0$, el producto es $0$. Recíprocamente, supongamos $AB = 0$. Si $A = 0$, ya está. Si $A \neq 0$, existe $\frac1A$ y
+> multiplicando la igualdad por él: $B = \frac1A \cdot A \cdot B = \frac1A \cdot 0 = 0$. En los dos casos, $A = 0$ o $B = 0$. $\blacksquare$
+>
+> La propiedad depende de poder dividir entre cualquier número no nulo; por eso falla, por ejemplo, en el «reloj de $12$ horas», donde
+> $3 \cdot 4 = 12$ cuenta como $0$ sin que ni $3$ ni $4$ lo sean.
+
+Una **ecuación de segundo grado** es la que se puede escribir como $ax^2 + bx + c = 0$ con $a \neq 0$ (si $a = 0$, sería de primer grado).
+Los números $a$, $b$ y $c$ son sus **coeficientes**. Si $b = 0$ o $c = 0$, es **incompleta**; si los tres son distintos de cero, **completa**.
 
 ## 3. Ecuaciones incompletas
 
+> [!practico]
+> Cuando falta un término no hace falta ninguna fórmula. Si falta el número suelto, todos los términos llevan $x$ y se saca factor
+> común: sale un producto igual a cero. Si falta el término en $x$, se despeja $x^2$ y se buscan los números cuyo cuadrado da eso,
+> que son **dos**, uno positivo y otro negativo (o ninguno, si el resultado es negativo).
+
 - **Sin término independiente** ($c = 0$): $ax^2 + bx = 0$. Se saca factor común: $x(ax + b) = 0$, así que $x = 0$ o $x = -\frac ba$.
-  *Ejemplo:* $3x^2 - 12x = 0 \Rightarrow 3x(x - 4) = 0 \Rightarrow x = 0$ o $x = 4$.
-- **Sin término en $x$** ($b = 0$): $ax^2 + c = 0$. Se despeja $x^2 = -\frac ca$. Si es positivo, hay dos soluciones opuestas; si es negativo,
-  ninguna real. *Ejemplo:* $x^2 - 16 = 0 \Rightarrow x = \pm 4$; $x^2 + 16 = 0$ no tiene solución real.
+- **Sin término en $x$** ($b = 0$): $ax^2 + c = 0$. Se despeja $x^2 = -\frac ca$. Si es positivo, hay dos soluciones opuestas,
+  $x = \pm\sqrt{-\frac ca}$; si es $0$, solo $x = 0$; si es negativo, ninguna real.
+
+*Ejemplo resuelto 1.* $3x^2 - 12x = 0 \Rightarrow 3x(x - 4) = 0 \Rightarrow x = 0$ o $x = 4$.
+
+*Ejemplo resuelto 2.* $x^2 - 16 = 0 \Rightarrow x^2 = 16 \Rightarrow x = \pm 4$. En cambio, $x^2 + 16 = 0$ pide $x^2 = -16$, y ningún número real al
+cuadrado es negativo: no tiene solución real.
+
+*Ejemplo resuelto 3 (con fracciones).* $4x^2 - 9 = 0 \Rightarrow x^2 = \frac94 \Rightarrow x = \pm\frac32$. Y $5x^2 + 20x = 0 \Rightarrow 5x(x + 4) = 0 \Rightarrow x = 0$ o $x = -4$.
+
+*Ejemplo resuelto 4 (hay que ordenar primero).* $2x^2 + 3 = 3(x^2 - 2)$. Quitando el paréntesis: $2x^2 + 3 = 3x^2 - 6$; pasando todo a la
+derecha: $x^2 = 9$, $x = \pm 3$. Comprobación con $x = 3$: $18 + 3 = 21$ y $3 \cdot 7 = 21$ ✓ (con $x = -3$ sale lo mismo).
 
 **Error grave**: en $x^2 = 7x$, dividir entre $x$ da $x = 7$ y **se pierde** la solución $x = 0$. Nunca se divide entre una expresión que
-puede valer $0$ ([[mat-ecuaciones-primer-grado]]); se saca factor común.
+puede valer $0$ ([[mat-ecuaciones-primer-grado]]); se pasa todo a un miembro y se saca factor común: $x^2 - 7x = 0$, $x(x - 7) = 0$.
 
-## 4. Ecuaciones completas: la fórmula
+## 4. Ecuaciones completas: completar el cuadrado y la fórmula
 
 > [!practico]
-> En $x^2 - 6x + 9 = 0$ el primer miembro es un cuadrado perfecto, $(x - 3)^2$, y se resuelve al momento: $x = 3$. La fórmula general
-> sale de forzar siempre esa situación: «completar el cuadrado», sumando lo que falte para tener un cuadrado perfecto.
+> En $x^2 - 6x + 9 = 0$ el primer miembro es un cuadrado perfecto, $(x - 3)^2$, y se resuelve al momento: $x = 3$. Cuando no lo es, se
+> puede **forzar**: se suma a los dos lados lo que falte para que lo sea. Es como completar un puzle al que le falta una pieza
+> cuadrada. Si se hace esto con letras en lugar de números, sale una fórmula que sirve para todas las ecuaciones.
 
-Las soluciones de $ax^2 + bx + c = 0$ ($a \neq 0$) son
+**Completar el cuadrado.** *Ejemplo resuelto 5.* $x^2 + 6x - 7 = 0$. Se pasa el número al otro lado: $x^2 + 6x = 7$. Como
+$(x + 3)^2 = x^2 + 6x + 9$, falta un $9$: se suma a los dos lados, $x^2 + 6x + 9 = 16$, es decir, $(x + 3)^2 = 16$. Entonces $x + 3 = 4$ o $x + 3 = -4$:
+$x = 1$ o $x = -7$. (El número que se suma es siempre el cuadrado de la mitad del coeficiente de $x$: la mitad de $6$ es $3$, y $3^2 = 9$.)
+
+**La fórmula general.** Haciendo lo mismo con letras (recuadro formal), las soluciones de $ax^2 + bx + c = 0$ ($a \neq 0$) son
 $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} .
 $$
-*Ejemplo resuelto.* $2x^2 - 7x + 3 = 0$: $a = 2$, $b = -7$, $c = 3$; $b^2 - 4ac = 49 - 24 = 25$; $x = \frac{7 \pm 5}{4}$, es decir $x = 3$ o $x = \frac12$.
-Comprobación con $x = 3$: $18 - 21 + 3 = 0$ ✓.
+El símbolo $\pm$ quiere decir que hay que hacer la cuenta dos veces, una con $+$ y otra con $-$.
 
-Antes de aplicarla, la ecuación tiene que estar en la forma $ax^2 + bx + c = 0$ (todo en un miembro, reducido y sin paréntesis ni
+*Ejemplo resuelto 6.* $2x^2 - 7x + 3 = 0$: $a = 2$, $b = -7$, $c = 3$; $b^2 - 4ac = 49 - 24 = 25$; $x = \frac{7 \pm 5}{4}$, es decir $x = 3$ o $x = \frac12$.
+Comprobación con $x = 3$: $18 - 21 + 3 = 0$ ✓; con $x = \frac12$: $\frac12 - \frac72 + 3 = 0$ ✓.
+
+*Ejemplo resuelto 7 (soluciones irracionales).* $x^2 - 2x - 1 = 0$: $b^2 - 4ac = 4 + 4 = 8$; $x = \frac{2 \pm \sqrt 8}{2} = \frac{2 \pm 2\sqrt 2}{2} = 1 \pm \sqrt 2$, es decir,
+$x \approx 2{,}414$ o $x \approx -0{,}414$. Las soluciones exactas son $1 + \sqrt2$ y $1 - \sqrt2$; los decimales son aproximaciones.
+
+*Ejemplo resuelto 8 (coeficiente principal negativo y ecuación sin ordenar).* $(x - 1)(x + 2) = 4$. **No** se puede usar el producto nulo
+(el producto vale $4$, no $0$). Se desarrolla y se ordena: $x^2 + x - 2 = 4$, $x^2 + x - 6 = 0$; $b^2 - 4ac = 1 + 24 = 25$; $x = \frac{-1 \pm 5}{2}$:
+$x = 2$ o $x = -3$. Comprobación: $1 \cdot 4 = 4$ ✓ y $(-4)(-1) = 4$ ✓. Si al ordenar sale $a < 0$, como en $-x^2 + 5x - 4 = 0$, conviene
+multiplicar todo por $-1$ (ecuación equivalente): $x^2 - 5x + 4 = 0$, con soluciones $1$ y $4$.
+
+Antes de aplicar la fórmula, la ecuación tiene que estar en la forma $ax^2 + bx + c = 0$ (todo en un miembro, reducido y sin paréntesis ni
 denominadores).
 
 > [!formal] Con rigor: de dónde sale la fórmula
-> Dividiendo entre $a$, $x^2 + \frac ba x = -\frac ca$. Sumando $\frac{b^2}{4a^2}$ a los dos miembros, el primero es un cuadrado perfecto:
+> Sea $ax^2 + bx + c = 0$ con $a \neq 0$. Dividiendo entre $a$ (ecuación equivalente), $x^2 + \frac ba x = -\frac ca$. Como
+> $\left(x + \frac{b}{2a}\right)^2 = x^2 + \frac ba x + \frac{b^2}{4a^2}$, sumando $\frac{b^2}{4a^2}$ a los dos miembros el primero es un cuadrado perfecto:
 > $$
-> \left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2} .
+> \left(x + \frac{b}{2a}\right)^2 = \frac{b^2}{4a^2} - \frac ca = \frac{b^2 - 4ac}{4a^2} .
 > $$
-> Si el segundo miembro es $\geq 0$, se extrae la raíz con los dos signos: $x + \frac b{2a} = \pm \frac{\sqrt{b^2 - 4ac}}{2a}$, que es la fórmula.
-> Si es negativo, ningún número real al cuadrado puede valer eso. $\blacksquare$
+> Llamemos $\Delta = b^2 - 4ac$. Como $4a^2 > 0$, el segundo miembro tiene el signo de $\Delta$. Si $\Delta \ge 0$, llamando $u = x + \frac{b}{2a}$ y
+> $k = \frac{\Delta}{4a^2} \ge 0$, la ecuación es $u^2 = k$, es decir, $u^2 - (\sqrt k)^2 = 0$, o sea $(u - \sqrt k)(u + \sqrt k) = 0$; por la propiedad del producto
+> nulo, $u = \sqrt k$ o $u = -\sqrt k$. Y $\sqrt k = \frac{\sqrt\Delta}{2\lvert a\rvert}$, que con el $\pm$ delante es lo mismo que $\pm\frac{\sqrt\Delta}{2a}$ (da igual el signo de $a$).
+> Entonces $x + \frac b{2a} = \pm\frac{\sqrt\Delta}{2a}$, que es la fórmula. Si $\Delta < 0$, ningún número real al cuadrado puede valer
+> $\frac{\Delta}{4a^2} < 0$, y no hay solución real. Como todos los pasos dan ecuaciones equivalentes, estas son **todas** las soluciones. $\blacksquare$
 
 ## 5. El discriminante: cuántas soluciones
+
+> [!practico]
+> Lo que hay dentro de la raíz de la fórmula, $b^2 - 4ac$, decide todo antes de hacer más cuentas: si es positivo, la raíz existe y el
+> $\pm$ da dos resultados distintos; si es cero, el $\pm 0$ da el mismo resultado dos veces; si es negativo, la raíz no existe entre los
+> números reales.
 
 El número $\Delta = b^2 - 4ac$ es el **discriminante** (porque «discrimina», distingue los casos):
 
 - $\Delta > 0$: **dos** soluciones reales distintas.
-- $\Delta = 0$: **una** solución doble, $x = -\frac{b}{2a}$ (el primer miembro es un cuadrado perfecto).
+- $\Delta = 0$: **una** solución doble, $x = -\frac{b}{2a}$ (el primer miembro es $a$ por un cuadrado perfecto: $a\left(x + \frac{b}{2a}\right)^2$).
 - $\Delta < 0$: **ninguna** solución real. (Sí las tiene en un conjunto de números más amplio, los complejos: [[mat-numeros-complejos]].)
 
-*Ejemplos:* $x^2 - 6x + 9 = 0$ tiene $\Delta = 0$ (solución doble $3$); $x^2 + x + 5 = 0$ tiene $\Delta = -19$ (ninguna real).
+*Ejemplo resuelto 9.* $x^2 - 6x + 9 = 0$ tiene $\Delta = 36 - 36 = 0$ (solución doble $3$); $x^2 + x + 5 = 0$ tiene $\Delta = 1 - 20 = -19$ (ninguna real);
+$3x^2 - x - 2 = 0$ tiene $\Delta = 1 + 24 = 25 > 0$ (dos: $1$ y $-\frac23$).
+
+*Ejemplo resuelto 10 (con un parámetro).* ¿Para qué valores de $k$ tiene $x^2 + kx + 9 = 0$ una solución doble? Hace falta $\Delta = k^2 - 36 = 0$,
+es decir, $k = 6$ o $k = -6$. Con $k = 6$, la ecuación es $(x + 3)^2 = 0$ y la solución doble es $-3$; con $k = -6$, es $(x - 3)^2 = 0$ y es $3$. Para
+$\lvert k\rvert > 6$ hay dos soluciones, y para $\lvert k\rvert < 6$, ninguna.
+
+Un truco útil: si $a$ y $c$ tienen **signos distintos**, $-4ac > 0$ y $\Delta = b^2 - 4ac > 0$ seguro: hay dos soluciones sin calcular nada más.
 
 ## 6. Suma y producto de las soluciones
 
 > [!practico]
 > En $x^2 - 5x + 6 = 0$ las soluciones son $2$ y $3$: suman $5$ y multiplican $6$, justo los números de la ecuación (el $5$ con el signo
-> cambiado). No es casualidad, y permite resolver de cabeza muchas ecuaciones sencillas o escribir una ecuación con las soluciones
-> que se quieran.
+> cambiado). No es casualidad, y permite resolver de cabeza muchas ecuaciones sencillas, comprobar soluciones o escribir una ecuación
+> con las soluciones que se quieran.
 
-Si $x_1$ y $x_2$ son las soluciones de $ax^2 + bx + c = 0$, entonces
+Si $x_1$ y $x_2$ son las soluciones de $ax^2 + bx + c = 0$ (iguales si $\Delta = 0$), entonces
 $$
 x_1 + x_2 = -\frac{b}{a}, \qquad x_1 \cdot x_2 = \frac{c}{a},
 $$
-porque $a(x - x_1)(x - x_2) = ax^2 - a(x_1 + x_2)x + a x_1 x_2$ debe coincidir con $ax^2 + bx + c$. En particular, la ecuación con soluciones
-$r$ y $s$ es $x^2 - (r + s)x + rs = 0$; por ejemplo, con $4$ y $-1$: $x^2 - 3x - 4 = 0$.
+y el polinomio se **factoriza** como $ax^2 + bx + c = a(x - x_1)(x - x_2)$. En particular, la ecuación con soluciones $r$ y $s$ (y coeficiente
+principal $1$) es $x^2 - (r + s)x + rs = 0$; por ejemplo, con $4$ y $-1$: $x^2 - 3x - 4 = 0$.
+
+> [!formal] Con rigor: demostración
+> Sea $\Delta \ge 0$ y $x_{1,2} = \frac{-b \pm \sqrt\Delta}{2a}$. Sumando, las raíces se cancelan: $x_1 + x_2 = \frac{-2b}{2a} = -\frac ba$. Multiplicando, es una
+> suma por diferencia: $x_1 x_2 = \frac{(-b)^2 - (\sqrt\Delta)^2}{4a^2} = \frac{b^2 - (b^2 - 4ac)}{4a^2} = \frac{4ac}{4a^2} = \frac ca$. Entonces
+> $$
+> a(x - x_1)(x - x_2) = a\left[x^2 - (x_1 + x_2)x + x_1 x_2\right] = a\left[x^2 + \frac ba x + \frac ca\right] = ax^2 + bx + c . \qquad \blacksquare
+> $$
+
+*Ejemplo resuelto 11 (de cabeza).* $x^2 - 7x + 10 = 0$: se buscan dos números que sumen $7$ y multipliquen $10$: son $2$ y $5$. Así que
+$x^2 - 7x + 10 = (x - 2)(x - 5)$ y las soluciones son $2$ y $5$.
+
+*Ejemplo resuelto 12 (sin resolver).* En $2x^2 - 6x - 5 = 0$, sin calcular las soluciones, su suma es $\frac{6}{2} = 3$ y su producto $-\frac52$. Como el
+producto es negativo, una solución es positiva y la otra negativa.
+
+*Ejemplo resuelto 13 (factorizar).* $3x^2 - x - 2 = 0$ tiene soluciones $1$ y $-\frac23$ (ejemplo 9), así que $3x^2 - x - 2 = 3(x - 1)\left(x + \frac23\right) = (x - 1)(3x + 2)$.
+Comprobación: $(x - 1)(3x + 2) = 3x^2 + 2x - 3x - 2 = 3x^2 - x - 2$ ✓.
 
 ## 7. Ecuaciones que se reducen a segundo grado
 
+> [!practico]
+> Muchas ecuaciones que a primera vista no son de segundo grado lo son «disfrazadas». Si aparece $x^4$ junto a $x^2$, basta llamar a
+> $x^2$ con otra letra. Si hay $x$ en un denominador, se multiplica por él para quitarlo. Si hay $x$ dentro de una raíz, se deja la raíz
+> sola y se eleva al cuadrado. En los dos últimos casos el disfraz deja trampas, y hay que **comprobar** las soluciones al final.
+
 **Bicuadradas**: $ax^4 + bx^2 + c = 0$. Con el cambio $t = x^2$ queda $at^2 + bt + c = 0$; de cada solución $t > 0$ salen dos valores
-$x = \pm\sqrt t$, de $t = 0$ sale $x = 0$, y las $t < 0$ se descartan. *Ejemplo:* $x^4 - 10x^2 + 9 = 0 \Rightarrow t^2 - 10t + 9 = 0 \Rightarrow t = 1$ o $t = 9
-\Rightarrow x = \pm 1, \pm 3$ (cuatro soluciones).
+$x = \pm\sqrt t$, de $t = 0$ sale $x = 0$, y las $t < 0$ se descartan (ningún $x^2$ es negativo).
+
+*Ejemplo resuelto 14.* $x^4 - 10x^2 + 9 = 0 \Rightarrow t^2 - 10t + 9 = 0 \Rightarrow t = 1$ o $t = 9 \Rightarrow x = \pm 1, \pm 3$ (cuatro soluciones).
+
+*Ejemplo resuelto 15.* $x^4 + 3x^2 - 4 = 0 \Rightarrow t^2 + 3t - 4 = 0 \Rightarrow t = 1$ o $t = -4$. Solo vale $t = 1$: $x = \pm 1$ (dos soluciones). Una bicuadrada puede
+tener $4$, $3$, $2$, $1$ o $0$ soluciones reales.
+
+**De grado mayor que dos, factorizando**: si se puede sacar factor común o la ecuación ya viene como un producto, el producto nulo la
+parte en ecuaciones de grado $1$ o $2$.
+
+*Ejemplo resuelto 16a.* $x^3 - 4x = 0 \Rightarrow x(x^2 - 4) = 0 \Rightarrow x = 0$ o $x^2 = 4$: soluciones $-2$, $0$ y $2$. Y $(x - 1)(x^2 - 9) = 0$ da $x = 1$ o
+$x = \pm 3$. Con $x^3 - 2x^2 - 3x = 0$: $x(x^2 - 2x - 3) = 0$, y la de segundo grado da $3$ y $-1$; soluciones $-1$, $0$ y $3$. Las técnicas generales para
+factorizar polinomios de cualquier grado están en [[mat-polinomios-factorizacion]].
 
 **Racionales** (incógnita en el denominador): se multiplica todo por el mínimo común múltiplo de los denominadores y se resuelve; al
-final se **descartan** los valores que anulan algún denominador. *Ejemplo:* $x + \frac2x = 3$; multiplicando por $x$: $x^2 - 3x + 2 = 0$,
-$x = 1$ o $x = 2$ (ninguno anula el denominador).
+final se **descartan** los valores que anulan algún denominador, porque para ellos la ecuación de partida no tiene sentido (multiplicar
+por una expresión que vale $0$ puede crear soluciones falsas: [[mat-ecuaciones-primer-grado]], sección 3).
+
+*Ejemplo resuelto 16.* $x + \frac2x = 3$; multiplicando por $x$: $x^2 - 3x + 2 = 0$, $x = 1$ o $x = 2$ (ninguno anula el denominador).
+
+*Ejemplo resuelto 17.* $\dfrac{3}{x} + \dfrac{x}{x + 2} = 2$. El mcm de los denominadores es $x(x + 2)$; multiplicando: $3(x + 2) + x^2 = 2x(x + 2)$,
+$3x + 6 + x^2 = 2x^2 + 4x$, $x^2 + x - 6 = 0$, $x = 2$ o $x = -3$. Ninguno anula $x$ ni $x + 2$. Comprobación: $\frac32 + \frac24 = 2$ ✓ y $-1 + \frac{-3}{-1} = 2$ ✓.
+
+*Ejemplo resuelto 18 (una solución falsa).* $\dfrac{x}{x - 1} + \dfrac1x = \dfrac{1}{x(x - 1)}$. Multiplicando por $x(x - 1)$: $x^2 + (x - 1) = 1$,
+$x^2 + x - 2 = 0$, $x = 1$ o $x = -2$. Pero $x = 1$ anula el denominador $x - 1$: se descarta. La única solución es $x = -2$ (comprobación:
+$\frac{-2}{-3} - \frac12 = \frac16$ y $\frac{1}{(-2)(-3)} = \frac16$ ✓).
 
 **Radicales** (incógnita dentro de una raíz): se aísla la raíz en un miembro, se elevan los dos miembros al cuadrado y se resuelve.
-Elevar al cuadrado **no** da una ecuación equivalente (de $A = B$ sale $A^2 = B^2$, pero también de $A = -B$), así que pueden aparecer
-soluciones falsas: **es obligatorio comprobar**. *Ejemplo:* $\sqrt{x + 7} = x + 1$; al cuadrado, $x + 7 = x^2 + 2x + 1$, $x^2 + x - 6 = 0$, $x = 2$
-o $x = -3$. Comprobando: $\sqrt 9 = 3 = 2 + 1$ ✓; $\sqrt 4 = 2 \neq -3 + 1$ ✗. Solo vale $x = 2$.
+Elevar al cuadrado **no** da una ecuación equivalente, así que pueden aparecer soluciones falsas: **es obligatorio comprobar**.
 
-## 8. Problemas
+*Ejemplo resuelto 19.* $\sqrt{x + 7} = x + 1$; al cuadrado, $x + 7 = x^2 + 2x + 1$, $x^2 + x - 6 = 0$, $x = 2$ o $x = -3$. Comprobando:
+$\sqrt 9 = 3 = 2 + 1$ ✓; $\sqrt 4 = 2 \neq -3 + 1$ ✗. Solo vale $x = 2$.
 
-El planteamiento es el de siempre; la novedad es que salen dos soluciones y hay que **decidir** cuáles tienen sentido.
+*Ejemplo resuelto 20 (aislar antes).* $\sqrt{2x + 1} + 1 = x$. Se aísla la raíz: $\sqrt{2x + 1} = x - 1$. Al cuadrado: $2x + 1 = x^2 - 2x + 1$,
+$x^2 - 4x = 0$, $x = 0$ o $x = 4$. Comprobando en la **inicial**: con $0$, $\sqrt1 + 1 = 2 \neq 0$ ✗; con $4$, $\sqrt9 + 1 = 4$ ✓. Solo $x = 4$.
 
-*Ejemplo resuelto.* Rectángulo de perímetro $16$ m y área $15$ m². Si un lado mide $x$, el otro mide $8 - x$; $x(8 - x) = 15$, $x^2 - 8x + 15 = 0$,
-$x = 3$ o $x = 5$: los lados miden $3$ y $5$ m (las dos soluciones dan el mismo rectángulo). Si una solución sale negativa en una
-longitud, una edad o un número de personas, se descarta.
+*Ejemplo resuelto 21 (dos raíces).* $\sqrt{x + 5} - \sqrt x = 1$. Se aísla una: $\sqrt{x + 5} = 1 + \sqrt x$. Al cuadrado: $x + 5 = 1 + 2\sqrt x + x$, es
+decir, $2\sqrt x = 4$, $\sqrt x = 2$, $x = 4$. Comprobación: $\sqrt9 - \sqrt4 = 3 - 2 = 1$ ✓. Con dos raíces se eleva al cuadrado dos veces si hace
+falta, aislando cada vez una raíz.
 
-En un lanzamiento vertical, $h = vt - 5t^2$, las dos soluciones de $h = H$ son el momento en que la pelota pasa por esa altura **subiendo**
-y el momento en que pasa **bajando**.
+> [!formal] Con rigor: por qué elevar al cuadrado añade soluciones
+> Si $A = B$, entonces $A^2 = B^2$. Pero al revés no: $A^2 = B^2 \iff A^2 - B^2 = 0 \iff (A - B)(A + B) = 0 \iff A = B$ o $A = -B$. La ecuación
+> elevada al cuadrado tiene las soluciones de $A = B$ **y además** las de $A = -B$. En el ejemplo 19, $x = -3$ es solución de
+> $\sqrt{x + 7} = -(x + 1)$ ($2 = 2$), no de la ecuación de partida. Como $\sqrt{\ }$ nunca es negativa, una solución $x$ de $\sqrt{A} = B$ tiene que
+> cumplir $B(x) \ge 0$: es una forma rápida de descartar candidatas.
 
-## 9. Errores típicos
+## 8. Sistemas en los que una ecuación es de segundo grado
 
-- Aplicar la fórmula sin pasar todo a un miembro ni ordenar.
-- Equivocarse de signo con $-b$ cuando $b$ es negativo, o calcular $b^2$ como $-b^2$.
+> [!practico]
+> Cuando una de las dos ecuaciones de un sistema tiene un producto de las incógnitas o un cuadrado, se resuelve igual que los
+> sistemas lineales por sustitución ([[mat-sistemas-dos-incognitas]]): se despeja una incógnita en la ecuación más sencilla y se sustituye
+> en la otra. La novedad es que sale una ecuación de segundo grado, así que puede haber **dos** soluciones.
+
+*Ejemplo resuelto 22.* $\left\{\begin{array}{l} x + y = 7 \\ xy = 12 \end{array}\right.$ De la primera, $y = 7 - x$; en la segunda, $x(7 - x) = 12$, $x^2 - 7x + 12 = 0$,
+$x = 3$ o $x = 4$. Si $x = 3$, $y = 4$; si $x = 4$, $y = 3$. Soluciones: $(3, 4)$ y $(4, 3)$. (Es la sección 6 al revés: $3$ y $4$ son los números que
+suman $7$ y multiplican $12$.)
+
+*Ejemplo resuelto 23.* $\left\{\begin{array}{l} x^2 + y^2 = 25 \\ x - y = 1 \end{array}\right.$ De la segunda, $y = x - 1$; en la primera, $x^2 + (x - 1)^2 = 25$,
+$2x^2 - 2x - 24 = 0$, $x^2 - x - 12 = 0$, $x = 4$ o $x = -3$. Soluciones: $(4, 3)$ y $(-3, -4)$. Comprobación: $16 + 9 = 25$ y $4 - 3 = 1$ ✓; $9 + 16 = 25$ y
+$-3 + 4 = 1$ ✓. Gráficamente, $x^2 + y^2 = 25$ es una circunferencia de radio $5$ ([[mat-conicas]]) y la recta la corta en dos puntos.
+
+## 9. Problemas
+
+> [!practico]
+> El planteamiento es el de siempre; la novedad es que salen dos soluciones y hay que **decidir** cuáles tienen sentido en el
+> enunciado: una longitud o una edad negativas se descartan, pero a veces las dos valen y describen situaciones distintas.
+
+*Ejemplo resuelto 24 (geometría).* Rectángulo de perímetro $16$ m y área $15$ m². Si un lado mide $x$, el otro mide $8 - x$; $x(8 - x) = 15$,
+$x^2 - 8x + 15 = 0$, $x = 3$ o $x = 5$: los lados miden $3$ y $5$ m (las dos soluciones dan el mismo rectángulo, girado).
+
+*Ejemplo resuelto 25 (Pitágoras).* En un triángulo rectángulo, el lado opuesto al ángulo recto mide $13$ cm y,
+de los otros dos lados, uno mide $7$ cm más que el otro. Por el teorema de Pitágoras (el cuadrado del lado opuesto al ángulo recto es la
+suma de los cuadrados de los otros dos), con $x$ el lado menor: $x^2 + (x + 7)^2 = 13^2$, $2x^2 + 14x + 49 = 169$, $x^2 + 7x - 60 = 0$, $x = 5$ o $x = -12$.
+Se descarta $-12$: esos dos lados miden $5$ y $12$ cm ($25 + 144 = 169$ ✓).
+
+*Ejemplo resuelto 26 (números).* Dos números impares consecutivos tienen cuadrados que suman $130$. Con $x$ el menor: $x^2 + (x + 2)^2 = 130$,
+$2x^2 + 4x - 126 = 0$, $x^2 + 2x - 63 = 0$, $x = 7$ o $x = -9$. Las dos valen: $7$ y $9$, o $-9$ y $-7$ ($49 + 81 = 130$ ✓). Si el enunciado dijera
+«naturales», solo valdría la primera.
+
+*Ejemplo resuelto 27 (lanzamiento vertical).* Una pelota sale hacia arriba a $25$ m/s: $h = 25t - 5t^2$. ¿Cuándo está a $20$ m? $25t - 5t^2 = 20$,
+$5t^2 - 25t + 20 = 0$, $t^2 - 5t + 4 = 0$, $t = 1$ s o $t = 4$ s. Las dos tienen sentido: pasa por los $20$ m **subiendo**, al segundo, y **bajando**,
+a los $4$ segundos. ¿Y la altura máxima? Para una altura $H$, la ecuación $5t^2 - 25t + H = 0$ tiene solución solo si $\Delta = 625 - 20H \ge 0$,
+es decir, $H \le 31{,}25$ m. La pelota llega como máximo a $31{,}25$ m, y lo hace en un solo instante (solución doble): $t = 2{,}5$ s.
+
+## 10. Errores típicos
+
+- Aplicar la fórmula sin pasar todo a un miembro ni ordenar, o usar el producto nulo con un producto que no vale $0$.
+- Equivocarse de signo con $-b$ cuando $b$ es negativo, o calcular $b^2$ como $-b^2$ (con $b = -7$, $b^2 = 49$).
+- Dividir solo un término entre $2a$: en $\frac{-b \pm \sqrt\Delta}{2a}$ se divide todo el numerador.
 - Dividir entre $x$ y perder la solución $x = 0$.
 - Dar una sola solución en $x^2 = 16$ (también $-4$).
 - No comprobar en las radicales, o no descartar los valores que anulan denominadores en las racionales.
 - En las bicuadradas, olvidar el $\pm$ al deshacer el cambio o no descartar $t < 0$.
+- En los problemas, quedarse con las dos soluciones sin mirar si tienen sentido, o descartar una que sí lo tiene.
 
-## 10. Resumen
+## 11. Resumen
 
-- $A \cdot B = 0 \iff A = 0$ o $B = 0$.
+- $A \cdot B = 0 \iff A = 0$ o $B = 0$ (solo con el $0$).
 - Incompletas: factor común o despejar $x^2$.
-- Completas: $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$, deducida completando el cuadrado.
+- Completas: completar el cuadrado o $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$, que se deduce completando el cuadrado.
 - Discriminante $\Delta$: $>0$ dos, $=0$ una doble, $<0$ ninguna real.
-- $x_1 + x_2 = -\frac ba$, $x_1 x_2 = \frac ca$.
+- $x_1 + x_2 = -\frac ba$, $x_1 x_2 = \frac ca$, $ax^2 + bx + c = a(x - x_1)(x - x_2)$.
 - Bicuadradas ($t = x^2$), racionales (mcm y descartar), radicales (aislar, elevar, **comprobar**).
+- Sistemas con una ecuación de segundo grado: sustitución.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
-1. Por qué un producto igual a cero se parte en dos ecuaciones.
+1. Por qué un producto igual a cero se parte en dos ecuaciones (y por qué no funciona con otro número).
 2. La fórmula general y de dónde sale.
 3. Qué dice el discriminante.
-4. Cómo se escribe una ecuación conociendo sus soluciones.
-5. Por qué hay que comprobar las soluciones de una ecuación radical.
+4. Cómo se escribe una ecuación conociendo sus soluciones y cómo se factoriza un polinomio de segundo grado.
+5. Por qué hay que comprobar las soluciones de una ecuación radical y de una racional.
 
 ## Siguiente
 

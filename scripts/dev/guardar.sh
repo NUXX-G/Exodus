@@ -27,8 +27,6 @@ git add -A -- . ':(exclude)AGENTS.md'
 if git diff --cached --quiet; then echo "Nada que guardar"; exit 0; fi
 git commit -q -F - <<EOF
 $msg
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 EOF
 git push -q -u origin v2 2>&1 | grep -v "^remote:" || true
 git log --oneline -1

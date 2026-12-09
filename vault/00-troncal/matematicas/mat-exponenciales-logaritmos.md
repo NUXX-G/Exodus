@@ -5,8 +5,8 @@ area: matematicas
 trunk_level: 3
 prerequisites: [mat-potencias-raices, mat-ecuaciones-segundo-grado, mat-porcentajes-finanzas]
 academic_sources:
-  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 2: «Potencias y raíces», secciones 3 (potencias de exponente racional) y 6.1-6.2 (logaritmos: definición y propiedades). Apuntes Marea Verde, autor José Antonio Encabo de Lucas. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/02_POTENCIAS_4B.pdf"
-  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 12: «Funciones exponenciales, logarítmicas y trigonométricas», secciones 1.1-1.3 (crecimiento exponencial, el número e) y 2.1-2.3 (definición, cálculo elemental y propiedades de los logaritmos). Apuntes Marea Verde, autor Miguel Ángel Paz. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/12_Exponencial_4B.pdf"
+  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 2: «Potencias y raíces. Logaritmos», secciones 3 (potencias de exponente racional) y 6.1-6.2 (logaritmos: definición y propiedades). Apuntes Marea Verde, autor José Antonio Encabo de Lucas. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/02_POTENCIAS_4B.pdf"
+  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 12: «Funciones exponenciales, logarítmicas y trigonométricas», secciones 1.1-1.3 (crecimiento exponencial, el número e) y 2.1-2.2 (definición, cálculo elemental y propiedades de los logaritmos). Apuntes Marea Verde, autor Miguel Ángel Paz. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/12_Exponencial_4B.pdf"
   - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 4: «Ecuaciones y sistemas», sección 2.4 (ecuaciones logarítmicas y exponenciales). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/04_Ecuaciones_4B.pdf"
 hints:
   - "Concepto: el logaritmo es la operación inversa de la potencia: log_b x es el exponente al que hay que elevar b para obtener x. Por eso sus propiedades son las de las potencias leídas al revés: el logaritmo de un producto es la suma de logaritmos, y el de una potencia, el exponente por el logaritmo."
@@ -130,19 +130,20 @@ exercises:
   - id: exponencial-cambio-de-variable
     tier: 3
     prompt: |
-      Resuelve ${{B}}^x - {{s}} \cdot {{b}}^x + {{p}} = 0$ con el cambio $t = {{b}}^x$. Soluciones de menor a mayor separadas por `;`.
+      Resuelve ${{B}}^x {{ts}}{{b}}^x {{tp}} = 0$ con el cambio $t = {{b}}^x$ (descarta los valores de $t$ imposibles). Soluciones de menor a
+      mayor separadas por `;`.
     variants:
-      - values: {"B":4,"b":2,"s":"18","p":32}
+      - values: {"B":4,"b":2,"ts":"- 18 \\cdot ","tp":"+ 32"}
         answers: ["sha256:2192dfe7c072e51bc665f3cf7966dd5260acafe140c94ddbd3e647a592956039"]
-      - values: {"B":9,"b":3,"s":"10","p":9}
+      - values: {"B":9,"b":3,"ts":"- 10 \\cdot ","tp":"+ 9"}
         answers: ["sha256:4678a16a156b8b96e70f49eb04791bcbb641f47e8000b01a5abd834c58bf319f"]
-      - values: {"B":4,"b":2,"s":"4{,}5","p":2}
+      - values: {"B":4,"b":2,"ts":"- 4{,}5 \\cdot ","tp":"+ 2"}
         answers: ["sha256:08165339490e6089b8c9706d04c057083734242352c1c09d94b9091a87e3c9a1"]
-      - values: {"B":25,"b":5,"s":"30","p":125}
-        answers: ["sha256:cbf6d3a344b6cdc05893f974cbab31c42bdafe2bf0acee2aa8f02f834e53a160"]
-      - values: {"B":9,"b":3,"s":"30","p":81}
+      - values: {"B":9,"b":3,"ts":"- 5 \\cdot ","tp":"- 36"}
+        answers: ["sha256:d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"]
+      - values: {"B":9,"b":3,"ts":"- 30 \\cdot ","tp":"+ 81"}
         answers: ["sha256:b4920aa4262beeff689fdaa95a18e8cb1188ca0093a566f759619f97564d47ce"]
-      - values: {"B":100,"b":10,"s":"101","p":100}
+      - values: {"B":100,"b":10,"ts":"- 101 \\cdot ","tp":"+ 100"}
         answers: ["sha256:4678a16a156b8b96e70f49eb04791bcbb641f47e8000b01a5abd834c58bf319f"]
   - id: logaritmica-con-dominio
     tier: 3
@@ -182,6 +183,63 @@ exercises:
         answers: ["sha256:930781e212e8e15cd4c632cefd546d4a05ef552335b68593ee51db50b30b5cdf","sha256:f7cda4f05db17f8ae84be555d3a271b76dc0612deed5d55331cc487fc59ed25a","sha256:9e8a87c85c4fb8b80978d5a78d9f54a3621882f97b67bdc4c81d4a7c52fea22a"]
       - values: {"b":4,"arg":"x - 6","k":"1{,}5"}
         answers: ["sha256:701749b4c6ee004d5892dd0c939ab386529d2da41059b3a21bdaac0b600a8962","sha256:a13806d11b16ceba15262bdff4dcabc49a85f19c35502f098c6407eaed8da8c6","sha256:29182dbbf756d3b30de3c08ff96343901dd42ca7f08f6cf2de825a60c260db23"]
+  - id: exponencial-factor-comun
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Resuelve ${{e}}$ sacando factor común la potencia de menor exponente.
+    variants:
+      - values: {"e":"2^{x + 1} + 2^x = 48"}
+        answers: ["sha256:9ad24a6de377d40b363af202e61b847d5a2825e9dc1f7c112c4e71e6f8810ec6","sha256:f4ac4423c7f1e26816c5e075ee4d927ac99a5be00598db8c16b2660f2ba1c008","sha256:006385c78b395a8fcbb7a1eb8082764d02ef99233c2f3998a677ec85ff99207e"]
+      - values: {"e":"5^{x + 1} - 5^x = 500"}
+        answers: ["sha256:2e852df450f18db4edec35fcd39702746dc3f47d87381cb651ca378b221b0a0b","sha256:ffdabe8abadfc5fc0bf528fac45dedbad09c4d7169bf2f24e94a40c311a52ea7","sha256:be38281f908f77dd04339cea5bea736b81c782dac0715fca4a7097167d0e755e"]
+      - values: {"e":"3^{x + 2} - 3^x = 72"}
+        answers: ["sha256:21d10bf55efc05fd3fda15c7fd5b05dab143ae7b01f8a47b594ed010cd125deb","sha256:ed73f07e544712431b545035b42b14de5ba59ec2812c58935a39b074edbe3433","sha256:75d8f6ed97b344f671ad3d64a8d52f870c9a7bf42dfc3b55028f04863934fee4"]
+      - values: {"e":"2^{x + 3} - 2^x = 56"}
+        answers: ["sha256:0b2b96a6a1a3bd5e10e44c46ac8245d0aa55fd5d098542a4b63f7ac8d23c20cb","sha256:2ddbb20d62e4e8c4a0247cf17a928549b52eb5841d6813a9c560b8323b6831ed","sha256:2c8f83a389265be557e4f5b0d3eaddd165f23c8511977786963b9cd03660125e"]
+      - values: {"e":"10^{x + 1} + 10^x = 1100"}
+        answers: ["sha256:a42846cb0be25188a6002c15d77302598373149e9e40f6f171542b4e44f85588","sha256:9d0c32f599e7ad406e4865002f56b160cfb60f3c81e25106040afa200ea525b8","sha256:bebb708af2ec48b9f5b716c135aed4e3d573bf085d2dbda676e4b04dc89f4259"]
+      - values: {"e":"4^{x + 1} + 4^x = 320"}
+        answers: ["sha256:42e25a8e05f6f4c5a9854eea0dc5f191cb53127427d4a4e2a1228e01dc900d78","sha256:d0acafb4c1f1f73b6c7b8a965cfaaabb8a71107cdb33713d11619b2375b13141","sha256:2131eea184ec01f48b4af53f8b7b6450e097b982b1a0f80f7e92daa9470f4085"]
+  - id: logaritmica-con-potencia
+    tier: 3
+    type: numero
+    sig: 10
+    prompt: |
+      Resuelve $2\log x = \log({{arg}})$ (logaritmos decimales). Comprueba que existen todos los logaritmos y escribe la solución válida.
+    variants:
+      - values: {"arg":"2x + 15"}
+        answers: ["sha256:3c37845128d17586cb195af8aa336b0ff662b4006640dc6d3ecd1e7d50579c5f","sha256:aa87d4adc0f284184a842f3cdf1d00b8a6d036a88b1d4c1113eb3bed6966e71d","sha256:26522ee2a4c80edc5ce71b3bed84d1a9de083de033223217a53fdf8bcc4fe0ff"]
+      - values: {"arg":"x + 12"}
+        answers: ["sha256:efa2324c1c6f21efe1507a5d1f08e1e94fd2f993cf85c45bbadcec76c7b30c3a","sha256:06138fb9905ef774fba2072a4c3b2611f27d8d32dd9d995e8fc66c3abc032748","sha256:e91c38ed4140b05f819bf785c62a13ce58f7d609b2886c31b16a53a62ebf784a"]
+      - values: {"arg":"5x + 6"}
+        answers: ["sha256:2e700435b1e9669cafb706dfc4b218f2ea3719c2c610c586a9b6b636d1fc56d0","sha256:2d14ebf1941cc56153280fc3d8c53b79ae2a4f515b660ec6c3800a72995cfa80","sha256:60d0f3f6e27756a16c20e582803309290b7b5738ccd28565c9d3c66e2ba6ee07"]
+      - values: {"arg":"4x + 21"}
+        answers: ["sha256:6243ea33c10c3f7ba5924b6b6c3df3ae3d8276f8666a0ce3cb0a66eafd0960f8","sha256:fb9d09eb5c4ae2ba158fbc923cb9f7290351b98bbc1eb0f6dfd9860e4f9ce674","sha256:21aef96d4fd90be8b5879149466198c429f625975b761c3a8b08f1d7af2bf052"]
+      - values: {"arg":"-x + 20"}
+        answers: ["sha256:57b8feb1b6d10ea995626aa87764e88944ea2ff57a0900b024ee97065578428c","sha256:fc4aebcc9511ff9676439f6c3a4d1d944c59386f2d779e1e752310f44b27ce45","sha256:94ca2ba66c68d5a819b51901bd4c5a5487201b0cc491ff703c4e537f8d077b4d"]
+      - values: {"arg":"3x + 28"}
+        answers: ["sha256:0981f66f43fa0bc46f0c086e14c7e6136c7f4fe9002d7bc25dd5505cc34f4504","sha256:948c3153bac243566abe9888bcbdf5500c516c9ff56bdfccb5fed92695370c11","sha256:d3c949e00b38215d9659acfad25317ec984d2b23acf646e9c1691960d29f6d39"]
+  - id: cifras-de-una-potencia
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Sin calcularla, ¿cuántas cifras tiene ${{b}}^{{{n}}}$? Usa que un entero $N \ge 1$ tiene $\lfloor \log N \rfloor + 1$ cifras.
+    variants:
+      - values: {"b":2,"n":50}
+        answers: ["sha256:e0aabb5b9a738a7ec579b8122d29e162023b4606b20d3dd8adbcc185a3070ad5","sha256:dd7d52759c4b6ac7d87162a77d38355787ecb0c83c78a16b0489ce3a28d75970","sha256:3635527d35990938ff3b99a0da021b9b6a6f94e0e42a7eaacf5a402d39c628f2"]
+      - values: {"b":3,"n":40}
+        answers: ["sha256:49eaa69e17e6e32a332336a2d796a47473b46622027e43093de28852a81006c1","sha256:a0afc92edb0d81b0e7baf657510047ec56afec9af9c442ebc3234cbaf7dea338","sha256:a914aa29bcde1d94cdb4186fda51740d4b1e957f6b85215de6f7e462c3060d5c"]
+      - values: {"b":7,"n":25}
+        answers: ["sha256:8289389327f30388052f5b64fa6bf1d3c9faa248d15c7db29ce467651ea52f60","sha256:7dccc0a14955ac6d0bd177405a91d28e403a2d2cf64b39302fe83e80f8d287cc","sha256:de90c5e02a0f2a238c84f7ffbb60c7f85ba34b36b3fb6f0109e36a055fe74a74"]
+      - values: {"b":5,"n":60}
+        answers: ["sha256:28a3f157a3e6ce93b354a09977f25c9cb43f60886e83c16669191a58b8754c82","sha256:0c2713ba77352bcf52c05880048a776effd1d1302cd309276a9f2747543cb509","sha256:5e51a025bd119c9661a5b9e195f8f3b3770fb7874d74efb626daccfac9acf6f0"]
+      - values: {"b":2,"n":200}
+        answers: ["sha256:0a81bdcafa91bacf5d257df904bb68eaf0c24a5e3616a9bdc28dfa7edc75175a","sha256:635fe7e4bc2fc9792d350407c136a9b7219ae8825f8891f59a0c6af78964d1b6","sha256:9261ff1634d9ef82b0548667288d1a70c8952c8e0f8d1cd0d28374ee2196cc7c"]
+      - values: {"b":9,"n":30}
+        answers: ["sha256:ef993e56cb8b6b4f15fd27da5cde8880a4f624df805325e289f0b9fe883de8ea","sha256:8799ed6d858e781f3c4337667eed0b91f2f102e708bd468d49de8853f1be4d57","sha256:64dad0b6c0b885dd86aaf8c3d13fbb92d2fa60d240c53be39e7a138333b52f49"]
   - id: anos-para-crecer
     tier: 2
     type: numero
@@ -340,20 +398,21 @@ exercises:
 
 # Exponenciales y logaritmos: definición, propiedades, cambio de base, ecuaciones exponenciales y logarítmicas, crecimiento y escalas
 
-Si un capital crece un $5\,\%$ al año, ¿cuántos años tarda en duplicarse? Hay que resolver $1{,}05^x = 2$, con la incógnita **en el
+Si un capital crece un $4\,\%$ al año, ¿cuántos años tarda en duplicarse? Hay que resolver $1{,}04^x = 2$, con la incógnita **en el
 exponente**. Ninguna de las operaciones conocidas la despeja: hace falta una nueva, el **logaritmo**, que responde a «¿a qué exponente
-hay que elevar $1{,}05$ para obtener $2$?». Los logaritmos aparecen en todo lo que crece o decrece en proporción a lo que ya hay
+hay que elevar $1{,}04$ para obtener $2$?». Los logaritmos aparecen en todo lo que crece o decrece en proporción a lo que ya hay
 (poblaciones, intereses, desintegración radiactiva, enfriamiento) y en las escalas que miden cosas de tamaños muy distintos (pH,
-decibelios, terremotos). Este nodo los define, demuestra sus propiedades y enseña a resolver ecuaciones con exponentes.
+decibelios, terremotos). Este nodo los define, demuestra sus propiedades y enseña a resolver ecuaciones con exponentes; al final de la
+sección 7 resolverás la pregunta del principio.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Calcular logaritmos sencillos por la definición y cualquiera con la calculadora (cambio de base).
-2. Usar y justificar las propiedades de los logaritmos.
-3. Resolver ecuaciones exponenciales (misma base, tomando logaritmos, cambio de variable).
-4. Resolver ecuaciones logarítmicas comprobando el dominio.
+2. Usar y demostrar las propiedades de los logaritmos.
+3. Resolver ecuaciones exponenciales (misma base, factor común, tomando logaritmos, cambio de variable).
+4. Resolver ecuaciones logarítmicas comprobando que existen todos los logaritmos.
 5. Resolver problemas de crecimiento y decrecimiento exponencial y entender las escalas logarítmicas.
 
 ## Qué debes dominar antes
@@ -374,7 +433,8 @@ el cambio de variable) y [[mat-porcentajes-finanzas]] (interés compuesto).
 - **Biología y medicina**: crecimiento de bacterias, eliminación de un fármaco del cuerpo.
 - **Física y química**: desintegración radiactiva y datación, enfriamiento, el pH, el nivel sonoro en decibelios
   ([[fis-ondas-sonido]]).
-- **Informática**: el número de pasos de una búsqueda binaria es un logaritmo en base $2$ (el tema `prog-algoritmos-complejidad`).
+- **Informática**: buscar un dato en una lista ordenada partiéndola por la mitad una y otra vez necesita unos $\log_2 n$ pasos: con un
+  millón de datos, unos $20$ ([[prog-algoritmos]]).
 
 ## 2. El crecimiento exponencial
 
@@ -384,13 +444,20 @@ el cambio de variable) y [[mat-porcentajes-finanzas]] (interés compuesto).
 > de forma explosiva. Si el número es menor que $1$ (por ejemplo, se queda la mitad cada vez), decrece cada vez más despacio, sin
 > llegar nunca a $0$.
 
-Una cantidad que en cada unidad de tiempo se multiplica por un factor $a > 0$ vale, al cabo de $t$ unidades, $C(t) = C_0 \cdot a^t$. Si $a > 1$
-**crece** (con un $r\,\%$ anual, $a = 1 + \frac{r}{100}$); si $0 < a < 1$ **decrece** (con una semivida $T$, $a^T = \frac12$). Las potencias $a^t$ son
-**siempre positivas**.
+Una cantidad que en cada unidad de tiempo se multiplica por un factor $a > 0$ vale, al cabo de $t$ unidades, $C(t) = C_0 \cdot a^t$, donde $C_0$ es la
+cantidad inicial. Si $a > 1$ **crece** (con un $r\,\%$ anual, $a = 1 + \frac{r}{100}$); si $0 < a < 1$ **decrece** (con una semivida $T$, el tiempo en que queda
+la mitad, $a^T = \frac12$). Las potencias $a^t$ con $a > 0$ son **siempre positivas**.
 
-Un caso especial es la base $e = 2{,}71828\ldots$, el **número $e$**: es lo que vale $\left(1 + \frac1n\right)^n$ cuando $n$ se hace enorme (un $100\,\%$
-anual capitalizado infinitas veces). Aparece de forma natural en todo crecimiento continuo y se estudia en
-[[mat-sucesiones-progresiones]] y en el cálculo.
+*Ejemplo resuelto 1 (crecimiento).* Un cultivo empieza con $500$ bacterias y se duplica cada hora: $C(t) = 500 \cdot 2^t$. A las $6$ horas hay
+$500 \cdot 64 = 32\,000$ bacterias.
+
+*Ejemplo resuelto 2 (decrecimiento).* El cuerpo elimina cada hora el $20\,\%$ de un fármaco, así que queda el $80\,\%$: de $400$ mg quedan
+$400 \cdot 0{,}8^t$ mg. A las $3$ horas, $400 \cdot 0{,}512 = 204{,}8$ mg. Nunca llega exactamente a $0$, aunque pronto es despreciable.
+
+Un caso especial es la base $e = 2{,}71828\ldots$, el **número $e$**. Si un banco diera un $100\,\%$ anual pero lo repartiera en $n$ pagos, al final
+del año cada euro valdría $\left(1 + \frac1n\right)^n$: con $n = 1$, $2$; con $n = 10$, $2{,}5937\ldots$; con $n = 100$, $2{,}7048\ldots$; con $n = 1\,000$, $2{,}7169\ldots$ Los
+valores se acercan cada vez más a $e$, sin pasarlo. Aparece en todo crecimiento continuo y se estudia en [[mat-sucesiones-progresiones]] y
+en el cálculo.
 
 ## 3. Qué es un logaritmo
 
@@ -402,12 +469,25 @@ Para $b > 0$, $b \neq 1$ y $x > 0$:
 $$
 \log_b x = y \iff b^y = x .
 $$
-*Ejemplos:* $\log_2 8 = 3$ porque $2^3 = 8$; $\log_{10} 1\,000 = 3$; $\log_3 \frac19 = -2$ porque $3^{-2} = \frac19$; $\log_4 2 = \frac12$ porque $4^{1/2} = 2$.
+
+*Ejemplo resuelto 3.* $\log_2 8 = 3$ porque $2^3 = 8$; $\log_{10} 1\,000 = 3$; $\log_3 \frac19 = -2$ porque $3^{-2} = \frac19$; $\log_4 2 = \frac12$ porque $4^{1/2} = 2$;
+$\log_{1/2} 8 = -3$ porque $\left(\frac12\right)^{-3} = 8$.
 
 **Notación:** $\log x$ es el logaritmo **decimal** (base $10$) y $\ln x$ el **neperiano** (base $e$), las dos teclas de la calculadora.
 
 **Consecuencias inmediatas:** $\log_b 1 = 0$, $\log_b b = 1$, $\log_b b^k = k$ y $b^{\log_b x} = x$. No existen $\log_b 0$ ni logaritmos de negativos,
-porque $b^y$ siempre es positivo.
+porque $b^y$ siempre es positivo. Se excluye $b = 1$ porque $1^y = 1$ para todo $y$: no serviría para obtener otros números.
+
+> [!formal] Con rigor: por qué el logaritmo está bien definido
+> La definición necesita dos hechos sobre las potencias de base $b > 0$, $b \neq 1$, con exponente real $y$: (a) son **estrictamente monótonas**: si
+> $b > 1$ e $y < y'$, entonces $b^y < b^{y'}$ (porque $b^{y'} = b^y \cdot b^{y' - y}$ y una potencia de base mayor que $1$ con exponente positivo es mayor que $1$); si
+> $0 < b < 1$, el orden se invierte; (b) **toman todos los valores positivos**. El hecho (a) da la **unicidad**: dos exponentes distintos dan
+> potencias distintas, así que $b^u = b^v \Rightarrow u = v$. El hecho (b) da la **existencia**: para cada $x > 0$ hay un $y$ con $b^y = x$. El (b) se demuestra
+> con la continuidad, al estudiar estas expresiones como gráficas en [[mat-funciones-exponencial-logaritmica]]; aquí lo admitimos. $\blacksquare$
+
+*Ejemplo resuelto 4 (estimar sin calculadora).* Como $2^{10} = 1\,024 \approx 1\,000 = 10^3$, tomando logaritmos decimales, $10 \log 2 \approx 3$ y
+$\log 2 \approx 0{,}3$ (el valor real es $0{,}30102\ldots$). Y como $\log 8 = \log 2^3$, $\log 8 \approx 0{,}9$: $8$ está casi a la altura de $10$ en «escala de
+exponentes».
 
 ## 4. Propiedades
 
@@ -420,45 +500,117 @@ Para $x, y > 0$:
 $$
 \log_b(xy) = \log_b x + \log_b y, \qquad \log_b \frac xy = \log_b x - \log_b y, \qquad \log_b x^n = n \log_b x .
 $$
-*Ejemplos:* $\log 2 + \log 5 = \log 10 = 1$; $\log \frac{x^2 y}{z} = 2\log x + \log y - \log z$.
+En particular, $\log_b \frac1x = -\log_b x$ y $\log_b \sqrt[n]{x} = \frac1n \log_b x$.
 
-**¡Cuidado!** No hay propiedad para el logaritmo de una **suma**: $\log(x + y) \neq \log x + \log y$.
+**¡Cuidado!** No hay propiedad para el logaritmo de una **suma**: $\log(x + y) \neq \log x + \log y$ (con $x = y = 1$: $\log 2 \approx 0{,}301$, pero $\log 1 + \log 1 = 0$).
 
 > [!formal] Con rigor: demostración y cambio de base
-> Si $u = \log_b x$ y $v = \log_b y$, entonces $b^u = x$, $b^v = y$, y $xy = b^{u + v}$: por definición, $\log_b (xy) = u + v$. Igual, $x^n = b^{nu}$ da
-> $\log_b x^n = nu$. **Cambio de base:** si $y = \log_b x$, entonces $b^y = x$; tomando logaritmos en otra base $c$, $y \log_c b = \log_c x$, es decir
+> Sean $u = \log_b x$ y $v = \log_b y$, es decir, $b^u = x$ y $b^v = y$. **Producto:** $xy = b^u b^v = b^{u + v}$, luego, por definición, $\log_b (xy) = u + v$.
+> **Cociente:** $\frac xy = \frac{b^u}{b^v} = b^{u - v}$, luego $\log_b \frac xy = u - v$. **Potencia:** $x^n = (b^u)^n = b^{nu}$, luego $\log_b x^n = nu$ (vale para cualquier
+> exponente real $n$). **Cambio de base:** si $y = \log_b x$, entonces $b^y = x$; tomando logaritmos en otra base $c$ y usando la propiedad de la
+> potencia, $y \log_c b = \log_c x$. Como $b \neq 1$, $\log_c b \neq 0$ y se puede dividir:
 > $$
-> \log_b x = \frac{\log_c x}{\log_c b} ,
+> \log_b x = \frac{\log_c x}{\log_c b} . \qquad \blacksquare
 > $$
-> que permite calcular cualquier logaritmo con las teclas $\log$ o $\ln$: $\log_2 10 = \frac{\log 10}{\log 2} = 3{,}3219\ldots$ $\blacksquare$
+
+*Ejemplo resuelto 5.* $\log 2 + \log 5 = \log 10 = 1$; $\log_2 48 - \log_2 3 = \log_2 16 = 4$; $2\log 5 + \log 4 = \log(25 \cdot 4) = \log 100 = 2$.
+
+*Ejemplo resuelto 6 (desarrollar).* $\log \frac{x^2 y}{z} = 2\log x + \log y - \log z$, y $\log \sqrt{\frac{a^3}{10}} = \frac12(3\log a - 1)$.
+
+*Ejemplo resuelto 7 (con datos).* Con $\log 2 \approx 0{,}3010$ y $\log 3 \approx 0{,}4771$: $\log 12 = \log(2^2 \cdot 3) \approx 2 \cdot 0{,}3010 + 0{,}4771 = 1{,}0791$, y
+$\log 1{,}5 = \log \frac32 \approx 0{,}4771 - 0{,}3010 = 0{,}1761$.
+
+*Ejemplo resuelto 8 (cambio de base).* $\log_2 10 = \frac{\log 10}{\log 2} = \frac{1}{0{,}30102\ldots} = 3{,}3219\ldots$; con la tecla $\ln$ sale lo mismo:
+$\frac{\ln 10}{\ln 2} = \frac{2{,}302585\ldots}{0{,}693147\ldots} = 3{,}3219\ldots$
+
+*Ejemplo resuelto 9 (cuántas cifras).* Un entero $N$ con $k$ cifras cumple $10^{k-1} \le N < 10^k$, así que $k - 1 \le \log N < k$: tiene $k = \lfloor \log N \rfloor + 1$
+cifras, donde $\lfloor\ \rfloor$ es la parte entera. Para $2^{100}$: $\log 2^{100} = 100 \log 2 = 30{,}10\ldots$, así que tiene $31$ cifras, sin calcularlo.
 
 ## 5. Ecuaciones exponenciales
 
-Tienen la incógnita en un exponente. Tres técnicas:
+> [!practico]
+> Una ecuación exponencial tiene la incógnita arriba, en el exponente. La estrategia es siempre bajarla: si los dos lados son
+> potencias de la misma base, se comparan los exponentes; si no, se toman logaritmos, que convierten el exponente en un factor.
+
+Cuatro técnicas:
 
 1. **Misma base**: si se pueden escribir los dos miembros como potencias de la misma base, se igualan los exponentes (porque
-   $b^u = b^v \Rightarrow u = v$). *Ejemplo:* $2^{x} = 32 = 2^5 \Rightarrow x = 5$.
-2. **Tomando logaritmos**: $3^x = 20 \Rightarrow x \log 3 = \log 20 \Rightarrow x = \frac{\log 20}{\log 3} = 2{,}7268\ldots$
-3. **Cambio de variable**: si aparecen $b^{2x}$ y $b^x$, se llama $t = b^x$ (con $b^{2x} = t^2$). *Ejemplo:* $4^x - 6 \cdot 2^x + 8 = 0$; con $t = 2^x$,
-   $t^2 - 6t + 8 = 0$, $t = 2$ o $t = 4$, luego $x = 1$ o $x = 2$. Las soluciones $t \le 0$ se descartan ($2^x$ nunca lo es).
+   $b^u = b^v \Rightarrow u = v$, sección 3).
+2. **Factor común**: si aparecen $b^{x + 1}$, $b^x$, $b^{x - 1}$…, se escriben como $b \cdot b^x$, $b^x$, $\frac{b^x}{b}$ y se saca $b^x$ factor común.
+3. **Tomando logaritmos** en los dos miembros, cuando no hay una base común.
+4. **Cambio de variable**: si aparecen $b^{2x}$ y $b^x$, se llama $t = b^x$ (con $b^{2x} = t^2$). Las soluciones $t \le 0$ se descartan ($b^x$ nunca lo es).
+
+*Ejemplo resuelto 10 (misma base).* $2^{x - 1} = \frac18 = 2^{-3} \Rightarrow x - 1 = -3 \Rightarrow x = -2$. Y $8^x = 4$: $8 = 2^3$, $4 = 2^2$, así que $2^{3x} = 2^2$, $x = \frac23$.
+
+*Ejemplo resuelto 11 (factor común).* $3^{x + 1} + 3^x = 36$: $3 \cdot 3^x + 3^x = 4 \cdot 3^x = 36$, $3^x = 9 = 3^2$, $x = 2$. Comprobación: $27 + 9 = 36$ ✓.
+
+*Ejemplo resuelto 12 (logaritmos).* $3^x = 20 \Rightarrow x \log 3 = \log 20 \Rightarrow x = \frac{\log 20}{\log 3} = 2{,}7268\ldots$ Con bases distintas en los dos lados:
+$5 \cdot 2^x = 3^x$; tomando logaritmos, $\log 5 + x \log 2 = x \log 3$, $x(\log 3 - \log 2) = \log 5$, $x = \frac{\log 5}{\log 1{,}5} = 3{,}9693\ldots$
+
+*Ejemplo resuelto 13 (cambio de variable).* $4^x - 6 \cdot 2^x + 8 = 0$. Como $4^x = (2^2)^x = (2^x)^2$, con $t = 2^x$: $t^2 - 6t + 8 = 0$, $t = 2$ o $t = 4$, luego
+$x = 1$ o $x = 2$.
+
+*Ejemplo resuelto 14 (con descarte).* $4^x + 2^x - 6 = 0$. Con $t = 2^x$: $t^2 + t - 6 = 0$, $t = 2$ o $t = -3$. Como $2^x = -3$ es imposible, solo queda
+$2^x = 2$, $x = 1$. Comprobación: $4 + 2 - 6 = 0$ ✓.
 
 ## 6. Ecuaciones logarítmicas
 
-Se usan las propiedades para dejar un solo logaritmo en cada miembro, $\log_b A = \log_b B$, y se pasa a $A = B$ (o $\log_b A = k$ pasa a
-$A = b^k$). Como la ecuación inicial solo tiene sentido si **todos los argumentos son positivos**, hay que **comprobar** cada solución.
+> [!practico]
+> Una ecuación logarítmica tiene la incógnita dentro de un logaritmo. Se juntan los logaritmos con las propiedades hasta tener
+> uno solo a cada lado, y entonces se «quitan». La trampa: las propiedades se aplican como si todos los logaritmos existieran, y
+> al final puede salir un número para el que alguno no existe. Por eso **siempre** se comprueba.
 
-*Ejemplo:* $\log x + \log(x - 3) = 1$. Entonces $\log[x(x - 3)] = \log 10$, $x^2 - 3x - 10 = 0$, $x = 5$ o $x = -2$. Con $x = -2$ no existe $\log x$:
+Se usan las propiedades para dejar un solo logaritmo en cada miembro, $\log_b A = \log_b B$, y se pasa a $A = B$ (porque dos exponentes con la
+misma potencia son iguales, sección 3); o, si queda $\log_b A = k$, se pasa a $A = b^k$ por la definición. Como la ecuación inicial solo tiene
+sentido si **todos los argumentos son positivos**, hay que **comprobar** cada solución en la ecuación de partida.
+
+*Ejemplo resuelto 15.* $\log_5(x - 2) = 2 \Rightarrow x - 2 = 5^2 = 25 \Rightarrow x = 27$. Comprobación: $\log_5 25 = 2$ ✓.
+
+*Ejemplo resuelto 16.* $\log x + \log(x - 3) = 1$. Entonces $\log[x(x - 3)] = \log 10$, $x^2 - 3x - 10 = 0$, $x = 5$ o $x = -2$. Con $x = -2$ no existe $\log x$:
 se descarta. Solución: $x = 5$ (comprobación: $\log 5 + \log 2 = \log 10 = 1$ ✓).
+
+*Ejemplo resuelto 17 (con potencias).* $2\log x = 2\log(x - 1) + \log 4$. Con la propiedad de la potencia: $\log x^2 = \log\left[4(x - 1)^2\right]$, así que
+$x^2 = 4(x - 1)^2$. Entonces $x = 2(x - 1)$ o $x = -2(x - 1)$, es decir, $x = 2$ o $x = \frac23$. Con $x = \frac23$, $x - 1 < 0$ y no existe $\log(x - 1)$: se descarta.
+Solución: $x = 2$ (comprobación: $2\log 2 = \log 4$ y $2\log 1 + \log 4 = \log 4$ ✓).
+
+> [!formal] Con rigor: de dónde salen las soluciones falsas
+> Las propiedades del producto y de la potencia valen solo para argumentos positivos. Al pasar de $\log x + \log(x - 3)$ a $\log[x(x - 3)]$, la nueva
+> expresión existe también cuando $x$ y $x - 3$ son **los dos negativos** (su producto es positivo), y ahí la original no existe. Así se cuela
+> $x = -2$: es solución de $\log[x(x - 3)] = 1$, pero no de la ecuación de partida. Igual, $\log x^2$ existe para $x < 0$ y $2\log x$ no. El paso contrario,
+> $\log_b A = \log_b B \Rightarrow A = B$, sí es seguro (sección 3). $\blacksquare$
 
 ## 7. Problemas y escalas logarítmicas
 
-- **Tiempo para alcanzar un valor**: $C_0 (1 + \frac r{100})^t = M \Rightarrow t = \frac{\log(M / C_0)}{\log(1 + \frac r{100})}$. Si $t$ cuenta años completos, se redondea
-  hacia arriba.
-- **Semivida**: si queda la mitad cada $T$ años, queda una fracción $f$ al cabo de $t = T \cdot \frac{\log f}{\log \frac12}$ años. El carbono 14 tiene una
-  semivida de unos $5\,730$ años y sirve para datar restos orgánicos.
-- **Escalas logarítmicas**: cuando las cantidades van de muy pequeñas a enormes, se mide su logaritmo. El **pH** es
-  $-\log[\text{H}^+]$: el agua pura tiene pH $7$, y bajar una unidad de pH significa multiplicar por $10$ la acidez. Los decibelios y la
-  magnitud de los terremotos funcionan igual.
+**Tiempo para alcanzar un valor.** De $C_0 \left(1 + \frac r{100}\right)^t = M$, tomando logaritmos:
+$$
+t = \frac{\log(M / C_0)}{\log\left(1 + \frac r{100}\right)} .
+$$
+Si $t$ cuenta años completos, se redondea hacia arriba.
+
+*Ejemplo resuelto 18 (la pregunta del principio).* $1{,}04^x = 2 \Rightarrow x = \frac{\log 2}{\log 1{,}04} \approx \frac{0{,}30103}{0{,}017033} \approx 17{,}67$: el capital se duplica a
+lo largo del año $18$ (con $17$ años, $1{,}04^{17} \approx 1{,}948$; con $18$, $1{,}04^{18} \approx 2{,}026$). Una regla rápida conocida, la «regla del $72$», dice que con un
+$r\,\%$ anual el capital se duplica en unos $\frac{72}{r}$ años: $\frac{72}{4} = 18$. Funciona porque $\ln 2 = 0{,}693\ldots$ y, para porcentajes pequeños,
+$\ln\left(1 + \frac r{100}\right)$ es casi $\frac r{100}$ (con $r = 4$, $\ln 1{,}04 = 0{,}0392$): sale $t \approx \frac{69{,}3}{r}$, y se usa $72$ porque tiene muchos divisores y corrige
+en parte la aproximación.
+
+*Ejemplo resuelto 19.* $5\,000$ € al $4\,\%$ anual compuesto, ¿cuándo llegan a $8\,000$ €? $t = \frac{\log 1{,}6}{\log 1{,}04} = 11{,}98\ldots$: hacen falta $12$ años.
+
+**Semivida.** Si queda la mitad cada $T$ años, la cantidad es $C_0 \left(\frac12\right)^{t/T}$, y queda una fracción $f$ al cabo de $t = T \cdot \frac{\log f}{\log \frac12}$ años.
+
+*Ejemplo resuelto 20.* Un isótopo tiene una semivida de $30$ años. ¿Cuándo queda el $10\,\%$? $t = 30 \cdot \frac{\log 0{,}1}{\log 0{,}5} = 30 \cdot \frac{-1}{-0{,}30103} \approx 99{,}66$ años.
+
+*Ejemplo resuelto 21 (datación).* El carbono 14 tiene una semivida de unos $5\,730$ años. Si a un hueso le queda la cuarta parte del carbono 14
+que tenía, han pasado dos semividas: unos $11\,460$ años. (Si quedara una fracción que no sea una potencia de $\frac12$, se usa la fórmula.)
+
+**Escalas logarítmicas.** Cuando las cantidades van de muy pequeñas a enormes, se mide su logaritmo:
+
+- El **pH** es $-\log[\text{H}^+]$, donde $[\text{H}^+]$ es la concentración de iones hidrógeno en moles por litro. El agua pura a $25$ °C tiene pH $7$;
+  bajar una unidad de pH significa multiplicar por $10$ la concentración de $\text{H}^+$. *Ejemplo:* con $[\text{H}^+] = 10^{-3}$, pH $= 3$ (un líquido ácido, como
+  un refresco de cola).
+- El **nivel sonoro** en decibelios es $L = 10 \log \frac{I}{I_0}$, con $I_0$ la intensidad más débil que se oye. Sumar $10$ dB es multiplicar la intensidad
+  por $10$, y sumar unos $3$ dB es duplicarla ($10 \log 2 = 3{,}01$).
+- La **magnitud** de un terremoto sube $1$ cuando la amplitud de las ondas registradas se multiplica por $10$; la energía liberada se
+  multiplica entonces por unos $32$ ($10^{1{,}5} = 31{,}6\ldots$).
 
 ## 8. Errores típicos
 
@@ -467,22 +619,23 @@ se descarta. Solución: $x = 5$ (comprobación: $\log 5 + \log 2 = \log 10 = 1$ 
 - En $b^x = N$, «despejar» $x = \frac Nb$.
 - Confundir $\log x^2 = 2\log x$ (cierto para $x > 0$) con $(\log x)^2$.
 - En el cambio de variable, no descartar las $t$ negativas o deshacer mal el cambio.
+- Redondear hacia abajo un tiempo que tiene que contarse en años completos.
 
 ## 9. Resumen
 
 - Crecimiento exponencial $C_0 a^t$; las potencias de base positiva son siempre positivas; el número $e$.
-- $\log_b x = y \iff b^y = x$; $\log$ decimal, $\ln$ neperiano.
+- $\log_b x = y \iff b^y = x$, bien definido porque $b^y$ es estrictamente monótona y toma todos los valores positivos; $\log$ decimal, $\ln$ neperiano.
 - Producto $\to$ suma, cociente $\to$ resta, potencia $\to$ producto; cambio de base $\log_b x = \frac{\log x}{\log b}$.
-- Exponenciales: misma base, logaritmos o cambio de variable.
-- Logarítmicas: juntar, quitar logaritmos y comprobar el dominio.
-- Escalas logarítmicas: pH, decibelios, terremotos.
+- Exponenciales: misma base, factor común, logaritmos o cambio de variable.
+- Logarítmicas: juntar, quitar logaritmos y comprobar que existen todos.
+- Escalas logarítmicas: pH, decibelios, magnitud de los terremotos.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. La definición de logaritmo como exponente.
 2. Las tres propiedades y su demostración a partir de las potencias.
 3. La fórmula del cambio de base.
-4. Las tres técnicas para ecuaciones exponenciales.
+4. Las técnicas para ecuaciones exponenciales.
 5. Por qué hay que comprobar las soluciones de una ecuación logarítmica.
 
 ## Siguiente

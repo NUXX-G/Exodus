@@ -1,6 +1,6 @@
 # STATUS — Exodus v2
 
-Última actualización: 2026-11-22 · Rama de trabajo: **`v2`** · Plan: `docs/ROADMAP_V2.md`
+Última actualización: 2026-12-09 · Rama de trabajo: **`v2`** · Plan: `docs/ROADMAP_V2.md`
 
 Este archivo es el **panel de control** entre sesiones. Es corto a propósito: con él, más la sección de la fase actual
 del roadmap, una sesión nueva puede seguir trabajando sin leer nada más. Mantenlo corto: lo que sea historia va al
@@ -25,6 +25,25 @@ registro de sesiones (una línea) o a `docs/`.
 
 - **Fase actual**: FASE 9B — Troncal por temas (un nodo por tema, extenso). La FASE 10 queda en pausa tras el tramo 1 y se retoma por temas.
 - **Tarea actual**: 9B d) revisión independiente por bloques (la redacción de los 68 temas, 9B c, terminó el 2026-11-22).
+- **Estado al 2026-12-09 (léelo primero)**:
+  1. **Trabajo sin guardar**: la revisión del **bloque 2 (álgebra, temas 11-17)** está a medio aplicar en 7 archivos
+     de `vault/00-troncal/matematicas/` (`mat-ecuaciones-primer-grado`, `-segundo-grado`, `mat-exponenciales-logaritmos`,
+     `mat-expresiones-algebraicas`, `mat-inecuaciones`, `mat-polinomios-factorizacion`, `mat-sistemas-dos-incognitas`),
+     sin commit, sin regenerar y sin anotar en `docs/contenido/troncal-temas.md` §f. (Lo de CRLF era un error de
+     diagnóstico: todo el repo está en LF, ver decisión 22.) Revisa con `git diff` que lo aplicado es correcto, comprueba
+     con un revisor si faltan hallazgos del bloque, termínalo y guárdalo.
+  2. **Bloques revisados en 9B d**: solo el 4 (geometría). Faltan 11: 1, 2 (a medias), 3, 5-12.
+  3. ✅ (reparado el 2026-12-09) **`STATUS.md` estaba estropeado** desde la fase 8B (un reemplazo con `$` en la decisión 20): la decisión 20 está
+     cortada, §7, §8 y §9 aparecen dos veces (la primera copia, dentro de §6) y el registro de sesiones (§9) perdió
+     las filas de las fases 9, 10 y 9B. Repáralo **antes de nada**: reconstruye la decisión 20 a partir de un commit
+     anterior a la fase 8B (`git log -- STATUS.md`; `8e2273b` aún tiene un solo §9), deja una sola copia de §7-§9 y
+     rehaz las filas que faltan del registro con `git log --oneline` (una fila por sesión o por fase). Edita con la
+     herramienta Edit, no con reemplazos de cadenas que interpreten `$`.
+  4. **Orden a seguir**: 9B d (bloques que faltan) → 9B e → 9B f → **FASE 9C (demo para el portfolio, nueva)** →
+     FASE 10 replanificada por temas → 11-17 → 18 → fin del plan → `docs/APRENDIZAJE.md`. Ver la «Ampliación del
+     2026-12-09» en `docs/ROADMAP_V2.md` (calidad de las explicaciones y demo).
+  5. ✅ Trabajo cron «continúa con el roadmap» recreado el 2026-12-09 (minuto 17; caduca a los 30 días o al cerrar la
+     sesión: si `CronList` sale vacío, recréalo como dice §0, paso 6).
 - **Siguiente paso concreto**: FASE 9B d) revisión independiente por bloques (como en la FASE 9 d, ver `docs/contenido/troncal.md` §d para el método y el formato): un subagente revisor por bloque —aritmética (temas 1-10), álgebra (11-17), geometría (18-22), funciones, estadística y probabilidad (23-27 y 45-46), trigonometría y geometría analítica (28-34), cálculo (35-38), álgebra lineal y geometría del espacio (39-44), física de mecánica (47-54), física de ondas, calor, fluidos y óptica (55-59), electromagnetismo y física moderna (60-66), programación (67-68)—, que lea cada `.md` y su `.soluciones/<id>.spec.mjs` y busque errores de contenido, ejercicios ambiguos, respuestas mal calculadas, fugas y huecos de la escalera; aplicar los hallazgos válidos, regenerar con `ex-inject`, `vault:soluciones -- <id>`, `vault:check`, tests y commit por bloque; anotar en `docs/contenido/troncal-temas.md` una sección §d con los hallazgos y lo aplicado. Después e) reportes (`npm run reportes`) y f) cierre (checks, cobertura, `STATUS.md`, commit `v2: fase 9B completada`); luego FASE 10 replanificada por temas. Notas técnicas de la redacción (para retocar temas): ids nuevos `fis-fluidos-presion-flotacion` (57) y `fis-relatividad-bach` (64) porque `fis-fluidos` y `fis-relatividad-especial` ya eran nodos universitarios; los specs de programación (67-68) contrastan cada respuesta con Python real (`py`, `python3` o Docker) y escriben el código en línea como `@@...@@` dentro de `String.raw`; `registro-9b.cjs` ya usa una función como reemplazo (antes, un texto con dólares corrompió este archivo entre los temas 7 y 46; reparado el 2026-11-22 desde el commit `5dc66d2`).
 - **Pedido del usuario (2026-11-21), al final del plan**: README al día y una forma muy sencilla de añadir ramas nuevas (FASE 18 de `docs/ROADMAP_V2.md`). Estimación de tamaño final: unos 1100-1500 nodos (troncal ~100, matemáticas y física ~400, otras seis ramas ~100-150 cada una).
 - **Bloqueos**: `next build` (Turbopack) se cuelga desde el 2026-11-21 en «Creating an optimized production build» (1 núcleo al 100 %, >4 GB, sin escribir en `.next`); la última vez que terminó fue en el guardado del nodo 25 (de1f531, ya tardó >10 min). Mientras no se resuelva, guardar con `RAPIDO=1 bash scripts/dev/guardar.sh …` (vault:check, typecheck y tests sí corren). Pendiente: investigar en una sesión con memoria libre (¿crece el vault que se importa en el bundle?, probar `next build --webpack`).
@@ -53,7 +72,7 @@ registro de sesiones (una línea) o a `docs/`.
   **No cambiar ids de nodos ni de ejercicios.**
 - Sin IA durante el estudio, pistas graduales (3 niveles), markdown-first.
 - **No fusionar `v2` en `main`** ni abrir PR hacia `main`: lo decide el usuario.
-- Commits en español; terminan con `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` (lo pone `guardar.sh`).
+- Commits en español, sin líneas de atribución ni coautoría (desde el 2026-12-09 `guardar.sh` ya no las añade; decisión 25).
 
 ## 3. Lo que no está en el código
 
@@ -210,40 +229,38 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
    `getCoalescedEvents` (la captura del puntero se perdía al repintar y los movimientos rápidos se fundían en uno).
    Calculadora: el mismo CAS de los ejercicios, en el navegador, sin `eval`.
 20. **2026-11-20 · `vault:soluciones` completo (180 nodos, con Docker)** encontró 2 enunciados de la v1 estropeados por
-   una versión antigua de `ex-inject` que interpretaba `
-
-- Ninguna todavía. (Las ⛔ de la fase 1 se preguntarán al llegar a ellas.)
-
-## 8. Reportes «creo que esto está mal» pendientes
-
-- Ninguno (resumen con `DATABASE_PATH=<copia de la base> npm run -s reportes`; página `/reportes`).
-
-## 9. Registro de sesiones (una línea por sesión, la más reciente arriba)
-
-| Fecha | Qué se hizo | Commit |
-| --- | --- | --- |
-| 2026-11-20 | Fase 8C: comodidad de estudio: temporizador Pomodoro flotante (Alt+P) que anota cada bloque terminado en el nodo, modo concentración (f/Esc), atajos con ayuda (?), hoja de ejercicios imprimible por nodo (sin soluciones, con espacio para el desarrollo). Fin de la PARTE 1 (plataforma). | `v2: fase 8C completada` |
-| 2026-11-20 | Fase 8B: lienzo de dibujo en la Libreta (lápiz con presión, borrador de trazos, 6 colores, 4 grosores, deshacer/rehacer con Ctrl+Z/Ctrl+Y, cuadrícula), guardado vectorial y exportación a Obsidian como SVG (plugin 1.1); calculadora científica flotante en todas las páginas (Alt+C, grados/radianes, Ans, historial) con el CAS propio; arreglados 2 enunciados de la v1 | `v2: fase 8B completada` |
-| 2026-11-20 | Fase 8A: explicación en escalera (callouts práctico/formal con títulos propios y conmutador recordado), glosario por área (58 términos en 7 notas) resaltado en el texto con explicación al pasar el ratón, /glosario con búsqueda, aviso de tecnicismos usados antes de explicarse, documentado en PEDAGOGIA y AMPLIAR; ejemplo en mat-proporcionalidad-porcentajes (y corregida una fuga en su banco de repaso) | `v2: fase 8A completada` |
-| 2026-11-20 | Fase 8: objetivos recomendados en vault/_objetivos (6: acceso a la universidad, primero UNED con el plan oficial 2026-27, junior de sistemas, analista SOC 1, junior de IA, junior de robótica) con avance, semanas al ritmo elegido, ritmo necesario para una fecha y siguiente nodo, en /objetivos y en Inicio; tiempo de estudio opcional por nodo sumado en el heatmap; cómo crecer hasta el grado completo (AMPLIAR §3b); vault:soluciones compara los hitos marcados sin sus campos de código | `v2: fase 8 completada` |
-| 2026-11-20 | Fase 7: vault:check ampliado (renderiza cada variante, opción y banco; variantes repetidas, datos sin rellenar, huellas por tipo; avisos de fuentes sin capítulo o sección), vault:soluciones (doble comprobación de cada spec, vault sincronizado con el spec, variantes degeneradas: 6 corregidas), vault:cobertura (docs/contenido/cobertura.md); arreglado un wikilink falso en ia-pytorch | `v2: fase 7 completada` |
-| 2026-11-20 | Fase 6: simulacros y retos (kind: examen): items referenciados con variantes, cronómetro con entrega automática, guardado automático, modo papel, desarrollos con rúbrica tras entregar, retos encadenados, historial con mejor y media; 5 simulacros (ESO, Bachillerato mates y física, primero de grado mates, física de grado) y 5 retos finales por rama técnica | `v2: fase 6 completada` |
-| 2026-11-20 | Fase 5: prueba de nivel adaptativa por área (búsqueda binaria de la frontera en el orden de estudio, 2-3 preguntas por sonda, «No lo sé»), marcas «dominado por diagnóstico» que desbloquean sin completar y se quitan por nodo o área, /diagnostico con resultado y nodo por el que empezar | `v2: fase 5 completada` |
-| 2026-11-20 | Fase 4: tipo «código» con runner local (prueba.sh generado con las entradas del vault; Exodus solo guarda la huella del código), 132 hitos de 20 proyectos integrados (harness + stage), 3 ejercicios nuevos verificados contra referencias reales (bash+awk, Python en Docker): resumen de notas, gradiente logístico estable con gradient check, Verlet con deriva de energía | `v2: fase 4 completada` |
-| 2026-11-20 | Fase 3: tipo «desarrollo» (respuesta Markdown/LaTeX/código o en papel; solución modelo y rúbrica selladas que solo se muestran tras entregar; autopuntuación por criterios, 60 % para resolver; cuenta para dominio, repaso y diario de errores; exportación a Obsidian solo tras puntuarse); 4 desarrollos (cálculo, cinemática, inducción, informe de incidente) | `v2: fase 3 completada` |
-| 2026-11-20 | Fase 2: diario de errores (etiquetas y nota tras cada fallo, /errores con patrones, consejo y evolución), repaso ordenado por fallos recientes ponderados por tipo e intervalos frenados tras fallos de concepto, práctica intercalada de nodos dominados con filtro por área | `v2: fase 2 completada` |
-| 2026-11-20 | Fase 1: tipos de ejercicio (CAS en JS, unidades, matrices, opción, flag), variantes, banco de repaso, intentos con variante y tiempo, reportes y `/reportes`, vista previa, 9 nodos convertidos, e2e con Playwright | `v2: fase 1 completada` |
-| 2026-11-15 | Seguridad en v1: motor MathJax aparte para contenido de usuario (PR #210), fusionado en `v2` | merge de `main` |
-| 2026-11-15 | Urgente en v1: la instancia se quedaba sin memoria (fuga de MathJax) y los nodos pesaban 2,4 MB. PR #209 en `main`, fusionado en `v2` | merge de `main` |
-| 2026-11-15 | Paso 0: rama `v2`, `docs/ROADMAP_V2.md`, `STATUS.md` nuevo, `docs/HISTORIAL_V1.md`, `scripts/dev/`, `CLAUDE.md` | `v2: fase 0 completada` |
-` como patrón de reemplazo (`prog-powershell-batch`,
-   `prog-unix-texto`); reinyectados (respuestas iguales, progreso intacto).
+   una versión antigua de `ex-inject` que interpretaba el patrón «dólar + comilla simple» como patrón de reemplazo de
+   `String.replace` («el texto que sigue a la coincidencia»): en `prog-powershell-batch` y `prog-unix-texto` desaparecía
+   el dólar final de una expresión regular entre comillas simples. Reinyectados (respuestas iguales, progreso intacto).
+   *Reconstruida el 2026-12-09* a partir del arreglo de esos dos nodos en el commit `6750a82`: el mismo patrón corrompió
+   este archivo al escribir esta decisión (metió una copia de §7-§9 dentro de §6). Lección: en los scripts de parche,
+   el reemplazo es siempre una función, nunca un texto.
 
 21. **2026-11-20 · Fase 8C: qué funciones de comodidad.** Elegidas: (1) temporizador Pomodoro flotante que anota el
    tiempo en el nodo donde estás (alimenta el heatmap y el ritmo de los objetivos); (2) modo concentración en el nodo;
    (3) hoja de ejercicios imprimible por nodo (practicar en papel, como el examen de la UNED); (4) atajos de teclado con
    ayuda en «?». Descartadas aquí porque las cubre la tarea en cola `docs/APRENDIZAJE.md` (priming, modo estudio con
    bloques y reconstrucción, tarjetas de datos, quiz, socrático): no duplicar; esa tarea reutilizará el temporizador.
+22. **2026-12-09 · Saltos de línea: se deja todo en LF.** `git ls-files --eol` muestra `i/lf w/lf` en todo el vault
+   (también en los temas sin tocar) y `core.autocrlf=true` con `* text=auto`: git guarda LF pase lo que pase. La nota
+   «vuelve a dejarlos en CRLF» partía de un diagnóstico equivocado; convertir solo 7 archivos los haría distintos del
+   resto sin ningún efecto en el commit.
+23. **2026-12-09 · Listón de la revisión 9B d (ampliación del 2026-12-09, confirmado por el usuario).** No basta con
+   corregir errores: el contenido debe igualar o superar a un buen profesor universitario explicándolo en persona. El
+   revisor comprueba también la escalera (arranque en lenguaje llano con ejemplos reales, subida sin saltos, ningún
+   término sin explicar, formal completo con definiciones, demostraciones y notación) y las secciones que no llegan se
+   **reescriben**, aunque sean largas. *Por qué*: los 68 temas se escribieron antes de esa ampliación; ir más despacio es
+   preferible a que algo quede flojo (lo pidió el usuario).
+24. **2026-12-09 · FASE 9C: se programa y se prueba en local; no se despliega.** El despliegue en el VPS
+   (`deploy.sh`) lo hace el usuario. *Por qué*: el VPS tiene cuentas reales de amigos; publicar ahí es una acción
+   externa que decide él. Antes de la 9C se investiga el cuelgue de `next build` (la demo necesita build y e2e).
+25. **2026-12-09 · Commits sin atribución.** `guardar.sh` ya no añade `Co-Authored-By`. *Por qué*: instrucción del
+   sistema de no añadir líneas de atribución a los commits.
+26. **2026-12-09 · Bloque 2 (álgebra, temas 11-17) reescrito y guardado antes de la segunda revisión.** Los 7 cuerpos
+   se reescribieron (ejemplos verificados con scripts en el scratchpad) y los 7 specs tienen ya 15-17 ejercicios
+   graduados, con los hallazgos del primer revisor aplicados y reinyectados. *Pendiente*: segunda revisión independiente
+   del bloque, anotarlo en `docs/contenido/troncal-temas.md` §f y cerrar el bloque. *Por qué se guarda antes*: se
+   agotó el uso de la sesión y no se debe perder el trabajo.
 
 ## 7. Preguntas abiertas
 
@@ -257,6 +274,14 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
 
 | Fecha | Qué se hizo | Commit |
 | --- | --- | --- |
+| 2026-12-09 | Arranque tras la pausa: `STATUS.md` reparado (decisión 20 reconstruida, una sola copia de §7-§9, registro rehecho con `git log`); tarea cron recreada; ampliación del 2026-12-09 (calidad de las explicaciones y FASE 9C, demo para el portfolio) en el roadmap | (en curso) |
+| 2026-11-22 | Fase 9B d: revisión independiente del bloque 4 (geometría, temas 18-22): 18 hallazgos aplicados | `1b34e8d` |
+| 2026-11-21/22 | Fase 9B c: redacción de los 68 temas del troncal (46 de matemáticas, 20 de física, 2 de programación), un commit por tema; `STATUS.md` reparado del primer reemplazo con dólares | `5d2bee7` … `9766bf7` |
+| 2026-11-21 | Decisión del usuario: un nodo por tema, extenso (FASE 9B; la FASE 10 se replanifica por temas). Fase 9B a-b: mapa y plan de 68 nodos de tema; FASE 18 añadida (README y ampliación sencilla de ramas) | `9c9b1b4`, `de20e33`, `c0ce6bb` |
+| 2026-11-21 | Fase 10 a-b (mapa y plan con las guías UNED del grado y del máster) y tramo 1 (11 nodos: lógica, conjuntos, discreta, álgebra lineal I y II, análisis real, cálculo II, multivariable, geometría euclídea, probabilidad, inferencia) y un nodo del tramo 2 (`mat-geometrias-lineales`); en pausa por la FASE 9B | `1439b7b` … `c2e963e` |
+| 2026-11-20/21 | Fase 9: troncal de 31 nodos en escalera (mapa con Marea Verde y OpenStax, 8 nodos nuevos), revisión independiente en 3 bloques (59 hallazgos, 58 aplicados), cierre con 392 ejercicios con variantes en el vault | `v2: fase 9 completada` |
+| 2026-11-20 | Fase 8C: comodidad de estudio: temporizador Pomodoro flotante (Alt+P) que anota cada bloque terminado en el nodo, modo concentración (f/Esc), atajos con ayuda (?), hoja de ejercicios imprimible por nodo (sin soluciones, con espacio para el desarrollo). Fin de la PARTE 1 (plataforma). | `v2: fase 8C completada` |
+| 2026-11-20 | Fase 8B: lienzo de dibujo en la Libreta (lápiz con presión, borrador de trazos, 6 colores, 4 grosores, deshacer/rehacer con Ctrl+Z/Ctrl+Y, cuadrícula), guardado vectorial y exportación a Obsidian como SVG (plugin 1.1); calculadora científica flotante en todas las páginas (Alt+C, grados/radianes, Ans, historial) con el CAS propio; arreglados 2 enunciados de la v1 | `v2: fase 8B completada` |
 | 2026-11-20 | Fase 8A: explicación en escalera (callouts práctico/formal con títulos propios y conmutador recordado), glosario por área (58 términos en 7 notas) resaltado en el texto con explicación al pasar el ratón, /glosario con búsqueda, aviso de tecnicismos usados antes de explicarse, documentado en PEDAGOGIA y AMPLIAR; ejemplo en mat-proporcionalidad-porcentajes (y corregida una fuga en su banco de repaso) | `v2: fase 8A completada` |
 | 2026-11-20 | Fase 8: objetivos recomendados en vault/_objetivos (6: acceso a la universidad, primero UNED con el plan oficial 2026-27, junior de sistemas, analista SOC 1, junior de IA, junior de robótica) con avance, semanas al ritmo elegido, ritmo necesario para una fecha y siguiente nodo, en /objetivos y en Inicio; tiempo de estudio opcional por nodo sumado en el heatmap; cómo crecer hasta el grado completo (AMPLIAR §3b); vault:soluciones compara los hitos marcados sin sus campos de código | `v2: fase 8 completada` |
 | 2026-11-20 | Fase 7: vault:check ampliado (renderiza cada variante, opción y banco; variantes repetidas, datos sin rellenar, huellas por tipo; avisos de fuentes sin capítulo o sección), vault:soluciones (doble comprobación de cada spec, vault sincronizado con el spec, variantes degeneradas: 6 corregidas), vault:cobertura (docs/contenido/cobertura.md); arreglado un wikilink falso en ia-pytorch | `v2: fase 7 completada` |

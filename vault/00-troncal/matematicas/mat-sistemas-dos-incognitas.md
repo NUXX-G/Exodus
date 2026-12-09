@@ -184,18 +184,18 @@ exercises:
     type: numero
     sig: 10
     prompt: |
-      Las edades de un padre y su hijo suman hoy ${{S}}$ años. Dentro de ${{t}}$ años, el padre tendrá {{k}} de la edad del hijo. ¿Cuántos
+      Las edades de un padre y su hijo suman hoy ${{S}}$ años. Dentro de ${{t}}$ años, el padre tendrá {{k}} la edad del hijo. ¿Cuántos
       años tiene hoy el hijo?
     variants:
-      - values: {"S":48,"t":6,"k":"el doble"}
+      - values: {"S":48,"t":6,"k":"el doble de"}
         answers: ["sha256:ce7f1499f5dd53e6f240f1265d21159c919a9c1b2fdeefc430002e58582644e9","sha256:e2f62f0d5e3b5ceccd0f647a2d45390e0fefdc3eb480a54a6d602e6e73e7367d","sha256:47dacdb1422ba728ae1235f1010ad8ce7bc3e8c27c9a438c8d141acefa4eaae8"]
-      - values: {"S":52,"t":4,"k":"el triple"}
+      - values: {"S":52,"t":4,"k":"el triple de"}
         answers: ["sha256:41b4e28785ca78ff48b8fb750920bcd749def7b3e98ccc19717a1f1f1ae25169","sha256:cbc9c3c00c8b3f2ce11d3f1527522165891f6c56cdc39a29fcbcbca7fa632b49","sha256:f539019633f31a6fef91d0d78659ba25976636e8a0b8f696dc5d8154c4b3535a"]
-      - values: {"S":71,"t":5,"k":"el doble"}
+      - values: {"S":71,"t":5,"k":"el doble de"}
         answers: ["sha256:b1c4eebab744d9d9830434161c01ae4399c538ebcebc763c6096ff33503ab8d9","sha256:1552d47f42cebbd375d3f346ded798dde035e5eb44b274cdcae48a862326d709","sha256:cc2940be550ed70cc8921204db1adb108eb64162f65234fa5e09e45b6e2f4d45"]
-      - values: {"S":46,"t":10,"k":"el doble"}
+      - values: {"S":46,"t":10,"k":"el doble de"}
         answers: ["sha256:27ec8e9355bfcfc68b8a8da23c743450fbd63e83e3d2fc2401d7e7fafe444f2b","sha256:c68c75e77a48f41946c75129354b426901254f8603b7f66c962329e05e31dfb7","sha256:e6ef2b310f29c98c3b09458322f004e0f6af4332b41f9069c58916c5feed3f43"]
-      - values: {"S":56,"t":2,"k":"el cuádruple"}
+      - values: {"S":56,"t":2,"k":"el cuádruple de"}
         answers: ["sha256:80363fd18ff1dfebe94bfa67dd7a0b031cd09aebf8d9f7cf4ace2198a4201c02","sha256:1999d637424cbf89d7f6b3d6d5bf5807e677c1ca589ec4d313693e4dc9943611","sha256:22dba33e512ff7409bae5b974e4dde0073444722f3e1101344bf46b07209865a"]
       - values: {"S":63,"t":7,"k":"dos veces y media"}
         answers: ["sha256:bdc24fc38745eda2d8b5798390fa0232a5a49d0af38f7942218e6c2b331cc32a","sha256:2539825ea50d3924fa781de76a0713d480478f0599f4a5135da0444c3d8d8328","sha256:dcc2e74ef5c7e6d1370d5baa430ae67a6fb637725eeaaa03c81060f538e6a677"]
@@ -218,6 +218,60 @@ exercises:
         answers: ["sha256:a3038bbc4cc50b09398e37fd478b35c3f1f2b3bb1a496179bfc02fe135dfbf4b","sha256:ce9b7cd0c958d6d9dc9e12cac76babe57874bba902fb4001ffe4e2e5bd38ca4c","sha256:f2af846c87eabd2051ccfcd1265f3af0e18ddcfc5491884e42de954b63e89df0"]
       - values: {"s":12,"d":36}
         answers: ["sha256:b079c9555e0ad50944792c6bba45342863cf066a6476c5bc0525dd9983e67726","sha256:cd1ef71cf8692d1819e64549a440adc3ade3161dcdcade86235f6a07e2b700f4","sha256:3a5420d2dcae37c35e23bc5bdea5962e376175bbf8bb3de6830635fbd54ec6d2"]
+  - id: sistema-con-denominadores
+    tier: 2
+    prompt: |
+      Resuelve el sistema $\left\{\begin{array}{l} \dfrac{x}{{{p}}} + \dfrac{y}{{{q}}} = {{c}} \\ {{e2}} \end{array}\right.$ (quita primero los denominadores).
+      Respuesta: `x;y`.
+    variants:
+      - values: {"p":2,"q":5,"c":"3","e2":"x - y = -1"}
+        answers: ["sha256:37aa7858d15e526023c427fea4c89851844c80d860819a6f2f7b889d1539d0a2"]
+      - values: {"p":3,"q":4,"c":"1","e2":"x + 2y = -7"}
+        answers: ["sha256:af9f18b0fc82d3ecad400fbb1a4df19c44fc3df76e47fd8855da86074b036d0b"]
+      - values: {"p":4,"q":3,"c":"0","e2":"x + y = -2"}
+        answers: ["sha256:7b2d49cef6b2e8ca5b402caf780c5c477fe2507243b46ec688e870cdbe9274dc"]
+      - values: {"p":5,"q":2,"c":"4","e2":"x - 3y = -2"}
+        answers: ["sha256:f9cff6fb1acea9d8dfa8fe5a5a0ef0e584f36099f5fd1b91d620d5091c23494c"]
+      - values: {"p":6,"q":4,"c":"4","e2":"x - y = 4"}
+        answers: ["sha256:da5b8f8124b28468af5a28dcdca673cdf848363913b9c931d8346a88d8fa8d59"]
+      - values: {"p":3,"q":2,"c":"3","e2":"x + 3y = 24"}
+        answers: ["sha256:0a0c8be20d538ecadda7acc3706fa3926e31b1484a2f4fe12d7aa637918f004d"]
+  - id: sistema-con-parentesis
+    tier: 2
+    prompt: |
+      Resuelve el sistema $\left\{\begin{array}{l} {{e1}} \\ {{e2}} \end{array}\right.$ (quita primero los paréntesis y ordena cada ecuación como
+      $ax + by = c$). Respuesta: `x;y`.
+    variants:
+      - values: {"e1":"3(x - 1) + 2(y + 4) = 13","e2":"(x + 2) - (y - 3) = 6"}
+        answers: ["sha256:4f40b4a9de5bc65c1e2de0a3645d117978097dde8d2abca26d171dd7de985436"]
+      - values: {"e1":"2(x + 3) - (y + 1) = -2","e2":"4(x - 2) + 3(y + 1) = 6"}
+        answers: ["sha256:dda4ad566be33890416fd31aa7ad4f49af3898a0b8b5cc9bcb649ba8f00367fb"]
+      - values: {"e1":"-2(x + 1) + 3(y - 2) = -20","e2":"(x - 4) + 2(y + 1) = -3"}
+        answers: ["sha256:6556fc79cd5eeea33cdfb7bbdaff390983e7d5cbb965cae4258e94e638960faf"]
+      - values: {"e1":"4(x - 3) - 2(y + 5) = -2","e2":"3(x + 1) + (y - 6) = 12"}
+        answers: ["sha256:23aeccd16b491403d2060a26d5d422f564c816c185fa695d26a896a266496bb9"]
+      - values: {"e1":"(x + 5) - 3(y + 2) = -23","e2":"2(x - 1) + 5(y - 4) = 0"}
+        answers: ["sha256:05e6d5f03ef2176b07e7c58f65ec40696c3d596dec74525863606f9a35b31f43"]
+      - values: {"e1":"6(x - 2) + (y + 7) = 16","e2":"-(x + 3) + 4(y - 1) = -23"}
+        answers: ["sha256:797d51480bf41ed921b2763a2c61f089d94da2c1d0d7adea3df77c741a061063"]
+  - id: tarifas-que-coinciden
+    tier: 2
+    prompt: |
+      La tarifa A cuesta ${{F1}}$ € fijos más ${{p1}}$ € por cada uso; la tarifa B, ${{F2}}$ € fijos más ${{p2}}$ € por uso. Plantea un sistema
+      con $n$ (usos) y $y$ (coste) y di para cuántos usos cuestan lo mismo y cuánto cuestan entonces. Respuesta: `usos;coste`.
+    variants:
+      - values: {"F1":30,"p1":"5","F2":"10","p2":"9"}
+        answers: ["sha256:20816c03d686ebc14a90b9680a3b02b1f6c223051208c41c135311fd3430b6b0"]
+      - values: {"F1":25,"p1":"2","F2":"5","p2":"4{,}5"}
+        answers: ["sha256:eb16da1a1f7e349aac521dd862eeca3760a14562df7c5df37aa74c2403f20f04"]
+      - values: {"F1":40,"p1":"3","F2":"16","p2":"7"}
+        answers: ["sha256:0ed8b686a422bd53f7ff936cc167a02b9e0613d722770ddd2ef61fe8050327f7"]
+      - values: {"F1":12,"p1":"0{,}5","F2":"4{,}5","p2":"0{,}8"}
+        answers: ["sha256:77d1ce2ef3a36f6d8f5cb9c9a43f0a1755e33cec8ab39ff973ef48a9404ff517"]
+      - values: {"F1":50,"p1":"10","F2":"20","p2":"16"}
+        answers: ["sha256:6420a2ea6aa6e4b2d4d876a3b5b16b43f09b5136a891c1d4382eadabb6ae1f18"]
+      - values: {"F1":18,"p1":"1{,}5","F2":"6","p2":"3"}
+        answers: ["sha256:8daf160dd7734907bd533aff255cb15b7bea4edc90d429d26a7a07b52b77524b"]
   - id: tres-tipos-graficamente
     tier: 2
     type: desarrollo
@@ -337,18 +391,19 @@ exercises:
 «En un corral hay $20$ animales entre gallinas y conejos, y en total tienen $56$ patas. ¿Cuántos hay de cada?» Aquí hay **dos** cosas
 desconocidas y **dos** informaciones. Se puede plantear con una sola letra, pero es más natural usar dos, $x$ gallinas e $y$ conejos, y
 escribir dos ecuaciones: $x + y = 20$ y $2x + 4y = 56$. Eso es un **sistema**. Este nodo enseña los tres métodos clásicos para
-resolverlos, qué significan gráficamente, por qué a veces no hay solución o hay infinitas, y cómo plantear problemas con dos
-incógnitas.
+resolverlos y por qué funcionan, qué significan gráficamente, por qué a veces no hay solución o hay infinitas, y cómo plantear
+problemas con dos incógnitas.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Comprobar si un par de números es solución de un sistema.
-2. Resolver sistemas por sustitución, igualación y reducción, y elegir el método más cómodo.
-3. Interpretar un sistema como dos rectas y su solución como el punto de corte.
-4. Clasificar un sistema (determinado, indeterminado o incompatible) mirando sus coeficientes.
-5. Plantear y resolver problemas con dos incógnitas.
+2. Explicar qué transformaciones convierten un sistema en otro equivalente, y demostrarlo.
+3. Resolver sistemas por sustitución, igualación y reducción, y elegir el método más cómodo.
+4. Representar cada ecuación como una recta e interpretar la solución como el punto de corte.
+5. Clasificar un sistema (determinado, indeterminado o incompatible) mirando sus coeficientes, también cuando uno es un parámetro.
+6. Plantear y resolver problemas con dos incógnitas: objetos de dos tipos, precios, mezclas, edades, cifras y geometría.
 
 ## Qué debes dominar antes
 
@@ -364,10 +419,11 @@ Al terminar sabrás:
 ## 1. Para qué sirve
 
 - **Problemas con dos cantidades desconocidas**: precios de dos productos, entradas de dos tipos, mezclas, edades de dos personas.
-- **Economía**: el punto de equilibrio entre oferta y demanda, o el momento en que dos tarifas cuestan lo mismo.
+- **Economía y decisiones**: el momento en que dos tarifas cuestan lo mismo (a partir de ahí conviene la otra), o el precio al que la
+  cantidad que se ofrece de un producto iguala a la que se pide.
 - **Ciencias**: dos móviles que se encuentran, mezclas químicas, circuitos con dos corrientes desconocidas ([[ing-electricidad-basica]]).
-- **Puerta de entrada** a los sistemas grandes con muchas incógnitas, que se resuelven con las mismas ideas
-  (el tema `mat-sistemas-lineales`).
+- **Puerta de entrada** a los sistemas con muchas incógnitas, que se resuelven con las mismas ideas
+  ([[mat-sistemas-lineales-bachillerato]]).
 
 ## 2. Qué es un sistema y qué es una solución
 
@@ -376,21 +432,58 @@ Al terminar sabrás:
 > segunda información descarta casi todas: de esos pares, solo uno cumple también lo de las patas. El sistema pide las dos cosas
 > **a la vez**.
 
+Una **ecuación lineal con dos incógnitas** es una igualdad de la forma $ax + by = c$, con $a$, $b$, $c$ números y $a$, $b$ no nulos a la vez
+(«lineal» significa que las incógnitas aparecen con exponente $1$ y sin multiplicarse entre sí). Tiene **infinitas** soluciones: si
+$b \neq 0$, para cada valor de $x$ que se elija hay un único $y$, que es $y = \frac{c - ax}{b}$. Por ejemplo, las de $2x + y = 7$ se pueden tabular:
+
+| $x$ | $0$ | $1$ | $2$ | $3$ | $-1$ |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| $y = 7 - 2x$ | $7$ | $5$ | $3$ | $1$ | $9$ |
+
 Un **sistema de dos ecuaciones lineales con dos incógnitas** es
 $$
 \left\{\begin{array}{l} ax + by = c \\ a'x + b'y = c' \end{array}\right.
 $$
-(«lineal» significa que las incógnitas aparecen con exponente $1$ y sin multiplicarse entre sí). Una **solución** es un par de números
-$(x, y)$ que cumple **las dos** ecuaciones. *Ejemplo:* en $x + y = 10$, $x - y = 2$, el par $(6, 4)$ es solución ($6 + 4 = 10$ y $6 - 4 = 2$);
-el par $(7, 3)$ cumple la primera pero no la segunda, así que no lo es.
+y una **solución** del sistema es un par de números $(x, y)$ que cumple **las dos** ecuaciones a la vez. *Ejemplo:* en $x + y = 10$,
+$x - y = 2$, el par $(6, 4)$ es solución ($6 + 4 = 10$ y $6 - 4 = 2$); el par $(7, 3)$ cumple la primera pero no la segunda, así que no lo es.
+**Resolver** el sistema es encontrar **todas** sus soluciones.
 
-## 3. Los tres métodos
+## 3. Sistemas equivalentes: por qué funcionan los métodos
+
+> [!practico]
+> Igual que con una ecuación se pueden hacer cosas a los dos lados sin cambiar la solución, con un sistema se pueden hacer
+> «movimientos» que no cambian sus soluciones. Hay tres, y los tres métodos de la sección 4 no son más que formas de combinarlos
+> para quedarse con una ecuación de una sola incógnita.
+
+Dos sistemas son **equivalentes** si tienen exactamente las mismas soluciones. Un sistema se transforma en otro equivalente:
+
+1. **Cambiando una ecuación por otra equivalente** a ella (con las reglas de [[mat-ecuaciones-primer-grado]]: sumar lo mismo a los dos
+   miembros, multiplicar los dos por un número no nulo, despejar…).
+2. **Sumando a una ecuación un múltiplo de la otra** (miembro a miembro) y dejando la otra como estaba.
+3. **Sustituyendo**: si una ecuación dice $x = E$ (con $E$ una expresión en $y$), se puede cambiar $x$ por $E$ en la otra ecuación.
+
+> [!formal] Con rigor: las tres transformaciones conservan las soluciones
+> Sea el sistema $\{E_1: A_1 = B_1,\ E_2: A_2 = B_2\}$, donde $A_i$ y $B_i$ son expresiones en $x$ e $y$.
+>
+> - **(1)** Si $E_1'$ tiene las mismas soluciones que $E_1$, un par cumple $E_1$ y $E_2$ si y solo si cumple $E_1'$ y $E_2$.
+> - **(2)** Sea $\lambda$ un número y $E_2'$ la ecuación $A_2 + \lambda A_1 = B_2 + \lambda B_1$. Si un par cumple $E_1$ y $E_2$, sumando miembro a
+>   miembro $E_2$ con $\lambda$ veces $E_1$ (números iguales sumados a números iguales) cumple $E_2'$. Recíprocamente, si cumple $E_1$ y
+>   $E_2'$, restando a $E_2'$ $\lambda$ veces $E_1$ se recupera $E_2$. Ojo: la ecuación de la que se suma el múltiplo, $E_1$, **se conserva**;
+>   si se descartaran las dos ecuaciones originales y solo quedara $E_2'$, se perderían condiciones.
+> - **(3)** Si $E_1$ es $x = E(y)$, un par $(x_0, y_0)$ cumple $E_1$ si y solo si $x_0 = E(y_0)$; y en ese caso cumple $E_2$ si y solo si cumple
+>   $E_2$ con $x$ cambiado por $E(y)$, porque en ese par las dos cosas valen lo mismo. Así $\{x = E,\ E_2\}$ es equivalente a $\{x = E,\ E_2[x := E]\}$,
+>   y la segunda ecuación ya solo tiene la incógnita $y$. $\blacksquare$
+>
+> Una consecuencia práctica: al terminar se obtiene un sistema equivalente tan sencillo como $\{x = 3,\ y = 2\}$, cuya única solución se
+> lee directamente; por equivalencia, es la única solución del sistema de partida.
+
+## 4. Los tres métodos
 
 > [!practico]
 > Los tres métodos persiguen lo mismo: conseguir una ecuación con **una sola** incógnita, que ya sabes resolver. Cambia solo la
 > manera de hacer desaparecer la otra. Ninguno es «el bueno»: se elige el que menos cuentas pida.
 
-Se resuelve el mismo sistema por los tres métodos: $\left\{\begin{array}{l} 2x + 3y = 12 \\ x - y = 1 \end{array}\right.$
+Primero se resuelve el mismo sistema por los tres métodos, para compararlos: $\left\{\begin{array}{l} 2x + 3y = 12 \\ x - y = 1 \end{array}\right.$
 
 **Sustitución.** Se despeja una incógnita en una ecuación y se sustituye en la otra. De la segunda, $x = 1 + y$. En la primera:
 $2(1 + y) + 3y = 12$, $5y = 10$, $y = 2$. Y $x = 1 + 2 = 3$. Conviene cuando una incógnita tiene coeficiente $1$ o $-1$.
@@ -404,56 +497,134 @@ y el que se generaliza a sistemas grandes (método de Gauss).
 
 **Siempre:** comprobar en las **dos** ecuaciones iniciales: $2 \cdot 3 + 3 \cdot 2 = 12$ ✓ y $3 - 2 = 1$ ✓.
 
-## 4. Interpretación gráfica
+### Más ejemplos de cada método
+
+*Ejemplo resuelto 1 (sustitución).* $\left\{\begin{array}{l} 3x - y = 7 \\ 5x + 2y = 19 \end{array}\right.$ La $y$ de la primera tiene coeficiente $-1$: se despeja,
+$y = 3x - 7$, y se sustituye en la segunda **con paréntesis**: $5x + 2(3x - 7) = 19$, $5x + 6x - 14 = 19$, $11x = 33$, $x = 3$. Entonces $y = 9 - 7 = 2$.
+Comprobación: $9 - 2 = 7$ ✓ y $15 + 4 = 19$ ✓.
+
+*Ejemplo resuelto 2 (sustitución, quitando antes denominadores).* $\left\{\begin{array}{l} \frac x2 + \frac y3 = 4 \\ x - y = 3 \end{array}\right.$ Multiplicando la
+primera por $6$ (regla 1): $3x + 2y = 24$. De la segunda, $x = 3 + y$: $3(3 + y) + 2y = 24$, $9 + 5y = 24$, $y = 3$, $x = 6$. Comprobación en las
+iniciales: $3 + 1 = 4$ ✓ y $6 - 3 = 3$ ✓.
+
+*Ejemplo resuelto 3 (igualación).* $\left\{\begin{array}{l} 2x + y = 1 \\ 4x - y = 11 \end{array}\right.$ Despejando $y$ en las dos: $y = 1 - 2x$ e $y = 4x - 11$.
+Igualando: $1 - 2x = 4x - 11$, $12 = 6x$, $x = 2$, e $y = 1 - 4 = -3$. Comprobación: $4 - 3 = 1$ ✓ y $8 + 3 = 11$ ✓. (Aquí la reducción también era
+inmediata: sumando las dos ecuaciones, $6x = 12$.)
+
+*Ejemplo resuelto 4 (reducción multiplicando las dos ecuaciones).* $\left\{\begin{array}{l} 3x + 4y = 10 \\ 5x - 6y = 4 \end{array}\right.$ Para eliminar $y$
+se busca un múltiplo común de $4$ y $6$, el $12$: la primera por $3$ y la segunda por $2$, $9x + 12y = 30$ y $10x - 12y = 8$. Sumando: $19x = 38$, $x = 2$.
+En la primera: $6 + 4y = 10$, $y = 1$. Comprobación en la segunda: $10 - 6 = 4$ ✓.
+
+*Ejemplo resuelto 5 (reducción restando; solución con fracciones).* $\left\{\begin{array}{l} 4x + 3y = 5 \\ 4x - y = 13 \end{array}\right.$ Los coeficientes de $x$
+ya son iguales: restando la segunda a la primera (es sumar la segunda multiplicada por $-1$), $4y = -8$, $y = -2$. En la segunda: $4x + 2 = 13$,
+$x = \frac{11}{4}$. Comprobación en la primera: $11 - 6 = 5$ ✓.
+
+**Cómo elegir:** si una incógnita tiene coeficiente $\pm 1$, sustitución; si las dos ecuaciones vienen como $y = \dots$, igualación; en los
+demás casos, reducción. Antes de empezar, conviene «limpiar» cada ecuación: quitar paréntesis y denominadores y pasar las incógnitas a
+un lado y los números al otro.
+
+## 5. Interpretación gráfica
 
 > [!practico]
-> Todos los pares $(x, y)$ que cumplen una ecuación lineal, dibujados en unos ejes, forman una **recta**. La solución del sistema es
-> el punto que está en las dos rectas: donde se cruzan. Si dibujas bien las rectas, puedes leer la solución en el papel.
+> Todos los pares $(x, y)$ que cumplen una ecuación lineal, dibujados en unos ejes, forman una **recta**. Para dibujarla basta con dos
+> puntos: se da un valor a $x$, se calcula $y$, y se repite con otro valor. La solución del sistema es el punto que está en las dos
+> rectas: donde se cruzan.
 
-*Ejemplo:* $y = 2x - 1$ e $y = -x + 5$. Igualando, $2x - 1 = -x + 5$, $x = 2$, $y = 3$: las rectas se cortan en el punto $(2, 3)$. Dibujar es
-útil para ver la solución aproximada y para entender los casos especiales, pero el cálculo algebraico es el que da el valor exacto
-(más sobre rectas en [[mat-funciones-lineales-cuadraticas]]).
+*Ejemplo resuelto 6.* $y = 2x - 1$ e $y = -x + 5$. Dos puntos de cada recta:
 
-## 5. Clasificación: una, ninguna o infinitas soluciones
+| recta | $x = 0$ | $x = 2$ | $x = 5$ |
+| --- | ---: | ---: | ---: |
+| $y = 2x - 1$ | $-1$ | $3$ | $9$ |
+| $y = -x + 5$ | $5$ | $3$ | $0$ |
+
+Las dos pasan por $(2, 3)$, que es la solución: igualando, $2x - 1 = -x + 5$, $x = 2$, $y = 3$. Dibujar es útil para ver la solución
+aproximada y para entender los casos especiales, pero el cálculo algebraico es el que da el valor exacto: si la solución fuera
+$\left(\frac{11}{4}, -2\right)$, en el dibujo solo se leería «algo menos de $3$». (Más sobre rectas en [[mat-funciones-lineales-cuadraticas]].)
+
+*Ejemplo resuelto 7 (dos tarifas).* El gimnasio A cobra $20$ € de matrícula y $30$ € al mes; el B no tiene matrícula y cobra $35$ € al mes. Tras
+$x$ meses, el coste total $y$ es $y = 20 + 30x$ en A e $y = 35x$ en B. Igualando: $35x = 20 + 30x$, $x = 4$, $y = 140$. Las rectas se cortan en
+$(4, 140)$: a los $4$ meses los dos cuestan $140$ €. Antes, B es más barato (con $x = 1$: $50$ € frente a $35$ €); después, A (con $x = 10$:
+$320$ € frente a $350$ €). El punto de corte es el punto a partir del cual conviene cambiar de opción.
+
+## 6. Clasificación: una, ninguna o infinitas soluciones
 
 > [!practico]
 > Dos rectas en un plano solo pueden hacer tres cosas: cortarse en un punto, ser paralelas sin tocarse o ser la misma recta.
-> Eso da los tres tipos de sistemas.
+> Eso da los tres tipos de sistemas. Y se puede saber cuál es mirando los números, sin resolver: las rectas son paralelas (o la misma)
+> cuando sus coeficientes de $x$ y de $y$ son proporcionales, porque entonces tienen la misma inclinación.
 
 - **Compatible determinado**: una única solución; las rectas se cortan. Los coeficientes de las incógnitas **no** son proporcionales:
   $\frac{a}{a'} \neq \frac{b}{b'}$.
 - **Compatible indeterminado**: infinitas soluciones; las dos ecuaciones son la misma recta (una es múltiplo de la otra):
-  $\frac{a}{a'} = \frac{b}{b'} = \frac{c}{c'}$. *Ejemplo:* $3x + 2y = 7$ y $6x + 4y = 14$. Al resolver se llega a $0 = 0$.
+  $\frac{a}{a'} = \frac{b}{b'} = \frac{c}{c'}$. *Ejemplo:* $3x + 2y = 7$ y $6x + 4y = 14$. Al resolver se llega a $0 = 0$; las soluciones son los pares
+  $\left(x, \frac{7 - 3x}{2}\right)$ con $x$ cualquiera.
 - **Incompatible**: ninguna solución; rectas paralelas distintas: $\frac{a}{a'} = \frac{b}{b'} \neq \frac{c}{c'}$. *Ejemplo:* $3x + 2y = 7$ y $6x + 4y = 9$.
   Al resolver se llega a algo imposible, como $0 = -5$.
 
+(Si algún coeficiente es $0$ no se puede dividir entre él; entonces se usa la forma sin fracciones del recuadro siguiente.)
+
+*Ejemplo resuelto 8 (con un parámetro).* ¿Para qué valor de $k$ el sistema $2x - 5y = 1$, $kx + 10y = 3$ **no** tiene una única solución? Hace
+falta que los coeficientes de las incógnitas sean proporcionales: $2 \cdot 10 - (-5) \cdot k = 0$, es decir, $20 + 5k = 0$, $k = -4$. Con $k = -4$ la
+segunda ecuación es $-4x + 10y = 3$; la primera multiplicada por $-2$ es $-4x + 10y = -2$: mismos coeficientes y distinto término
+independiente, así que el sistema es **incompatible**. Para cualquier otro $k$, es determinado.
+
 > [!formal] Con rigor: la fórmula general y cuándo hay solución única
 > Si en el sistema se multiplica la primera ecuación por $b'$, la segunda por $b$ y se restan, desaparece $y$:
-> $(ab' - a'b)\,x = cb' - c'b$. Del mismo modo $(ab' - a'b)\,y = ac' - a'c$. Por tanto, si $D = ab' - a'b \neq 0$, la solución es única:
+> $(ab' - a'b)\,x = cb' - c'b$. Del mismo modo, multiplicando por $a'$ y por $a$ y restando, $(ab' - a'b)\,y = ac' - a'c$. Por tanto, si
+> $D = ab' - a'b \neq 0$, la solución es única:
 > $$
 > x = \frac{cb' - c'b}{D}, \qquad y = \frac{ac' - a'c}{D} .
 > $$
-> Si $D = 0$ (coeficientes proporcionales), las dos igualdades quedan $0 = cb' - c'b$ y $0 = ac' - a'c$: o se cumplen siempre (indeterminado)
-> o alguna es falsa (incompatible). Este número $D$ tiene nombre propio y se estudia a fondo en
-> [[mat-determinantes]]. $\blacksquare$
+> (Que este par cumple de verdad las dos ecuaciones se comprueba sustituyendo.) Si $D = 0$ (coeficientes proporcionales; se supone que
+> ninguna ecuación tiene los dos coeficientes nulos), las dos igualdades quedan $0 = cb' - c'b$ y $0 = ac' - a'c$. Si alguna es falsa, el
+> sistema es incompatible. Si las dos se cumplen, la segunda ecuación es $\lambda$ veces la primera: si $a \neq 0$, sea $\lambda = \frac{a'}{a}$; de $D = 0$
+> sale $b' = \frac{a'b}{a} = \lambda b$, y de $ac' = a'c$ sale $c' = \lambda c$ (si $a = 0$, entonces $b \neq 0$, $D = -a'b = 0$ obliga a $a' = 0$, y se toma $\lambda = \frac{b'}{b}$
+> usando $cb' = c'b$). Además $\lambda \neq 0$, porque $a'$ y $b'$ no son los dos nulos. Así, toda solución de una ecuación lo es de la otra, y
+> como una ecuación lineal con dos incógnitas tiene infinitas soluciones, hay infinitas (indeterminado). La condición «$\frac{a}{a'} = \frac{b}{b'}$» es la misma que $D = 0$ cuando $a'$ y $b'$ no son nulos, pero $D = 0$
+> sirve siempre. Este número $D$ tiene nombre propio y se estudia a fondo en [[mat-determinantes]]. $\blacksquare$
 
-## 6. Problemas con sistemas
+## 7. Problemas con sistemas
 
-El método es el de siempre ([[mat-ecuaciones-primer-grado]]), con dos letras: decir qué es $x$ y qué es $y$, buscar **dos** relaciones
-independientes en el enunciado, resolver y comprobar en el enunciado.
+> [!practico]
+> El método es el de siempre, con dos letras: decir qué es $x$ y qué es $y$, buscar en el enunciado **dos** informaciones distintas
+> (cada una da una ecuación), resolver y comprobar en el enunciado. Si las dos informaciones dicen en realidad lo mismo, el sistema
+> sale indeterminado: falta un dato.
 
-*Ejemplo resuelto (gallinas y conejos).* Sean $x$ las gallinas e $y$ los conejos. Cabezas: $x + y = 20$. Patas: $2x + 4y = 56$. Por
+**Dos tipos de objetos** (animales, entradas, monedas): una ecuación cuenta unidades y la otra cuenta valor (o patas).
+
+*Ejemplo resuelto 9 (gallinas y conejos).* Sean $x$ las gallinas e $y$ los conejos. Cabezas: $x + y = 20$. Patas: $2x + 4y = 56$. Por
 sustitución, $x = 20 - y$, $2(20 - y) + 4y = 56$, $2y = 16$, $y = 8$, $x = 12$. Comprobación: $12 + 8 = 20$ animales y $24 + 32 = 56$ patas ✓.
 
-**Tipos frecuentes:**
+**Precios.** *Ejemplo resuelto 10.* Tres cuadernos y dos bolígrafos cuestan $9{,}30$ €; dos cuadernos y cinco bolígrafos, $9{,}50$ €. Con $c$ el
+precio de un cuaderno y $b$ el de un bolígrafo: $3c + 2b = 9{,}3$ y $2c + 5b = 9{,}5$. Reducción: la primera por $2$ y la segunda por $3$,
+$6c + 4b = 18{,}6$ y $6c + 15b = 28{,}5$; restando, $11b = 9{,}9$, $b = 0{,}90$ €. Entonces $3c = 9{,}3 - 1{,}8 = 7{,}5$, $c = 2{,}50$ €. Comprobación:
+$5 + 4{,}50 = 9{,}50$ ✓.
 
-- **Dos tipos de objetos** (entradas, monedas, animales): una ecuación cuenta unidades y la otra cuenta valor (o patas).
-- **Mezclas**: una ecuación para la cantidad total y otra para el coste total ([[mat-proporcionalidad]]).
-- **Edades**: una ecuación para hoy y otra para dentro de (o hace) unos años; **los dos** suman los mismos años.
-- **Cifras de un número**: si las cifras son $a$ (decenas) y $b$ (unidades), el número es $10a + b$ y el invertido $10b + a$.
-- **Suma y diferencia**: $x + y = S$, $x - y = D$ dan $x = \frac{S + D}{2}$.
+**Mezclas.** Una ecuación para la cantidad total y otra para el coste total ([[mat-proporcionalidad]]).
 
-## 7. Errores típicos
+*Ejemplo resuelto 11.* Se quieren $30$ kg de una mezcla a $5$ €/kg con un producto de $7$ €/kg y otro de $4$ €/kg. Con $x$ e $y$ los kilos de cada uno:
+$x + y = 30$ y $7x + 4y = 5 \cdot 30 = 150$. Sustituyendo $y = 30 - x$: $7x + 120 - 4x = 150$, $x = 10$ kg e $y = 20$ kg. Comprobación: $70 + 80 = 150$ € ✓.
+
+**Edades.** Una ecuación para cada momento; en cada momento, **las dos** personas han sumado (o restado) los mismos años.
+
+*Ejemplo resuelto 12.* Hace $5$ años, la edad de Ana era el triple de la de su hermano; dentro de $5$ años será el doble. Con $a$ y $h$ sus
+edades de hoy: $a - 5 = 3(h - 5)$ y $a + 5 = 2(h + 5)$, es decir, $a = 3h - 10$ y $a = 2h + 5$. Igualando: $3h - 10 = 2h + 5$, $h = 15$ y $a = 35$.
+Comprobación: hace $5$ años, $30 = 3 \cdot 10$ ✓; dentro de $5$, $40 = 2 \cdot 20$ ✓.
+
+**Cifras de un número.** Si las cifras son $a$ (decenas) y $b$ (unidades), el número vale $10a + b$ (y no $ab$, que sería un producto), y con
+las cifras intercambiadas, $10b + a$.
+
+*Ejemplo resuelto 13.* Las cifras de un número de dos cifras suman $8$ y, si se intercambian, el número disminuye en $36$. Entonces $a + b = 8$ y
+$(10a + b) - (10b + a) = 36$, es decir, $9a - 9b = 36$, $a - b = 4$. Sumando con $a + b = 8$: $2a = 12$, $a = 6$, $b = 2$. El número es $62$: $6 + 2 = 8$ y
+$62 - 26 = 36$ ✓.
+
+**Suma y diferencia.** Si $x + y = S$ y $x - y = D$, sumando, $2x = S + D$, y restando, $2y = S - D$: $x = \frac{S + D}{2}$, $y = \frac{S - D}{2}$.
+*Ejemplo:* dos números que suman $40$ y se diferencian en $6$ son $23$ y $17$.
+
+**Geometría.** *Ejemplo resuelto 14.* Un rectángulo tiene $34$ cm de perímetro y su largo mide $1$ cm menos que el doble del ancho. Con $l$ el largo y
+$a$ el ancho: $2l + 2a = 34$ y $l = 2a - 1$. Sustituyendo: $2(2a - 1) + 2a = 34$, $6a = 36$, $a = 6$ cm y $l = 11$ cm. Comprobación: $2 \cdot 11 + 2 \cdot 6 = 34$ ✓.
+
+## 8. Errores típicos
 
 - Comprobar la solución en una sola ecuación.
 - Al reducir, multiplicar solo un miembro de la ecuación, o solo algunos términos.
@@ -461,24 +632,27 @@ sustitución, $x = 20 - y$, $2(20 - y) + 4y = 56$, $2y = 16$, $y = 8$, $x = 12$.
 - Dar solo el valor de una incógnita.
 - Tomar como dos ecuaciones lo que es la misma información dicha dos veces (sale un sistema indeterminado).
 - En edades, sumar los años solo a una de las dos personas.
+- En cifras, escribir el número como $ab$ (producto) en vez de $10a + b$.
+- Pensar que $0 = 0$ significa «la solución es $0$»: significa que hay infinitas soluciones.
 
-## 8. Resumen
+## 9. Resumen
 
 - Solución: par $(x, y)$ que cumple las dos ecuaciones; gráficamente, el corte de dos rectas.
+- Transformaciones que no cambian las soluciones: ecuación por otra equivalente, sumar a una un múltiplo de la otra, sustituir.
 - Sustitución (despejar y sustituir), igualación (despejar lo mismo e igualar), reducción (coeficientes opuestos y sumar).
 - Determinado (se cortan, coeficientes no proporcionales), indeterminado (misma recta), incompatible (paralelas).
-- Fórmula con $D = ab' - a'b$; si $D \neq 0$, solución única.
-- Problemas: dos incógnitas, dos relaciones, comprobación en el enunciado.
+- Fórmula con $D = ab' - a'b$; si $D \neq 0$, solución única; si $D = 0$, ninguna o infinitas.
+- Problemas: dos incógnitas, dos informaciones distintas, comprobación en el enunciado.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Qué es una solución de un sistema y cómo se comprueba.
-2. En qué consisten los tres métodos y cuándo conviene cada uno.
-3. Qué significan gráficamente los tres tipos de sistema.
-4. Cómo se reconoce un sistema incompatible o indeterminado mirando los coeficientes.
-5. Cómo se plantean los problemas de dos tipos de objetos.
+2. En qué consisten los tres métodos, cuándo conviene cada uno y por qué no cambian las soluciones.
+3. Qué significan gráficamente los tres tipos de sistema y cómo se dibuja cada recta.
+4. Cómo se reconoce un sistema incompatible o indeterminado mirando los coeficientes (también con un parámetro).
+5. Cómo se plantean los problemas de dos tipos de objetos, de edades y de cifras.
 
 ## Siguiente
 
-[[mat-ecuaciones-segundo-grado]] (ecuaciones con la incógnita al cuadrado) y, más adelante, el tema `mat-sistemas-lineales` (sistemas de
-cualquier tamaño y el método de Gauss).
+[[mat-ecuaciones-segundo-grado]] (ecuaciones con la incógnita al cuadrado) y, más adelante, [[mat-sistemas-lineales-bachillerato]]
+(sistemas de cualquier tamaño y el método de Gauss).

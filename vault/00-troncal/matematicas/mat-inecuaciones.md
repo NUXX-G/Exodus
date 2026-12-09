@@ -6,6 +6,8 @@ trunk_level: 3
 prerequisites: [mat-ecuaciones-segundo-grado, mat-polinomios-factorizacion, mat-numeros-reales]
 academic_sources:
   - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 5: «Inecuaciones», secciones 1.1-1.2 (intervalos y semirrectas), 2.1 (inecuaciones equivalentes), 3.1-3.4 (primer y segundo grado, sistemas, valor absoluto) y 4.1-4.2 (inecuaciones y sistemas de primer grado con dos incógnitas). Apuntes Marea Verde, autores Ana Lorente y Álvaro Garmendia. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/05_Inecuaciones_4B.pdf"
+  - "Matemáticas I, Bachillerato de Ciencias (LOMLOE), capítulo 2: «Álgebra», secciones 2.3-2.4 (inecuaciones de primer y segundo grado) y 3.5 (sistemas de inecuaciones lineales y su interpretación gráfica). Apuntes Marea Verde, autores José Antonio Encabo de Lucas y Eduardo Cuchillo. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/Bachillerato/BC1_02_ALGEBRA.pdf"
+  - "Jay Abramson y otros, College Algebra 2e, OpenStax (Rice University), sección 2.7: «Linear Inequalities and Absolute Value Inequalities» (intervalos, propiedades de las desigualdades, inecuaciones con valor absoluto). https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities"
 hints:
   - "Concepto: una inecuación se resuelve como una ecuación, con UNA diferencia: al multiplicar o dividir por un número negativo, el sentido de la desigualdad cambia. Las soluciones no son unos pocos números, sino intervalos."
   - "Herramienta: para grado 2 o más, o con la incógnita en un denominador, pasa todo a un miembro, factoriza, marca en la recta las raíces (y los ceros del denominador) y estudia el signo en cada trozo con una tabla de signos o probando un número de cada trozo."
@@ -37,16 +39,16 @@ exercises:
     prompt: |
       Resuelve $\dfrac{x}{{{a}}} - \dfrac{{{num}}}{{{c}}} {{op}} {{d}}$. ¿Cuál es el {{cual}} número entero que la cumple?
     variants:
-      - values: {"a":2,"num":"x - 1","c":3,"op":"<","d":1,"cual":"mayor"}
-        answers: ["sha256:1436316f00dbf17c1a57a2b14254b02be048d40fdc9d6538e0c8a377e5fdfa93","sha256:cb96e0832a11106be70a78c1af8063304d149211daeaa0879faaea602b08666f","sha256:4aaeb8175f4e6f82328717453891c1f165c9845835a24a4594df87af9dff5502"]
+      - values: {"a":2,"num":"x - 1","c":3,"op":"<","d":2,"cual":"mayor"}
+        answers: ["sha256:a0e7ca33a5302d5d8f0c579eacd7599b0935ea3ead30d3a35c65d7e317b59f73","sha256:d379488e613d55131711e042d462bad55c52fb8ebb93650fe2ba4cfaf795dbd5","sha256:e4369408ce3f8306b99ad4e486c5e7989205ea2769eaf861c90c99c5ed6f6aec"]
       - values: {"a":3,"num":"x + 2","c":4,"op":"\\ge","d":2,"cual":"menor"}
         answers: ["sha256:eddc80e69d61d736e931a4db7b0051b12c733363b282ea4b6f0b448086efa769","sha256:adcf59ba3f62049b6e86147301eb1c20fce9a26c9a99340b07d55b37b1e865be","sha256:1b7f6c7266aaf62125d769db1eba4679e06e753dc9b56fd2ce66a70433e20fb6"]
       - values: {"a":4,"num":"x - 3","c":2,"op":"\\le","d":-1,"cual":"menor"}
         answers: ["sha256:e1c9a5626cba19ffe2e0a1abe0931d0b4c3b79fa8558be64b03509b99bcdedd6","sha256:5b04a079ce7da192198d697547af745b1e95d1b927bca1ebef66e34f8356efc4","sha256:c1f9b3e8fe7594e392c8ef9ed691961290cfadeb6f7cd9584a17bbad1f98941a"]
       - values: {"a":5,"num":"x","c":2,"op":">","d":-3,"cual":"mayor"}
-        answers: ["sha256:6cce4a4453a46ac8201dc5a3ca716f592f70f32402dbc1c5e70a4d7ad8c8474a","sha256:ac93d8af86e7e8294bbe829b8219863d0b37517b1bce08154f438652e852b30f","sha256:2c8da0661dcdc32df128acbda41ecfb8cfc3a4bb2217830cc0d9aebedcef2b2f"]
+        answers: ["sha256:68766f21f5a1142e8c15a2527f1d3d525f47a0da0064b7cd02c3fb632568f61e","sha256:7cd79afe9d022d80b196d2916878f17a6740f3b1f7653248e73e7a951053a3ca","sha256:7f15d8109e1a76534bf297766804670ac6e08bc2287956411aa322ed4239fc5a"]
       - values: {"a":6,"num":"x - 4","c":3,"op":"<","d":2,"cual":"menor"}
-        answers: ["sha256:b6d24fc835dfa68d8ef3e64fe98f962168be8ee10a7040f5de42f797a9807ba9","sha256:add708f653679b8bb5aba72d8eaed16a4b9619d0c1f823df9d7c498319c37fa6","sha256:5f9a9e3c4bb479bd5708ca27a9fbb7a0d33e798791d6d954ea6e502954d394ab"]
+        answers: ["sha256:3573cfc8a95ee85d9c352f938e14a0e9589a0f047caa29a189d37082bb61cb9a","sha256:8a06aaee55a81fd48093e468166376b34a77d96759410621f07f490777276574","sha256:a5dae9fb97e5e653c513f93b3aed1f8933cc82946d3bcde704146d155eb1e2c2"]
       - values: {"a":2,"num":"x + 6","c":5,"op":"\\ge","d":3,"cual":"menor"}
         answers: ["sha256:6ef05278126a13471a6e220566458f0ef0df7cb854555810689ac8aeb3000493","sha256:6a8eb15fab04310e4e26ce65592fafc46982bf2ec3a103e95f49aa050ccb8c45","sha256:70350c5fe0da85d429e0b12815c15dec239e4a49d112ac6ee561a9b5f1a66d7b"]
   - id: sistema-de-inecuaciones
@@ -141,8 +143,8 @@ exercises:
         answers: ["sha256:4d7d8a3a99a7ccd9ef4ac207c34be61555edca2315261d246839bbdcab580b2d","sha256:8d7243031a063cd10a5d12a587a46c8ec47f3d175b3a526b28e5cc9226024a63","sha256:b74aa25dce6c9818d49a6e30a0acb4a7d13f0dd2f812dea7f0f6ce7d10059863"]
       - values: {"p":"(x + 5)x(x - 4) < 0"}
         answers: ["sha256:d653546ccf82d46ec1b1840bd3372fcfabdd849787bcf2b632d97de731c53e5f","sha256:37302a586fea30a0916b42c4f407a0612a42a1e346e7b1878ddc11a33541a884","sha256:e63582fdd15b11963cfaffb271c905977666f89f8a0e42a17bd9a4ae28ad5ec9"]
-      - values: {"p":"(x - 1)(x - 2)(x - 8) < 0"}
-        answers: ["sha256:5b261c4c90360ab67a7b7097ffbace417155897fddd470ad96b567679d3da154","sha256:a2f6a88ffc3fdcb7a1f495b18fa42f4e615c4887105d99b3592e37f68efd1c2e","sha256:856e1df50cf891c4c41903fc4c773d73c9a704dc49e764d08c4658b3746a77f8"]
+      - values: {"p":"(x + 3)(x - 2)(x - 6) < 0"}
+        answers: ["sha256:5b040687aeddc51eeea6f3717267c2ec088017d980513ba2aaf1ff5347bbea19","sha256:2ba571360ed470c708ae3ce5e5965bc3078f71f96d28586c46b1657268d886a2","sha256:a44d56b20c95478346391f822e4a8daa525d41601979425ea9bdd19be0b5e6d8"]
       - values: {"p":"(x + 9)(x + 6)(x - 3) < 0"}
         answers: ["sha256:915f0ba2257efcb82c37cb1919abc297416bb5e2d883f8112f9e6da3082271f4","sha256:8c5f45b67906b4cbb9b55521e15e23bf33ff73ed224e58e7226eb13495d48018","sha256:8e22c8493dd8e72c970cc6297171992d471960e88239c83311c2e1352e4fbc04"]
   - id: comparar-tarifas
@@ -191,13 +193,13 @@ exercises:
       ¿El punto ${{P}}$ cumple la inecuación ${{e}}$? Responde `si` o `no`.
     variants:
       - values: {"P":"(3, -2)","e":"2x + y \\le 5"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
       - values: {"P":"(-1, 4)","e":"x - 3y > -12"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"P":"(2, 2)","e":"4x + 5y < 18"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"P":"(0, -3)","e":"-2x + y \\ge -3"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
       - values: {"P":"(5, -1)","e":"x + 2y \\le 2"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"P":"(-2, -2)","e":"3x - y > -4"}
@@ -207,7 +209,8 @@ exercises:
     type: numero
     sig: 10
     prompt: |
-      ¿Qué longitud tiene la intersección de los intervalos ${{I}}$ y ${{J}}$?
+      ¿Qué longitud tiene la intersección de los intervalos ${{I}}$ y ${{J}}$? (La longitud de un intervalo de extremos $a < b$ es $b - a$; si la
+      intersección es vacía, su longitud es $0$.)
     variants:
       - values: {"I":"[-3, 5]","J":"[1, 9]"}
         answers: ["sha256:a7781723d243100849d8fcf94ac58405c2df739c8523735f22e0241c6314b52f","sha256:c59a008ab3695c34d8a34173ce9d4e2fe570bbab619e6ba346cf3f37d95bfd91","sha256:45ddfa99eacf5640c8d8dcc67b80abf8349761694c9a8a82e64583ee076fd2c3"]
@@ -221,6 +224,64 @@ exercises:
         answers: ["sha256:662fbb8eee77f107d841099a027813affe52e2b05762130bf8421f6113243d43","sha256:96ea6b174864798bf8a7a6b59ab33170fe084e768dba048c2afdb94c39dc21b2","sha256:69409b1306764a5e2b8d3c3b51d26d25c0f09129466488dff39fc994bb1bce7e"]
       - values: {"I":"[-8, -1]","J":"[-5, 3]"}
         answers: ["sha256:2029dc9273bfcb843cd8776aed349e49bcfd1ac0dc8e43661db9c3686c8b0757","sha256:b72fc4aa0d2426bdb31f4ab9cb9d51a42118e4ead7f50d2891dcf339fce174ea","sha256:007442843810d1a87d05876f1c3a6802600bdfd0e73552d0efbc3c298d4f0047"]
+  - id: inecuacion-doble
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Resuelve la inecuación doble ${{e}}$ haciendo lo mismo en las tres partes. ¿Cuántos números enteros la cumplen?
+    variants:
+      - values: {"e":"-5 \\le 3x + 1 < 10"}
+        answers: ["sha256:3b66b45055a94389453c4b7f596990aaacf6eea023b01aa4cae7ec59bad18a0d","sha256:eddec653fa978eb600ea3652df6da7db01cf33a6e34ecd07d41eb87c01359937","sha256:f955d11bcd4f506e50b025aa2a4b16f3495d6c50bba4ef1b7edff8ecf75b3365"]
+      - values: {"e":"1 \\le 2x - 3 < 9"}
+        answers: ["sha256:1d8e853e169799401bbb74eda3c8c91b2271be15350ffb2515f43033c90e9663","sha256:147ec6b635b596967cf56993f4ed63663fbfe84803f58e6370600a8ac56415d0","sha256:eb778a104c15df14909ffb813d574a94a4a14cfb06363a759f212ad8e401a054"]
+      - values: {"e":"-7 \\le 4x + 1 < 17"}
+        answers: ["sha256:2a2bcd3e9620c74a353c6324adb604c54b3e3474a1f6cd96bbfb0e4eab575aed","sha256:ffa035250fe26d143e6d42be1d0cbb0eb134e73e1f0d0de05e996e2dc1626a8c","sha256:e3ace929ef3da8f99fd09c82915c4cbe8a9c0faf49de3aa880830cfbb46cd997"]
+      - values: {"e":"0 \\le 5x - 10 < 15"}
+        answers: ["sha256:0f56b53f8710b71fa276a9bbf1ac05e81cdd63a7b5e310e97dd84337a60a2952","sha256:88a062dad1509378eeee610556f3a58917348d61b583d2a6e94577b5a0bfedd0","sha256:d4dd50e634c815a431b0ce12567b663d5d69f9b16804c337061aab29ab2136e4"]
+      - values: {"e":"-4 \\le -2x + 2 < 6"}
+        answers: ["sha256:1ae7444566e4f8bdbefb889ad46fd341fe7d32b144df21b985eb62ae7d00c559","sha256:5b54e49362210443cee708926c6431b76b054157894aa36814ec0626bc6b68b6","sha256:6d1baa87523f885e96ede337d3d66697cf85f4e416ca111848f596cddea2637e"]
+      - values: {"e":"-9 \\le -3x + 3 < 9"}
+        answers: ["sha256:caafbd7e41280199c272e6b42b627479e2615ca699d85a1082aa90d4916e54c9","sha256:242604ca01e3f2669f4f2e623813dc8d88d71992db458a848adacedb323ab26a","sha256:1fd69a0b44ae75f702908d7c2022cd94cd7e5a1956454babe1ca5b9d766256b9"]
+  - id: valor-absoluto-lejos
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Resuelve ${{e}}$. ¿Cuántos números enteros **no** la cumplen?
+    variants:
+      - values: {"e":"\\lvert 3x - 1 \\rvert \\ge 8"}
+        answers: ["sha256:83cbf6ff521c069e0a243601494ed4ed9c183b9f3c647f6d8dfd6fc72a87cfdf","sha256:6d291bda9cbc20f34be9b3a94872706df079fd8c647b2fd0c9db40bb7a3d0c41","sha256:f2a23e03ead6b4aedb0f86fa0258d95aafc938150d6673001e9edb58047c8daf"]
+      - values: {"e":"\\lvert 2x + 5 \\rvert \\ge 3"}
+        answers: ["sha256:7b8bec7b3a088db1aee3bb375f4f45d249def24a45f2edc085c82976f923803c","sha256:d0dc8902b9e3ddc4747279631aa42bcdc44b6c944d571033016d94360668de0b","sha256:5cb6aa27ad7004b2a22f3f18fdb5dc10cbf3e1c38fcc88aa345fea24b16c4ac0"]
+      - values: {"e":"\\lvert x - 4 \\rvert \\ge 6"}
+        answers: ["sha256:33284be52f3b315820b530ad8b98c8d7a3ddb74dedf36c1761038959e7fdbb5e","sha256:39b94dfe60d309158b0831bfacd09632935dfcdc42906108118e2ca3e0cbe970","sha256:1dfb9c9a64b61eaa2017f038c7b7629dd65ba25f7fe6c944480b81136457586e"]
+      - values: {"e":"\\lvert 4x - 2 \\rvert \\ge 7"}
+        answers: ["sha256:ca4ba0b0d623bf6f48130e5aff4118900a3b62bc32d4b9805f1c5867c90a1613","sha256:065eae7653ab1a9c99c30185d96c4b25ccee5e4aed060ad4a0fa24aed6bc74f1","sha256:69ba93c82cfe8551efe5086252e19a86b5d5ac81e74fd92732cfff4898397061"]
+      - values: {"e":"\\lvert 5x \\rvert \\ge 10"}
+        answers: ["sha256:9669e1ad3eacf82973851460a7248bc50c16e562cbc715d0f033109ca20855f0","sha256:b1894beb2363e9c43c7a921535dc591ceb26d032f6b56fe038030ed25386b9e8","sha256:71b740758accc5d626aebaad90d38154f387c187667988304e94d1e8678a2eeb"]
+      - values: {"e":"\\lvert 3x + 6 \\rvert \\ge 4"}
+        answers: ["sha256:2c07c757ad47cd75eede544c1ce6975ca4eb747b292d3d9c7aa9ba83e3ec845e","sha256:d54a2ec2bdda87d385d71558a09672e5577980acda2c10bd09b4a60315ab5a88","sha256:8de00474e7592ef28786359628315e60e02080639ad34e7f6e95e6f12e451e9d"]
+  - id: maximo-en-una-region
+    tier: 3
+    type: numero
+    sig: 10
+    prompt: |
+      Dibuja la región del plano formada por los puntos que cumplen a la vez $x \ge 0$, $y \ge 0$, $x + y \le {{A}}$ y $x + 2y \le {{B}}$, y halla sus
+      vértices. ¿Cuál es el mayor valor que toma ${{f}}$ en la región? (Se alcanza en un vértice.)
+    variants:
+      - values: {"A":5,"B":8,"f":"2x + 3y"}
+        answers: ["sha256:3cf10b8dd8d13d5ce72881d55cecfe3ea2574ca2b9889fcd79083f8e903a4128","sha256:f27358170916b4c14f5b85490fea8b9ce6e3d191d703e183174d77d3dff51376","sha256:2f34099b4409df08b41746c4318a3ee5c2aa4ab18cb74073711f8b5d3e19f355"]
+      - values: {"A":6,"B":10,"f":"3x + 5y"}
+        answers: ["sha256:318a7f308c1dc8412c1a18585f3fd5ce0e116f9401e1f38c25447d7cd4ae7391","sha256:87b8a28ac59d91578a8c1c91a6b9b3f7389650794328b73060fcd47afb8e2434","sha256:5e63fe91c6f2fd49da50d936bcf98ccb42c3af117dfd7f4a78a486ba00ffd6d2"]
+      - values: {"A":8,"B":10,"f":"2x + 3y"}
+        answers: ["sha256:d4c02a5410e0a35c4052b83b6b9dbf6d0b327841e8519fe19b1f640820de4ccf","sha256:ce84d2af535c207c3fa3cd1f840d36f55eb0f7aad1fe976a9fe1ad5b5e1b660c","sha256:24cbe3b8991636227e3114723d888e088d9bebc29b95ad87cfc3e724abcc00b1"]
+      - values: {"A":7,"B":10,"f":"4x + 3y"}
+        answers: ["sha256:0cffefdb8dd37494eb2ca763fe069812df88173dc8248c8dde277d174ce8c5e1","sha256:e39ad77b9c08a3a922d8c592e3e02d2a222a1107a3712b67bd12d38a5fbe8e9c","sha256:a126ce93f6408e1394593fae8d69cbb6eabdbfc820db8e96a0a9e6d75127cbe3"]
+      - values: {"A":3,"B":5,"f":"x + 4y"}
+        answers: ["sha256:8088d5b4609e5e1c08fbaaa523ecdd3775670e3c167b4d64ced73385831912ef","sha256:8667e2be1af0da0977ffacd360d6adc6230a8edfeca82dc378b7efb6d109c35b","sha256:97568192042f1a2d448facfeeafc523d344ca423fe64d25181602e60c6ae777f"]
+      - values: {"A":10,"B":14,"f":"2x + 5y"}
+        answers: ["sha256:090e0720b94196e17de9057ea471d14ad29248937f80b97a651a2332d41bae30","sha256:493311f5a9b819fc801f4941b3d116477832fa33f3946fc9030ca437dbaf91b8","sha256:255934dfc804ac5e0ea2d6205ed57cfb0cb37af7665fa2e8df2eb608e13d4705"]
   - id: por-que-cambia-el-sentido
     tier: 2
     type: desarrollo
@@ -266,7 +327,7 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Qué números cumplen $x^2 + 1 < 0$?
+      ¿Qué números cumplen $2x^2 + 3 \le 0$?
     options:
       - |
         Ninguna
@@ -338,19 +399,20 @@ exercises:
 # Inecuaciones: intervalos, primer y segundo grado, sistemas, valor absoluto, racionales, tablas de signos y semiplanos
 
 Muchas preguntas reales no piden un número exacto, sino un **margen**: ¿cuántos minutos puedo hablar para que la tarifa me salga a
-cuenta?, ¿qué nota necesito **como mínimo**?, ¿entre qué velocidades es seguro un tramo? Se escriben con desigualdades ($<$, $\le$, $>$, $\ge$) y
-sus soluciones son trozos enteros de la recta: **intervalos**. Este nodo enseña a resolver inecuaciones de todos los tipos básicos con
-una sola idea (estudiar el signo) y una sola precaución (el cambio de sentido con los negativos).
+cuenta?, ¿qué nota necesito **como mínimo**?, ¿entre qué medidas es aceptable una pieza fabricada? Se escriben con desigualdades
+($<$, $\le$, $>$, $\ge$) y sus soluciones son trozos enteros de la recta: **intervalos**. Este nodo enseña a resolver inecuaciones de todos los
+tipos básicos con una sola idea (estudiar el signo) y una sola precaución (el cambio de sentido con los negativos), y demuestra por qué
+cada paso es válido.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Escribir y representar intervalos y semirrectas, y operar con ellos (intersección y unión).
-2. Resolver inecuaciones de primer grado, incluso con denominadores, y sistemas de inecuaciones.
-3. Resolver inecuaciones de segundo grado, polinómicas y racionales con una tabla de signos.
-4. Resolver inecuaciones con valor absoluto.
-5. Representar el semiplano solución de una inecuación con dos incógnitas y plantear problemas.
+2. Resolver inecuaciones de primer grado, incluso con denominadores, inecuaciones dobles y sistemas de inecuaciones.
+3. Resolver inecuaciones de segundo grado, polinómicas y racionales con una tabla de signos, también con raíces dobles.
+4. Resolver inecuaciones con valor absoluto y justificar el método.
+5. Representar el semiplano solución de una inecuación con dos incógnitas y la región de un sistema, y plantear problemas.
 
 ## Qué debes dominar antes
 
@@ -367,10 +429,11 @@ el valor absoluto).
 ## 1. Para qué sirve
 
 - **Decidir**: a partir de cuántas unidades sale rentable una compra, qué tarifa conviene, qué nota mínima hace falta.
-- **Ciencia e ingeniería**: márgenes de seguridad y tolerancias (una pieza vale si $|x - 50| \le 0{,}1$ mm), rangos de funcionamiento.
+- **Ciencia e ingeniería**: márgenes de seguridad y tolerancias (una pieza de $50$ mm vale si $|x - 50| \le 0{,}1$), rangos de funcionamiento.
 - **Matemáticas posteriores**: el dominio de una expresión (dónde existe una raíz o un logaritmo), el crecimiento de una gráfica, la
   definición de límite ([[mat-limites-continuidad]]).
-- **Optimización**: las regiones del plano definidas por varias inecuaciones son la base de la programación lineal.
+- **Optimización**: las regiones del plano definidas por varias inecuaciones son la base de la programación lineal, con la que se
+  planifican producciones, dietas o rutas al menor coste.
 
 ## 2. Intervalos
 
@@ -386,37 +449,53 @@ el valor absoluto).
 | $(a, +\infty)$, $[a, +\infty)$ | $x > a$, $x \ge a$ | semirrectas |
 | $(-\infty, b)$, $(-\infty, b]$ | $x < b$, $x \le b$ | semirrectas |
 
-El infinito nunca se incluye (no es un número). La **intersección** $\cap$ son los números que están en los dos (lo que cumple
-dos condiciones **a la vez**); la **unión** $\cup$, los que están en alguno (una condición **o** la otra).
+El infinito nunca se incluye (no es un número, solo indica que el trozo no se acaba). La **longitud** de un intervalo de extremos $a < b$
+es $b - a$, se incluyan o no los extremos. La **intersección** $\cap$ son los números que están en los dos (lo que cumple dos condiciones **a la
+vez**); la **unión** $\cup$, los que están en alguno (una condición **o** la otra).
+
+*Ejemplo resuelto 1.* $[-3, 5) \cap (1, 8] = (1, 5)$: hay que ser mayor que $1$ (el $1$ no está en el segundo) y menor que $5$ (el $5$ no está en el
+primero). Su longitud es $4$. En cambio, $[-3, 5) \cup (1, 8] = [-3, 8]$, y $(-\infty, 0) \cap [2, 6] = \varnothing$ (el conjunto vacío: no se solapan).
 
 ## 3. Inecuaciones equivalentes: la regla del sentido
 
 > [!practico]
 > $3 < 5$. Si sumas $10$ a los dos: $13 < 15$, sigue igual. Si multiplicas por $2$: $6 < 10$, sigue igual. Pero si multiplicas por $-1$:
-> $-3$ y $-5$… y ahora $-3$ es el **mayor**. Multiplicar por un negativo da la vuelta a la recta, y la desigualdad cambia de sentido.
+> $-3$ y $-5$… y ahora $-3$ es el **mayor**. Multiplicar por un negativo da la vuelta a la recta, como un espejo colocado en el $0$, y la
+> desigualdad cambia de sentido.
 
-Se obtiene una inecuación equivalente:
+Dos inecuaciones son **equivalentes** si tienen las mismas soluciones. Se obtiene una inecuación equivalente:
 
 1. Sumando o restando lo mismo a los dos miembros.
 2. Multiplicando o dividiendo por un número **positivo**.
 3. Multiplicando o dividiendo por un número **negativo y cambiando el sentido** de la desigualdad.
 
-> [!formal] Con rigor: por qué cambia el sentido
-> $a < b$ significa que $b - a > 0$. Si $k > 0$, $kb - ka = k(b - a) > 0$ (producto de positivos), luego $ka < kb$. Si $k < 0$, $k(b - a) < 0$, luego
-> $kb < ka$: el sentido se invierte. Por eso **no** se puede multiplicar por una expresión de signo desconocido (como $x$) sin separar
-> casos. $\blacksquare$
+> [!formal] Con rigor: por qué funcionan las tres reglas
+> Por definición, $a < b$ significa que $b - a > 0$, y se usa que la suma y el producto de positivos son positivos. (1) $(b + c) - (a + c) = b - a > 0$,
+> luego $a + c < b + c$. (2) Si $k > 0$, $kb - ka = k(b - a) > 0$, luego $ka < kb$. (3) Si $k < 0$, $-k > 0$ y $ka - kb = (-k)(b - a) > 0$, luego $kb < ka$: el sentido se
+> invierte. Cada paso se puede deshacer (restando $c$, multiplicando por $\frac1k$, que tiene el mismo signo que $k$), así que las soluciones no
+> cambian. Por eso **no** se puede multiplicar por una expresión de signo desconocido (como $x$) sin separar casos, ni por $0$, que no se
+> puede deshacer. $\blacksquare$
 
-## 4. Primer grado y sistemas
+## 4. Primer grado, inecuaciones dobles y sistemas
 
-*Ejemplo resuelto 1.* $2x - 3 < 7 \Rightarrow 2x < 10 \Rightarrow x < 5$: solución $(-\infty, 5)$.
+*Ejemplo resuelto 2.* $2x - 3 < 7 \Rightarrow 2x < 10 \Rightarrow x < 5$: solución $(-\infty, 5)$.
 
-*Ejemplo resuelto 2.* $-2x + 1 \ge 9 \Rightarrow -2x \ge 8 \Rightarrow x \le -4$ (al dividir entre $-2$ cambia el sentido): solución $(-\infty, -4]$.
+*Ejemplo resuelto 3.* $-2x + 1 \ge 9 \Rightarrow -2x \ge 8 \Rightarrow x \le -4$ (al dividir entre $-2$ cambia el sentido): solución $(-\infty, -4]$.
 Comprobación con un número del intervalo, $x = -5$: $11 \ge 9$ ✓; y con uno de fuera, $x = 0$: $1 \ge 9$ ✗.
 
-Con denominadores se multiplica por su mínimo común múltiplo (positivo, así que no cambia el sentido).
+Con denominadores numéricos se multiplica por su mínimo común múltiplo, que es positivo, así que no cambia el sentido.
 
-**Sistema de inecuaciones**: se resuelve cada una y se toma la **intersección** de las soluciones. *Ejemplo:* $x + 2 > 0$ y $3x - 1 \le 8$ dan
-$x > -2$ y $x \le 3$: solución $(-2, 3]$. Si las soluciones no se solapan, el sistema no tiene solución.
+*Ejemplo resuelto 4.* $\dfrac{x - 1}{3} - \dfrac{x + 2}{4} > 1$. Multiplicando por $12$: $4(x - 1) - 3(x + 2) > 12$, $4x - 4 - 3x - 6 > 12$, $x - 10 > 12$, $x > 22$.
+Solución $(22, +\infty)$. Comprobación en la frontera: con $x = 22$ el primer miembro vale $7 - 6 = 1$, que **no** es mayor que $1$, así que el $22$ queda
+fuera, como dice el paréntesis.
+
+**Inecuación doble.** $-1 \le 2x + 3 < 7$ son dos condiciones a la vez; se pueden resolver juntas haciendo lo mismo a las tres partes:
+restando $3$, $-4 \le 2x < 4$; dividiendo entre $2$, $-2 \le x < 2$. Solución $[-2, 2)$.
+
+**Sistema de inecuaciones**: se resuelve cada una y se toma la **intersección** de las soluciones.
+
+*Ejemplo resuelto 5.* $x + 2 > 0$ y $3x - 1 \le 8$ dan $x > -2$ y $x \le 3$: solución $(-2, 3]$. En cambio, $2x > 6$ y $x - 1 < 0$ dan $x > 3$ y $x < 1$,
+que no se solapan: el sistema **no tiene solución**.
 
 ## 5. Segundo grado y tablas de signos
 
@@ -428,7 +507,7 @@ $x > -2$ y $x \le 3$: solución $(-2, 3]$. Si las soluciones no se solapan, el s
 **Método:** (1) pasar todo a un miembro: $P(x) > 0$ (o $<$, $\le$, $\ge$); (2) hallar las raíces y factorizar; (3) dividir la recta por las raíces;
 (4) estudiar el signo en cada trozo; (5) elegir los trozos que cumplen y decidir los extremos (se incluyen con $\le$ o $\ge$).
 
-*Ejemplo resuelto 3.* $x^2 - 5x + 6 \le 0$. Raíces $2$ y $3$: $(x - 2)(x - 3) \le 0$.
+*Ejemplo resuelto 6.* $x^2 - 5x + 6 \le 0$. Raíces $2$ y $3$: $(x - 2)(x - 3) \le 0$.
 
 | | $(-\infty, 2)$ | $(2, 3)$ | $(3, +\infty)$ |
 | --- | :---: | :---: | :---: |
@@ -438,62 +517,132 @@ $x > -2$ y $x \le 3$: solución $(-2, 3]$. Si las soluciones no se solapan, el s
 
 Solución: $[2, 3]$ (con los extremos, porque ahí el producto vale $0$).
 
-*Ejemplo resuelto 4.* $x^2 - 4 > 0$: $(x - 2)(x + 2) > 0$ fuera de las raíces: $(-\infty, -2) \cup (2, +\infty)$. Si el polinomio de segundo grado no tiene
-raíces (discriminante negativo), tiene siempre el mismo signo: $x^2 + 1 > 0$ para todo $x$, y $x^2 + 1 < 0$ no tiene solución.
+*Ejemplo resuelto 7.* $x^2 - 4 > 0$: $(x - 2)(x + 2) > 0$ fuera de las raíces: $(-\infty, -2) \cup (2, +\infty)$. **No** es $x > 2$: también $x = -3$ cumple
+($9 > 4$).
+
+*Ejemplo resuelto 8 (coeficiente principal negativo).* $-x^2 + x + 6 > 0$. Multiplicando por $-1$ y **cambiando el sentido**: $x^2 - x - 6 < 0$, es decir,
+$(x - 3)(x + 2) < 0$, que es negativo entre las raíces: solución $(-2, 3)$. Comprobación con $x = 0$: $6 > 0$ ✓.
+
+**Sin raíces o con raíz doble.** Si el polinomio de segundo grado no tiene raíces (discriminante negativo), tiene siempre el signo de su
+coeficiente principal: $x^2 + 1 > 0$ para todo $x$, y $x^2 + 1 < 0$ no tiene solución. Si tiene una raíz doble, es un cuadrado por un número:
+$x^2 - 6x + 9 = (x - 3)^2$ es positivo en todas partes salvo en $3$, así que $(x - 3)^2 > 0$ tiene solución $\mathbb{R} \setminus \{3\}$ (todos los reales menos el
+$3$) y $(x - 3)^2 \le 0$ solo la tiene en $x = 3$.
+
+> [!formal] Con rigor: por qué funciona la tabla de signos
+> (1) Un factor $x - r$ es negativo si $x < r$ y positivo si $x > r$: solo cambia de signo en $r$. (2) Un factor $(x - r)^k$ con $k$ **par** es positivo para
+> todo $x \neq r$: **no** cambia de signo en $r$. Con $k$ impar, tiene el signo de $x - r$. (3) Un factor $ax^2 + bx + c$ con $\Delta = b^2 - 4ac < 0$ no cambia
+> nunca de signo: completando el cuadrado ([[mat-ecuaciones-segundo-grado]]),
+> $$
+> ax^2 + bx + c = a\left[\left(x + \frac{b}{2a}\right)^2 + \frac{-\Delta}{4a^2}\right],
+> $$
+> y el corchete es un cuadrado ($\ge 0$) más un número positivo, así que es siempre positivo y la expresión tiene el signo de $a$. Por (1)-(3),
+> entre dos raíces consecutivas ningún factor cambia de signo, luego el producto tampoco, y basta un número de prueba por trozo. $\blacksquare$
+
+*Ejemplo resuelto 9 (tres factores).* $x(x - 2)(x + 3) \ge 0$. Puntos: $-3$, $0$, $2$. Probando $x = -4$: $(-4)(-6)(-1) = -24 < 0$; $x = -1$:
+$(-1)(-3)(2) = 6 > 0$; $x = 1$: $(1)(-1)(4) = -4 < 0$; $x = 3$: $(3)(1)(6) = 18 > 0$. Solución, con los extremos: $[-3, 0] \cup [2, +\infty)$.
+
+*Ejemplo resuelto 10 (raíz doble).* $(x - 1)^2(x + 2) > 0$. El factor $(x - 1)^2$ es positivo salvo en $1$, donde vale $0$; así que el signo es el de
+$x + 2$, salvo en $x = 1$. Solución $(-2, 1) \cup (1, +\infty)$: el $1$ se excluye porque ahí el producto vale $0$, no es mayor que $0$. Error típico:
+alternar los signos «$+, -, +$» de forma automática, como si en $1$ cambiara el signo.
 
 ## 6. Inecuaciones racionales
 
-Si la incógnita está en un denominador, **no** se multiplica por él (su signo es desconocido). Se pasa todo a un miembro, se escribe
-como una sola fracción $\frac{P(x)}{Q(x)}$ y se hace la tabla con las raíces del numerador **y** del denominador. Los ceros del denominador
-**nunca** se incluyen (la expresión no existe ahí).
+> [!practico]
+> Si la incógnita está en un denominador, no se puede multiplicar por él para quitarlo, porque no se sabe si es positivo o
+> negativo y, por tanto, si hay que cambiar el sentido. En su lugar se deja todo como una sola fracción comparada con $0$: una
+> fracción tiene el mismo signo que un producto (positiva si numerador y denominador tienen el mismo signo).
 
-*Ejemplo resuelto 5.* $\frac{x + 1}{x - 2} \ge 0$: puntos $-1$ y $2$. Signo: $+$ en $(-\infty, -1)$, $-$ en $(-1, 2)$, $+$ en $(2, +\infty)$. Solución:
+Se pasa todo a un miembro, se escribe como una sola fracción $\frac{P(x)}{Q(x)}$ y se hace la tabla con las raíces del numerador **y** del
+denominador. Los ceros del denominador **nunca** se incluyen (la expresión no existe ahí).
+
+*Ejemplo resuelto 11.* $\frac{x + 1}{x - 2} \ge 0$: puntos $-1$ y $2$. Signo: $+$ en $(-\infty, -1)$, $-$ en $(-1, 2)$, $+$ en $(2, +\infty)$. Solución:
 $(-\infty, -1] \cup (2, +\infty)$: el $-1$ entra (la fracción vale $0$) y el $2$ no.
+
+*Ejemplo resuelto 12 (hay que pasar todo a un miembro).* $\frac{2x - 1}{x + 1} < 1$. Restando $1$: $\frac{2x - 1 - (x + 1)}{x + 1} < 0$, es decir, $\frac{x - 2}{x + 1} < 0$.
+Puntos $-1$ y $2$; la fracción es negativa entre ellos: solución $(-1, 2)$. Comprobación con $x = 0$: $-1 < 1$ ✓; con $x = -2$: $\frac{-5}{-1} = 5 < 1$ ✗.
+**Si se hubiera multiplicado por $x + 1$** sin más, saldría $2x - 1 < x + 1$, $x < 2$, que da por buena $x = -2$: un error, porque para $x < -1$ el
+denominador es negativo y había que cambiar el sentido.
 
 ## 7. Valor absoluto
 
-$|x - a|$ es la **distancia** entre $x$ y $a$ en la recta. Por eso:
+> [!practico]
+> $|x - a|$ es la **distancia** entre $x$ y $a$ en la recta. Así, $|x - 1| < 3$ pregunta qué números están a menos de $3$ pasos del $1$: los que
+> van de $-2$ a $4$. Y $|x - 1| > 3$, cuáles están **lejos**: los de la izquierda de $-2$ y los de la derecha de $4$.
 
-- $|x - a| < b$ (con $b > 0$) significa «a distancia menor que $b$ de $a$»: $a - b < x < a + b$.
-- $|x - a| > b$ significa «lejos de $a$»: $x < a - b$ o $x > a + b$.
+Recuerda la definición: $|u| = u$ si $u \ge 0$, y $|u| = -u$ si $u < 0$. Para $b > 0$:
 
-*Ejemplo:* $|x - 1| < 3 \iff -2 < x < 4$, el intervalo $(-2, 4)$.
+- $|u| < b \iff -b < u < b$ (y con $\le$, extremos incluidos).
+- $|u| > b \iff u < -b$ o $u > b$ (y con $\ge$, extremos incluidos).
+
+> [!formal] Con rigor: demostración por casos
+> Sea $b > 0$. Si $u \ge 0$, $|u| < b$ es $u < b$, y como $u \ge 0 > -b$, equivale a $-b < u < b$ dentro de este caso. Si $u < 0$, $|u| < b$ es $-u < b$, es decir, $u > -b$,
+> y como $u < 0 < b$, de nuevo equivale a $-b < u < b$. Juntando los dos casos, $|u| < b \iff -b < u < b$. La segunda equivalencia sale de la primera
+> negando: $|u| > b$ es lo contrario de $|u| \le b$, es decir, de $-b \le u \le b$. Si $b \le 0$, los casos son triviales: $|u| < b$ no tiene solución (una distancia
+> no es negativa), $|u| \le 0$ solo se cumple si $u = 0$, y $|u| > b$ con $b < 0$ se cumple siempre. $\blacksquare$
+
+*Ejemplo resuelto 13.* $|x - 1| < 3 \iff -3 < x - 1 < 3 \iff -2 < x < 4$, el intervalo $(-2, 4)$.
+
+*Ejemplo resuelto 14.* $|2x - 3| \le 5 \iff -5 \le 2x - 3 \le 5 \iff -2 \le 2x \le 8 \iff -1 \le x \le 4$: solución $[-1, 4]$.
+
+*Ejemplo resuelto 15.* $|x + 2| \ge 1 \iff x + 2 \le -1$ o $x + 2 \ge 1 \iff x \le -3$ o $x \ge -1$: solución $(-\infty, -3] \cup [-1, +\infty)$.
+
+*Ejemplo resuelto 16 (tolerancia).* Una pieza de $50$ mm se acepta si $|x - 50| \le 0{,}1$: $49{,}9 \le x \le 50{,}1$, el intervalo $[49{,}9;\ 50{,}1]$ (con dos
+decimales, el punto y coma separa los extremos para no confundirlos con la coma decimal).
 
 ## 8. Inecuaciones con dos incógnitas
 
-Una inecuación como $2x + y \le 6$ tiene como soluciones los puntos de un **semiplano**: la recta $2x + y = 6$ divide el plano en dos
-mitades y se elige la que cumple la desigualdad probando un punto que no esté en la recta (el $(0, 0)$ si se puede: $0 \le 6$ ✓, así que
-es la mitad que contiene al origen). La recta se incluye con $\le$ o $\ge$. Un **sistema** de varias da la región común (un polígono,
-por ejemplo), que es lo que estudia la programación lineal.
+> [!practico]
+> Una recta parte el plano en dos mitades, como una línea dibujada en el suelo parte una habitación. En una mitad la expresión es
+> mayor que el número y en la otra es menor. Para saber cuál es cuál basta con probar un punto que no esté en la recta.
+
+Una inecuación como $2x + y \le 6$ tiene como soluciones los puntos de un **semiplano**: la recta $2x + y = 6$ divide el plano en dos mitades y
+se elige la que cumple la desigualdad probando un punto que no esté en la recta (el $(0, 0)$ si se puede: $0 \le 6$ ✓, así que es la mitad
+que contiene al origen). La recta se incluye con $\le$ o $\ge$ (se dibuja continua) y no con $<$ o $>$ (discontinua).
+
+Un **sistema** de varias inecuaciones da la región común a todos los semiplanos.
+
+*Ejemplo resuelto 17.* $x \ge 0$, $y \ge 0$, $x + y \le 4$, $x + 2y \le 6$. Las dos primeras dejan el primer cuadrante. La recta $x + y = 4$ pasa por $(4, 0)$ y
+$(0, 4)$; la recta $x + 2y = 6$, por $(6, 0)$ y $(0, 3)$; el origen cumple las dos. La región es un cuadrilátero con vértices $(0, 0)$, $(4, 0)$, $(0, 3)$ y el
+punto donde se cortan las dos rectas: restando las ecuaciones, $y = 2$, y entonces $x = 2$: el vértice $(2, 2)$. En programación lineal se busca,
+por ejemplo, el mayor valor de $3x + 4y$ en la región; se demuestra que se alcanza en un vértice: vale $0$, $12$, $12$ y $14$ en $(0, 0)$, $(4, 0)$,
+$(0, 3)$ y $(2, 2)$, así que el máximo es $14$, en $(2, 2)$.
 
 ## 9. Problemas
 
-*Ejemplo resuelto 6.* Una tarifa cobra $10$ € al mes más $0{,}05$ € por minuto y otra $0{,}10$ € por minuto sin cuota. La primera es más barata
-cuando $10 + 0{,}05\,x < 0{,}10\,x$, es decir, $10 < 0{,}05\,x$, $x > 200$: a partir de $201$ minutos (si se cuentan minutos enteros).
+*Ejemplo resuelto 18 (tarifas).* Una tarifa cobra $10$ € al mes más $0{,}05$ € por minuto y otra $0{,}10$ € por minuto sin cuota. La primera es más
+barata cuando $10 + 0{,}05\,x < 0{,}10\,x$, es decir, $10 < 0{,}05\,x$, $x > 200$: a partir de $201$ minutos (si se cuentan minutos enteros; con
+$200$ exactos cuestan lo mismo, $20$ €).
+
+*Ejemplo resuelto 19 (nota mínima).* Con un $6$ y un $7$, ¿qué nota hace falta en el tercer examen para que la media sea al menos $7$?
+$\frac{6 + 7 + x}{3} \ge 7 \iff 13 + x \ge 21 \iff x \ge 8$. Como mínimo, un $8$.
+
+*Ejemplo resuelto 20 (segundo grado).* Con $20$ m de valla se quiere cercar un rectángulo de al menos $21$ m². Si un lado mide $x$, el otro
+mide $10 - x$, y $x(10 - x) \ge 21$, es decir, $x^2 - 10x + 21 \le 0$, $(x - 3)(x - 7) \le 0$: $x \in [3, 7]$. Cualquier lado entre $3$ y $7$ m sirve.
 
 ## 10. Errores típicos
 
 - No cambiar el sentido al multiplicar o dividir por un negativo.
 - Multiplicar por una expresión con la incógnita (de signo desconocido).
 - Resolver $x^2 > 4$ como $x > 2$ (falta $x < -2$).
+- Alternar signos en la tabla sin mirar si una raíz es doble.
 - Incluir en la solución los ceros del denominador.
 - Confundir intersección (sistema: «y») con unión («o»).
 - Escribir $[3, +\infty]$: el infinito siempre va con paréntesis.
 
 ## 11. Resumen
 
-- Intervalos abiertos, cerrados, semiabiertos y semirrectas; intersección e unión.
+- Intervalos abiertos, cerrados, semiabiertos y semirrectas; longitud $b - a$; intersección y unión.
 - Reglas: sumar lo que sea; multiplicar por positivo igual; por negativo, **cambiar el sentido**.
-- Sistemas: intersección de soluciones.
-- Grado 2 o más y racionales: todo a un miembro, factorizar, tabla de signos, decidir extremos (denominador nunca).
-- $|x - a| < b \iff a - b < x < a + b$; $|x - a| > b$ son dos semirrectas.
-- Dos incógnitas: semiplanos; se elige probando un punto.
+- Sistemas: intersección de soluciones; inecuaciones dobles: lo mismo a las tres partes.
+- Grado 2 o más y racionales: todo a un miembro, factorizar, tabla de signos (ojo a las raíces dobles), decidir extremos (denominador nunca).
+- $|u| < b \iff -b < u < b$; $|u| > b \iff u < -b$ o $u > b$ (con $b > 0$).
+- Dos incógnitas: semiplanos; se elige probando un punto; los sistemas dan regiones con vértices.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Cuándo cambia el sentido de una desigualdad y por qué.
-2. Cómo se hace una tabla de signos.
-3. Por qué los ceros del denominador nunca entran en la solución.
+2. Cómo se hace una tabla de signos y qué pasa con una raíz doble.
+3. Por qué los ceros del denominador nunca entran en la solución y por qué no se multiplica por el denominador.
 4. Qué significa $|x - a| < b$ en la recta.
 5. Cómo se decide qué semiplano es la solución.
 

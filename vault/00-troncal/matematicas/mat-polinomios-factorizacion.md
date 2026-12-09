@@ -6,7 +6,7 @@ trunk_level: 3
 prerequisites: [mat-expresiones-algebraicas, mat-ecuaciones-segundo-grado, mat-divisibilidad]
 academic_sources:
   - "Matemáticas 3.º de ESO (LOMLOE), capítulo 4: «Expresiones algebraicas. Polinomios», secciones 3.1-3.5 (fracciones polinómicas, división de polinomios, regla de Ruffini, igualdades notables, operaciones con fracciones algebraicas). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/04%20Polinomios%203.pdf"
-  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 3: «Polinomios. Fracciones algebraicas», secciones 3 (división, fracciones algebraicas) y 4.1-4.6 (factorización, raíces, regla de Ruffini, cálculo de raíces, factorización y fracciones algebraicas, productos notables). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/03_Polinomios_4B.pdf"
+  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 3: «Expresiones algebraicas. Polinomios», secciones 3 (división, fracciones algebraicas) y 4.1-4.6 (factorización, raíces, regla de Ruffini, cálculo de raíces, factorización y fracciones algebraicas, productos notables). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/03_Polinomios_4B.pdf"
 hints:
   - "Concepto: dividir polinomios es como dividir números: P = divisor · cociente + resto, con el resto de grado menor que el divisor. Si al dividir entre x − a el resto es 0, entonces a es una raíz y x − a es un factor: factorizar es ir encontrando raíces."
   - "Herramienta: teorema del resto (el resto de P(x) : (x − a) es P(a)); candidatos a raíces enteras: divisores del término independiente; para cada raíz, Ruffini baja un grado; al llegar a grado 2, fórmula o identidades notables. Antes de todo, saca factor común."
@@ -135,8 +135,8 @@ exercises:
         answers: ["sha256:8d4d84b3a4feb5a775af8550b9a7d49235de4e31c8014d945b7facf84fae776d"]
       - values: {"p":"4x^{3} + 3x^{2} - 9x + 2"}
         answers: ["sha256:3c4ad566fa887380a833100d89b6754258bce7fc0f771a765ef0479ced66ff22"]
-      - values: {"p":"2x^{3} - 3x^{2} - 5x"}
-        answers: ["sha256:dc09bb2ae00847ad0c6556749ea9dff1b370e0515e88e3108dd72175dd92ceef"]
+      - values: {"p":"2x^{3} - 9x^{2} + 4x + 15"}
+        answers: ["sha256:53697c54b17800decfb6942e7053ba1d2e7a46864d6519a77ee94dec663b8498"]
       - values: {"p":"3x^{3} - 10x^{2} + x + 6"}
         answers: ["sha256:4fd1dde562e0f4c0198b96988dff97b086e7ef9954511f1ce4c72473c2aee68c"]
   - id: factorizar-y-contar-raices
@@ -158,6 +158,59 @@ exercises:
         answers: ["sha256:f8eb39250fd01ba5f092a78fb43ffcddfed581912f061085590ba6a4b695bb93","sha256:70582381277458f0fd5fae8c8c7952b917826d7d173f6985c86e896d427111f2","sha256:c7527bd3a6a14479794b03f45d00ee4fb811aea8ef61d68ff0e3843d8f6957b1"]
       - values: {"p":"x^{3} + 4x"}
         answers: ["sha256:07c50746b603bdf9efadae741d78a9becc92c4c28acecdc23c155237cbc65cf1","sha256:1c2d7b9d387161c5e1713ea95fcedfe686705f5cd2fbeb2cf6d721571eaf3978","sha256:2a94ff5689bbab9a2ea7e908fd999269a553077625fa633413a877986b7d92c4"]
+  - id: division-divisor-no-monico
+    tier: 2
+    prompt: |
+      Divide ${{p}}$ entre ${{d}}$ con la división larga. El cociente es de la forma $ax^2 + bx + c$ y el resto es un número $r$. Respuesta:
+      `a;b;c;r`.
+    variants:
+      - values: {"p":"2x^{3} + 5x^{2} - 7x + 6","d":"2x - 1"}
+        answers: ["sha256:874009f3c51a6f1b2a10d9f73adb0dfffd01c8fb3220b003a4d576a9ef9117f2"]
+      - values: {"p":"2x^{3} + 3x^{2} + 4x + 1","d":"2x + 3"}
+        answers: ["sha256:b2acd2e1e0de4739156c2fb888a26739eedbf05e308a6473d997b88b908f8b7e"]
+      - values: {"p":"12x^{3} + x^{2} + 2x + 3","d":"3x + 1"}
+        answers: ["sha256:ce80cde3a42de414e13d65a647a20fcd3875985191ad9d57e740a10e03f4ed70"]
+      - values: {"p":"-9x^{3} + 12x^{2} + 2x - 4","d":"3x - 2"}
+        answers: ["sha256:209d8052eec077ff9b296a223b5a36543bcb1fded5be7f67304b67c6b86a1d55"]
+      - values: {"p":"4x^{3} + 12x^{2} + 3x - 2","d":"2x + 5"}
+        answers: ["sha256:b007d1763f46eb02b9a5de8c7281df5ff9b2f78e47084eee561f9593bfb1b62b"]
+      - values: {"p":"4x^{3} + 3x^{2} + 3x - 2","d":"4x - 1"}
+        answers: ["sha256:2876fdbcec3baf399f57470f39133c78eb665eed97929e00845d75677b71bc36"]
+  - id: sumar-fracciones-algebraicas
+    tier: 2
+    prompt: |
+      Calcula ${{e}}$ y escribe el resultado como una sola fracción $\dfrac{Ax + B}{{{den}}}$. Respuesta: `A;B`.
+    variants:
+      - values: {"e":"\\dfrac{2}{x - 3} + \\dfrac{1}{x + 1}","den":"(x - 3)(x + 1)"}
+        answers: ["sha256:f2f65cb33cc34b632dc25dba55cd86f9cfb769b206ba6fb4561982e69fd4a6ad"]
+      - values: {"e":"\\dfrac{3}{x - 1} - \\dfrac{2}{x - 4}","den":"(x - 1)(x - 4)"}
+        answers: ["sha256:dc297e3f08cf8faefeacd8204d584434fd59ed8242fc4b8351fd9ab729f32d81"]
+      - values: {"e":"\\dfrac{1}{x + 2} + \\dfrac{5}{x - 2}","den":"(x + 2)(x - 2)"}
+        answers: ["sha256:66f6cd59905b16d234f33989febc8954ad362c6a5f22ee74715d16574bce7db6"]
+      - values: {"e":"\\dfrac{4}{x - 5} - \\dfrac{3}{x + 3}","den":"(x - 5)(x + 3)"}
+        answers: ["sha256:94a6adbdecf6bc62f5e50e53f9a79f479ba13990ab226e327f18a84cecc10a91"]
+      - values: {"e":"\\dfrac{2}{x + 1} - \\dfrac{2}{x - 1}","den":"(x + 1)(x - 1)"}
+        answers: ["sha256:c7e79e14fd560242f13db41f2f337c9da1226135c8d2cc0750757a47df7e15b4"]
+      - values: {"e":"\\dfrac{5}{x - 2} + \\dfrac{1}{x + 4}","den":"(x - 2)(x + 4)"}
+        answers: ["sha256:f87375f680d8eb31ea943802c9210cc502299e2fa62ca0d3dc0144603390b19b"]
+  - id: producto-fracciones-algebraicas
+    tier: 2
+    prompt: |
+      Multiplica y simplifica $\dfrac{{{n1}}}{{{d1}}} \cdot \dfrac{{{n2}}}{{{d2}}}$ (para los valores de $x$ en los que existe), factorizando antes de
+      multiplicar. Escribe el resultado como $x^2 + Bx + C$. Respuesta: `B;C`.
+    variants:
+      - values: {"n1":"x^{2} - 4","d1":"x + 5","n2":"x^{2} + 10x + 25","d2":"x - 2"}
+        answers: ["sha256:213e84f10cc2a4af91b1f92d73cdc2deb80fb5a0dd44ed9fef30bf26f74a9128"]
+      - values: {"n1":"x^{2} - 9","d1":"x - 1","n2":"x^{2} - 2x + 1","d2":"x - 3"}
+        answers: ["sha256:28bf16acee72a1c96175ab09bac6f9a3b521b5f3cb97b4d3bf3dffb6dcc9a14b"]
+      - values: {"n1":"x^{2} - 16","d1":"x + 2","n2":"x^{2} + 4x + 4","d2":"x + 4"}
+        answers: ["sha256:bd9ad160961b032747eebb170aca483bfd494a0b9da10a04a3fe8e20bc3376a2"]
+      - values: {"n1":"x^{2} - 25","d1":"x + 4","n2":"x^{2} + 8x + 16","d2":"x - 5"}
+        answers: ["sha256:904494c2595ccc94d74e90f33ca49db9f7f8e27774e29b7c07d6507de8d646e3"]
+      - values: {"n1":"x^{2} - 1","d1":"x - 6","n2":"x^{2} - 12x + 36","d2":"x - 1"}
+        answers: ["sha256:59fff85a21e6b7e8704fada6e9180a19d1b9c585aaff12a5faf6b19a34aec7ca"]
+      - values: {"n1":"x^{2} - 4","d1":"x - 3","n2":"x^{2} - 6x + 9","d2":"x + 2"}
+        answers: ["sha256:5e65fb69cf15e9b415267655ef869e8d78cf75f733ff88f18c01b7b0fc90298d"]
   - id: simplificar-fraccion-algebraica
     tier: 3
     type: numero
@@ -285,16 +338,16 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cuál es la factorización de $x^4 - 16$ con números reales?
+      ¿Cuál es la factorización de $x^4 - 81$ con números reales?
     options:
       - |
-        $(x^2 - 4)^2$
+        $(x^2 - 9)^2$
       - |
-        $(x - 2)^4$
+        $(x - 3)^4$
       - |
-        $(x - 2)(x + 2)(x - 4)$
+        $(x - 3)(x + 3)(x - 9)$
       - |
-        $(x - 2)(x + 2)(x^2 + 4)$
+        $(x - 3)(x + 3)(x^2 + 9)$
     answers: ["sha256:f79bba23dba6ac6f3a2c6a405bc9c7bf77e85182e5a6494851992e755815465d"]
   - id: r-simplificar-sumas
     tier: 2
@@ -336,17 +389,18 @@ Igual que $60 = 2^2 \cdot 3 \cdot 5$ descompone un número en factores primos y 
 polinomio como $x^3 - 2x^2 - 5x + 6$ se puede descomponer en factores sencillos, $(x - 1)(x + 2)(x - 3)$. Esa descomposición dice de
 golpe dónde se anula el polinomio (en $1$, $-2$ y $3$), simplifica fracciones algebraicas y es la herramienta básica para resolver
 ecuaciones de grado alto, inecuaciones y, más adelante, el cálculo de límites y de áreas. Este nodo enseña a dividir polinomios, el atajo de
-Ruffini, los dos teoremas que unen división y raíces, y un método ordenado para factorizar.
+Ruffini, los dos teoremas que unen división y raíces, un método ordenado para factorizar y a operar con fracciones de polinomios. Todo
+se demuestra: verás que cada regla es consecuencia de la anterior.
 
 ## Objetivos
 
 Al terminar sabrás:
 
-1. Dividir polinomios (división larga) y comprobar la división.
-2. Dividir entre $x - a$ con la regla de Ruffini.
-3. Usar el teorema del resto y el del factor.
-4. Encontrar las raíces enteras y racionales de un polinomio y factorizarlo.
-5. Simplificar y operar fracciones algebraicas.
+1. Dividir polinomios (división larga), comprobar la división y explicar por qué el cociente y el resto existen y son únicos.
+2. Dividir entre $x - a$ con la regla de Ruffini y explicar por qué funciona.
+3. Usar y demostrar el teorema del resto y el del factor.
+4. Encontrar las raíces enteras y racionales de un polinomio, con su multiplicidad, y factorizarlo.
+5. Simplificar y operar fracciones algebraicas, indicando dónde están definidas.
 
 ## Qué debes dominar antes
 
@@ -365,23 +419,51 @@ Al terminar sabrás:
 - **Resolver ecuaciones de grado mayor que dos**: factorizando, se parten en ecuaciones pequeñas (si un producto es $0$, algún factor lo es).
 - **Simplificar** expresiones con fracciones de polinomios, como se simplifican las fracciones numéricas.
 - **Estudiar el signo** de una expresión ([[mat-inecuaciones]]) y dibujar sus gráficas.
-- **Más adelante**: límites que dan $\frac00$, cálculo de áreas con fracciones de polinomios (el tema `mat-integral-riemann`) y
-  buena parte del álgebra lineal.
+- **Más adelante**: límites que dan $\frac00$ ([[mat-limites-continuidad]]), cálculo de áreas con fracciones de polinomios
+  ([[mat-integrales-bachillerato]]) y buena parte del álgebra lineal.
+- **Informática**: los códigos que detectan errores en las transmisiones (los CRC de las redes) dividen polinomios y miran el resto.
 
 ## 2. División de polinomios
 
 > [!practico]
 > Se hace exactamente como la división de números con lápiz: se mira cuántas veces cabe el término más alto del divisor en el
 > término más alto del dividendo, se multiplica, se resta y se baja lo siguiente. Se para cuando lo que queda (el resto) tiene
-> grado menor que el divisor.
+> grado menor que el divisor. Igual que $17 = 5 \cdot 3 + 2$ con el resto $2$ menor que $5$, aquí el resto es «menor» en grado.
 
 Dados $P(x)$ (dividendo) y $D(x)$ (divisor, no nulo), existen polinomios únicos $C(x)$ (cociente) y $R(x)$ (resto) con
 $$
-P(x) = D(x)\,C(x) + R(x), \qquad \operatorname{grado} R < \operatorname{grado} D .
+P(x) = D(x)\,C(x) + R(x), \qquad \operatorname{grado} R < \operatorname{grado} D \quad (\text{o } R = 0) .
 $$
-*Ejemplo.* $(x^3 + 2x^2 - x + 5) : (x^2 + 1)$: $x^3 : x^2 = x$; $x(x^2 + 1) = x^3 + x$; restando queda $2x^2 - 2x + 5$. $2x^2 : x^2 = 2$; $2(x^2 + 1) = 2x^2 + 2$;
-restando queda $-2x + 3$, de grado $1 < 2$. Cociente $x + 2$, resto $-2x + 3$. **Comprobación** con $x = 1$: $P(1) = 7$ y
-$D(1)C(1) + R(1) = 2 \cdot 3 + 1 = 7$ ✓. (Cuidado: si al dividendo le falta algún grado, se deja su hueco con un $0$.)
+Si $R = 0$, la división es **exacta** y se dice que $D$ **divide** a $P$, o que $D$ es un **factor** de $P$.
+
+*Ejemplo resuelto 1.* $(x^3 + 2x^2 - x + 5) : (x^2 + 1)$: $x^3 : x^2 = x$; $x(x^2 + 1) = x^3 + x$; restando queda $2x^2 - 2x + 5$. $2x^2 : x^2 = 2$;
+$2(x^2 + 1) = 2x^2 + 2$; restando queda $-2x + 3$, de grado $1 < 2$. Cociente $x + 2$, resto $-2x + 3$. **Comprobación** con $x = 1$: $P(1) = 7$ y
+$D(1)C(1) + R(1) = 2 \cdot 3 + 1 = 7$ ✓.
+
+*Ejemplo resuelto 2 (con huecos).* $(x^4 - 3x^2 + 2x - 1) : (x^2 - x)$. Al dividendo le falta el término en $x^3$: se escribe
+$x^4 + 0x^3 - 3x^2 + 2x - 1$ para no descolocar las columnas.
+
+| Paso | Cociente parcial | Se resta | Queda |
+| --- | --- | --- | --- |
+| 1 | $x^4 : x^2 = x^2$ | $x^2(x^2 - x) = x^4 - x^3$ | $x^3 - 3x^2 + 2x - 1$ |
+| 2 | $x^3 : x^2 = x$ | $x(x^2 - x) = x^3 - x^2$ | $-2x^2 + 2x - 1$ |
+| 3 | $-2x^2 : x^2 = -2$ | $-2(x^2 - x) = -2x^2 + 2x$ | $-1$ |
+
+Cociente $x^2 + x - 2$, resto $-1$. Comprobación con $x = 2$: $P(2) = 16 - 12 + 4 - 1 = 7$; $D(2)C(2) + R = 2 \cdot 4 - 1 = 7$ ✓.
+
+*Ejemplo resuelto 3 (cociente con fracciones).* $(x^2 + 3x + 1) : (2x + 1)$: $x^2 : 2x = \frac12 x$; restando $\frac12 x(2x + 1) = x^2 + \frac12 x$ queda $\frac52 x + 1$;
+$\frac52 x : 2x = \frac54$; restando $\frac54(2x + 1) = \frac52 x + \frac54$ queda $-\frac14$. Cociente $\frac12 x + \frac54$, resto $-\frac14$. Si el divisor no empieza por $1$,
+aparecen fracciones aunque todos los coeficientes sean enteros.
+
+> [!formal] Con rigor: existencia y unicidad del cociente y del resto
+> **Existencia.** Si $\operatorname{grado} P < \operatorname{grado} D$, basta $C = 0$, $R = P$. Si no, sean $a x^n$ y $d x^m$ ($m \le n$) los términos de mayor grado
+> de $P$ y $D$. El polinomio $P_1 = P - \frac ad x^{n-m} D$ no tiene término de grado $n$ (se cancela): su grado es menor que el de $P$. Repitiendo
+> con $P_1$, el grado baja al menos $1$ en cada paso, así que en un número finito de pasos se llega a un polinomio $R$ de grado menor que
+> el de $D$ (o nulo). Sumando los términos $\frac ad x^{n-m}$ de cada paso se obtiene $C$, y $P = DC + R$. Es justo lo que hace la división larga.
+>
+> **Unicidad.** Si $P = DC + R = DC' + R'$ con los dos restos de grado menor que $D$, entonces $D(C - C') = R' - R$. Si $C \neq C'$, el primer
+> miembro tiene grado $\ge \operatorname{grado} D$ (el grado de un producto es la suma de grados), mientras que el segundo tiene grado
+> $< \operatorname{grado} D$: imposible. Luego $C = C'$, y entonces $R = R'$. $\blacksquare$
 
 ## 3. La regla de Ruffini
 
@@ -389,7 +471,7 @@ $D(1)C(1) + R(1) = 2 \cdot 3 + 1 = 7$ ✓. (Cuidado: si al dividendo le falta al
 > Cuando el divisor es $x - a$, la división larga se puede hacer solo con los coeficientes, en una tablita: bajar, multiplicar por $a$,
 > sumar; bajar, multiplicar, sumar… Es mucho más rápida y es la que se usa para buscar raíces.
 
-*Ejemplo.* $(2x^3 - 3x^2 + 4) : (x - 2)$. Coeficientes (sin olvidar el $0$ de la $x$): $2, -3, 0, 4$; $a = 2$.
+*Ejemplo resuelto 4.* $(2x^3 - 3x^2 + 4) : (x - 2)$. Coeficientes (sin olvidar el $0$ de la $x$): $2, -3, 0, 4$; $a = 2$.
 
 | | $2$ | $-3$ | $0$ | $4$ |
 | --- | ---: | ---: | ---: | ---: |
@@ -397,7 +479,23 @@ $D(1)C(1) + R(1) = 2 \cdot 3 + 1 = 7$ ✓. (Cuidado: si al dividendo le falta al
 | | $2$ | $1$ | $2$ | **$8$** |
 
 Se baja el $2$; $2 \cdot 2 = 4$, $-3 + 4 = 1$; $1 \cdot 2 = 2$, $0 + 2 = 2$; $2 \cdot 2 = 4$, $4 + 4 = 8$. Cociente $2x^2 + x + 2$ (un grado menos) y resto $8$.
-Para dividir entre $x + 3$ se usa $a = -3$.
+
+*Ejemplo resuelto 5 (divisor $x + a$).* $(x^4 - 2x^3 + 5x - 1) : (x + 3)$. Como $x + 3 = x - (-3)$, se usa $a = -3$. Coeficientes $1, -2, 0, 5, -1$:
+
+| | $1$ | $-2$ | $0$ | $5$ | $-1$ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| $-3$ | | $-3$ | $15$ | $-45$ | $120$ |
+| | $1$ | $-5$ | $15$ | $-40$ | **$119$** |
+
+Cociente $x^3 - 5x^2 + 15x - 40$, resto $119$. Comprobación con $x = 0$: $P(0) = -1$ y $D(0)C(0) + R = 3 \cdot (-40) + 119 = -1$ ✓.
+
+> [!formal] Con rigor: por qué funciona Ruffini
+> Tomemos grado $3$ (en general es igual). Sea $P(x) = a_3x^3 + a_2x^2 + a_1x + a_0$. Al dividir entre $x - a$ el cociente es de grado $2$, $C(x) = c_2x^2 + c_1x + c_0$, y el
+> resto un número $r$. Desarrollando $(x - a)C(x) + r = c_2x^3 + (c_1 - ac_2)x^2 + (c_0 - ac_1)x + (r - ac_0)$ e igualando coeficientes con $P$:
+> $$
+> c_2 = a_3, \qquad c_1 = a_2 + a\,c_2, \qquad c_0 = a_1 + a\,c_1, \qquad r = a_0 + a\,c_0 .
+> $$
+> Cada número de la última fila es el coeficiente de arriba **más** $a$ por el número anterior: exactamente la tabla. $\blacksquare$
 
 ## 4. Teorema del resto y teorema del factor
 
@@ -405,54 +503,121 @@ Para dividir entre $x + 3$ se usa $a = -3$.
 > Al hacer Ruffini con $a = 2$ hemos calculado, sin darnos cuenta, $P(2)$: el último número de la tabla es justo el valor del polinomio
 > en $2$. Eso permite saber el resto sin dividir, y saber si $x - a$ es un factor con solo sustituir.
 
-**Teorema del resto.** El resto de dividir $P(x)$ entre $x - a$ es $P(a)$. En el ejemplo, $P(2) = 16 - 12 + 4 = 8$ ✓.
+**Teorema del resto.** El resto de dividir $P(x)$ entre $x - a$ es $P(a)$. En el ejemplo 4, $P(2) = 16 - 12 + 4 = 8$ ✓; en el 5,
+$P(-3) = 81 + 54 - 15 - 1 = 119$ ✓.
 
 **Teorema del factor.** $x - a$ divide a $P(x)$ (es un factor) si y solo si $P(a) = 0$, es decir, si $a$ es una **raíz** de $P$.
 
 > [!formal] Con rigor: demostración de los dos teoremas
-> Al dividir entre $x - a$, de grado $1$, el resto tiene grado $0$: es un número $r$, y $P(x) = (x - a)C(x) + r$ para todo $x$. Sustituyendo
+> Al dividir entre $x - a$, de grado $1$, el resto tiene grado menor que $1$: es un número $r$ (quizá $0$), y $P(x) = (x - a)C(x) + r$ para todo $x$. Sustituyendo
 > $x = a$ se obtiene $P(a) = r$. Por tanto $x - a$ divide a $P$ $\iff r = 0 \iff P(a) = 0$. Consecuencia: un polinomio de grado $n$ no nulo tiene
-> como mucho $n$ raíces (cada raíz aporta un factor de grado $1$ y los grados se suman), que es lo que justifica comprobar
+> como mucho $n$ raíces: si $a$ es raíz, $P(x) = (x - a)C(x)$ con $C$ de grado $n - 1$; si $b \neq a$ es otra raíz, $0 = P(b) = (b - a)C(b)$ obliga a $C(b) = 0$,
+> así que las demás raíces de $P$ son raíces de $C$, y se repite el argumento con $C$ (cada raíz aporta un factor de grado $1$). Es lo que justifica comprobar
 > igualdades de polinomios en unos pocos puntos ([[mat-expresiones-algebraicas]]). $\blacksquare$
 
-*Ejemplo útil.* El resto de $x^{100} - 1$ entre $x + 1$ es $(-1)^{100} - 1 = 0$: es divisible, sin hacer ninguna división.
+*Ejemplo resuelto 6 (sin dividir).* El resto de $x^{100} - 1$ entre $x + 1$ es $(-1)^{100} - 1 = 0$: es divisible, sin hacer ninguna división. Y el de
+$x^{99} + 2$ entre $x + 1$ es $(-1)^{99} + 2 = 1$.
+
+*Ejemplo resuelto 7 (con un parámetro).* ¿Qué valor de $m$ hace que $x^3 + mx^2 - 4x + 3$ sea divisible entre $x - 3$? Por el teorema del factor,
+hace falta $P(3) = 27 + 9m - 12 + 3 = 18 + 9m = 0$, es decir, $m = -2$. Comprobación: $x^3 - 2x^2 - 4x + 3$ en $3$ vale $27 - 18 - 12 + 3 = 0$ ✓.
 
 ## 5. Buscar las raíces
 
 > [!practico]
 > No hay que probar números al azar. Si los coeficientes son enteros, una raíz entera tiene que dividir al término independiente:
 > la lista de candidatos es corta. Se prueban con el teorema del resto o con Ruffini y, cada vez que uno funciona, el polinomio baja
-> de grado.
+> de grado y la búsqueda sigue con el cociente.
 
-- **Raíces enteras**: si $P$ tiene coeficientes enteros y $r$ es una raíz entera, $r$ divide al término independiente (porque
-  $a_0 = -r(a_n r^{n-1} + \dots + a_1)$). En $x^3 - 2x^2 - 5x + 6$ los candidatos son $\pm1, \pm2, \pm3, \pm6$.
-- **Raíces racionales**: si $\frac pq$ (irreducible) es raíz, $p$ divide al término independiente y $q$ al coeficiente principal. En
-  $2x^3 + \dots$ hay que probar también $\pm\frac12, \pm\frac32, \dots$
-- **Multiplicidad**: si después de dividir entre $x - a$ el cociente vuelve a anularse en $a$, la raíz es **doble** (el factor $(x - a)^2$).
-- Si $0$ es raíz (falta el término independiente), se saca **factor común** $x$ antes que nada.
-- Cuando queda grado $2$, se usa la fórmula; si su discriminante es negativo, ese factor ya no se descompone con números reales.
+**Raíces enteras.** Si $P$ tiene coeficientes enteros y $r$ es una raíz entera, $r$ divide al término independiente. En $x^3 - 2x^2 - 5x + 6$ los
+candidatos son $\pm1, \pm2, \pm3, \pm6$.
+
+**Raíces racionales.** Si $\frac pq$ (fracción irreducible) es raíz, $p$ divide al término independiente $a_0$ y $q$ divide al coeficiente
+principal $a_n$.
+
+> [!formal] Con rigor: demostración del criterio de las raíces racionales
+> Sea $P(x) = a_nx^n + \dots + a_1x + a_0$ con coeficientes enteros y $\frac pq$ una raíz con $p$ y $q$ enteros sin divisores comunes ($q > 0$).
+> Multiplicando $P\!\left(\frac pq\right) = 0$ por $q^n$:
+> $$
+> a_np^n + a_{n-1}p^{n-1}q + \dots + a_1pq^{n-1} + a_0q^n = 0 .
+> $$
+> Todos los sumandos salvo el último llevan el factor $p$, luego $p$ divide a $a_0q^n$. Como $p$ no comparte ningún factor primo con $q$, tampoco
+> con $q^n$, y por el lema de Euclides ([[mat-divisibilidad]]: si un primo divide a un producto, divide a algún factor) $p$ divide a $a_0$. Del
+> mismo modo, todos los sumandos salvo el primero llevan $q$, luego $q$ divide a $a_np^n$ y, por la misma razón, a $a_n$. Con $q = 1$ se obtiene el
+> caso de las raíces enteras. $\blacksquare$
+
+*Ejemplo resuelto 8 (raíces racionales).* $P(x) = 2x^3 - 3x^2 - 3x + 2$. Candidatos: $p \in \{\pm1, \pm2\}$, $q \in \{1, 2\}$, es decir, $\pm1, \pm2, \pm\frac12$.
+$P(1) = -2$; $P(-1) = -2 - 3 + 3 + 2 = 0$ ✓. Ruffini con $a = -1$ sobre $2, -3, -3, 2$ da $2, -5, 2 \mid 0$; el cociente $2x^2 - 5x + 2$ tiene $\Delta = 25 - 16 = 9$ y
+raíces $\frac{5 \pm 3}{4}$, es decir, $2$ y $\frac12$. Así $P(x) = 2(x + 1)(x - 2)\left(x - \frac12\right) = (x + 1)(x - 2)(2x - 1)$.
+
+**Multiplicidad.** Si $(x - a)^k$ divide a $P$ pero $(x - a)^{k+1}$ no, se dice que $a$ es una raíz de **multiplicidad** $k$ (doble si $k = 2$, triple si $k = 3$). En la
+práctica: después de dividir entre $x - a$, se vuelve a probar $a$ en el cociente.
+
+*Ejemplo resuelto 9 (raíz doble).* $P(x) = x^3 - 3x + 2$. Candidatos $\pm1, \pm2$; $P(1) = 0$. Ruffini con $a = 1$ sobre $1, 0, -3, 2$ da $1, 1, -2 \mid 0$:
+cociente $x^2 + x - 2$, que **vuelve** a anularse en $1$ y se factoriza como $(x - 1)(x + 2)$. Así $P(x) = (x - 1)^2(x + 2)$: $1$ es raíz doble y $-2$ simple.
+Contando cada raíz tantas veces como su multiplicidad, salen $3$ raíces, el grado.
+
+Dos atajos: si $0$ es raíz (falta el término independiente), se saca **factor común** $x$ antes que nada; y cuando queda grado $2$, se usa la
+fórmula, y si su discriminante es negativo, ese factor ya no se descompone con números reales (se dice que es **irreducible**).
 
 ## 6. Factorizar paso a paso
 
 **Receta:** (1) sacar factor común; (2) mirar si es una identidad notable; (3) buscar raíces con Ruffini hasta grado $2$; (4) resolver el
 grado $2$ con la fórmula; (5) escribir $P(x) = a_n (x - r_1)(x - r_2)\cdots$ (más los factores de grado $2$ sin raíces).
 
-*Ejemplos:*
-- $2x^3 - 8x = 2x(x^2 - 4) = 2x(x - 2)(x + 2)$.
+> [!practico]
+> Factorizar un polinomio es como descomponer un número en primos: al final quedan piezas que ya no se pueden partir. Las piezas son
+> de grado $1$ (una por cada raíz) o de grado $2$ sin raíces reales. Y, como en los números, el resultado es siempre el mismo
+> aunque se busquen las raíces en otro orden.
+
+*Ejemplos resueltos 10.*
+- $2x^3 - 8x = 2x(x^2 - 4) = 2x(x - 2)(x + 2)$ (factor común y diferencia de cuadrados).
 - $x^4 - 1 = (x^2 - 1)(x^2 + 1) = (x - 1)(x + 1)(x^2 + 1)$; el último factor no tiene raíces reales.
 - $x^3 - 2x^2 - 5x + 6$: $P(1) = 0$; Ruffini da $x^2 - x - 6 = (x + 2)(x - 3)$; total $(x - 1)(x + 2)(x - 3)$.
-- Si las raíces de un polinomio de grado $2$ son $r$ y $s$: $ax^2 + bx + c = a(x - r)(x - s)$ (¡no olvidar la $a$!).
+- $x^3 + x^2 + x + 1 = x^2(x + 1) + (x + 1) = (x + 1)(x^2 + 1)$ (por grupos; también se ve que $P(-1) = 0$).
+- $x^4 - 5x^2 + 4$ (bicuadrado): con $t = x^2$, $t^2 - 5t + 4 = (t - 1)(t - 4)$, así que $(x^2 - 1)(x^2 - 4) = (x - 1)(x + 1)(x - 2)(x + 2)$.
+- $3x^2 - 3x - 6 = 3(x^2 - x - 2) = 3(x + 1)(x - 2)$: si las raíces de $ax^2 + bx + c$ son $r$ y $s$, entonces $ax^2 + bx + c = a(x - r)(x - s)$ (¡no olvidar la $a$!).
+
+**Máximo común divisor y mínimo común múltiplo.** Una vez factorizados, se calculan como con números: el mcd lleva los factores comunes con
+el menor exponente, y el mcm todos los factores con el mayor exponente. *Ejemplo:* con $x^2 - 1 = (x - 1)(x + 1)$ y $x^2 - 2x + 1 = (x - 1)^2$,
+el mcd es $x - 1$ y el mcm es $(x - 1)^2(x + 1)$.
 
 ## 7. Fracciones algebraicas
 
-Una **fracción algebraica** es un cociente de polinomios, $\frac{P(x)}{Q(x)}$, que no está definida donde $Q(x) = 0$. Se trabaja igual que con
-fracciones numéricas ([[mat-fracciones]]):
+> [!practico]
+> Una fracción algebraica es una fracción con polinomios arriba y abajo. Se opera con las mismas reglas que con las fracciones de
+> números, con una sola precaución nueva: hay valores de $x$ que anulan el denominador, y en ellos la fracción no existe. Eso no se
+> puede olvidar ni siquiera después de simplificar.
+
+Una **fracción algebraica** es un cociente de polinomios, $\frac{P(x)}{Q(x)}$, que no está definida donde $Q(x) = 0$. Dos fracciones son
+**equivalentes** si valen lo mismo en todos los puntos donde las dos están definidas. Se trabaja igual que con fracciones numéricas
+([[mat-fracciones]]):
 
 - **Simplificar**: factorizar numerador y denominador y tachar **factores** comunes (nunca sumandos).
-  $\frac{x^2 - 9}{x^2 + x - 6} = \frac{(x - 3)(x + 3)}{(x - 2)(x + 3)} = \frac{x - 3}{x - 2}$, válido para $x \neq -3$ (la original no existe en $-3$, aunque la simplificada sí).
-- **Sumar y restar**: reducir a común denominador con el mínimo común múltiplo de los denominadores factorizados:
-  $\frac{1}{x - 1} + \frac{1}{x + 1} = \frac{(x + 1) + (x - 1)}{(x - 1)(x + 1)} = \frac{2x}{x^2 - 1}$.
-- **Multiplicar y dividir**: como con números, factorizando antes para simplificar.
+- **Sumar y restar**: reducir a común denominador con el mínimo común múltiplo de los denominadores factorizados.
+- **Multiplicar y dividir**: como con números ($\frac PQ \cdot \frac RS = \frac{PR}{QS}$, $\frac PQ : \frac RS = \frac{PS}{QR}$), factorizando antes para simplificar.
+
+*Ejemplo resuelto 11 (simplificar).* $\dfrac{x^2 - 9}{x^2 + x - 6} = \dfrac{(x - 3)(x + 3)}{(x - 2)(x + 3)} = \dfrac{x - 3}{x - 2}$, válido para $x \neq -3$ y $x \neq 2$ (la
+original no existe en $-3$, aunque la simplificada sí).
+
+*Ejemplo resuelto 12 (sumar).* $\dfrac{1}{x - 1} + \dfrac{1}{x + 1} = \dfrac{(x + 1) + (x - 1)}{(x - 1)(x + 1)} = \dfrac{2x}{x^2 - 1}$.
+
+*Ejemplo resuelto 13 (restar con denominadores que comparten factor).* $\dfrac{x}{x^2 - 1} - \dfrac{1}{x^2 - 2x + 1}$. Los denominadores son
+$(x - 1)(x + 1)$ y $(x - 1)^2$; el mcm es $(x - 1)^2(x + 1)$. Entonces
+$$
+\frac{x(x - 1)}{(x - 1)^2(x + 1)} - \frac{x + 1}{(x - 1)^2(x + 1)} = \frac{x^2 - 2x - 1}{(x - 1)^2(x + 1)} .
+$$
+Comprobación con $x = 2$: $\frac23 - 1 = -\frac13$ y $\frac{4 - 4 - 1}{1 \cdot 3} = -\frac13$ ✓.
+
+*Ejemplo resuelto 14 (multiplicar).* $\dfrac{x^2 - 1}{x + 3} \cdot \dfrac{x^2 + 6x + 9}{x - 1} = \dfrac{(x - 1)(x + 1)(x + 3)^2}{(x + 3)(x - 1)} = (x + 1)(x + 3)$, válido para
+$x \neq -3$ y $x \neq 1$.
+
+*Ejemplo resuelto 15 (dividir).* $\dfrac{x^2 - 4}{x} : \dfrac{x + 2}{x^2} = \dfrac{(x - 2)(x + 2) \cdot x^2}{x \cdot (x + 2)} = x(x - 2)$, válido para $x \neq 0$ y $x \neq -2$ (en $-2$
+se anula el divisor $\frac{x + 2}{x^2}$, y no se puede dividir entre $0$).
+
+> [!formal] Con rigor: por qué se pueden tachar factores, y solo factores
+> Si $R(x) \neq 0$, entonces $\frac{P R}{Q R} = \frac PQ$ porque $\frac{PR}{QR} = \frac PQ \cdot \frac RR = \frac PQ \cdot 1$. Por eso la igualdad vale en todos los $x$ con
+> $Q(x)R(x) \neq 0$, y no en los ceros de $R$, donde la original no existe. En cambio $\frac{P + R}{Q + R} \neq \frac PQ$ en general: con $x = 1$,
+> $\frac{x + 3}{x + 5} = \frac46 = \frac23$, que no es $\frac35$. $\blacksquare$
 
 ## 8. Errores típicos
 
@@ -460,22 +625,24 @@ fracciones numéricas ([[mat-fracciones]]):
 - Usar $a$ con el signo equivocado en Ruffini (para $x + 3$, $a = -3$).
 - Dejar de factorizar a medias, o perder el coeficiente principal al escribir la factorización.
 - Probar candidatos que no dividen al término independiente, o no sacar antes factor común.
+- No volver a probar una raíz en el cociente y perder una raíz doble.
 - Simplificar sumandos en una fracción algebraica ($\frac{x + 3}{x + 5} \neq \frac35$).
 - Olvidar dónde no está definida la fracción original.
 
 ## 9. Resumen
 
-- $P = D \cdot C + R$, con grado de $R$ menor que el de $D$; comprobar evaluando.
+- $P = D \cdot C + R$, con grado de $R$ menor que el de $D$; cociente y resto existen y son únicos; comprobar evaluando.
 - Ruffini para dividir entre $x - a$; el último número es el resto.
 - Resto $= P(a)$; $x - a$ es factor $\iff P(a) = 0$; grado $n$: como mucho $n$ raíces.
 - Raíces enteras: divisores del término independiente; racionales: $\frac pq$ con $p \mid a_0$, $q \mid a_n$.
-- Factorizar: factor común, identidades, Ruffini, fórmula.
-- Fracciones algebraicas: factorizar y simplificar factores; común denominador con el mcm.
+- Multiplicidad: volver a probar la raíz en el cociente.
+- Factorizar: factor común, identidades, Ruffini, fórmula; mcd y mcm como con números.
+- Fracciones algebraicas: factorizar y simplificar factores; común denominador con el mcm; anotar dónde no existen.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Cómo se comprueba una división de polinomios.
-2. La regla de Ruffini.
+2. La regla de Ruffini y por qué funciona.
 3. El teorema del resto y su demostración en una línea.
 4. Qué números hay que probar como raíces y por qué.
 5. La receta para factorizar y por qué no se simplifican sumandos.
