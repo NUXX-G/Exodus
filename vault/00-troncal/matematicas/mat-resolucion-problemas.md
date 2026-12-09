@@ -7,7 +7,7 @@ prerequisites: []
 academic_sources:
   - "Salvador, A.; Garmendia, Á. Matemáticas 1.º de ESO (LOMLOE), capítulo 1: «Resolución de problemas», secciones 1 (fases), 2.1-2.6 (estimar, experimentar, hacerlo más fácil, diagramas, problemas parecidos, notación), 3 (emociones: ¡eureka! y bloqueos) y 4 (juegos y problemas). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2001%20Resolucion%20problemas.pdf (CC BY-NC-SA)."
   - "Pólya, G. How to Solve It: A New Aspect of Mathematical Method. Princeton University Press, 1945 (2.ª ed., 1957): la lista de preguntas de las cuatro fases y el «diccionario» de heurísticas (trabajar hacia atrás, problema auxiliar, generalizar, particularizar)."
-  - "Engel, A. Problem-Solving Strategies. Springer (Problem Books in Mathematics), 1998, cap. 1 (el principio de invariancia) y cap. 2 (coloraciones)."
+  - "Engel, A. Problem-Solving Strategies. Springer (Problem Books in Mathematics), 1998, cap. 1 (el principio de invariancia), cap. 2 (coloraciones) y cap. 4 (el principio del palomar)."
 hints:
   - "Concepto: casi ningún problema se resuelve de golpe. Primero entiende qué te dan y qué te piden; después elige una estrategia (hacerlo más fácil, una tabla, un dibujo, ir hacia atrás…); luego ejecútala con cuidado y, al final, comprueba con el enunciado."
   - "Herramienta: si no ves el camino, prueba casos pequeños y apúntalos en una tabla ordenada; si el problema da el final, recorre las operaciones al revés; si hay dos cantidades desconocidas, prueba valores de una de ellas de forma ordenada."
@@ -27,8 +27,8 @@ exercises:
         answers: ["sha256:807ab50002b8586fcb4c06980547ba5967a745bf00f839b25a450f70827df563","sha256:860c2a759d5da21f5293790e4a133afa695390798c70e43797a95244f856a3a4","sha256:26bf8d157785ad891b3cc8e71625f7ca661fd9417e907354c125971f9d22a9e7"]
       - values: {"r":"99\\,150","I":"10\\,000"}
         answers: ["sha256:c75c46eb7fd0af00f9997b95444b47f9c32a24bc84204f4f2a83018bf45a89f0","sha256:5b9faf9f70faec4ecb4c2ba032dc9d9d43de0eee37be40c1b5f37fd77e4f5fa1","sha256:7ff23a0d3866f7c1c9e8ecaef3ccdc9684d1d0a01a29d6a93d36e4da6f1a9b20"]
-      - values: {"r":"45\\,000","I":"7\\,500"}
-        answers: ["sha256:9acdec7c97d684709c5a82a7a69885947aadb55d738ad18248af1ab9c6e4b196","sha256:187a606abceee5534a89fd52e0f4248992414a363b0cf0976a18b79559d1c984","sha256:fc8153446735b7ed41a9792310d2543f71ec9094ee52ef4f74da410fa4de7866"]
+      - values: {"r":"46\\,200","I":"7\\,500"}
+        answers: ["sha256:982dac586278f06e5122c61586479cdd29736c2ba34e96ce2f9c7f29934909be","sha256:b204a418b97545e946052dc02e4a971dd1cd4103c5f4e2b44ccfb52adf087514","sha256:a54750db778b94b39b0e1607024bf1514872f455973aab1a1cdc30559e2c5265"]
       - values: {"r":"8\\,120","I":"2\\,500"}
         answers: ["sha256:905046cba445734fb4455533b2d6312e6d3d20471de7eea9cf0145917c327cbb","sha256:2b2dc8fae08fa48d4129154505361604f512430215484ab93ded713d98e90f99","sha256:ae3fddf3d6032a0fd0afcd44b074709e68a79a15ed5a1948c614e50cb346d7eb"]
       - values: {"r":"63\\,500","I":"15\\,000"}
@@ -97,7 +97,7 @@ exercises:
     type: numero
     sig: 6
     prompt: |
-      En las torres de Hanoi hay que pasar ${{n}}$ discos de una aguja a otra, moviendo uno cada vez y sin poner nunca uno
+      En las torres de Hanoi hay que pasar ${{n}}$ discos de una aguja a otra (hay tres agujas), moviendo uno cada vez y sin poner nunca uno
       grande sobre uno pequeño. ¿Cuántos movimientos hacen falta como mínimo? (Empieza con $1$, $2$ y $3$ discos y busca la
       regla.)
     variants:
@@ -298,19 +298,19 @@ exercises:
         answers: ["sha256:91f1b4b149f30955d6804a4f301522b0e9760729412344221729126387a8e87e"]
       - values: {"m":3,"t":10,"k":2}
         answers: ["sha256:41ba5c0cfc9dbf93fbb06e9a450305a278c67a8438b4b49a707492e1a5b9b91f"]
-      - values: {"m":5,"t":4,"k":3}
-        answers: ["sha256:a09944a092d50b738a3c722d6a76efd3d28c31be6c938394187df083a5a7dbe8"]
-      - values: {"m":4,"t":10,"k":2}
-        answers: ["sha256:0333e796d9f52a17d886524aceb00e96c22b1229bba380f87754c9868a173417"]
-      - values: {"m":7,"t":3,"k":4}
-        answers: ["sha256:4e661b9e51777b81b531653c2bed86bf68c466ae1935e31dd47630b86cf8aafa"]
-      - values: {"m":3,"t":5,"k":2}
-        answers: ["sha256:eb6159a181b799647706d244b756a6e811e8c726f15a4e0aa9a66a21a1668ff4"]
+      - values: {"m":4,"t":20,"k":2}
+        answers: ["sha256:a626e844eaeeb77cbb9cf9df9bf9140442e836f15e57ad1904dc3c2ea0df0550"]
+      - values: {"m":3,"t":15,"k":2}
+        answers: ["sha256:623bac8d7a2f25e2ecb5100adf1e5c96120288d180108483ce45a46f9ade2169"]
+      - values: {"m":5,"t":8,"k":3}
+        answers: ["sha256:57337d7b3ea28d1d567486534c50a83d7224bb9b720291973fda91bb20ccf912"]
+      - values: {"m":7,"t":6,"k":4}
+        answers: ["sha256:2f3ee29608f45688c23a39c7f3bbb8560efdd4a7dd9677ae86fba4f861fc21e1"]
   - id: estimar-la-fila-humana
     tier: 2
     type: opcion
     prompt: |
-      Si los unos $8\,000$ millones de habitantes del mundo se dieran la mano en una fila, ocupando cada uno aproximadamente un
+      Si los aproximadamente $8\,000$ millones de habitantes del mundo se dieran la mano en una fila, ocupando cada uno aproximadamente un
       metro, ¿qué longitud tendría la fila, más o menos?
     options:
       - |
@@ -466,10 +466,11 @@ Al terminar sabrás:
 
 1. Distinguir un **problema** de un **ejercicio** y reconocer qué te piden.
 2. Seguir las **cuatro fases** de Pólya: comprender, planear, ejecutar y comprobar.
-3. Usar nueve estrategias concretas: estimar, experimentar y buscar regularidades, hacerlo más fácil, dibujar un esquema,
-   probar de forma ordenada, ir hacia atrás, hacer una lista sistemática, buscar un problema parecido y elegir una buena
-   notación, y buscar algo que no cambia (un invariante).
-4. **Comprobar** un resultado de varias formas (con el enunciado, con las unidades, con el tamaño esperado).
+3. Usar diez estrategias concretas, cada una con un ejemplo modelo: estimar, experimentar y buscar regularidades, hacerlo
+   más fácil, dibujar un esquema, probar de forma ordenada, ir hacia atrás, hacer una lista sistemática, buscar un problema
+   parecido y elegir una buena notación, buscar algo que no cambia (un invariante) y el principio del palomar.
+4. **Comprobar** un resultado de varias formas (con el enunciado, con las unidades, con el tamaño esperado) y distinguir
+   «he encontrado una solución» de «he demostrado que es la única».
 5. Gestionar los **bloqueos** y aprovechar los momentos de «¡eureka!».
 
 ## Qué debes dominar antes
@@ -492,7 +493,8 @@ Solo leer con atención y las cuatro operaciones con números naturales. Este no
 - **En la técnica**: depurar un programa, encontrar una avería o diseñar un experimento siguen el mismo esquema: entender el
   fallo, hacer un plan, probar y comprobar.
 - **En la investigación**: Pólya escribió su libro para enseñar «el arte de descubrir»; las heurísticas de este nodo son las
-  que usan los matemáticos profesionales.
+  que usan los matemáticos profesionales, y las de las secciones 4.9 y 4.10 (invariantes y palomar) se entrenan en las
+  olimpiadas matemáticas de todo el mundo.
 
 ## 2. Problema y ejercicio
 
@@ -504,7 +506,9 @@ Solo leer con atención y las cuatro operaciones con números naturales. Este no
 
 Un **problema matemático** es una situación con un objetivo que alcanzar superando obstáculos, cuando quien lo afronta **no
 conoce un procedimiento** que le lleve directamente a la solución. Resolver problemas consiste en convertir lo desconocido en
-algo conocido: partirlo, compararlo con otros, simplificarlo, hasta que aparece un camino.
+algo conocido: partirlo, compararlo con otros, simplificarlo, hasta que aparece un camino. Fíjate en que la definición
+depende de **quién** lo resuelve: ser «problema» no es una propiedad del enunciado, sino de la relación entre el enunciado y
+lo que sabes.
 
 ## 3. Las cuatro fases
 
@@ -513,10 +517,11 @@ algo conocido: partirlo, compararlo con otros, simplificarlo, hasta que aparece 
 > al final, pruebas el plato. Resolver un problema es igual. El error más común es saltarse la primera fase (ponerse a
 > hacer cuentas sin haber entendido qué piden) y la última (no comprobar).
 
-El matemático George Pólya resumió el proceso en cuatro fases. Para cada una, estas son las preguntas que conviene hacerse:
+El matemático húngaro George Pólya (1887-1985) resumió el proceso en cuatro fases en su libro *How to Solve It* (1945). Para
+cada una, estas son las preguntas que conviene hacerse:
 
-**Fase 1: comprender el problema.** ¿Cuáles son los datos? ¿Qué se pide (lo que no sabes y buscas)? ¿Hay condiciones? ¿Puedo contarlo con
-mis palabras? ¿Puedo hacer un dibujo? ¿Sobra o falta algún dato?
+**Fase 1: comprender el problema.** ¿Cuáles son los datos? ¿Qué se pide (lo que no sabes y buscas)? ¿Hay
+condiciones? ¿Puedo contarlo con mis palabras? ¿Puedo hacer un dibujo? ¿Sobra o falta algún dato?
 
 **Fase 2: concebir un plan.** ¿He visto un problema parecido? ¿Conozco algo que relacione los datos con lo que piden? ¿Puedo
 resolver primero una parte, o un caso más sencillo? ¿Qué estrategia (sección 4) encaja?
@@ -534,21 +539,32 @@ $5\,000$ km. ¿Cuántos kilómetros faltan para la próxima?*
    siguiente revisión.
 2. *Plan.* Encontrar el primer múltiplo de $5\,000$ mayor que $24\,312$ y restar.
 3. *Ejecutar.* $5\,000 \cdot 5 = 25\,000 > 24\,312$ (y $5\,000 \cdot 4 = 20\,000$ ya ha pasado). Faltan $25\,000 - 24\,312 = 688$ km.
-4. *Comprobar.* $24\,312 + 688 = 25\,000$ ✓, que es múltiplo de $5\,000$ ✓. Es razonable: menos de $5\,000$ km ✓.
+4. *Comprobar.* $24\,312 + 688 = 25\,000$ ✓, que es múltiplo de $5\,000$ ✓. Es razonable: menos de $5\,000$ km ✓. *Mirar hacia
+   atrás:* ¿y si el cuentakilómetros marcara justo $25\,000$? Entonces la revisión toca **hoy**, y el enunciado sería ambiguo
+   (¿la de hoy o la siguiente?). Detectar estos casos frontera es parte de la fase 4.
 
 **Ejemplo resuelto 2 (cuidado con la fase 1).** *Una piscina rectangular de $10$ m por $7$ m se rodea con una valla de $12$ € el
 metro. ¿Cuánto cuesta?* Lo que se valla es el **borde**, no la superficie: el perímetro es $10 + 7 + 10 + 7 = 34$ m y la valla
 cuesta $34 \cdot 12 = 408$ €. (Quien multiplica $10 \cdot 7$ calcula el área, que no es lo que se pide: un error de la fase 1, no
 de las cuentas.)
 
-> [!formal] Con rigor: por qué funciona comprobar
-> Si el enunciado se traduce a unas condiciones $C_1, C_2, \dots$ y el resultado las cumple todas, el resultado **es** una
-> solución, aunque se haya llegado a él por un camino dudoso (ensayo y error, intuición). Comprobar no demuestra que sea la
-> única solución; para eso hace falta un argumento (por ejemplo, haber probado todos los casos posibles de forma ordenada, o
-> que el procedimiento solo admita un resultado). En cursos posteriores esta distinción entre «encontrar una solución» y
-> «encontrarlas todas» será esencial al resolver problemas con letras.
+> [!formal] Con rigor: encontrar una solución frente a encontrarlas todas
+> Un enunciado se traduce en unas **condiciones** $C_1, C_2, \dots, C_k$ que debe cumplir la respuesta. Hay dos afirmaciones
+> distintas:
+> 1. **Existencia**: «$s$ es una solución». Se prueba **comprobando** que $s$ cumple $C_1, \dots, C_k$, sin importar cómo se
+>    llegó a $s$ (ensayo y error, intuición o un sueño).
+> 2. **Unicidad** (o completitud): «no hay más soluciones que estas». Comprobar no basta; hace falta un argumento: haber
+>    recorrido **todos** los casos posibles de forma ordenada, o razonar que el procedimiento solo admite un resultado
+>    (cada paso es reversible, como al ir hacia atrás en la sección 4.6).
+>
+> Por ejemplo, «dos números naturales cuyo producto es $12$»: $3$ y $4$ es **una** solución (comprobado), pero no la única
+> ($1$ y $12$, $2$ y $6$ también). Esta distinción, aquí casi filosófica, será esencial en álgebra: perder
+> soluciones o dar por buenas soluciones falsas son los dos errores típicos del álgebra.
 
 ## 4. Estrategias
+
+Cada estrategia viene con un **ejemplo modelo** resuelto. Ninguna es una receta infalible: son formas de empezar cuando no
+sabes por dónde. Pólya las llamaba **heurísticas** (del griego *heurísko*, «encuentro», la misma raíz que «¡eureka!»).
 
 ### 4.1 Estima el resultado
 
@@ -558,11 +574,18 @@ de las cuentas.)
 > $50\,000$, algo has tecleado mal.
 
 Para estimar se redondean los datos a números cómodos y se opera con ellos. Los **problemas de Fermi** (por el físico Enrico
-Fermi) estiman cantidades que parecen imposibles de saber partiéndolas en factores razonables.
+Fermi, que los planteaba a sus alumnos) estiman cantidades que parecen imposibles de saber partiéndolas en factores
+razonables.
 
 **Ejemplo resuelto 3 (Fermi).** *¿Cuántos litros de agua bebe una persona en un año?* Unos $2$ litros al día, por $365$ días:
 $2 \cdot 365 \approx 2 \cdot 400 = 800$; más exactamente $730$ litros. La respuesta útil es «unos $700$-$800$ litros», no «$730$
 exactos» (los $2$ litros diarios ya eran una aproximación).
+
+**Ejemplo resuelto 4 (los latidos de un año).** *¿Cuántas veces late tu corazón en un año?* En reposo, unas $70$ veces por
+minuto. Una hora tiene $60$ minutos, un día $24$ horas y un año $365$ días: $70 \cdot 60 = 4\,200$ latidos por hora;
+$4\,200 \cdot 24 = 100\,800$ al día; $100\,800 \cdot 365 = 36\,792\,000$ al año. Como el dato de partida ($70$) es aproximado
+(depende de la persona y de lo que haga), lo honrado es decir «**unos $40$ millones**», no dar las ocho cifras. Regla
+práctica: **el resultado no puede ser más preciso que el dato menos preciso**.
 
 ### 4.2 Experimenta y busca regularidades
 
@@ -570,15 +593,35 @@ exactos» (los $2$ litros diarios ya eran una aproximación).
 > Cuando no sabes por dónde empezar, prueba: haz el proceso con números concretos y observa qué pasa. Si siempre ocurre lo
 > mismo, hay una regla escondida, y buscar **por qué** se cumple suele ser el principio de la solución.
 
-**Ejemplo resuelto 4 (el truco del 1089).** Piensa un número de tres cifras con la primera y la última distintas, por ejemplo
+**Ejemplo resuelto 5 (sumas de impares).** Suma los primeros impares: $1 = 1$; $1 + 3 = 4$; $1 + 3 + 5 = 9$;
+$1 + 3 + 5 + 7 = 16$. Salen $1, 4, 9, 16$: los **cuadrados** $1\cdot1$, $2\cdot2$, $3\cdot3$, $4\cdot4$. *¿Por qué?* Dibuja un
+cuadrado de puntos de $3 \times 3$ y añádele una «escuadra» de puntos por la derecha y por abajo para convertirlo en uno de
+$4 \times 4$: la escuadra tiene $3 + 3 + 1 = 7$ puntos, el siguiente impar. Cada impar es la escuadra que agranda el cuadrado
+anterior.
+
+**Ejemplo resuelto 6 (cuatro seguidos).** Multiplica cuatro números seguidos y suma $1$: $1\cdot2\cdot3\cdot4 + 1 = 25 = 5\cdot5$;
+$2\cdot3\cdot4\cdot5 + 1 = 121 = 11\cdot11$; $3\cdot4\cdot5\cdot6 + 1 = 361 = 19\cdot19$. Siempre sale un cuadrado. (La
+demostración necesita álgebra: si los números son $n$, $n+1$, $n+2$, $n+3$, el resultado es $(n^2 + 3n + 1)^2$, como
+comprobarás en [[mat-expresiones-algebraicas]]. Experimentar te da la **conjetura**; la demostración llega después.)
+
+**Ejemplo resuelto 7 (palillos).** *Con palillos se forma una fila de hexágonos pegados, cada dos vecinos compartiendo un lado.
+¿Cuántos palillos hacen falta para $4$ hexágonos?* Experimenta: $1$ hexágono, $6$ palillos; $2$ hexágonos, $6 + 5 = 11$ (el
+segundo aprovecha un lado del primero); $3$, $16$; $4$, $21$. Regla: el primero cuesta $6$ y cada uno de los demás $5$.
+
+**Ejemplo resuelto 8 (el truco del 1089).** Piensa un número de tres cifras con la primera y la última distintas, por ejemplo
 $742$. Escríbelo al revés ($247$) y resta el menor del mayor: $742 - 247 = 495$. Escribe el resultado al revés ($594$) y súmalo:
 $495 + 594 = 1089$. Con $821$: $821 - 128 = 693$, $693 + 396 = 1089$. ¡Siempre sale $1089$!
 
 > [!formal] Con rigor: por qué siempre sale 1089
-> Sea el número $100a + 10b + c$ con $a > c$. Al revés es $100c + 10b + a$, y la diferencia es $99(a - c)$. Como $a - c$ va de
-> $1$ a $9$, la diferencia es uno de $99, 198, 297, \dots, 891$: números de la forma $100x + 10\cdot9 + y$ con $x + y = 9$
-> (escribiendo $099$ para el primero). Al darle la vuelta y sumar, $(100x + 90 + y) + (100y + 90 + x) = 101(x + y) + 180 = 101\cdot9 + 180 = 1089$.
-> $\blacksquare$ (Este razonamiento usa letras en lugar de números: es álgebra, que verás en [[mat-expresiones-algebraicas]].)
+> Sea el número $100a + 10b + c$, con cifras $a > c$ (si $c > a$, se intercambian los papeles). Al revés es $100c + 10b + a$, y
+> la diferencia es
+> $$(100a + 10b + c) - (100c + 10b + a) = 99a - 99c = 99k, \qquad \text{con } k = a - c \text{ entre } 1 \text{ y } 9.$$
+> Ahora, $99k = 100k - k = 100(k - 1) + (100 - k) = 100(k - 1) + 90 + (10 - k)$. Como $1 \le k \le 9$, los tres sumandos son
+> exactamente las cifras de $99k$ (escrito con tres cifras, $099$ si $k = 1$): centenas $x = k - 1$, decenas $9$, unidades
+> $y = 10 - k$, y por tanto $x + y = 9$. Al darle la vuelta y sumar,
+> $$(100x + 90 + y) + (100y + 90 + x) = 101(x + y) + 180 = 101 \cdot 9 + 180 = 1089. \qquad \blacksquare$$
+> Este razonamiento usa letras en lugar de números: es **álgebra**, que estudiarás en [[mat-expresiones-algebraicas]]. Fíjate
+> en el patrón: los ejemplos sugirieron la regla, y las letras la **demostraron para todos los casos a la vez**.
 
 ### 4.3 Hazlo más fácil para empezar
 
@@ -586,7 +629,14 @@ $495 + 594 = 1089$. Con $821$: $821 - 128 = 693$, $693 + 396 = 1089$. ¡Siempre 
 > Si el problema es grande, resuelve primero uno pequeño del mismo tipo. Con los casos pequeños aparece la regla, y con la
 > regla resuelves el grande. Es como aprender a montar una estantería grande montando antes una pequeña.
 
-**Ejemplo resuelto 5 (las torres de Hanoi).** *Hay tres agujas y una torre de discos de tamaños distintos en la primera. Hay
+**Ejemplo resuelto 9 (saludos).** *En una reunión de $10$ personas, cada una saluda una vez a cada una de las demás. ¿Cuántos
+saludos hay?* Con $2$ personas, $1$ saludo; con $3$, $3$; con $4$, $6$. Cada persona saluda a todas las demás ($10$ personas,
+$9$ saludos cada una: $90$), pero así cada saludo se cuenta **dos veces** (el de Ana con Luis y el de Luis con Ana son el
+mismo): $90 : 2 = 45$ saludos. *Comprueba la regla con lo pequeño:* $4$ personas, $4 \cdot 3 : 2 = 6$ ✓. La misma idea da las
+**diagonales de un polígono**: en un decágono, cada uno de los $10$ vértices se une con los $7$ que no son él ni sus dos vecinos,
+y cada diagonal se cuenta dos veces: $10 \cdot 7 : 2 = 35$ diagonales (con un cuadrado: $4 \cdot 1 : 2 = 2$ ✓).
+
+**Ejemplo resuelto 10 (las torres de Hanoi).** *Hay tres agujas y una torre de discos de tamaños distintos en la primera. Hay
 que pasarla a la tercera moviendo un disco cada vez y sin poner nunca uno grande sobre uno pequeño. ¿Cuántos movimientos
 hacen falta como mínimo?*
 
@@ -595,9 +645,27 @@ hacen falta como mínimo?*
 - Con $3$: pasar los dos de arriba a la aguja del medio ($3$ movimientos), el grande a la tercera ($1$) y los dos encima ($3$):
   $3 + 1 + 3 = 7$.
 
-Se ve la regla: con un disco más, hacen falta «el doble de antes más uno»: $1, 3, 7, 15, 31, \dots$, que es $2^n - 1$ (una potencia
-de $2$ menos uno; las potencias se estudian en [[mat-potencias-raices]]). Con los $64$ discos de la leyenda,
-$2^{64} - 1 \approx 1{,}8 \cdot 10^{19}$ movimientos: a uno por segundo, unos $585\,000$ millones de años.
+Se ve la regla: con un disco más, hacen falta «el doble de antes más uno»: $1, 3, 7, 15, 31, \dots$ Cada número es uno menos que
+$2, 4, 8, 16, 32, \dots$ (multiplicar $2$ por sí mismo tantas veces como discos haya); en la notación de las potencias, que
+verás en [[mat-potencias-raices]], $2^n - 1$. Con los $64$ discos de la leyenda salen $18\,446\,744\,073\,709\,551\,615$
+movimientos, unos $18$ trillones: a uno por segundo, unos $585\,000$ millones de años, más de cuarenta veces la edad del
+universo.
+
+> [!formal] Con rigor: $2^n - 1$ es de verdad el mínimo
+> Llamemos $M_n$ al número **mínimo** de movimientos para $n$ discos. Lo anterior prueba que **basta** con
+> $T_n = 2T_{n-1} + 1$ movimientos (mover $n - 1$ discos, el grande, y otra vez $n - 1$). Falta ver que **no se puede con
+> menos**.
+>
+> Piensa en el momento en que el disco más grande se mueve por **primera** vez. En ese instante los otros $n - 1$ discos no
+> pueden estar encima de él ni en la aguja a la que va, así que están **todos** en la aguja restante (la que no es ni la de salida ni la de llegada del grande): llevarlos allí costó al
+> menos $M_{n-1}$ movimientos. Además, el grande tiene que moverse al menos una vez. Y después de su **último** movimiento
+> (ya en su sitio), los $n - 1$ discos tienen que acabar encima de él partiendo de otra aguja, lo que cuesta al menos otros
+> $M_{n-1}$. Por tanto $M_n \ge 2M_{n-1} + 1$, y como la construcción consigue justo ese número, $M_n = 2M_{n-1} + 1$, con $M_1 = 1$.
+>
+> Que la fórmula es $M_n = 2^n - 1$ se prueba por **inducción**: vale para $n = 1$ ($2 - 1 = 1$), y si vale para $n - 1$,
+> entonces $M_n = 2(2^{n-1} - 1) + 1 = 2^n - 1$, así que vale para $n$. Como cada caso arrastra al siguiente, vale para todos.
+> $\blacksquare$ La inducción, que formalizarás más adelante, es la versión rigurosa de «hazlo más fácil»: el caso grande se
+> apoya en el anterior.
 
 ### 4.4 Haz un dibujo, un esquema o una tabla
 
@@ -605,13 +673,19 @@ $2^{64} - 1 \approx 1{,}8 \cdot 10^{19}$ movimientos: a uno por segundo, unos $5
 > Un buen dibujo hace visible lo que el texto esconde. Las **barras** (rectángulos que representan cantidades) son
 > especialmente útiles: una cantidad y «su mitad» se dibujan como una barra y media barra, y la relación salta a la vista.
 
-**Ejemplo resuelto 6.** *Una persona mide $80$ cm más que la mitad de su estatura. ¿Cuánto mide?* Dibuja su estatura como una
+**Ejemplo resuelto 11.** *Una persona mide $80$ cm más que la mitad de su estatura. ¿Cuánto mide?* Dibuja su estatura como una
 barra partida en dos mitades. «Mide la mitad más $80$ cm» quiere decir que la otra mitad son esos $80$ cm. Luego mide
 $80 + 80 = 160$ cm. *Comprobación:* la mitad de $160$ es $80$, y $80 + 80 = 160$ ✓.
 
-**Ejemplo resuelto 7 (un viaje).** *Se apuntan $25$ estudiantes a un viaje. Al pagar, $5$ no llevan dinero y los otros $20$ pagan
+**Ejemplo resuelto 12 (un viaje).** *Se apuntan $25$ estudiantes a un viaje. Al pagar, $5$ no llevan dinero y los otros $20$ pagan
 sus billetes poniendo cada uno $3$ € más. ¿Cuánto cuesta un billete?* Esquema: los $20$ que pagan aportan $20 \cdot 3 = 60$ €
 extra, y esos $60$ € pagan exactamente $5$ billetes. Un billete cuesta $60 : 5 = 12$ €.
+
+**Ejemplo resuelto 13 (el caracol).** *Un caracol está en el fondo de un pozo de $10$ m. Cada día sube $3$ m y cada noche resbala
+$2$ m. ¿Qué día sale?* La respuesta rápida, «$10$ días, porque avanza $1$ m al día», es falsa, y un dibujo lo muestra: al
+final del día $1$ está a $3$ m (y por la noche baja a $1$); al final del día $2$, a $4$; en general, al final del día $d$ ha
+subido hasta $(d - 1) + 3$ metros. Llega a $10$ cuando $(d - 1) + 3 = 10$, es decir, el **día $8$**: esa tarde sale y ya no
+resbala. La trampa estaba en el último día, que no tiene noche.
 
 ### 4.5 Prueba de forma ordenada (ensayo y error con una tabla)
 
@@ -619,7 +693,7 @@ extra, y esos $60$ € pagan exactamente $5$ billetes. Un billete cuesta $60 : 5
 > Probar al azar es perder el tiempo, pero probar **con orden**, apuntando cada intento en una tabla, es un método serio:
 > cada prueba te dice si te has pasado o te has quedado corto, y te acercas a la solución.
 
-**Ejemplo resuelto 8 (gallinas y conejos).** *En una granja hay gallinas y conejos: $20$ cabezas y $56$ patas. ¿Cuántos hay de
+**Ejemplo resuelto 14 (gallinas y conejos).** *En una granja hay gallinas y conejos: $20$ cabezas y $56$ patas. ¿Cuántos hay de
 cada?* Si todos fueran gallinas habría $40$ patas; faltan $16$. Cada conejo que cambies por una gallina añade $2$ patas, así que
 hacen falta $16 : 2 = 8$ conejos y $12$ gallinas. En forma de tabla:
 
@@ -631,6 +705,18 @@ hacen falta $16 : 2 = 8$ conejos y $12$ gallinas. En forma de tabla:
 
 *Comprobación:* $8 \cdot 4 + 12 \cdot 2 = 32 + 24 = 56$ ✓ y $8 + 12 = 20$ ✓.
 
+**Ejemplo resuelto 15.** *Dos números suman $20$ y su producto es $96$. ¿Cuáles son?* Tabla ordenada por el menor:
+
+| menor | mayor | producto |
+| ---: | ---: | ---: |
+| $5$ | $15$ | $75$ (poco) |
+| $6$ | $14$ | $84$ |
+| $7$ | $13$ | $91$ |
+| $8$ | $12$ | $96$ ✓ |
+
+Son $8$ y $12$. ¿Hay más? Al seguir ($9$ y $11$ dan $99$, $10$ y $10$ dan $100$) el producto **sigue creciendo**, así que no
+vuelve a salir $96$: la tabla completa, recorrida en orden, prueba también la **unicidad** (sección 3).
+
 ### 4.6 Trabaja hacia atrás
 
 > [!practico]
@@ -638,9 +724,14 @@ hacen falta $16 : 2 = 8$ conejos y $12$ gallinas. En forma de tabla:
 > saber a qué hora salir de casa: si el tren sale a las $9$ y tardas $20$ minutos en llegar a la estación, tienes que salir a
 > las $8{:}40$.
 
-**Ejemplo resuelto 9.** *Pienso un número, lo multiplico por $3$, le sumo $5$ y divido entre $2$. Me sale $13$.* Al revés: si al
+**Ejemplo resuelto 16.** *Pienso un número, lo multiplico por $3$, le sumo $5$ y divido entre $2$. Me sale $13$.* Al revés: si al
 dividir entre $2$ salió $13$, antes había $26$; si al sumar $5$ salió $26$, antes había $21$; si al multiplicar por $3$ salió
 $21$, el número era $7$. *Comprobación:* $(7\cdot3 + 5) : 2 = 26 : 2 = 13$ ✓.
+
+**Ejemplo resuelto 17 (dinero).** *Gasto la mitad de mi dinero y después $5$ € más. Me quedan $7$ €. ¿Cuánto tenía?* Hacia
+atrás: antes de gastar los $5$ € tenía $7 + 5 = 12$ €, y esos $12$ € eran la mitad que me quedó: tenía $24$ €.
+*Comprobación:* la mitad de $24$ es $12$; $12 - 5 = 7$ ✓. Cuidado con el orden: si deshaces los pasos en el orden en que se
+hicieron, en vez de al revés, sale $7 \cdot 2 + 5 = 19$, que no cumple el enunciado.
 
 ### 4.7 Haz una lista sistemática de los casos
 
@@ -648,14 +739,29 @@ $21$, el número era $7$. *Comprobación:* $(7\cdot3 + 5) : 2 = 26 : 2 = 13$ ✓
 > Cuando hay que contar «de cuántas formas» se puede hacer algo, la clave es no olvidar ninguna ni repetirla. Para eso se
 > ordenan: primero según una cosa, y dentro de cada grupo según otra.
 
-**Ejemplo resuelto 10.** *¿De cuántas formas se pueden pagar $12$ céntimos con monedas de $1$, $2$ y $5$ céntimos?* Ordenamos por
+**Ejemplo resuelto 18.** *¿De cuántas formas se pueden pagar $12$ céntimos con monedas de $1$, $2$ y $5$ céntimos?* Ordenamos por
 el número de monedas de $5$:
 
-- con dos de $5$ quedan $2$ céntimos: $2 = 2 = 1 + 1$, **2** formas;
+- con dos de $5$ quedan $2$ céntimos: con una moneda de $2$ o con dos de $1$, **2** formas;
 - con una de $5$ quedan $7$: con $0, 1, 2$ o $3$ monedas de $2$ (y el resto en monedas de $1$), **4** formas;
 - sin monedas de $5$ quedan $12$: con $0, 1, \dots, 6$ monedas de $2$, **7** formas.
 
 En total $2 + 4 + 7 = 13$ formas.
+
+**Ejemplo resuelto 19 (dos dados).** *Con un dado rojo y uno azul, ¿de cuántas formas se obtiene una suma de $7$?* Ordenando
+por el dado rojo: $(1, 6)$, $(2, 5)$, $(3, 4)$, $(4, 3)$, $(5, 2)$, $(6, 1)$: **6** formas. Como los dados se distinguen,
+$(1, 6)$ y $(6, 1)$ son tiradas distintas. (Esta distinción será clave al estudiar el azar: la suma $7$ es la que más sale
+precisamente porque tiene más formas.)
+
+**Ejemplo resuelto 20 (contar cifras).** *Al escribir los números del $1$ al $50$, ¿cuántas veces aparece la cifra $4$?* Por
+posiciones, para no contar dos veces el $44$: en las **unidades** aparece en $4, 14, 24, 34, 44$: $5$ veces; en las
+**decenas**, en $40, 41, \dots, 49$: $10$ veces. Total, $15$. (El $44$ aporta un $4$ a cada lista, que es lo correcto: tiene
+dos cuatros.)
+
+**Ejemplo resuelto 21 (edad).** *La matemática Emmy Noether nació el 23 de marzo de 1882 y murió el 14 de abril de 1935.
+¿Cuántos años cumplidos tenía?* Restar años da $1935 - 1882 = 53$, pero hay que comprobar el caso: ¿había cumplido ya los
+años en 1935? Su cumpleaños (23 de marzo) es anterior al 14 de abril, así que sí: tenía **53** años. Si hubiera muerto el 1 de
+marzo, tendría $52$. Organizar por casos («ya ha cumplido» o «aún no») evita el error.
 
 ### 4.8 Busca un problema parecido y elige una buena notación
 
@@ -664,7 +770,7 @@ En total $2 + 4 + 7 = 13$ formas.
 > gastos de un viaje y repartir pizzas se resuelven igual. Y nombrar bien las cosas ayuda: «la edad del hijo» se escribe
 > más rápido como $h$, y en cuanto escribes $h$ ya estás haciendo álgebra.
 
-**Ejemplo resuelto 11.** *La suma de dos números es $50$ y uno es $8$ más que el otro.* Es «el mismo» problema que el de las
+**Ejemplo resuelto 22.** *La suma de dos números es $50$ y uno es $8$ más que el otro.* Es «el mismo» problema que el de las
 gallinas y los conejos: si los dos fueran iguales, cada uno valdría $25$; como uno es $8$ más que el otro, quitamos $8$ al total,
 $50 - 8 = 42$, repartimos, $21$ y $21$, y devolvemos los $8$ al mayor: $21$ y $29$. *Comprobación:* $21 + 29 = 50$ ✓, $29 - 21 = 8$ ✓.
 
@@ -672,16 +778,51 @@ $50 - 8 = 42$, repartimos, $21$ y $21$, y devolvemos los $8$ al mayor: $21$ y $2
 
 > [!practico]
 > En algunos problemas hay una cantidad que no cambia por mucho que hagas. Si al principio vale una cosa y el objetivo
-> exige otra, el objetivo es imposible, y lo has demostrado sin probar todas las posibilidades.
+> exige otra, el objetivo es imposible, y lo has demostrado sin probar todas las posibilidades (que a menudo son
+> millones).
 
-**Ejemplo resuelto 12 (el tablero mutilado).** *A un tablero de ajedrez de $8 \times 8$ se le quitan dos esquinas opuestas.
+**Ejemplo resuelto 23 (el tablero mutilado).** *A un tablero de ajedrez de $8 \times 8$ se le quitan dos esquinas opuestas.
 ¿Se pueden cubrir las $62$ casillas restantes con $31$ fichas de dominó de $2 \times 1$?*
 
+> [!practico]
+> Fíjate en los colores. Una ficha de dominó tapa dos casillas **vecinas**, y en un tablero de ajedrez dos casillas vecinas
+> son siempre una blanca y una negra. Las dos esquinas opuestas son del **mismo** color (mira cualquier tablero: las dos
+> esquinas de una diagonal tienen el mismo color). Al quitarlas quedan $30$ casillas de ese color y $32$ del otro. Pero $31$
+> fichas tapan siempre $31$ y $31$: no hay forma de cuadrar $30$ con $32$.
+
 > [!formal] Con rigor: la coloración demuestra que es imposible
-> Cada ficha de dominó cubre siempre **una casilla blanca y una negra** (son vecinas). Por tanto $31$ fichas cubren exactamente
-> $31$ blancas y $31$ negras. Pero las dos esquinas opuestas tienen el mismo color (por ejemplo, las dos blancas), así que
-> quedan $30$ blancas y $32$ negras. Es imposible cubrirlas. $\blacksquare$ El invariante es «número de blancas cubiertas
-> igual al de negras cubiertas».
+> Cada ficha de dominó cubre exactamente **una casilla blanca y una negra**. Por tanto, cualquier colocación de $31$ fichas
+> sin solaparse cubre exactamente $31$ blancas y $31$ negras. El tablero completo tiene $32$ y $32$, y las dos esquinas
+> opuestas tienen el mismo color (digamos blanco), así que el tablero mutilado tiene $30$ blancas y $32$ negras. Como
+> $30 \ne 31$, ninguna colocación lo cubre. $\blacksquare$ El invariante es «blancas cubiertas $=$ negras cubiertas»: vale
+> para cualquier número de fichas, se coloquen como se coloquen.
+
+**Ejemplo resuelto 24 (la pizarra).** *En una pizarra están escritos los números del $1$ al $10$. Se borran dos cualesquiera y se
+escribe su diferencia (el mayor menos el menor). Se repite hasta que queda un solo número. ¿Puede ser $0$?* Hay demasiadas
+partidas para probarlas todas; busca un invariante. Al cambiar $a$ y $b$ por $a - b$, la suma de todos los números de la
+pizarra baja en $a + b - (a - b) = 2b$, un número **par**. Así que la suma cambia, pero su **paridad** (ser par o impar) no.
+Al principio la suma es $1 + 2 + \dots + 10 = 55$, impar; por tanto el último número es impar y **no puede ser $0$**.
+
+### 4.10 El principio del palomar
+
+> [!practico]
+> Si en un palomar hay más palomas que nidos, algún nido tiene al menos dos palomas. Parece una obviedad, pero resuelve
+> problemas que parecen imposibles: entre $13$ personas, dos cumplen años el mismo mes ($13$ personas, $12$ meses). Y en
+> una ciudad de más de un millón de habitantes hay dos personas con **exactamente** el mismo número de pelos en la cabeza
+> (nadie tiene más de unos $200\,000$), aunque no sepamos quiénes son.
+
+> [!formal] Con rigor: el principio del palomar (o de Dirichlet)
+> Si se reparten $n$ objetos en $k$ cajas y $n > k$, alguna caja contiene al menos dos objetos.
+>
+> *Demostración (por reducción al absurdo).* Supongamos que ninguna caja tiene dos o más objetos: entonces cada una tiene
+> como mucho uno, y en total hay como mucho $k$ objetos. Pero hay $n > k$: contradicción. $\blacksquare$
+>
+> Es un ejemplo de **demostración de existencia no constructiva**: prueba que algo existe sin decir cuál es. El nombre de
+> Dirichlet se debe a que el matemático alemán lo usó sistemáticamente en el siglo XIX.
+
+**Ejemplo resuelto 25.** *En un cajón hay calcetines sueltos, negros y blancos, mezclados. A oscuras, ¿cuántos hay que sacar para
+asegurarse un par del mismo color?* Las «cajas» son los $2$ colores. Con $2$ calcetines puede salir uno de cada; con $3$, el
+palomar garantiza dos del mismo color. Respuesta: $3$ (y no menos, porque con $2$ puede fallar).
 
 ## 5. Comprobar de verdad
 
@@ -691,10 +832,11 @@ $50 - 8 = 42$, repartimos, $21$ y $21$, y devolvemos los $8$ al mayor: $21$ y $2
 
 - **Con el enunciado**: sustituye el resultado en **todas** las condiciones (como en los ejemplos).
 - **Con el tamaño**: ¿es razonable? Una persona de $1{,}60$ m sí; una de $16$ m, no. Una paga semanal de $8$ € no compra un móvil
-  de $300$ € en un mes ($4 \cdot 8 = 32$ €).
+  de $300$ € en un mes ($4 \cdot 8 = 32$ €), ni siquiera en un año ($8 \cdot 52 = 416$ €, apenas).
 - **Con las unidades**: si sumas metros y euros, algo va mal. Si te piden euros, la respuesta lleva euros.
 - **Con un caso extremo**: si una fórmula vale para cualquier número de discos, debe dar $1$ con un solo disco.
 - **Con otro método**: resolver de dos formas distintas y obtener lo mismo es la comprobación más fuerte.
+- **¿Es la única?**: si el problema puede tener varias soluciones, pregúntate si las has encontrado todas (sección 3).
 
 ## 6. Emociones: «¡eureka!» y bloqueos
 
@@ -703,15 +845,25 @@ $50 - 8 = 42$, repartimos, $21$ y $21$, y devolvemos los $8$ al mayor: $21$ y $2
 > pasa. Y la otra cara: muchas veces la idea llega cuando dejas el problema y haces otra cosa, porque la cabeza sigue
 > trabajando sin que te des cuenta.
 
-Cuenta la tradición que Arquímedes gritó «¡eureka!» («¡lo encontré!») en la bañera al descubrir cómo medir el volumen de una
-corona. Esa sensación (también llamada «¡ajá!») es real y aparece a menudo **después** de haber trabajado el problema y haberlo
-dejado reposar.
+Cuenta la tradición (la recoge Vitruvio, dos siglos después) que Arquímedes gritó «¡eureka!» («¡lo encontré!») en la bañera
+al descubrir cómo medir el volumen de una corona. Sea o no cierta la anécdota, esa sensación (también llamada «¡ajá!») es
+real y aparece a menudo **después** de haber trabajado el problema y haberlo dejado reposar.
+
+Muchos bloqueos vienen de una **suposición que nadie ha hecho**, pero que damos por buena sin darnos cuenta. Dos clásicos:
+
+- **Los nueve puntos.** *Une nueve puntos colocados en un cuadrado de $3 \times 3$ con cuatro segmentos rectos sin levantar el
+  lápiz.* Casi todo el mundo se bloquea porque supone que los trazos no pueden **salir** del cuadrado. El enunciado no lo
+  prohíbe: prolongando los trazos fuera del cuadrado, se consigue (inténtalo antes de buscarlo).
+- **Seis palillos.** *Forma cuatro triángulos equiláteros iguales con seis palillos, cuyo lado es un palillo.* En la mesa es
+  imposible; el bloqueo es suponer que hay que trabajar **en el plano**. En el espacio, los seis palillos son las aristas de
+  una pirámide de base triangular (un **tetraedro**), cuyas cuatro caras son los cuatro triángulos.
 
 **Qué hacer ante un bloqueo:**
 
-1. Releer el enunciado despacio, en voz alta o subrayando datos y pregunta.
+1. Releer el enunciado despacio, en voz alta o subrayando datos y pregunta. Preguntarse: «¿qué estoy suponiendo que el
+   enunciado no dice?».
 2. Hacer un dibujo o una tabla, aunque parezca innecesario.
-3. Cambiar de estrategia: probar un caso más fácil, ir hacia atrás, buscar un problema parecido.
+3. Cambiar de estrategia: probar un caso más fácil, ir hacia atrás, buscar un problema parecido, buscar un invariante.
 4. Descansar un rato y volver (el «¡eureka!» suele llegar así).
 5. No mirar la solución demasiado pronto: usa las **pistas graduales** de Exodus, de una en una. El esfuerzo de buscar es lo
    que hace que se te quede (ver [[tro-aprender-a-aprender]]).
@@ -722,18 +874,29 @@ dejado reposar.
 > Muchos juegos de dos jugadores esconden un problema: «¿hay una forma de jugar que gane siempre?». Para encontrarla se usa
 > lo de siempre: casos pequeños y trabajar hacia atrás desde el final de la partida.
 
-**Ejemplo resuelto 13 (el juego del 20).** Dos jugadores dicen números por turnos, empezando en $0$; en cada turno se suma $1$ o
+**Ejemplo resuelto 26 (el juego del 20).** Dos jugadores dicen números por turnos, empezando en $0$; en cada turno se suma $1$ o
 $2$ al número anterior, y gana quien diga $20$. *Hacia atrás:* quien diga $17$ gana (el rival dirá $18$ o $19$, y tú llegas a $20$).
 Igual, quien diga $14$ llega a $17$, y así: $20, 17, 14, 11, 8, 5, 2$. Las posiciones ganadoras son las que dejan un múltiplo
-de $3$ por recorrer hasta $20$. El primer jugador gana diciendo $2$ y luego siempre completando $3$ con lo que diga el rival.
+de $3$ por recorrer hasta $20$. El primer jugador gana diciendo $2$ y luego siempre completando $3$ con lo que diga el rival
+(si el rival suma $1$, tú sumas $2$, y al revés).
+
+> [!formal] Con rigor: por qué la estrategia gana siempre
+> Llamemos **ganadoras** a las posiciones de la lista $P$: $2, 5, 8, 11, 14, 17, 20$ (las que dejan un múltiplo de $3$ hasta $20$). Se
+> cumplen dos propiedades: (a) desde una posición de $P$, cualquier jugada del rival (sumar $1$ o $2$) lleva **fuera** de $P$,
+> porque dos elementos de $P$ distan al menos $3$; (b) desde una posición fuera de $P$ (y menor que $20$) siempre hay una jugada
+> que lleva **a** $P$, porque el siguiente elemento de $P$ está a $1$ o $2$ de distancia. Quien entra en $P$ puede mantenerse en
+> ella turno tras turno y acaba diciendo $20$, que es de $P$. $\blacksquare$ Este análisis es el germen de la **teoría de juegos
+> combinatorios**.
 
 ## 8. Errores típicos
 
 - Empezar a operar sin haber entendido qué se pide (multiplicar largo por ancho cuando se pide la valla).
 - Usar todos los números del enunciado «porque están»: a veces sobra alguno.
 - Probar al azar, sin apuntar los intentos.
+- Generalizar de unos pocos casos sin demostrar (los ejemplos dan una conjetura, no una prueba).
+- Olvidar el caso frontera (el último día del caracol, el cumpleaños que aún no ha llegado).
 - Dar el resultado sin unidades, o con unidades que no corresponden.
-- No comprobar, o comprobar solo una de las condiciones.
+- No comprobar, o comprobar solo una de las condiciones; o dar una solución sin preguntarse si hay más.
 - Rendirse al primer bloqueo, o mirar la solución sin haberlo intentado de verdad.
 
 ## 9. Resumen
@@ -741,17 +904,19 @@ de $3$ por recorrer hasta $20$. El primer jugador gana diciendo $2$ y luego siem
 - Problema: objetivo sin procedimiento conocido; ejercicio: procedimiento conocido.
 - Cuatro fases: comprender, planear, ejecutar, comprobar (y mirar hacia atrás).
 - Estrategias: estimar; experimentar y buscar regularidades; hacerlo más fácil; dibujo o tabla; ensayo y error ordenado; hacia
-  atrás; lista sistemática; problema parecido y buena notación; invariantes.
+  atrás; lista sistemática; problema parecido y buena notación; invariantes; principio del palomar.
+- Comprobar prueba que algo **es** solución; probar que es la **única** exige recorrer todos los casos o un argumento.
 - Comprobar con el enunciado, con el tamaño, con las unidades, con casos extremos y con otro método.
-- Ante un bloqueo: releer, dibujar, cambiar de estrategia, descansar, pistas de una en una.
+- Ante un bloqueo: releer buscando suposiciones ocultas, dibujar, cambiar de estrategia, descansar, pistas de una en una.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Las cuatro fases de Pólya y las preguntas de la fase 1 (datos, qué se busca, condiciones).
-2. Si el problema es grande, resuelve uno pequeño y busca la regla.
-3. Si conoces el final, ve hacia atrás deshaciendo operaciones.
+2. Si el problema es grande, resuelve uno pequeño y busca la regla; luego intenta demostrarla.
+3. Si conoces el final, ve hacia atrás deshaciendo operaciones, en orden inverso.
 4. Para contar casos, ordénalos para no olvidar ni repetir.
-5. Comprueba siempre con el enunciado y con el sentido común.
+5. Para probar que algo es imposible, busca un invariante.
+6. Comprueba siempre con el enunciado y con el sentido común.
 
 ## Siguiente
 

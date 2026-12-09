@@ -32,7 +32,8 @@ exercises:
   - id: metodo-de-reduccion
     tier: 1
     prompt: |
-      Resuelve por **reducción** el sistema $\left\{\begin{array}{l} {{e1}} \\ {{e2}} \end{array}\right.$ Respuesta: `x;y`.
+      Resuelve por **reducción** el sistema $\left\{\begin{array}{l} {{e1}} \\ {{e2}} \end{array}\right.$ Respuesta: `x;y` (con coma decimal si
+      hace falta).
     variants:
       - values: {"e1":"3x + 4y = 8","e2":"5x - 4y = 24"}
         answers: ["sha256:333de8e8d2a2402d709f0a57fba0292d88af87e731f2a391e2df78e2538a9595"]
@@ -50,7 +51,7 @@ exercises:
     tier: 1
     prompt: |
       Resuelve por **igualación** el sistema $\left\{\begin{array}{l} {{r1}} \\ {{r2}} \end{array}\right.$ y di en qué punto se cortan
-      las dos rectas. Respuesta: `x;y`.
+      las dos rectas. Respuesta: `x;y` (con coma decimal si hace falta).
     variants:
       - values: {"r1":"y = 3x + 2","r2":"y = -x + 8"}
         answers: ["sha256:dcaf0dab3d1670573cf1c1e39a1a9f575c5c1bee4f6a275d29dcd6d31e4aea0b"]
@@ -71,17 +72,17 @@ exercises:
       `indeterminado` (infinitas) o `incompatible` (ninguna).
     variants:
       - values: {"e1":"2x - 3y = 5","e2":"4x - 6y = 10"}
-        answers: ["sha256:42eff26416d8850bbe3e2e302b7eec5abd959f2cbc00e0cd540eef0a26f9e620"]
+        answers: ["sha256:42eff26416d8850bbe3e2e302b7eec5abd959f2cbc00e0cd540eef0a26f9e620","sha256:8f93eca9fb091f68fa5ee4401edb9e45781daaf330e7c5e373f7ad5d086e7e4c"]
       - values: {"e1":"x + 4y = 7","e2":"3x + 12y = 20"}
         answers: ["sha256:62a8b13dcc5471418358086b4a60ef38dd3c269976f5e8339c77e3afdb1a324a"]
-      - values: {"e1":"5x + 2y = 9","e2":"2x - 5y = 3"}
-        answers: ["sha256:239783e5e82d72dc988e5b88bcb59db5b96c7e4d309bcc13277816b9241423cb"]
+      - values: {"e1":"5x + 2y = 9","e2":"3x - y = 8"}
+        answers: ["sha256:239783e5e82d72dc988e5b88bcb59db5b96c7e4d309bcc13277816b9241423cb","sha256:c30cd165cc2ffeb38a410e0ad86e9c92c957c79afd11c0bf263a9b65d40bf920"]
       - values: {"e1":"3x - y = 4","e2":"-6x + 2y = -8"}
-        answers: ["sha256:42eff26416d8850bbe3e2e302b7eec5abd959f2cbc00e0cd540eef0a26f9e620"]
+        answers: ["sha256:42eff26416d8850bbe3e2e302b7eec5abd959f2cbc00e0cd540eef0a26f9e620","sha256:8f93eca9fb091f68fa5ee4401edb9e45781daaf330e7c5e373f7ad5d086e7e4c"]
       - values: {"e1":"4x + 6y = 2","e2":"6x + 9y = 4"}
         answers: ["sha256:62a8b13dcc5471418358086b4a60ef38dd3c269976f5e8339c77e3afdb1a324a"]
-      - values: {"e1":"2x + 5y = 1","e2":"5x - 2y = 3"}
-        answers: ["sha256:239783e5e82d72dc988e5b88bcb59db5b96c7e4d309bcc13277816b9241423cb"]
+      - values: {"e1":"2x + 5y = 1","e2":"4x + y = -6"}
+        answers: ["sha256:239783e5e82d72dc988e5b88bcb59db5b96c7e4d309bcc13277816b9241423cb","sha256:c30cd165cc2ffeb38a410e0ad86e9c92c957c79afd11c0bf263a9b65d40bf920"]
   - id: parametro-sin-solucion-unica
     tier: 3
     type: numero
@@ -258,7 +259,8 @@ exercises:
     tier: 2
     prompt: |
       La tarifa A cuesta ${{F1}}$ € fijos más ${{p1}}$ € por cada uso; la tarifa B, ${{F2}}$ € fijos más ${{p2}}$ € por uso. Plantea un sistema
-      con $n$ (usos) y $y$ (coste) y di para cuántos usos cuestan lo mismo y cuánto cuestan entonces. Respuesta: `usos;coste`.
+      con $n$ (usos) y $y$ (coste) y di para cuántos usos cuestan lo mismo y cuánto cuestan entonces. Respuesta: `usos;coste` (con coma
+      decimal si hace falta).
     variants:
       - values: {"F1":30,"p1":"5","F2":"10","p2":"9"}
         answers: ["sha256:20816c03d686ebc14a90b9680a3b02b1f6c223051208c41c135311fd3430b6b0"]
@@ -267,7 +269,7 @@ exercises:
       - values: {"F1":40,"p1":"3","F2":"16","p2":"7"}
         answers: ["sha256:0ed8b686a422bd53f7ff936cc167a02b9e0613d722770ddd2ef61fe8050327f7"]
       - values: {"F1":12,"p1":"0{,}5","F2":"4{,}5","p2":"0{,}8"}
-        answers: ["sha256:77d1ce2ef3a36f6d8f5cb9c9a43f0a1755e33cec8ab39ff973ef48a9404ff517"]
+        answers: ["sha256:77d1ce2ef3a36f6d8f5cb9c9a43f0a1755e33cec8ab39ff973ef48a9404ff517","sha256:387ac9abdda7e099900c990a957fe60185a5fdd8c2bdd669a760158c5e1019d7"]
       - values: {"F1":50,"p1":"10","F2":"20","p2":"16"}
         answers: ["sha256:6420a2ea6aa6e4b2d4d876a3b5b16b43f09b5136a891c1d4382eadabb6ae1f18"]
       - values: {"F1":18,"p1":"1{,}5","F2":"6","p2":"3"}
@@ -279,7 +281,7 @@ exercises:
       **Desarrollo.** Cada ecuación lineal con dos incógnitas se representa como una recta. Explica qué ocurre con las dos rectas en un
       sistema **determinado**, en uno **indeterminado** y en uno **incompatible**, y cómo se reconoce cada caso mirando los coeficientes de
       $ax + by = c$ y $a'x + b'y = c'$. Pon un ejemplo de cada uno.
-    sealed: "gz64:H4sIAAAAAAACCoWUz27bMAzGX+WDISCN5wZduz+AgR4KdIedtvuyAyOzgQaZdCW5aBD4gXrubde82CAnTZus3S4CSNPU9/1Ie11E9X1yKkVdnKIsrzlxaJ1Qo2WJk14IucK6zaNMa3iKCGwTRZRlZFgNiaQswYJe0PWStILtVxRhVUPDQg1FRBX4F61m+Gb7EBi2J2kUXnM93zjrWBLHuQANw9wbMMzKoCwlC8p9uqCdButUyHOsYebzm0B2TcOaJgPmc+Fb7HKLYb2YDAYnfNu7O/K5eZsPGFpMcAqaLHZvnJnpDF9+cdt5rWHu8Q4rXOKjqXJwOgbvTYXbnhE5C9yaz9bNyUWF86mZzSVD/CrNIUYnN05corhD2GgE256yCd7TKcvWxZa2gJ/oc0S7+e2T67xmJJ6gKdC0RtLc5phclZUlahdu8yDj07R5yFI0wknDHUuzq3yFZnVM8/KQ5HNsh7WdDOYY2XnG9MFgBXOR408jtvNnMlbbjpJbeM4OxcmyFzrcrCyrLDsK5NlTLEs0LiYniWL9l98tk+zNbh6XI+RXfKHjMG7ZSOcNIBD9r/+D7dozuPIIHNXfcUBkeM9LAoH8UuHaTmP2C6utwpyNS/UmtyzwOfPZzIqqCP0iOFvUP9aFDS5xcFrUxVVU6wgvVg1W5Qnidk13O1qNTl+ts+rEumYLgDPG/YDGsv0YspDx+45FfT5UB1KuCezxlMgjeYnfNdSMYzoeXe4NS00+ov7rgu8qnH8wvIWWbWX941Vjg+S6owY/hz9fqLc93QQAAA=="
+    sealed: "gz64:H4sIAAAAAAACCoWUy27bMBBFf+VCIOBYVYw06QMQkEWAdNFVi27rLkbUxGBDcRSSCmIY+qCss+vWP1ZQcvxqkm4IDDUa3ntmyFUWxHbRiMvK7BR5fs2RfWMc1ZLnOOkcIWVos35y0xKWAjzrSAF5HhhafCSX52CHzqHtXJQCultSgBbxNTuqKSCIg90rNcM33XnP0B25WmAl5fON0YZd5DB3QM1QDwoMtVTIc5cEpTqtl1a8NuLIciih5vMbT3pF/YomPeZzx3fY7FX9qpr0Cid815l7sql4kxYoqiY4BU2qzR9najrDl9/ctFZKqAe8wxKX+KiKFJwOwXtV4K5jBE4CR/PJujq5KHA+VbO5SxC/uvoQo3E3xplIYYOwlgDWHSUTvKWT540JDY2An+lzQLP+Y6NprSQkliDR07RElFTmmFyRlEVqKrN+dMPXuH5MUiTAuJpbdvUm8wWaxTHNy0OSu1j3Kz3p1TGy84Tpg8IS6iLFnwZs5zsyWpqWoqksJ4fOuEXn6HCykqw8b8mTZUshz1GbEI2LFMp//I5Mkje9floMkF/whZb9MGUDnVeAwMl//R9M15bBlYXnIPaePQLDWl4QCGQXAtO0EpJfaGkE6mwYqle5JYG7nc9qlhWZ7ypvdFb+XGXam8jeSFZmV0G0IeyNGrS4Z4jjmG5mtBicvpinxTht6hEAJ4zbBg1p2zYkIcP9Dll53hcHUq4JbPG8kVqyj9/UVA9tOm5dqg1NdVqCvHXAd3GcHhgeoSVbSf9w1FAgmvbNAj9YixPNu+N2l4TsgitPRtPwNJSg/XaS5bFpZypd5D2MU2zaeasGVOp2+5SkzB3IaYGRubrGJbYPjzoU/Kv/CywXNmCOBQAA"
   - id: r-es-solucion-sistema
     tier: 1
     type: opcion
@@ -410,11 +412,11 @@ Al terminar sabrás:
 [[mat-ecuaciones-primer-grado]] (resolver ecuaciones, despejar, plantear problemas).
 
 > [!question] Test de entrada
-> 1. Despeja $y$ en $3x + y = 10$.
+> 1. Despeja $y$ en $4x + y = 9$.
 > 2. Resuelve $2x + 3(x - 1) = 12$.
 > 3. ¿Cuánto vale $2x - y$ para $x = 4$, $y = -1$?
 >
-> Respuestas: $y = 10 - 3x$; $x = 3$; $9$.
+> Respuestas: $y = 9 - 4x$; $x = 3$; $9$.
 
 ## 1. Para qué sirve
 
@@ -490,6 +492,8 @@ $2(1 + y) + 3y = 12$, $5y = 10$, $y = 2$. Y $x = 1 + 2 = 3$. Conviene cuando una
 
 **Igualación.** Se despeja la **misma** incógnita en las dos ecuaciones y se igualan. $x = \frac{12 - 3y}{2}$ y $x = 1 + y$; entonces
 $\frac{12 - 3y}{2} = 1 + y$, $12 - 3y = 2 + 2y$, $y = 2$, $x = 3$. Conviene cuando las dos ya vienen despejadas (por ejemplo, $y = \dots$ en las dos).
+Igualar es un caso de la regla 3: del sistema $\{x = E_1,\ x = E_2\}$ se pasa al equivalente $\{x = E_1,\ E_1 = E_2\}$ sustituyendo $x$ por $E_1$
+en la segunda ecuación.
 
 **Reducción.** Se multiplican las ecuaciones por números elegidos para que una incógnita tenga coeficientes **opuestos**, y se suman.
 Multiplicando la segunda por $3$: $3x - 3y = 3$. Sumándola a la primera: $5x = 15$, $x = 3$; y de $x - y = 1$, $y = 2$. Es el más general
@@ -526,9 +530,14 @@ un lado y los números al otro.
 ## 5. Interpretación gráfica
 
 > [!practico]
-> Todos los pares $(x, y)$ que cumplen una ecuación lineal, dibujados en unos ejes, forman una **recta**. Para dibujarla basta con dos
-> puntos: se da un valor a $x$, se calcula $y$, y se repite con otro valor. La solución del sistema es el punto que está en las dos
-> rectas: donde se cruzan.
+> Para dibujar parejas de números se usan dos **ejes**: una recta horizontal (el eje $x$) y otra vertical (el eje $y$), que se cortan en
+> el punto $(0, 0)$, como las calles de un plano. El par $(2, 3)$ es el punto al que se llega andando $2$ unidades a la derecha y $3$
+> hacia arriba; los números negativos van a la izquierda o hacia abajo. (Todo esto se estudia con calma en [[mat-funciones-graficas]].)
+>
+> Todos los pares $(x, y)$ que cumplen una ecuación lineal, dibujados así, forman una **recta**. Para dibujarla basta con dos
+> puntos: se da un valor a $x$, se calcula $y$, y se repite con otro valor. (Si en la ecuación no aparece la $y$, como en $x = 3$, no se
+> puede despejar $y$: son todos los puntos con $x = 3$, una recta **vertical**.) La solución del sistema es el punto que está en las dos
+> rectas: donde se cruzan. Que las soluciones formen siempre una recta se justifica en [[mat-funciones-lineales-cuadraticas]].
 
 *Ejemplo resuelto 6.* $y = 2x - 1$ e $y = -x + 5$. Dos puntos de cada recta:
 
@@ -553,6 +562,8 @@ $320$ € frente a $350$ €). El punto de corte es el punto a partir del cual c
 > Eso da los tres tipos de sistemas. Y se puede saber cuál es mirando los números, sin resolver: las rectas son paralelas (o la misma)
 > cuando sus coeficientes de $x$ y de $y$ son proporcionales, porque entonces tienen la misma inclinación.
 
+Un sistema es **compatible** si tiene alguna solución, e **incompatible** si no tiene ninguna. Los compatibles se dividen en dos:
+
 - **Compatible determinado**: una única solución; las rectas se cortan. Los coeficientes de las incógnitas **no** son proporcionales:
   $\frac{a}{a'} \neq \frac{b}{b'}$.
 - **Compatible indeterminado**: infinitas soluciones; las dos ecuaciones son la misma recta (una es múltiplo de la otra):
@@ -561,7 +572,12 @@ $320$ € frente a $350$ €). El punto de corte es el punto a partir del cual c
 - **Incompatible**: ninguna solución; rectas paralelas distintas: $\frac{a}{a'} = \frac{b}{b'} \neq \frac{c}{c'}$. *Ejemplo:* $3x + 2y = 7$ y $6x + 4y = 9$.
   Al resolver se llega a algo imposible, como $0 = -5$.
 
-(Si algún coeficiente es $0$ no se puede dividir entre él; entonces se usa la forma sin fracciones del recuadro siguiente.)
+La proporción $\frac{a}{a'} = \frac{b}{b'}$ se puede escribir sin fracciones, multiplicando en cruz: equivale a $ab' = a'b$, es decir,
+$$
+ab' - a'b = 0 .
+$$
+Esta forma es la más cómoda y vale **también** cuando algún coeficiente es $0$ (entonces no se puede dividir entre él). Si
+$ab' - a'b \neq 0$, el sistema es compatible determinado.
 
 *Ejemplo resuelto 8 (con un parámetro).* ¿Para qué valor de $k$ el sistema $2x - 5y = 1$, $kx + 10y = 3$ **no** tiene una única solución? Hace
 falta que los coeficientes de las incógnitas sean proporcionales: $2 \cdot 10 - (-5) \cdot k = 0$, es decir, $20 + 5k = 0$, $k = -4$. Con $k = -4$ la
@@ -575,7 +591,10 @@ independiente, así que el sistema es **incompatible**. Para cualquier otro $k$,
 > $$
 > x = \frac{cb' - c'b}{D}, \qquad y = \frac{ac' - a'c}{D} .
 > $$
-> (Que este par cumple de verdad las dos ecuaciones se comprueba sustituyendo.) Si $D = 0$ (coeficientes proporcionales; se supone que
+> Hasta aquí solo se ha probado que, **si** hay solución, es esa. Que este par cumple de verdad las dos ecuaciones se comprueba
+> sustituyendo: en la primera, $a(cb' - c'b) + b(ac' - a'c) = acb' - abc' + abc' - a'bc = c(ab' - a'b) = cD$, y al dividir entre $D$ queda
+> $ax + by = c$ ✓; en la segunda, $a'(cb' - c'b) + b'(ac' - a'c) = a'b'c - a'bc' + ab'c' - a'b'c = c'(ab' - a'b) = c'D$, y queda
+> $a'x + b'y = c'$ ✓. Si $D = 0$ (coeficientes proporcionales; se supone que
 > ninguna ecuación tiene los dos coeficientes nulos), las dos igualdades quedan $0 = cb' - c'b$ y $0 = ac' - a'c$. Si alguna es falsa, el
 > sistema es incompatible. Si las dos se cumplen, la segunda ecuación es $\lambda$ veces la primera: si $a \neq 0$, sea $\lambda = \frac{a'}{a}$; de $D = 0$
 > sale $b' = \frac{a'b}{a} = \lambda b$, y de $ac' = a'c$ sale $c' = \lambda c$ (si $a = 0$, entonces $b \neq 0$, $D = -a'b = 0$ obliga a $a' = 0$, y se toma $\lambda = \frac{b'}{b}$
@@ -623,6 +642,15 @@ $62 - 26 = 36$ ✓.
 
 **Geometría.** *Ejemplo resuelto 14.* Un rectángulo tiene $34$ cm de perímetro y su largo mide $1$ cm menos que el doble del ancho. Con $l$ el largo y
 $a$ el ancho: $2l + 2a = 34$ y $l = 2a - 1$. Sustituyendo: $2(2a - 1) + 2a = 34$, $6a = 36$, $a = 6$ cm y $l = 11$ cm. Comprobación: $2 \cdot 11 + 2 \cdot 6 = 34$ ✓.
+
+**Móviles que se encuentran.** Si algo se mueve a velocidad constante, la distancia recorrida es velocidad por tiempo. Se plantea una
+ecuación para la **posición** de cada móvil y se exige que sea la misma.
+
+*Ejemplo resuelto 15.* Dos ciudades están a $270$ km. A las $9{:}00$ sale de A hacia B un coche a $100$ km/h, y a la misma hora sale de B
+hacia A un camión a $80$ km/h. ¿Cuándo y dónde se cruzan? Sean $t$ las horas que pasan hasta el cruce y $d$ los kilómetros que ha
+recorrido el coche desde A. El coche recorre $d = 100t$; el camión, en el mismo tiempo, recorre lo que falta, $270 - d = 80t$. Sustituyendo
+la primera en la segunda: $270 - 100t = 80t$, $180t = 270$, $t = 1{,}5$ h, y $d = 150$ km. Se cruzan a las $10{:}30$, a $150$ km de A.
+Comprobación: el camión ha recorrido $80 \cdot 1{,}5 = 120$ km, y $150 + 120 = 270$ ✓.
 
 ## 8. Errores típicos
 

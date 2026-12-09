@@ -8,6 +8,7 @@ academic_sources:
   - "Matemáticas 1.º de ESO (LOMLOE), capítulo 11: «Álgebra», secciones 2.1-2.2 (el lenguaje de las ecuaciones, ecuaciones equivalentes, resolución) y 3 (resolución de problemas mediante ecuaciones). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2011%20algebra.pdf"
   - "Matemáticas 2.º de ESO (LOMLOE), capítulo 10: «Álgebra», secciones 2.1-2.2 (ecuaciones de primer grado con una incógnita) y 3.1-3.4 (procedimiento, problemas numéricos, de geometría y otros). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_10_algebra.pdf"
   - "G. Pólya, «How to Solve It», Princeton University Press (2.ª ed., 1957): las cuatro fases (comprender, planificar, ejecutar, comprobar) aplicadas al planteamiento de ecuaciones."
+  - "O'Connor, J. J.; Robertson, E. F. «Abu Ja'far Muhammad ibn Musa Al-Khwarizmi». MacTutor History of Mathematics, Universidad de St Andrews (el Hisab al-jabr w'al-muqabala, la Casa de la Sabiduría de Bagdad y su traducción latina). https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
 hints:
   - "Concepto: resolver es transformar la ecuación en otras equivalentes (con las mismas soluciones) cada vez más sencillas: sumar o restar lo mismo a los dos miembros, o multiplicar o dividir los dos por un mismo número distinto de cero."
   - "Herramienta: orden seguro: quitar paréntesis, quitar denominadores multiplicando por su mínimo común múltiplo, pasar las x a un lado y los números al otro, reducir y despejar. En un problema, escribe primero qué es x y comprueba al final en el enunciado."
@@ -24,14 +25,14 @@ exercises:
         answers: ["sha256:c0844913f3aa61559edf78bdc23cbe6e0a8e95790ed61e09f987f248ad98d3a8","sha256:86d28873a56bcbb1be88cc38bd3e6276592be490b4fb4cbab0b22e4ae71a3ee7","sha256:2f66abe4f44fed89bc59ce6c5adc88df3324035c8531c1fb72b6c3d1e1c02f57"]
       - values: {"iz":"2x + 9","de":"5x - 3"}
         answers: ["sha256:c972f1d6bd61f68b906078c9e09f94ab57b95cd4eb2be53bf94c1af0446adafc","sha256:3ac20491b3f2cfcfccde329eb082bc149202c00ec4f862346da4382b9b1f7bf5","sha256:39d9773fe82ba964155254f0a8054a2c3fd83689bb862edd68719b3a4668f6c7"]
-      - values: {"iz":"-3x + 8","de":"x - 12"}
-        answers: ["sha256:10a21fa62629026589ac73fbd2e47fc91e735ab01c49493e3f3722895e697690","sha256:b2159fae270d208ba992e8ceaada4d102025694e3662990dfe8c6af66a436ef8","sha256:2cfdfdd3fc3825e41b42497a6fbc764145b1378e53b2321a6a07f05912042e2b"]
+      - values: {"iz":"-3x + 8","de":"x - 16"}
+        answers: ["sha256:dd238fca1d394fecc35258a5383a7340dcc3d389d70a40ddf6d2bf3ff217e2b7","sha256:134ce09630e40e69af2f8538a68e8748141b1caea645533d381497d0b9aa1b06","sha256:30d115d94a2dca93254ab2cfbcb1a7820ad2412c2ac1b1cf4cc8fbcdc9a7a4dd"]
       - values: {"iz":"6x + 1","de":"2x - 1"}
         answers: ["sha256:96173651bd243fbe4a9d16743ac6dcf0dad83483d52e0a2fc74cf81e04411062","sha256:8af4df80ce69c0c0058c8eca87b3ca6849b069b17d0f52590cb8f99cad75e1d5","sha256:b9f63b2c807ecc801e4a852d6a47a5291240ee47c43361bcc6e6c35e1c7978d6"]
-      - values: {"iz":"4x - 15","de":"-x + 10"}
-        answers: ["sha256:66482dc9190daefc907c4ff1ad17510db9508c35a18adfd9e9ee6db6d43d3842","sha256:b18ba3d69b2f8a98b9234de46b80326a4ee8dfbbc64961b565b38235e753d5d6","sha256:2471359822a2156e75b9545b8e5b6de0160a8acba6924a775b002edd54c73a30"]
-      - values: {"iz":"9x + 2","de":"5x"}
-        answers: ["sha256:7be376cf68372d603f52663b94f4d760165342d757630ceefd00c8531a48636f","sha256:f175480efdedd6a623301e50c541a5ae96dc84af9f5323191e5a07c612710ffe","sha256:b5d04535636c02347cced23399b5e2bb1029183ee26194fd9cd7b44f91c47463"]
+      - values: {"iz":"4x - 15","de":"-x + 20"}
+        answers: ["sha256:29f7886a16ba22209b7a45b6097eff42439d39766a71c39f8ce51cf8a8936226","sha256:33a8f13e473dff74e607b0893b05148c1cde14a511dd6f6ca84966733024668f","sha256:450a91e80c7ba78806e70c991e926486fc14c688b9f495821f2269a9ad3514a5"]
+      - values: {"iz":"9x + 3","de":"5x"}
+        answers: ["sha256:d4b26c6bda01821fbdd22a11d60718fc3e1fef6b0c48162a83d8c43e21e6a03f","sha256:2e7d4af6eab95fff8ccf1936a21fb7c6f9fe5305b78973bbb8fe3f30284ba977","sha256:07754f98f9ae6caf1b24c3e7e504b21a8c3f8f92112400ad1c75b5ee0681a354"]
   - id: ecuacion-con-parentesis
     tier: 1
     type: numero
@@ -56,19 +57,19 @@ exercises:
     type: numero
     sig: 10
     prompt: |
-      Resuelve la ecuación $\dfrac{x}{{{a}}} + \dfrac{{{num}}}{{{c}}} = {{d}}$.
+      Resuelve la ecuación $\dfrac{x}{{{a}}} {{op}} \dfrac{{{num}}}{{{c}}} = {{d}}$ (con coma decimal si hace falta).
     variants:
-      - values: {"a":3,"num":"x - 1","c":4,"d":5}
+      - values: {"a":3,"op":"+","num":"x - 1","c":4,"d":5}
         answers: ["sha256:594365a4a3033fb35b5d7b69ae5bfa30e5264cf881c37b91772c5c596748b04c","sha256:8dcaaa574bf497a520c1eae78a9b8e2f2a4a28527b075025d8c45f5fcec5a414","sha256:86ab8e5901c006b0b85970ef24b9089aeca081202fba4aadb6652171eee8d9b3"]
-      - values: {"a":2,"num":"x - 3","c":5,"d":5}
-        answers: ["sha256:8f4716c8fa056046b1ae510220d157bd87219c4cf55513f49eb7dfacfcb72ecd","sha256:15f8526c304b30638721934181da92de172c5cd881cb9f2a5af688b6846532e5","sha256:d3bcd3c2dffed51f2a80160d6cc09a8247f3145e8e1ad5b692cac15ad31ae182"]
-      - values: {"a":4,"num":"x - 2","c":6,"d":3}
-        answers: ["sha256:69439ae146e35d436859ce634dd5bf46b928bba43f7b75f0681bdbe0cafc85b0","sha256:980754e066c35136b0d90b1bbca298a20763124db3b736853a125ce7f6570a99","sha256:b39573a685ee71e8ceb32d0fd502fe9bfcc98959af8873a96e4862d678c72678"]
-      - values: {"a":5,"num":"x + 1","c":2,"d":11}
+      - values: {"a":2,"op":"-","num":"x - 3","c":3,"d":2}
+        answers: ["sha256:5c260c2b8e4fdeb0310adbbc222f370e9d72d2744520ad40e9f2baddaf6ae31d","sha256:86ffcda9990f7b32c520773a65e868e969fd1b128672e476ef6e11c5c681932c","sha256:653a3d6351f0816ca3a92393a14c9876b416ff73cb77657c6c57772c3c924650"]
+      - values: {"a":4,"op":"-","num":"x + 3","c":6,"d":1}
+        answers: ["sha256:547ff9c82b312ae249c56f165220d0cc692f15f76815328e3ba2ef2c236b3622","sha256:f7f38eead9bbc66f98c36b0ecc80d6fe5ddc3c6d145cec6f9b15864e3513a23b","sha256:dffe0138347b6bea1fbb4e7cc766f666b848da449fbb444127dac6286293dc14"]
+      - values: {"a":5,"op":"-","num":"x - 1","c":2,"d":-4}
         answers: ["sha256:5fc5fad92e9c0f565828a6888ad7336364f1356c6899527f43651a71090dd856","sha256:5045c357a5def6c2d8d212e3eeec3896c62661b554b325629e83884fec659998","sha256:dbb6d669569cd592570bd68c1efea9e0310e93bfce1b3836463b9d2849399580"]
-      - values: {"a":6,"num":"x - 3","c":3,"d":4}
+      - values: {"a":6,"op":"+","num":"x - 3","c":3,"d":4}
         answers: ["sha256:2c424dff7714ac744e963677b4e4daa9bb0dc3faaddd2944ec2185978bd03915","sha256:1c2f62dec822e7f191e6269a22f02d793afb911308696e64832c6661eb00270d","sha256:174603ead5adba3fc0afd3d13939f84b13d886d7c1efd4fa93d128fcde6c75b6"]
-      - values: {"a":3,"num":"x - 6","c":9,"d":4}
+      - values: {"a":3,"op":"+","num":"x - 6","c":9,"d":4}
         answers: ["sha256:a5abf19de43ae2b7c6f33c1cb4daccb2fccb02b1fae69d8fd82134660fc409ab","sha256:6d65bdf8a33132a0a15cbde53db668e629b0253ae07e2e8e09cfa3203dc92e06","sha256:70d6073f6054b60efd82f36fac5989596cf09ef04e5d4ea89ebf98cf7fd936b0"]
   - id: cuantas-soluciones
     tier: 2
@@ -143,8 +144,8 @@ exercises:
         answers: ["sha256:3095121a36902e34fc824465c4bf2b2dd58e769b8c38cb427e493817746ca119","sha256:bb2497704dcf4330cfea35803f2b2531d70ba8882cbb7a0745c2f9dde6f761d5","sha256:bf10ed750dce5b48eb35cc4bfbe107a92b2c795ff00382e370ec70efb8eeb045"]
       - values: {"P":27,"d":"2{,}5"}
         answers: ["sha256:161706ff83f7a9fe2e5484e0e5563bd7f5e0e5c8d9772662d5b79d58bd97114e","sha256:c2eada7d68e2f2614ef53d33dae6d5fc23da39b42fa4882a060cb7c261e0d6c3","sha256:999d0ad011b5800abd490212ef95e63751e9ca01a39887033acbcdb3b1cd0628"]
-      - values: {"P":84,"d":"20"}
-        answers: ["sha256:443dee0a5a33c849c75c6bbf11e61c7dae314c90ae9db4eb73eff804b405fadc","sha256:dfaeff534fe82189b2832b114cdf1f6bb4ffcda3400b2d59e445380a19e3ef43","sha256:5a24cb2d6e111dd34970819a7a2fed368256832ca19fa42b39e2adf797c15cee"]
+      - values: {"P":84,"d":"16"}
+        answers: ["sha256:ae1814d808d20cabaedd67f6bb668bb111cfe26ffabe51fefeed29dc12ddc285","sha256:fa1e12eec20b7465c95628ddd22929b77ab2e30aa7ba3644325dc0f22f069acb","sha256:a5cf4a71be8d355d545671816382de6df8f44234f08e953d2b0c42d767bf0ff2"]
   - id: problema-de-monedas
     tier: 2
     type: numero
@@ -158,10 +159,10 @@ exercises:
         answers: ["sha256:5fd674a80db174c35cf38ae4daa533111ee8001738e6e137474ac19848abf73e","sha256:d48bc92ab024984dc08cede042445bc261f67b6f6a85c2e9b11837c2465b86ed","sha256:06196301d50a9404dd7594b2b18f530219b00d3cfed38c61d935279956700512"]
       - values: {"n":30,"V":33}
         answers: ["sha256:09bc01ff06f08211df3445c248ca272922cdea6e779068123ce2852d7632a2ad","sha256:616337a03bd584a47ec12b82f9b0cbc87dfa84b34e1b8be80709c9d900eb6b9f","sha256:d115515cde73cc0359725c05c5f2300ae7ab9d3e948b24f190e40334c69f680e"]
-      - values: {"n":12,"V":15}
-        answers: ["sha256:f2867f3df1efad80d9c951c8e4e3de82303e0f4e5d65f9b2eedb58ccd01fc23f","sha256:af279b5fd00a967fdd8c809234199c29bd671deb7c64ea98bf8439d51013e630","sha256:9946ad7686d3fc69c395e31a6abd7117cf6f51e33b1506b5eea9e150c7a99a50"]
-      - values: {"n":40,"V":50}
-        answers: ["sha256:1f1176f772c381bc8bf31dfc79e6dcb67703c7947cd8a650300c33a2611c5164","sha256:c90e5cb024196c0db326d68759a0f9d2ea3a6412ae9b477c80d7cd6ddc4e950f","sha256:51b88e6ed1236150638ec895bc4bc15be8d97b5f1fb5e41aee020a61a738c0c1"]
+      - values: {"n":12,"V":18}
+        answers: ["sha256:e29a1cec5d1694c35749b4ec5ab9817fca651367a0fd08748a2ad5084f101361","sha256:7b407d3517a601bc789fe653bd2586c4a343714c02c57ab81e0815e0f2fdc3d6","sha256:4c3a8e3d889ee58759ffe6a787a6e3349b7ea30716845a43b9ebb750ad82d23f"]
+      - values: {"n":40,"V":44}
+        answers: ["sha256:a87dbac0543e7d6c1f1bb4f6ccabcb41a9f42e712e4ab380450e3e6a8bd6ab93","sha256:09181fb833ca3e79d9ae499f0ea734dbe738508f73fbe56b7ff65e7506d04832","sha256:d38a85e5685d49a0fbb8feab6901bd6b03c8176a9f3b4eb7595fda69c82af019"]
       - values: {"n":25,"V":41}
         answers: ["sha256:dad28022afe9a1325a4d1c64b60bac943dcd464b5f8505eb76d061ceb2cd8535","sha256:4cec7507e75e60169397fae03b17f00f9a6bff25da5ee9ae16580d38e9fdbb0f","sha256:004cad460a0512c9d0c30206ea07b57edae2d6a85619dd4b5bfb22ec7215e7ea"]
   - id: moviles-que-se-cruzan
@@ -180,8 +181,8 @@ exercises:
         answers: ["sha256:c946009beeb3bd01785e07e26f6a92e9d89e63b8a92c2644cf55bbe1ee5091e8","sha256:30c8e0b726797dfab16a826827ee8c8f09a259337001b1ec485b96207a3ad38e","sha256:c47b01aa494cef9fa7f7c5aa3f782cadfa4ca97ae15faf3b310231ba77f41278"]
       - values: {"D":96,"v1":50,"v2":30}
         answers: ["sha256:e4a3de405d41c978134f49a6da9f7871b3a972557d5ec4834b068c53e4a7c935","sha256:edcdf8a5f2d45d45f25d7b297e3abcf6e1d056ddf8180e07ff677945117e821a","sha256:fbd197334af0af18b6fe5a3e566edf45e263837fd4cd535112b4fb50a683bf92"]
-      - values: {"D":330,"v1":100,"v2":120}
-        answers: ["sha256:970753d3489148087f017d4458d7aa1e9ec1948274176167ccf550a3430aa890","sha256:a27bd96706e145ec59830650b9f6a1339013903cf6c947a268659a8fa490dda1","sha256:2bf7189a4aed684b6d3560ec917d433dbe89cb936bafccd27dd788db3bfd227a"]
+      - values: {"D":242,"v1":100,"v2":120}
+        answers: ["sha256:cc71e36ae17fca25e78c61ac38f4402a697b0adf6432f53be6e616485eac1c6a","sha256:82c822901da633de7480e5c638911642a40549f68f7b42089bf2ebfd95d6b7aa","sha256:abdaabea8a55efc42faad988ea70ac83283549d4c405c6b759f5d59ac14e1031"]
       - values: {"D":175,"v1":45,"v2":55}
         answers: ["sha256:0ead8089153eb7604ee1e7b2b10f974dcde04c3762f39d281139cc9b0646233e","sha256:2234dd2cd49c7b245fcf22b8f31b6c73e212250e7803a3066be6b0306737c1d2","sha256:ba59654143db1ecb92fa17bc091855405bdb03301a1de9eb32447f3369cc262c"]
   - id: dos-grifos
@@ -292,14 +293,14 @@ exercises:
         answers: ["sha256:b672f48318b73412a1780f98505b3e49fa1adc8b59b609cd350f940579078c56","sha256:fe2077fc91b351a14c6d7ada6bf23dc7a7b834cfbb67028e25ad9073ed8278d1","sha256:4ffddfdca97c6e9267e77885b8e6243bf0f3efc6473b3a8646c2399b01a7c248"]
       - values: {"v1":50,"v2":75,"ht":"$2$ horas"}
         answers: ["sha256:bc3ac4c60cf99785f7f016d9cb64ec4da242cbf44645a107b3ee9fd9364d9d62","sha256:c66f8dc0f617cb917de56842d898daa0502f95260a418bdd2fbcda64997b2911","sha256:8f8c649717ceb4489f02e63ee528636127bab504f87b34f194cbc6094412e1ec"]
-      - values: {"v1":80,"v2":100,"ht":"$0{,}5$ horas"}
-        answers: ["sha256:25144fd3169a79921bed797878496cd242986eb3460bdae62a718caac9d7350d","sha256:29fb56e621480fb6c27bf1af62f188b92a09acc7c33edc8b92f68c92435dab35","sha256:5b14ea650b86d92384f5433c61f891f38d9a39525161f084b65eb36b1195aa8d"]
+      - values: {"v1":80,"v2":100,"ht":"$1{,}25$ horas"}
+        answers: ["sha256:60554bb60f692db9f3620e46b0111dc860ea2354d49118fe0c261fdb699aadd7","sha256:d6a7d5e428b76b360726fe3532b1721d27315962559151f7bbb333e5a25e6c7d","sha256:afe063a540fd178ec523ded3bc9180f608cf9bcf725ec4a9e9a69169cf96dc52"]
       - values: {"v1":70,"v2":105,"ht":"$1{,}5$ horas"}
         answers: ["sha256:e99dd2cfe968364bd23854fa1fe307af53d5a058ba1be1e8281a7d3f24510a61","sha256:85f83d744dd10226e7373beca8ec7fc520e01ebf77db58547d020995e730514b","sha256:8f09d4c2174fa36a69a3db1697c6c48ee766504f16a72191e96f7385156db7f1"]
       - values: {"v1":40,"v2":100,"ht":"$1{,}5$ horas"}
         answers: ["sha256:1761bfd9bb0af410af704ca6d743c321683e2cf8a241818fe047f062231942f6","sha256:a168303dbdad43bc0f164fd17201177d2f0749efbfc2f12590cb2b154d0c4cdd","sha256:52a6c29fac4c393c813ec40607e6fbe0612cb93aa8c8373cab5a58615f427ce9"]
-      - values: {"v1":100,"v2":125,"ht":"$0{,}75$ horas"}
-        answers: ["sha256:7d91c047fd5c9ad3c06ebbbd57af4903a764bff8d34ccb0bd370c4b5df9d08a3","sha256:8c9f0d1ef90e8ecc00e42660d99e0df0b7e2c033ca4f6e5f49b0f5dc0d7db413","sha256:fa3d3e89630fcaffcee11b22e0d2b83f640d83abaef17427f2bf5b819e9d5127"]
+      - values: {"v1":100,"v2":125,"ht":"$1{,}75$ horas"}
+        answers: ["sha256:b0269d420d3fe76dff0d533111fab808e1b1b055a5145c872a4d3e651e73eb20","sha256:9744a7c439f6bb1926a39c78563670ec1dc48a841176e989151c8fd60bafc404","sha256:87c44c887b058e03aa4cc4c62c50b73d86803103b23a06cdab0ecb7ba8d2f06e"]
   - id: precio-antes-de-rebaja
     tier: 2
     type: numero
@@ -439,7 +440,8 @@ Al terminar sabrás:
 1. Reconocer las partes de una ecuación y comprobar si un número es solución.
 2. Explicar por qué las transformaciones permitidas no cambian las soluciones, y qué transformaciones sí pueden cambiarlas.
 3. Resolver ecuaciones de primer grado con paréntesis, corchetes, decimales y denominadores.
-4. Distinguir ecuaciones con una solución, sin solución y con infinitas (identidades), y demostrar que no hay más casos.
+4. Distinguir, entre las ecuaciones lineales, las que tienen una solución (las de primer grado), las que no tienen ninguna y las
+   que tienen infinitas (identidades), y demostrar que no hay más casos.
 5. Despejar una letra en una fórmula.
 6. Plantear y resolver problemas: números, edades, geometría, mezclas y monedas, móviles, trabajos, repartos y rebajas de precio.
 
@@ -461,7 +463,7 @@ común múltiplo, operaciones con fracciones).
   ahorrar algo, cuándo se alcanza a alguien.
 - **Fórmulas**: la misma fórmula sirve para calcular cualquiera de sus letras si se sabe despejar ($d = v \cdot t$ da la distancia, la
   velocidad o el tiempo).
-- **Ciencias e ingeniería**: casi todos los cálculos de física y química de los primeros cursos son ecuaciones de primer grado
+- **Ciencias e ingeniería**: muchos de los cálculos de física y química de los primeros cursos son ecuaciones de primer grado
   ([[fis-medida-movimiento]]).
 - **Es el primer peldaño**: de aquí salen los sistemas, las ecuaciones de segundo grado y, mucho más adelante, el álgebra lineal.
 
@@ -490,7 +492,8 @@ $x = 4$ el primer miembro vale $17$ y el segundo también: $4$ es solución. Par
 Hay que distinguir dos clases de igualdades con letras:
 
 - una **identidad** es cierta para **todos** los valores de las letras: $2(x + 3) = 2x + 6$, o $(a + b)^2 = a^2 + 2ab + b^2$;
-- una **ecuación** (en sentido estricto) solo es cierta para algunos valores, que son los que se buscan: $2x + 6 = 10$ solo vale para $x = 2$.
+- una **ecuación** (en sentido estricto) no es cierta para todos los valores; los que la hacen cierta (si hay alguno) son los que se
+  buscan: $2x + 6 = 10$ solo vale para $x = 2$.
 
 > [!formal] Con rigor: ecuación, solución y conjunto de soluciones
 > Una ecuación en la incógnita $x$ es una igualdad $A(x) = B(x)$ entre dos expresiones. Un número $s$ es **solución** si $A(s)$ y $B(s)$
@@ -508,7 +511,8 @@ Hay que distinguir dos clases de igualdades con letras:
 
 Dos ecuaciones son **equivalentes** si tienen las mismas soluciones. Se obtiene una ecuación equivalente:
 
-1. **Sumando o restando** el mismo número (o la misma expresión) a los dos miembros.
+1. **Sumando o restando** el mismo número (o la misma expresión, siempre que esté definida para todo valor de $x$) a los dos
+   miembros. (Sumar $\frac1x$ a los dos lados, por ejemplo, deja fuera $x = 0$ y puede hacer perder esa solución.)
 2. **Multiplicando o dividiendo** los dos miembros por el mismo número **distinto de cero**.
 
 **Las reglas prácticas de transposición** son consecuencias de estas dos:
@@ -588,10 +592,11 @@ $\frac{4{,}2}{3} - 2{,}6 = 1{,}4 - 2{,}6 = -1{,}2$ y $\frac{5{,}6}{2} - 4 = 2{,}
 > o $5 = 8$ (nunca cierto: ningún número vale). No es un error de cálculo: la ecuación era así. En el primer caso los dos lados eran
 > la misma expresión escrita de dos formas; en el segundo, dos expresiones que se diferencian siempre en lo mismo.
 
-Toda ecuación de este tipo (una en la que, tras quitar paréntesis y denominadores numéricos, la $x$ solo aparece multiplicada por
-números) se reduce a $ax = b$:
+Una ecuación en la que, tras quitar paréntesis y denominadores numéricos, la $x$ solo aparece multiplicada por números se llama
+**lineal**, y toda ecuación lineal se reduce a $ax = b$. Es **de primer grado** cuando $a \neq 0$; si $a = 0$ la $x$ desaparece al reducir, y
+se habla de un caso **degenerado**:
 
-- si $a \neq 0$: **una solución**, $x = \frac ba$;
+- si $a \neq 0$ (primer grado): **una solución**, $x = \frac ba$;
 - si $a = 0$ y $b \neq 0$: **ninguna** (por ejemplo, $2(x + 3) = 2x + 5$ lleva a $6 = 5$);
 - si $a = 0$ y $b = 0$: **infinitas**; la igualdad es una **identidad**, cierta para todo $x$ (por ejemplo, $2(x + 3) = 2x + 6$).
 
@@ -609,8 +614,9 @@ miembro es siempre $\frac16$ menor que el segundo.
 > (permitido, $a \neq 0$) queda $s = \frac ba$. Si $a = 0$, el primer miembro vale $0 \cdot x = 0$ para todo $x$, y la ecuación dice $0 = b$, una
 > afirmación que no depende de $x$: si $b \neq 0$ es falsa para todo $x$, y si $b = 0$ es cierta para todo $x$. $\blacksquare$
 >
-> Como toda ecuación de primer grado se transforma, con las reglas de la sección 3, en una equivalente de la forma $ax = b$, el teorema
-> clasifica todas: una ecuación de primer grado nunca tiene exactamente dos o tres soluciones. (Las de segundo grado sí pueden tener
+> Como toda ecuación lineal se transforma, con las reglas de la sección 3, en una equivalente de la forma $ax = b$, el teorema las
+> clasifica todas: las de primer grado ($a \neq 0$) tienen exactamente una solución, y los casos degenerados ($a = 0$) son identidades o
+> ecuaciones imposibles. Ninguna ecuación lineal tiene exactamente dos o tres soluciones. (Las de segundo grado sí pueden tener
 > dos: [[mat-ecuaciones-segundo-grado]].)
 
 ## 6. Despejar en una fórmula

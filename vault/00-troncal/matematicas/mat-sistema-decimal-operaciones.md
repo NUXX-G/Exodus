@@ -377,15 +377,21 @@ pero la forma en que los escribimos (el sistema decimal posicional, con el cero)
 de que podamos hacer cuentas con lápiz y papel. Este nodo explica cómo funciona ese sistema, cómo son otros (romano, binario,
 base doce) y qué propiedades tienen las operaciones, que son las reglas que usarás en todo el álgebra.
 
+Un convenio antes de empezar: en este curso el $0$ **es** un número natural (es lo habitual en la norma internacional ISO
+80000-2 y en informática). Algunos libros empiezan los naturales en el $1$; cuando importe, se dirá.
+
 ## Objetivos
 
 Al terminar sabrás:
 
-1. Leer, escribir y descomponer números grandes según el valor de posición de cada cifra.
+1. Leer, escribir y descomponer números grandes según el valor de posición de cada cifra, y explicar por qué cada número se
+   escribe de una sola forma.
 2. Convertir entre el sistema decimal, los números romanos y el sistema binario.
 3. Redondear y estimar con números naturales.
-4. Usar las propiedades de la suma y el producto (conmutativa, asociativa, distributiva) para calcular mejor.
-5. Hacer divisiones enteras, entender la relación $D = d \cdot c + r$ y obtener el resto con calculadora.
+4. Usar las propiedades de la suma y el producto (conmutativa, asociativa, distributiva), entender **por qué** se cumplen y
+   aprovecharlas para calcular mejor.
+5. Hacer divisiones enteras, también con divisores de varias cifras, entender la relación $D = d \cdot c + r$, obtener el resto con
+   calculadora y saber por qué no se divide entre $0$.
 6. Aplicar la jerarquía de las operaciones y usar bien los paréntesis.
 
 ## Qué debes dominar antes
@@ -406,7 +412,7 @@ Al terminar sabrás:
 - **En informática**: los ordenadores guardan todo en **binario** (ceros y unos); la base $16$ aparece en los colores de las
   páginas web y en las direcciones de memoria ([[prog-pensamiento-computacional]]).
 - **En el resto de las matemáticas**: las propiedades de las operaciones (sobre todo la distributiva) son exactamente las
-  reglas del álgebra.
+  reglas del álgebra, y la división con resto es la base de toda la teoría de números y de la criptografía.
 
 ## 2. El sistema decimal posicional
 
@@ -421,20 +427,38 @@ $$
 $$
 Las posiciones, de derecha a izquierda, son unidades, decenas, centenas, unidades de millar, decenas de millar, centenas de
 millar, unidades de millón… En español, los números grandes se agrupan de tres en tres con un espacio fino: $4\,652\,031$
-(cuatro millones seiscientos cincuenta y dos mil treinta y uno).
+(cuatro millones seiscientos cincuenta y dos mil treinta y uno). No se usa el punto para separar los miles, porque en
+España la coma es el separador decimal y el punto se confundiría con ella (norma de la RAE y del Sistema Internacional).
 
 **Ejemplo resuelto 1.** En $4\,652\,031$, el $5$ está en las decenas de millar y **vale** $5 \cdot 10\,000 = 50\,000$; el $0$ de las
 centenas vale $0$, pero es imprescindible: sin él, el número sería $465\,231$. El **cero** como cifra que marca «aquí no hay
-nada» fue el gran invento de la numeración posicional (llegó a Europa desde la India a través de los matemáticos árabes).
+nada» fue el gran invento de la numeración posicional: se consolida en la India, donde en el año $628$ Brahmagupta lo trata
+ya como un número con sus propias reglas de cálculo, y llegó a Europa a través de los matemáticos árabes; Fibonacci lo difundió en su *Liber abaci*
+($1202$).
 
 **Contar unidades completas.** Un número contiene tantas centenas completas como indica el número formado por sus cifras
-desde las centenas hacia la izquierda: $4\,652\,031$ contiene $46\,520$ centenas completas (y le sobran $31$ unidades).
+desde las centenas hacia la izquierda: $4\,652\,031$ contiene $46\,520$ centenas completas (y le sobran $31$ unidades). Es una
+división entera entre $100$ (sección 6): el cociente son las centenas completas y el resto lo que sobra.
+
+**Una abreviatura.** Para no escribir «$1$ seguido de $k$ ceros» cada vez, se escribe $10^k$: $10^1 = 10$, $10^2 = 100$,
+$10^3 = 1\,000$, y por convenio $10^0 = 1$. (Es la potencia «$10$ multiplicado por sí mismo $k$ veces», que estudiarás a fondo en
+[[mat-potencias-raices]]; aquí solo la usamos como abreviatura.)
 
 > [!formal] Con rigor: cada natural se escribe de una sola forma
-> Todo número natural $N$ se puede escribir de forma **única** como $N = c_k10^k + \dots + c_110 + c_0$ con cifras $0 \le c_i \le 9$ y
-> $c_k \ne 0$. Las cifras se obtienen dividiendo sucesivamente entre $10$: $c_0$ es el resto de $N : 10$, $c_1$ el resto de dividir el
-> cociente otra vez entre $10$, y así hasta que el cociente es $0$. Que sean únicas se debe a que el resto de una división es
-> único (sección 5). Lo mismo vale con cualquier base $b \ge 2$ en lugar de $10$.
+> **Propiedad.** Todo número natural $N \ge 1$ se escribe de forma **única** como
+> $$N = c_k \cdot 10^k + c_{k-1} \cdot 10^{k-1} + \dots + c_1 \cdot 10 + c_0, \qquad 0 \le c_i \le 9, \quad c_k \ne 0 .$$
+> (La condición $c_k \ne 0$ prohíbe los ceros a la izquierda; el número $0$ se escribe, por convenio, con la cifra $0$.)
+>
+> *Existencia.* Las cifras se obtienen dividiendo sucesivamente entre $10$: $c_0$ es el resto de $N : 10$; $c_1$ es el resto de
+> dividir el cociente otra vez entre $10$; y así hasta que el cociente es $0$, lo que ocurre porque cada cociente es menor que
+> el anterior. Por ejemplo, $3\,507 = 10 \cdot 350 + 7$, $350 = 10 \cdot 35 + 0$, $35 = 10 \cdot 3 + 5$, $3 = 10 \cdot 0 + 3$: las cifras
+> son, de abajo arriba, $3, 5, 0, 7$.
+>
+> *Unicidad.* En cualquier escritura de esa forma, $N = 10 \cdot (c_k 10^{k-1} + \dots + c_1) + c_0$ con $0 \le c_0 \le 9$, así que
+> $c_0$ es **el** resto de dividir $N$ entre $10$, que es único (sección 6). Quitado $c_0$ y dividido entre $10$, se repite el
+> argumento con las demás cifras. $\blacksquare$
+>
+> Lo mismo vale con cualquier base $b \ge 2$ en lugar de $10$: cifras de $0$ a $b - 1$ y posiciones $1, b, b \cdot b, \dots$
 
 ## 3. Redondear y estimar
 
@@ -443,30 +467,56 @@ desde las centenas hacia la izquierda: $4\,652\,031$ contiene $46\,520$ centenas
 > por el más cercano de una lista cómoda (las decenas, las centenas, los millares) para poder pensar y calcular de cabeza.
 
 Para **redondear a las centenas** se mira la cifra de las decenas: si es $5$ o más, se sube a la centena siguiente; si es menor,
-se deja la centena actual y se pone ceros. $4\,876 \to 4\,900$; $4\,836 \to 4\,800$; $4\,850 \to 4\,900$ (el caso justo en medio, por
-convenio, hacia arriba). Redondeando los datos se **estima** el resultado de una operación antes de hacerla: $398 \cdot 21$ es más
-o menos $400 \cdot 20 = 8\,000$, y si la calculadora da $83\,580$ sabes que te has equivocado (lo correcto es $8\,358$).
+se deja la centena actual y se pone ceros. $6\,382 \to 6\,400$; $6\,342 \to 6\,300$; $6\,350 \to 6\,400$ (el caso justo en medio, por
+convenio, hacia arriba). Fíjate en que redondear es elegir el más **cercano**: $6\,382$ está a $18$ de $6\,400$ y a $82$ de
+$6\,300$.
+
+Redondeando los datos se **estima** el resultado de una operación antes de hacerla: $398 \cdot 21$ es más o menos
+$400 \cdot 20 = 8\,000$, y si la calculadora da $83\,580$ sabes que te has equivocado (lo correcto es $8\,358$).
 
 ## 4. Otros sistemas de numeración
 
 > [!practico]
 > No siempre se ha contado de diez en diez: los romanos usaban letras que se suman, los babilonios contaban de sesenta en
-> sesenta (de ahí los $60$ minutos de una hora) y los ordenadores cuentan de dos en dos, con solo ceros y unos. Ver cómo
-> funcionan otros sistemas ayuda a entender el nuestro.
+> sesenta y los ordenadores cuentan de dos en dos, con solo ceros y unos. Ver cómo funcionan otros sistemas ayuda a
+> entender el nuestro.
 
 **Números romanos.** Usan letras con valor fijo: $\mathrm I = 1$, $\mathrm V = 5$, $\mathrm X = 10$, $\mathrm L = 50$, $\mathrm C = 100$,
-$\mathrm D = 500$, $\mathrm M = 1\,000$. Los valores se **suman** ($\mathrm{MDL} = 1\,000 + 500 + 50 = 1\,550$), salvo cuando una letra menor va
-delante de una mayor, que se **resta** (solo en los pares $\mathrm{IV} = 4$, $\mathrm{IX} = 9$, $\mathrm{XL} = 40$, $\mathrm{XC} = 90$,
-$\mathrm{CD} = 400$, $\mathrm{CM} = 900$). Una letra no se repite más de tres veces seguidas. *Ejemplo:*
-$1\,994 = 1\,000 + 900 + 90 + 4 = \mathrm{M\,CM\,XC\,IV}$. No es un sistema posicional: en $\mathrm{MDL}$ y en $\mathrm{MDLV}$ la $\mathrm L$ vale lo mismo, y
-no tiene cero; por eso es muy incómodo para operar.
+$\mathrm D = 500$, $\mathrm M = 1\,000$. Las reglas (en la forma normalizada que se usa hoy):
+
+1. Los valores se **suman** de izquierda a derecha, de mayor a menor: $\mathrm{MDL} = 1\,000 + 500 + 50 = 1\,550$.
+2. Una letra menor delante de una mayor se **resta**, pero solo en seis pares: $\mathrm{IV} = 4$, $\mathrm{IX} = 9$,
+   $\mathrm{XL} = 40$, $\mathrm{XC} = 90$, $\mathrm{CD} = 400$, $\mathrm{CM} = 900$. Es decir, solo restan $\mathrm I$, $\mathrm X$ y
+   $\mathrm C$, y solo delante de las dos letras siguientes.
+3. $\mathrm I$, $\mathrm X$, $\mathrm C$ y $\mathrm M$ se repiten como mucho tres veces seguidas; $\mathrm V$, $\mathrm L$ y $\mathrm D$
+   **nunca** se repiten ni restan (para eso ya están $\mathrm X$, $\mathrm C$ y $\mathrm M$).
+
+Para escribir un número en romanos, se **descompone por posiciones** y se traduce cada una por separado.
+
+**Ejemplo resuelto 2.** $2\,649 = 2\,000 + 600 + 40 + 9 = \mathrm{MM} + \mathrm{DC} + \mathrm{XL} + \mathrm{IX} = \mathrm{MMDCXLIX}$. Al revés,
+$\mathrm{CDXCIX}$: se separa en $\mathrm{CD} = 400$, $\mathrm{XC} = 90$, $\mathrm{IX} = 9$, total $499$. (El error típico es escribir
+$499$ como $\mathrm{ID}$: no está permitido, porque $\mathrm I$ solo resta delante de $\mathrm V$ y $\mathrm X$.)
+
+No es un sistema posicional: en $\mathrm{MDL}$ y en $\mathrm{MDLV}$ la $\mathrm L$ vale lo mismo, y no tiene cero; por eso es muy
+incómodo para operar (prueba a multiplicar $\mathrm{XLVII} \cdot \mathrm{XXIII}$ sin pasar a decimal). El mayor número que se escribe
+con estas reglas es $3\,999 = \mathrm{MMMCMXCIX}$.
 
 **Sistema binario (base $2$).** Solo dos cifras, $0$ y $1$, y cada posición vale el **doble** que la de su derecha: $1, 2, 4, 8, 16,
-\dots$ Así $1101_2 = 8 + 4 + 0 + 1 = 13$. Para pasar de decimal a binario se divide entre $2$ repetidamente y se leen los restos al
-revés: $13 : 2 = 6$ resto $1$; $6 : 2 = 3$ resto $0$; $3 : 2 = 1$ resto $1$; $1 : 2 = 0$ resto $1$; se lee $1101$.
+32, 64, \dots$ Así $1101_2 = 8 + 4 + 0 + 1 = 13$ (el subíndice indica la base). Para pasar de decimal a binario se divide entre
+$2$ repetidamente y se leen los restos **al revés** (es la misma idea que la escritura única de la sección 2, con $2$ en lugar de $10$).
 
-**Base doce y base sesenta.** Las docenas y las gruesas ($12 \cdot 12 = 144$) son restos de contar de doce en doce; el tiempo y
-los ángulos ($60$ segundos, $60$ minutos) vienen del sistema sexagesimal babilonio.
+**Ejemplo resuelto 3.** $45 : 2 = 22$ resto $1$; $22 : 2 = 11$ resto $0$; $11 : 2 = 5$ resto $1$; $5 : 2 = 2$ resto $1$;
+$2 : 2 = 1$ resto $0$; $1 : 2 = 0$ resto $1$. Leyendo los restos de abajo arriba: $45 = 101101_2$. *Comprobación:*
+$32 + 0 + 8 + 4 + 0 + 1 = 45$ ✓. Otra forma, «de arriba abajo»: la mayor posición que cabe en $45$ es $32$; quedan $13$; cabe
+$8$, quedan $5$; cabe $4$, queda $1$; cabe $1$. Posiciones usadas: $32, 8, 4, 1$.
+
+¿Por qué leer los restos al revés? El primer resto es la cifra de las **unidades** (dice si el número es par o impar), y se
+escribe a la derecha; el último resto es la cifra de la posición más alta, que se escribe a la izquierda.
+
+**Base doce y base sesenta.** Las docenas y las gruesas ($12 \cdot 12 = 144$) son restos de contar de doce en doce. La división
+de la hora en $60$ minutos y del minuto en $60$ segundos, y la de los ángulos en grados, minutos y segundos, hereda el sistema
+**sexagesimal** (base $60$) de los babilonios. El $60$ es cómodo porque se puede dividir exactamente entre $2, 3, 4, 5, 6, 10, 12,
+15, 20$ y $30$.
 
 ## 5. Las operaciones y sus propiedades
 
@@ -475,6 +525,16 @@ los ángulos ($60$ segundos, $60$ minutos) vienen del sistema sexagesimal babilo
 > repartir en partes iguales. Las propiedades son atajos: te permiten cambiar el orden o agrupar de otra forma para que la
 > cuenta sea más fácil, sin que cambie el resultado.
 
+**Por qué se cumplen (con dibujos).**
+
+- **Conmutativa del producto.** Coloca puntos en $3$ filas de $5$: hay $3 \cdot 5$ puntos. Mira el mismo dibujo girado: son
+  $5$ filas de $3$, es decir, $5 \cdot 3$. Los puntos son los mismos, luego $3 \cdot 5 = 5 \cdot 3$. El argumento vale para cualquier
+  rectángulo de puntos.
+- **Distributiva.** Un rectángulo de $a$ de alto y $b + c$ de ancho se parte en dos: uno de $a \times b$ y otro de $a \times c$.
+  Las casillas totales, $a \cdot (b + c)$, son las de los dos trozos, $a \cdot b + a \cdot c$.
+- **Asociativa del producto.** Una caja de $a \times b \times c$ cubitos se puede contar por capas de dos formas: $(a \cdot b) \cdot c$
+  o $a \cdot (b \cdot c)$.
+
 **Suma y producto.** Para cualesquiera naturales $a, b, c$:
 
 | propiedad | suma | producto |
@@ -482,25 +542,40 @@ los ángulos ($60$ segundos, $60$ minutos) vienen del sistema sexagesimal babilo
 | conmutativa (el orden no importa) | $a + b = b + a$ | $a \cdot b = b \cdot a$ |
 | asociativa (agrupar no importa) | $(a + b) + c = a + (b + c)$ | $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ |
 | elemento neutro | $a + 0 = a$ | $a \cdot 1 = a$ |
-| | | $a \cdot 0 = 0$ |
+| elemento absorbente | | $a \cdot 0 = 0$ |
 
 **Propiedad distributiva** (une las dos operaciones):
 $$
-a \cdot (b + c) = a \cdot b + a \cdot c, \qquad a \cdot (b - c) = a \cdot b - a \cdot c .
+a \cdot (b + c) = a \cdot b + a \cdot c, \qquad a \cdot (b - c) = a \cdot b - a \cdot c \quad (\text{si } b \ge c).
 $$
 Leída de derecha a izquierda es **sacar factor común**.
 
-**Ejemplo resuelto 2 (cálculo mental).** $15 \cdot 23 = 15 \cdot (20 + 3) = 300 + 45 = 345$. $870 \cdot 4 - 870 \cdot 3 = 870 \cdot (4 - 3) = 870$.
-$25 \cdot 36 = 25 \cdot 4 \cdot 9 = 100 \cdot 9 = 900$ (asociativa y conmutativa).
+**Ejemplo resuelto 4 (cálculo mental).** $17 \cdot 23 = 17 \cdot (20 + 3) = 340 + 51 = 391$. $56 \cdot 11 - 56 \cdot 1 = 56 \cdot (11 - 1) = 560$.
+$25 \cdot 44 = 25 \cdot 4 \cdot 11 = 100 \cdot 11 = 1\,100$ (asociativa y conmutativa).
+
+**Resta y división: operaciones inversas.** Restar es la operación que **deshace** la suma, y dividir (exactamente) la que
+deshace el producto:
+$$
+a - b \text{ es el número que sumado a } b \text{ da } a: \quad b + (a - b) = a ; \qquad D : d = c \iff d \cdot c = D .
+$$
+Así se **comprueba** cualquier resta (sumando) y cualquier división exacta (multiplicando). Con los naturales, $a - b$ solo
+existe si $a \ge b$ (para $3 - 5$ harán falta los negativos, en [[mat-numeros-enteros]]), y $D : d$ solo es exacta a veces (para
+el resto, la sección 6).
 
 **La resta y la división no son conmutativas ni asociativas**: $10 - 3 \neq 3 - 10$ y $(20 - 8) - 2 = 10$ mientras que
-$20 - (8 - 2) = 14$. Por eso con ellas el orden importa (sección 7).
+$20 - (8 - 2) = 14$; $(64 : 8) : 2 = 4$ pero $64 : (8 : 2) = 16$. Por eso con ellas el orden importa (sección 7).
 
-> [!formal] Con rigor: por qué funciona sumar en columna
+> [!formal] Con rigor: por qué funcionan la suma y la resta en columna
 > Al sumar $3\,507 + 2\,846$ en columna se suman unidades con unidades, decenas con decenas, etc. Es correcto por la asociativa,
-> la conmutativa y la distributiva: $3\,507 + 2\,846 = (3 + 2)\cdot1\,000 + (5 + 8)\cdot100 + (0 + 4)\cdot10 + (7 + 6)$. Cuando una columna
-> pasa de $9$ (como $7 + 6 = 13 = 1\cdot10 + 3$), las diez unidades sobrantes forman una unidad de la posición siguiente: es la
-> **llevada**. El resultado es $6\,353$. Multiplicar en columna es la distributiva aplicada a cada cifra (ver el ejercicio de
+> la conmutativa y la distributiva:
+> $$3\,507 + 2\,846 = (3 + 2)\cdot1\,000 + (5 + 8)\cdot100 + (0 + 4)\cdot10 + (7 + 6).$$
+> Cuando una columna pasa de $9$ (como $7 + 6 = 13 = 1\cdot10 + 3$), las diez unidades sobrantes forman una unidad de la posición
+> siguiente: es la **llevada**. Las decenas quedan $4 + 1 = 5$; las centenas, $13 = 1 \cdot 10 + 3$, llevan otra; los millares,
+> $5 + 1 = 6$. Resultado: $6\,353$.
+>
+> En la resta en columna, cuando la cifra de arriba es menor (en $6\,353 - 2\,846$, $3 < 6$ en las unidades), se **desagrupa**:
+> se cambia una decena por diez unidades, $53 = 4 \cdot 10 + 13$, y $13 - 6 = 7$. El resultado, $3\,507$, se comprueba sumando
+> (es la operación inversa). Multiplicar en columna es la distributiva aplicada a cada cifra (lo razonarás en el ejercicio de
 > desarrollo).
 
 ## 6. La división entera
@@ -514,20 +589,49 @@ Al dividir el **dividendo** $D$ entre el **divisor** $d \ge 1$ se obtienen un **
 $$
 D = d \cdot c + r, \qquad 0 \le r < d .
 $$
-*Ejemplo:* $33 = 6 \cdot 5 + 3$; $3\,658 = 65 \cdot 56 + 18$. La división es **exacta** si $r = 0$; entonces $d$ es divisor de $D$
-(lo estudiarás en [[mat-divisibilidad]]).
+*Ejemplo:* $33 = 6 \cdot 5 + 3$. La división es **exacta** si $r = 0$; entonces $d$ es divisor de $D$ (lo estudiarás en
+[[mat-divisibilidad]]).
+
+**La división larga (divisor de varias cifras).** Se va dividiendo por trozos, de izquierda a derecha, «bajando» cada vez la
+cifra siguiente.
+
+**Ejemplo resuelto 5.** $9\,125 : 37$.
+
+1. $9 < 37$, así que se toman dos cifras: $91 : 37$. Se estima con las cifras de mayor valor ($9 : 3 \approx 3$, pero
+   $37 \cdot 3 = 111 > 91$): cabe $2$ veces, $37 \cdot 2 = 74$, y sobran $91 - 74 = 17$. Primera cifra del cociente: $2$.
+2. Se baja el $2$: $172 : 37$. Cabe $4$ veces ($37 \cdot 4 = 148$; $37 \cdot 5 = 185$ ya se pasa); sobran $172 - 148 = 24$.
+3. Se baja el $5$: $245 : 37$. Cabe $6$ veces ($37 \cdot 6 = 222$); sobran $245 - 222 = 23$.
+
+Cociente $246$, resto $23$. *Comprobación:* $37 \cdot 246 + 23 = 9\,102 + 23 = 9\,125$ ✓ y $23 < 37$ ✓.
+
+*¿Por qué funciona?* Cada paso es un trozo de la distributiva: $9\,125 = 37 \cdot 200 + 1\,725$, después
+$1\,725 = 37 \cdot 40 + 245$, y $245 = 37 \cdot 6 + 23$. Sumando, $9\,125 = 37 \cdot (200 + 40 + 6) + 23$.
 
 **El resto con calculadora.** La calculadora da $325 : 15 = 21{,}666\ldots$. La parte entera, $21$, es el cociente, y el resto es
-$325 - 15 \cdot 21 = 10$. Comprobación: $15 \cdot 21 + 10 = 325$ ✓ y $10 < 15$ ✓.
+$325 - 15 \cdot 21 = 10$. Comprobación: $15 \cdot 21 + 10 = 325$ ✓ y $10 < 15$ ✓. (Los decimales, $0{,}666\ldots$, **no** son el
+resto: son el resto dividido entre el divisor, $10 : 15$.)
 
 **Cuántos grupos hacen falta.** Si sobra algo, hace falta un grupo más: para $33$ alumnos en mesas de $6$ hacen falta $6$ mesas
 («división por exceso»).
 
+**No se puede dividir entre $0$.** Dividir $D$ entre $d$ es buscar el $c$ con $d \cdot c = D$ (división exacta) o repartir en
+grupos de $d$. Si $d = 0$: para $D = 7$ no hay ningún $c$ con $0 \cdot c = 7$ (todo número por $0$ da $0$), y para $D = 0$ valdría
+**cualquier** $c$, así que no hay un resultado definido. Con grupos de $0$ objetos nunca se acaban los $7$. Por eso la
+expresión $D : 0$ **no tiene sentido** en matemáticas (la calculadora da «Error»).
+
 > [!formal] Con rigor: el cociente y el resto existen y son únicos
-> *Existencia:* entre los números $D, D - d, D - 2d, \dots$ que no son negativos, el menor es $r = D - d\cdot c$; si fuese $r \ge d$, el
-> número $r - d$ también sería no negativo y más pequeño, lo que es imposible. *Unicidad:* si $D = dc + r = dc' + r'$ con
-> $0 \le r, r' < d$, entonces $d(c - c') = r' - r$, que está estrictamente entre $-d$ y $d$; el único múltiplo de $d$ en ese hueco es
-> el $0$, así que $c = c'$ y $r = r'$. $\blacksquare$
+> **Propiedad (de la división entera).** Si $D \ge 0$ y $d \ge 1$ son naturales, existen **únicos** naturales $c$ y $r$ con
+> $D = dc + r$ y $0 \le r < d$.
+>
+> *Existencia:* entre los números $D, D - d, D - 2d, \dots$ que no son negativos (al menos $D$ lo es), hay uno que es el menor; sea
+> $r = D - d\cdot c$. Si fuese $r \ge d$, el número $r - d = D - d(c + 1)$ también sería no negativo y más pequeño, lo que
+> contradice que $r$ es el menor. Luego $0 \le r < d$.
+>
+> *Unicidad:* si $D = dc + r = dc' + r'$ con $0 \le r, r' < d$, entonces $d(c - c') = r' - r$, que está estrictamente entre $-d$ y
+> $d$; el único múltiplo de $d$ en ese hueco es el $0$, así que $c = c'$ y $r = r'$. $\blacksquare$
+>
+> (La existencia usa que todo conjunto no vacío de naturales tiene un elemento mínimo, el **principio del buen orden**; la
+> unicidad usa números negativos solo como abreviatura y se puede reescribir sin ellos.)
 
 ## 7. La jerarquía de las operaciones
 
@@ -540,37 +644,51 @@ $325 - 15 \cdot 21 = 10$. Comprobación: $15 \cdot 21 + 10 = 325$ ✓ y $10 < 15
 2. Después **multiplicaciones y divisiones**, de izquierda a derecha.
 3. Por último **sumas y restas**, de izquierda a derecha.
 
-**Ejemplo resuelto 3.** $3 \cdot 4 + 2 = 12 + 2 = 14$; $(15 + 10) \cdot 3 = 25 \cdot 3 = 75$ pero $15 + 10 \cdot 3 = 15 + 30 = 45$;
+**Ejemplo resuelto 6.** $3 \cdot 4 + 2 = 12 + 2 = 14$; $(15 + 10) \cdot 3 = 25 \cdot 3 = 75$ pero $15 + 10 \cdot 3 = 15 + 30 = 45$;
 $8 : 2 \cdot 3 = 4 \cdot 3 = 12$ (no $8 : 6$, porque van de izquierda a derecha). Las calculadoras científicas respetan la jerarquía:
 si quieres otro orden, tienes que poner los paréntesis.
 
-**Ejemplo resuelto 4 (con varios niveles).** $50 - 2 \cdot (3 + 4 \cdot 2) = 50 - 2 \cdot (3 + 8) = 50 - 2 \cdot 11 = 50 - 22 = 28$.
+**Ejemplo resuelto 7 (con varios niveles).** $50 - 2 \cdot (3 + 4 \cdot 2) = 50 - 2 \cdot (3 + 8) = 50 - 2 \cdot 11 = 50 - 22 = 28$.
+
+> [!formal] Con rigor: la jerarquía es un convenio, no una propiedad demostrada
+> Las propiedades de la sección 5 son **verdades** sobre los números (se demuestran). La jerarquía, en cambio, es un **acuerdo
+> de escritura** para que cada expresión tenga una sola lectura: la expresión $3 + 4 \cdot 2$ se lee, por convenio, como
+> $3 + (4 \cdot 2)$. Se podría haber acordado otra cosa; lo importante es que todos usen la misma. La regla «de izquierda a
+> derecha» solo hace falta para la resta y la división, precisamente porque **no** son asociativas: para la suma y el producto
+> da igual el orden de agrupación.
 
 ## 8. Errores típicos
 
 - Confundir la **cifra** con su **valor**: en $508$, la cifra $5$ vale $500$.
 - Olvidar los ceros intermedios al escribir un número dictado ($30\,050$ se escribe con tres ceros).
-- En romanos, restar con pares no permitidos ($\mathrm{IC}$ para $99$ es incorrecto: se escribe $\mathrm{XCIX}$).
+- En romanos, restar con pares no permitidos ($\mathrm{IC}$ para $99$ es incorrecto: se escribe $\mathrm{XCIX}$) o repetir
+  $\mathrm V$, $\mathrm L$ o $\mathrm D$.
+- Leer los restos del paso a binario en el orden en que salen, en vez de al revés.
 - Dar un resto mayor o igual que el divisor.
-- Usar el cociente con decimales de la calculadora como si fuese el resto.
+- Usar los decimales de la calculadora como si fuesen el resto.
+- Dividir entre $0$.
 - Hacer las operaciones en el orden en que aparecen, ignorando la jerarquía, o hacer $8 : 2 \cdot 3$ como $8 : 6$.
 - Contar mal los grupos necesarios: si sobra algo, hace falta uno más.
 
 ## 9. Resumen
 
-- Sistema decimal posicional: cada posición vale diez veces la de su derecha; el cero marca posiciones vacías.
-- Romanos (suma de letras con seis pares que restan), binario (posiciones $1, 2, 4, 8, \dots$), bases $12$ y $60$.
+- Sistema decimal posicional: cada posición vale diez veces la de su derecha; el cero marca posiciones vacías; cada natural
+  tiene una única escritura.
+- Romanos (suma de letras con seis pares que restan; V, L y D no se repiten), binario (posiciones $1, 2, 4, 8, \dots$; restos al
+  revés), bases $12$ y $60$.
 - Redondear mirando la cifra siguiente; estimar con datos redondeados.
-- Conmutativa, asociativa, neutros y distributiva (sacar factor común); la resta y la división no son conmutativas.
-- División entera: $D = dc + r$ con $0 \le r < d$; resto con calculadora: $D - d \cdot c$.
+- Conmutativa, asociativa, neutros y distributiva (sacar factor común), justificadas con rectángulos de puntos; la resta y la
+  división son las inversas de la suma y el producto, y no son conmutativas ni asociativas.
+- División entera: $D = dc + r$ con $0 \le r < d$, con cociente y resto únicos; resto con calculadora: $D - d \cdot c$; entre $0$
+  no se divide.
 - Jerarquía: paréntesis, después $\cdot$ y $:$, después $+$ y $-$; mismo nivel, de izquierda a derecha.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
-1. El valor de una cifra es la cifra por la potencia de $10$ de su posición.
-2. Cómo se pasa de decimal a binario (restos de dividir entre $2$) y de romanos a decimal.
-3. La propiedad distributiva y para qué sirve en cálculo mental.
-4. $D = d \cdot c + r$ con el resto menor que el divisor.
+1. El valor de una cifra es la cifra por el valor de su posición ($1$, $10$, $100$, …).
+2. Cómo se pasa de decimal a binario (restos de dividir entre $2$, leídos al revés) y de romanos a decimal.
+3. La propiedad distributiva, por qué es cierta y para qué sirve en cálculo mental.
+4. $D = d \cdot c + r$ con el resto menor que el divisor; la división larga.
 5. El orden de la jerarquía de las operaciones.
 
 ## Siguiente

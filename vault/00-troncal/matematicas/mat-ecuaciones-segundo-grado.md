@@ -6,7 +6,7 @@ trunk_level: 3
 prerequisites: [mat-ecuaciones-primer-grado, mat-potencias-raices]
 academic_sources:
   - "Matemáticas 3.º de ESO (LOMLOE), capítulo 5: «Ecuaciones y sistemas», secciones 2.1-2.6 (ecuaciones de segundo grado completas e incompletas, número de soluciones, suma y producto de raíces, grado superior sencillo) y 4.2 (problemas). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/05%20Ec%202%20grado%203.pdf"
-  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 4: «Ecuaciones y sistemas», secciones 1.1-1.5 (segundo grado) y 2.1-2.3 (ecuaciones bicuadradas, racionales y radicales) y 5.1 (problemas). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/04_Ecuaciones_4B.pdf"
+  - "Hernández, R. (autora); Molero, M. (revisora). Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 4: «Ecuaciones y sistemas», secciones 1.1-1.5 (segundo grado) y 2.1-2.3 (ecuaciones bicuadradas, racionales y radicales) y 5.1 (problemas). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/04_Ecuaciones_4B.pdf"
 hints:
   - "Concepto: si un producto vale 0, alguno de los factores vale 0. Toda ecuación de segundo grado se puede escribir como un cuadrado igual a un número (completando el cuadrado); de ahí sale la fórmula, y el discriminante b² − 4ac dice cuántas soluciones hay."
   - "Herramienta: incompletas sin fórmula (factor común o despejar x²); completas con x = (−b ± √(b² − 4ac)) / 2a; bicuadradas con el cambio t = x²; racionales multiplicando por el mcm (y descartando lo que anula un denominador); radicales aislando la raíz, elevando al cuadrado y COMPROBANDO."
@@ -17,8 +17,8 @@ exercises:
     prompt: |
       Resuelve ${{p}} = 0$. Escribe las soluciones de menor a mayor separadas por `;` (con coma decimal si hace falta).
     variants:
-      - values: {"p":"x^{2} - 7x + 10"}
-        answers: ["sha256:e9cc9ba12e19f3d98eadee95dca279f4062d8d873e1c9b10318c20b91a718d73"]
+      - values: {"p":"x^{2} - 9x + 14"}
+        answers: ["sha256:b02d52c90ad05f4ecd1b45485318789bda353f2975ae2cf879dc9a99228f2a85"]
       - values: {"p":"2x^{2} + 5x - 3"}
         answers: ["sha256:aaee3bf5f531081b91fb7e50610a0cf8f965bba2dad40b478249bf4792a21772"]
       - values: {"p":"x^{2} - 2x - 24"}
@@ -32,10 +32,10 @@ exercises:
   - id: incompleta-sin-termino-independiente
     tier: 1
     prompt: |
-      Resuelve ${{p}} = 0$ sacando factor común. Soluciones de menor a mayor separadas por `;`.
+      Resuelve ${{p}} = 0$ sacando factor común. Soluciones de menor a mayor separadas por `;` (con coma decimal si hace falta).
     variants:
-      - values: {"p":"3x^{2} - 12x"}
-        answers: ["sha256:0c5aebaeaad18e1d61fc9baec15f323e37bb289583a9df82fc4119378603f378"]
+      - values: {"p":"3x^{2} - 15x"}
+        answers: ["sha256:6cd59efd2eb4c20a7a23989458c7497fec1d7d55d4129fb1d8051265b15f03e8"]
       - values: {"p":"5x^{2} + 10x"}
         answers: ["sha256:cf7658449d48372050528143acb8a1b7ee1ae714c0183ec82d665c157ce5f684"]
       - values: {"p":"2x^{2} - 14x"}
@@ -49,7 +49,8 @@ exercises:
   - id: incompleta-sin-termino-en-x
     tier: 1
     prompt: |
-      Resuelve ${{p}} = 0$. Soluciones de menor a mayor separadas por `;`; si no tiene ninguna real, responde `ninguna`.
+      Resuelve ${{p}} = 0$. Soluciones de menor a mayor separadas por `;` (con coma decimal si hace falta); si no tiene ninguna real,
+      responde `ninguna`.
     variants:
       - values: {"p":"2x^{2} - 18"}
         answers: ["sha256:1414789ebe1937eb0117546f99695e50c16d418338ca44b2e904dbfb6dcd1f94"]
@@ -68,9 +69,9 @@ exercises:
     type: numero
     sig: 6
     prompt: |
-      Sin resolverla, ¿cuántas soluciones reales tiene ${{p}} = 0$?
+      Sin resolverla, ¿cuántas soluciones reales **distintas** tiene ${{p}} = 0$?
     variants:
-      - values: {"p":"x^{2} - 6x + 9"}
+      - values: {"p":"9x^{2} - 6x + 1"}
         answers: ["sha256:f11721c9f94f5d1b8437040d1d78882f22f6c042de09c71b5314bf300be53dbd","sha256:ecdf05e5034e11d9ecb648a7dffb897e14048d4f36fbde6720e35a56fde8cc40","sha256:eae0bcfe63e2211c3a49d19e0a0388516a7b7a5338967580633b8d1b60273765"]
       - values: {"p":"2x^{2} + 3x + 5"}
         answers: ["sha256:12b11fc18ad4bfe4a949b7a05dc0fec6e3a74fcb5527c63f5aa56e5eaa663ce8","sha256:6a765aff57118cdc7ed7ad21b0c661775765dcb6ea932c43b0f684b0a18ae05e","sha256:fb5ed239e5a9502533f0ad37ebc03524acb02e7aec3219c2459c430b1ae87e1b"]
@@ -82,6 +83,25 @@ exercises:
         answers: ["sha256:4d741a94b67e90604026af36c62f218abde90c3d8205a1982387938058eddc8e","sha256:e8c7955075007623d64d2d352b772d7d2b1e4dba9a962dac48ccb2b574ef6116","sha256:7dda7c6413f7a3c3077e0632956ac9ceffbda085c40d1deb0afc075fedc7e901"]
       - values: {"p":"5x^{2} - 2x - 1"}
         answers: ["sha256:5ffe6dacfb0316f3c6a5fb85835b7c8111bb19290fd816d6f7062e9af7c284da","sha256:85f93b837a14b81cdd2a24b94890d4f5aca0cb7801c8c4a615d090ba744e9b41","sha256:10cde4464f11c7aa1dccdf4782ca4cf337a8564004606673b4d8b06d5a226ca8"]
+  - id: parametro-solucion-doble
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      ¿Para qué valor **positivo** de $k$ tiene la ecuación ${{p}} = 0$ una única solución (doble)? Usa el discriminante.
+    variants:
+      - values: {"p":"x^2 + kx + 16"}
+        answers: ["sha256:a5bdf703469bc3d1b28238f0f11c96aaf11bfcfc7896db10edc03bcd593c8bf0","sha256:e9feda45704b23a6c73abd528448ace8cff9a5dafb41060391aa7624cd5ed1f2","sha256:948a2e413b818346dcc73230576daf40a51db8fee468fe724c2fd759e28c0c81"]
+      - values: {"p":"2x^2 + kx + 32"}
+        answers: ["sha256:c7d02dda5e33874c39ec19d83cc9a2626d12b65ce75cd35f94ed89753a6ef04f","sha256:4823d1827606dab1ffaaaccc2c23eada263a6d5943a6c945ba04b87196a72ab5","sha256:a11b137806a8dc7029eed28621b81febdfb9e99fef641c5bd346859812d3afe4"]
+      - values: {"p":"3x^2 + kx + 27"}
+        answers: ["sha256:eacd2776814fa18d607fd5fcad9910c2b2f5edf76122613bd8b508f6396f1224","sha256:a6f015152548860509117d4247431b096b66beac4a9b3b4356c2a5eca044bcf7","sha256:17998e0e37ca676cf374a4e5edc4ced4e9091233affd1f2dfeffcf1962606c39"]
+      - values: {"p":"5x^2 + kx + 5"}
+        answers: ["sha256:561c8516418d53f27baf721455ab90c441398f002548d2994a324f4a6b203349","sha256:0f76b93319a8651aa0fcb71fbe63a05fb7b9853e770a5536b992d6612e220af8","sha256:d492dfc3c28a75a5f51b4e321030889e27a45f21bddb76e0f1e244fcfd93341c"]
+      - values: {"p":"4x^2 + kx + 25"}
+        answers: ["sha256:32aecfffe1559fb4b69b87034b94133e6cc2edd943e5453988c24672b8ed20e3","sha256:b15cf4740b7cbaee5bedc64bea62f323b2372f6d13b7dbf16de8277bbe9b9932","sha256:d41c4cf21ecabe894a48fb8a2252a10345bd627888d997ce6088bf64925eb79e"]
+      - values: {"p":"2x^2 + kx + 18"}
+        answers: ["sha256:f527c4552fa173711d7720670bd197c805cae86e15d45f076736e2502ee44a87","sha256:7feac8dac478bb05351c64136d1b1b8720e3d79abcf5de813e7c8d0e3cc163ea","sha256:e2492543d805b6247774320a1ddd214f08b655784bb63fb19636d94ac17a62ab"]
   - id: suma-y-producto
     tier: 2
     prompt: |
@@ -181,17 +201,17 @@ exercises:
         answers: ["sha256:ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"]
       - values: {"num":"x^2 - 5x","q":"14","den":"x + 2"}
         answers: ["sha256:7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"]
-      - values: {"num":"x^2 - 2x","q":"8","den":"x - 4"}
-        answers: ["sha256:cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873"]
+      - values: {"num":"x^2 - x","q":"6","den":"x - 1"}
+        answers: ["sha256:aaee0d07807a079803c3753362a7d79f1a4f0c5819deadc8d22501ea590464e2"]
       - values: {"num":"x^2 + 8x","q":"-15","den":"x + 3"}
         answers: ["sha256:37aa1ccf80e481832b2db282d4d4f895ee1e31219b7d0f6aee8dc8968828341b"]
-      - values: {"num":"x^2 - 7x","q":"-6","den":"x - 1"}
-        answers: ["sha256:e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"]
+      - values: {"num":"x^2 - 4x","q":"-4","den":"x - 2"}
+        answers: ["sha256:308b666bfd216587c69de1a2b90c5ed164a22ca51866e6624a3ac9f0c7bfe560"]
   - id: sistema-no-lineal
     tier: 2
     prompt: |
       Dos números suman ${{s}}$ y su producto es ${{p}}$. Plantea el sistema $x + y = {{s}}$, $xy = {{p}}$, resuélvelo por sustitución y di
-      cuáles son los dos números. Respuesta: `menor;mayor` (si son iguales, repítelo).
+      cuáles son los dos números. Respuesta: `menor;mayor` (con coma decimal si hace falta; si son iguales, repítelo).
     variants:
       - values: {"s":"13","p":"40"}
         answers: ["sha256:ddc5f07acffc1086adab714f524fce9c0a6e827245d94d29e14c56f1d1820838"]
@@ -302,7 +322,7 @@ exercises:
     prompt: |
       **Desarrollo.** Deduce la fórmula de la ecuación de segundo grado $ax^2 + bx + c = 0$ ($a \neq 0$) **completando el cuadrado**, y explica a
       partir de ella por qué el signo de $b^2 - 4ac$ decide el número de soluciones reales.
-    sealed: "gz64:H4sIAAAAAAACCpWSvW7bMBSFX+VA4GCjsmEImYS6S5ItW8eyBijqRiVAXTokFTgQ9EidumX1ixWUFauOkaLd+HPPd8/96bPgbBeN46zM7syzqU3rAoijJwglSojDrsAnSPnolUalcJhvWmGLjVjj1rUOQkpLj3ExB/TV0BdqkNKb5kdc7gps8TGur3bF0N+oXTGIHKFrVbLyAk8hjkdxHVdKFkLyP2W+UmN1Ucj8jxVulH6LWp9y3FsEajquHVpDbeUdoiEmkEUwDTvUlCzekY0Jd+YILMiiJnatYVU7D5HAAhSwd8FE8+yWa8mSV/hqZsQXbMb+vy9qtLpvpzcpw5OP/SQaxgiRo3YBabTaOKaQKOcCV9Wox6Sc6z1p1+99bD/2sRE5OlYpk5rSHX8xFrWrLC1PWVcXomv85xHfMXSnaq9qh0hc++NPhaeOEMiDqVGpSzlMmzpWWYJ2DD6+tuRdgCdlKZRgw83kZ7KSftZZnvmu8kZn5bc+095E8sa9bTzN644XaNfuLUWVxnp2pJ33pKNqiSMl3L7j6EJWFkN+AXyw1Cio/+r3X3D3h701WsG6gOgpQKuQBkvN8ZX/XDyL2gTtTdqwK4vfh99i/RO45wMAAA=="
+    sealed: "gz64:H4sIAAAAAAACCpVTPW/bMBD9Kw8CBxuVjcDIZDRdmixFt45VDZzIi0uE4ikkZcQw9JM6FN2y+o8VlB0rTpB+bDrx3bt3d+92RRTXJSu+WBbXdmONbSSCfQoMRWoJ9bBa4B2q6jaQRk14GCNNuMKFmuOjNAJVVY5v02QE7Op+t6C+qoJdf0/T1QJXeJtuV68W/e6SVotelYhdQ1nKFoFjGj7Va9yy8kpV/p8qv8rG7KyR8R0zXJJ+Qs0PNW4cIq87bwSN5aYOgmTZM9gh2rUXGM4Sr9mlTHfiUZiwg2EvjfVkJEBlYgWOaCXaZDcynVe+8jN8sSPFB1wM83/Z1CC1bY7/qireh7Q7JvUDQpUwEpFXq614jpnl1OCsHvJxzBz7PeTOX+q4elvHhSrRecqV6Fhu/8tjYqR2PD1UnZ0lvaZ/P9B3HrojE8gIEnsT9j8I9x0jcoDnNeUplbBNnljtGFo8/P6x4SARgclxXMJbvz7qOUrJL/OiLEJXB6uL5dddoYNNHKw8OZ5Hu2MLLU3rOFFe60mRlhBYJ2rYJ850beeTxGK56Mszws+O1wT6r3n/ge7moXVWE5xEpMARmmJeLK/3j/658RyMjTrY7LC/SPzUxWRvMyu7vIW2UZiobjiRu8F0MATVnWw2qL7Lptpm/BAeLiMj3IZDAqGqQv5S8AJNTW0H/sCxcymPsJUwFpxiOyxXkyG0FCXfQuANh2G5ZT6lRowMIC+IjNZyMOzhbY5o/5NyNFr8vOVv/W8x0Ape2gQAAA=="
   - id: r-producto-cero
     tier: 1
     review: true
@@ -504,7 +524,9 @@ $x = 2$ o $x = -3$. Comprobación: $1 \cdot 4 = 4$ ✓ y $(-4)(-1) = 4$ ✓. Si 
 multiplicar todo por $-1$ (ecuación equivalente): $x^2 - 5x + 4 = 0$, con soluciones $1$ y $4$.
 
 Antes de aplicar la fórmula, la ecuación tiene que estar en la forma $ax^2 + bx + c = 0$ (todo en un miembro, reducido y sin paréntesis ni
-denominadores).
+denominadores). Los denominadores numéricos se quitan como en primer grado, multiplicando por su mínimo común múltiplo: en
+$\frac{x^2}{3} - \frac x2 = \frac32$, por $6$, queda $2x^2 - 3x = 9$, es decir, $2x^2 - 3x - 9 = 0$; $\Delta = 9 + 72 = 81$ y $x = \frac{3 \pm 9}{4}$:
+$x = 3$ o $x = -\frac32$. Comprobación con $x = 3$: $3 - \frac32 = \frac32$ ✓.
 
 > [!formal] Con rigor: de dónde sale la fórmula
 > Sea $ax^2 + bx + c = 0$ con $a \neq 0$. Dividiendo entre $a$ (ecuación equivalente), $x^2 + \frac ba x = -\frac ca$. Como
@@ -564,8 +586,9 @@ principal $1$) es $x^2 - (r + s)x + rs = 0$; por ejemplo, con $4$ y $-1$: $x^2 -
 *Ejemplo resuelto 11 (de cabeza).* $x^2 - 7x + 10 = 0$: se buscan dos números que sumen $7$ y multipliquen $10$: son $2$ y $5$. Así que
 $x^2 - 7x + 10 = (x - 2)(x - 5)$ y las soluciones son $2$ y $5$.
 
-*Ejemplo resuelto 12 (sin resolver).* En $2x^2 - 6x - 5 = 0$, sin calcular las soluciones, su suma es $\frac{6}{2} = 3$ y su producto $-\frac52$. Como el
-producto es negativo, una solución es positiva y la otra negativa.
+*Ejemplo resuelto 12 (sin resolver).* En $2x^2 - 6x - 5 = 0$, sin calcular las soluciones, su suma es $\frac{6}{2} = 3$ y su producto $-\frac52$. Las dos
+soluciones existen ($a = 2$ y $c = -5$ tienen signo distinto, así que $\Delta > 0$), y como su producto es negativo, una es positiva y la
+otra negativa.
 
 *Ejemplo resuelto 13 (factorizar).* $3x^2 - x - 2 = 0$ tiene soluciones $1$ y $-\frac23$ (ejemplo 9), así que $3x^2 - x - 2 = 3(x - 1)\left(x + \frac23\right) = (x - 1)(3x + 2)$.
 Comprobación: $(x - 1)(3x + 2) = 3x^2 + 2x - 3x - 2 = 3x^2 - x - 2$ ✓.
@@ -588,7 +611,7 @@ tener $4$, $3$, $2$, $1$ o $0$ soluciones reales.
 **De grado mayor que dos, factorizando**: si se puede sacar factor común o la ecuación ya viene como un producto, el producto nulo la
 parte en ecuaciones de grado $1$ o $2$.
 
-*Ejemplo resuelto 16a.* $x^3 - 4x = 0 \Rightarrow x(x^2 - 4) = 0 \Rightarrow x = 0$ o $x^2 = 4$: soluciones $-2$, $0$ y $2$. Y $(x - 1)(x^2 - 9) = 0$ da $x = 1$ o
+*Ejemplo resuelto 16.* $x^3 - 4x = 0 \Rightarrow x(x^2 - 4) = 0 \Rightarrow x = 0$ o $x^2 = 4$: soluciones $-2$, $0$ y $2$. Y $(x - 1)(x^2 - 9) = 0$ da $x = 1$ o
 $x = \pm 3$. Con $x^3 - 2x^2 - 3x = 0$: $x(x^2 - 2x - 3) = 0$, y la de segundo grado da $3$ y $-1$; soluciones $-1$, $0$ y $3$. Las técnicas generales para
 factorizar polinomios de cualquier grado están en [[mat-polinomios-factorizacion]].
 
@@ -596,46 +619,52 @@ factorizar polinomios de cualquier grado están en [[mat-polinomios-factorizacio
 final se **descartan** los valores que anulan algún denominador, porque para ellos la ecuación de partida no tiene sentido (multiplicar
 por una expresión que vale $0$ puede crear soluciones falsas: [[mat-ecuaciones-primer-grado]], sección 3).
 
-*Ejemplo resuelto 16.* $x + \frac2x = 3$; multiplicando por $x$: $x^2 - 3x + 2 = 0$, $x = 1$ o $x = 2$ (ninguno anula el denominador).
+*Ejemplo resuelto 17.* $x + \frac2x = 3$; multiplicando por $x$: $x^2 - 3x + 2 = 0$, $x = 1$ o $x = 2$ (ninguno anula el denominador).
 
-*Ejemplo resuelto 17.* $\dfrac{3}{x} + \dfrac{x}{x + 2} = 2$. El mcm de los denominadores es $x(x + 2)$; multiplicando: $3(x + 2) + x^2 = 2x(x + 2)$,
+*Ejemplo resuelto 18.* $\dfrac{3}{x} + \dfrac{x}{x + 2} = 2$. El mcm de los denominadores es $x(x + 2)$; multiplicando: $3(x + 2) + x^2 = 2x(x + 2)$,
 $3x + 6 + x^2 = 2x^2 + 4x$, $x^2 + x - 6 = 0$, $x = 2$ o $x = -3$. Ninguno anula $x$ ni $x + 2$. Comprobación: $\frac32 + \frac24 = 2$ ✓ y $-1 + \frac{-3}{-1} = 2$ ✓.
 
-*Ejemplo resuelto 18 (una solución falsa).* $\dfrac{x}{x - 1} + \dfrac1x = \dfrac{1}{x(x - 1)}$. Multiplicando por $x(x - 1)$: $x^2 + (x - 1) = 1$,
+*Ejemplo resuelto 19 (una solución falsa).* $\dfrac{x}{x - 1} + \dfrac1x = \dfrac{1}{x(x - 1)}$. Multiplicando por $x(x - 1)$: $x^2 + (x - 1) = 1$,
 $x^2 + x - 2 = 0$, $x = 1$ o $x = -2$. Pero $x = 1$ anula el denominador $x - 1$: se descarta. La única solución es $x = -2$ (comprobación:
 $\frac{-2}{-3} - \frac12 = \frac16$ y $\frac{1}{(-2)(-3)} = \frac16$ ✓).
 
 **Radicales** (incógnita dentro de una raíz): se aísla la raíz en un miembro, se elevan los dos miembros al cuadrado y se resuelve.
 Elevar al cuadrado **no** da una ecuación equivalente, así que pueden aparecer soluciones falsas: **es obligatorio comprobar**.
 
-*Ejemplo resuelto 19.* $\sqrt{x + 7} = x + 1$; al cuadrado, $x + 7 = x^2 + 2x + 1$, $x^2 + x - 6 = 0$, $x = 2$ o $x = -3$. Comprobando:
+*Ejemplo resuelto 20.* $\sqrt{x + 7} = x + 1$; al cuadrado, $x + 7 = x^2 + 2x + 1$, $x^2 + x - 6 = 0$, $x = 2$ o $x = -3$. Comprobando:
 $\sqrt 9 = 3 = 2 + 1$ ✓; $\sqrt 4 = 2 \neq -3 + 1$ ✗. Solo vale $x = 2$.
 
-*Ejemplo resuelto 20 (aislar antes).* $\sqrt{2x + 1} + 1 = x$. Se aísla la raíz: $\sqrt{2x + 1} = x - 1$. Al cuadrado: $2x + 1 = x^2 - 2x + 1$,
+*Ejemplo resuelto 21 (aislar antes).* $\sqrt{2x + 1} + 1 = x$. Se aísla la raíz: $\sqrt{2x + 1} = x - 1$. Al cuadrado: $2x + 1 = x^2 - 2x + 1$,
 $x^2 - 4x = 0$, $x = 0$ o $x = 4$. Comprobando en la **inicial**: con $0$, $\sqrt1 + 1 = 2 \neq 0$ ✗; con $4$, $\sqrt9 + 1 = 4$ ✓. Solo $x = 4$.
 
-*Ejemplo resuelto 21 (dos raíces).* $\sqrt{x + 5} - \sqrt x = 1$. Se aísla una: $\sqrt{x + 5} = 1 + \sqrt x$. Al cuadrado: $x + 5 = 1 + 2\sqrt x + x$, es
+*Ejemplo resuelto 22 (dos raíces).* $\sqrt{x + 5} - \sqrt x = 1$. Se aísla una: $\sqrt{x + 5} = 1 + \sqrt x$. Al cuadrado: $x + 5 = 1 + 2\sqrt x + x$, es
 decir, $2\sqrt x = 4$, $\sqrt x = 2$, $x = 4$. Comprobación: $\sqrt9 - \sqrt4 = 3 - 2 = 1$ ✓. Con dos raíces se eleva al cuadrado dos veces si hace
 falta, aislando cada vez una raíz.
 
 > [!formal] Con rigor: por qué elevar al cuadrado añade soluciones
 > Si $A = B$, entonces $A^2 = B^2$. Pero al revés no: $A^2 = B^2 \iff A^2 - B^2 = 0 \iff (A - B)(A + B) = 0 \iff A = B$ o $A = -B$. La ecuación
-> elevada al cuadrado tiene las soluciones de $A = B$ **y además** las de $A = -B$. En el ejemplo 19, $x = -3$ es solución de
-> $\sqrt{x + 7} = -(x + 1)$ ($2 = 2$), no de la ecuación de partida. Como $\sqrt{\ }$ nunca es negativa, una solución $x$ de $\sqrt{A} = B$ tiene que
-> cumplir $B(x) \ge 0$: es una forma rápida de descartar candidatas.
+> elevada al cuadrado tiene las soluciones de $A = B$ **y además** las de $A = -B$. En el ejemplo 20, $x = -3$ es solución de
+> $\sqrt{x + 7} = -(x + 1)$ ($2 = 2$), no de la ecuación de partida.
+>
+> La equivalencia exacta es: $\sqrt{A} = B \iff \left(A = B^2 \text{ y } B \ge 0\right)$. *Prueba:* si $\sqrt A = B$, entonces $B \ge 0$ (una
+> raíz cuadrada nunca es negativa) y, elevando, $A = B^2$. Recíprocamente, si $A = B^2$ con $B \ge 0$, entonces $A \ge 0$ y $\sqrt A$ es el
+> único número no negativo cuyo cuadrado es $A$; como $B$ es no negativo y $B^2 = A$, $\sqrt A = B$. $\blacksquare$ Así la comprobación
+> deja de ser un tanteo: basta resolver $A = B^2$ y quedarse con las soluciones en las que $B \ge 0$ (en el ejemplo 20, $x + 1 \ge 0$ deja
+> $x = 2$ y descarta $x = -3$).
 
 ## 8. Sistemas en los que una ecuación es de segundo grado
 
 > [!practico]
-> Cuando una de las dos ecuaciones de un sistema tiene un producto de las incógnitas o un cuadrado, se resuelve igual que los
-> sistemas lineales por sustitución ([[mat-sistemas-dos-incognitas]]): se despeja una incógnita en la ecuación más sencilla y se sustituye
-> en la otra. La novedad es que sale una ecuación de segundo grado, así que puede haber **dos** soluciones.
+> Un **sistema** son dos ecuaciones con dos incógnitas, $x$ e $y$, que tienen que cumplirse **a la vez**: una solución es una pareja
+> de valores $(x, y)$ que cumple las dos. Cuando una de ellas tiene un producto de las incógnitas o un cuadrado, se usa el método de
+> **sustitución** (el mismo de los sistemas lineales, [[mat-sistemas-dos-incognitas]]): se despeja una incógnita en la ecuación más
+> sencilla y se sustituye esa expresión en la otra, que queda con una sola incógnita. La novedad es que sale una ecuación de segundo grado, así que puede haber **dos** soluciones.
 
-*Ejemplo resuelto 22.* $\left\{\begin{array}{l} x + y = 7 \\ xy = 12 \end{array}\right.$ De la primera, $y = 7 - x$; en la segunda, $x(7 - x) = 12$, $x^2 - 7x + 12 = 0$,
+*Ejemplo resuelto 23.* $\left\{\begin{array}{l} x + y = 7 \\ xy = 12 \end{array}\right.$ De la primera, $y = 7 - x$; en la segunda, $x(7 - x) = 12$, $x^2 - 7x + 12 = 0$,
 $x = 3$ o $x = 4$. Si $x = 3$, $y = 4$; si $x = 4$, $y = 3$. Soluciones: $(3, 4)$ y $(4, 3)$. (Es la sección 6 al revés: $3$ y $4$ son los números que
 suman $7$ y multiplican $12$.)
 
-*Ejemplo resuelto 23.* $\left\{\begin{array}{l} x^2 + y^2 = 25 \\ x - y = 1 \end{array}\right.$ De la segunda, $y = x - 1$; en la primera, $x^2 + (x - 1)^2 = 25$,
+*Ejemplo resuelto 24.* $\left\{\begin{array}{l} x^2 + y^2 = 25 \\ x - y = 1 \end{array}\right.$ De la segunda, $y = x - 1$; en la primera, $x^2 + (x - 1)^2 = 25$,
 $2x^2 - 2x - 24 = 0$, $x^2 - x - 12 = 0$, $x = 4$ o $x = -3$. Soluciones: $(4, 3)$ y $(-3, -4)$. Comprobación: $16 + 9 = 25$ y $4 - 3 = 1$ ✓; $9 + 16 = 25$ y
 $-3 + 4 = 1$ ✓. Gráficamente, $x^2 + y^2 = 25$ es una circunferencia de radio $5$ ([[mat-conicas]]) y la recta la corta en dos puntos.
 
@@ -645,19 +674,19 @@ $-3 + 4 = 1$ ✓. Gráficamente, $x^2 + y^2 = 25$ es una circunferencia de radio
 > El planteamiento es el de siempre; la novedad es que salen dos soluciones y hay que **decidir** cuáles tienen sentido en el
 > enunciado: una longitud o una edad negativas se descartan, pero a veces las dos valen y describen situaciones distintas.
 
-*Ejemplo resuelto 24 (geometría).* Rectángulo de perímetro $16$ m y área $15$ m². Si un lado mide $x$, el otro mide $8 - x$; $x(8 - x) = 15$,
+*Ejemplo resuelto 25 (geometría).* Rectángulo de perímetro $16$ m y área $15$ m². Si un lado mide $x$, el otro mide $8 - x$; $x(8 - x) = 15$,
 $x^2 - 8x + 15 = 0$, $x = 3$ o $x = 5$: los lados miden $3$ y $5$ m (las dos soluciones dan el mismo rectángulo, girado).
 
-*Ejemplo resuelto 25 (Pitágoras).* En un triángulo rectángulo, el lado opuesto al ángulo recto mide $13$ cm y,
+*Ejemplo resuelto 26 (Pitágoras).* En un triángulo rectángulo, el lado opuesto al ángulo recto mide $13$ cm y,
 de los otros dos lados, uno mide $7$ cm más que el otro. Por el teorema de Pitágoras (el cuadrado del lado opuesto al ángulo recto es la
 suma de los cuadrados de los otros dos), con $x$ el lado menor: $x^2 + (x + 7)^2 = 13^2$, $2x^2 + 14x + 49 = 169$, $x^2 + 7x - 60 = 0$, $x = 5$ o $x = -12$.
 Se descarta $-12$: esos dos lados miden $5$ y $12$ cm ($25 + 144 = 169$ ✓).
 
-*Ejemplo resuelto 26 (números).* Dos números impares consecutivos tienen cuadrados que suman $130$. Con $x$ el menor: $x^2 + (x + 2)^2 = 130$,
+*Ejemplo resuelto 27 (números).* Dos números impares consecutivos tienen cuadrados que suman $130$. Con $x$ el menor: $x^2 + (x + 2)^2 = 130$,
 $2x^2 + 4x - 126 = 0$, $x^2 + 2x - 63 = 0$, $x = 7$ o $x = -9$. Las dos valen: $7$ y $9$, o $-9$ y $-7$ ($49 + 81 = 130$ ✓). Si el enunciado dijera
 «naturales», solo valdría la primera.
 
-*Ejemplo resuelto 27 (lanzamiento vertical).* Una pelota sale hacia arriba a $25$ m/s: $h = 25t - 5t^2$. ¿Cuándo está a $20$ m? $25t - 5t^2 = 20$,
+*Ejemplo resuelto 28 (lanzamiento vertical).* Una pelota sale hacia arriba a $25$ m/s: $h = 25t - 5t^2$. ¿Cuándo está a $20$ m? $25t - 5t^2 = 20$,
 $5t^2 - 25t + 20 = 0$, $t^2 - 5t + 4 = 0$, $t = 1$ s o $t = 4$ s. Las dos tienen sentido: pasa por los $20$ m **subiendo**, al segundo, y **bajando**,
 a los $4$ segundos. ¿Y la altura máxima? Para una altura $H$, la ecuación $5t^2 - 25t + H = 0$ tiene solución solo si $\Delta = 625 - 20H \ge 0$,
 es decir, $H \le 31{,}25$ m. La pelota llega como máximo a $31{,}25$ m, y lo hace en un solo instante (solución doble): $t = 2{,}5$ s.

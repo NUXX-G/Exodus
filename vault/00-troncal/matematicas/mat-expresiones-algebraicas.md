@@ -78,8 +78,8 @@ exercises:
         answers: ["sha256:b5f2dc2eaf474b99a2a56b420568adbd306ac76a0bed34fb3c46190afcb5f247","sha256:6c24ffc7edb6e8ca6da5d74be150213a0ebab226af53a746cf4964565a07623a","sha256:61c0d929853759e1d47e6bca38809a0dd71ca6e9a5859958f9c3eeeca3290c7d"]
       - values: {"p":"-x^{2} + 6x","q":"3x^{2} - 6x + 2","op":"-","k":"el coeficiente de $x$"}
         answers: ["sha256:ee1edf0cc7a65bc459d2eb94cdc3dd0a8cf8525b6e259f73469a634080c457fa","sha256:0c0b16b95ecd981ce646dc39f8d95a218a39161119dd3663b3da4043503249cd","sha256:b748eb5613c094f64b0b01caecab7da4daa6f52a55b03a7c11c42b54d7ac6309"]
-      - values: {"p":"2x^{3} + 5","q":"4x^{2} + x - 5","op":"+","k":"el coeficiente de $x^{3}$"}
-        answers: ["sha256:9a4bc0ecb76339cfa5066e7649036d0d9b56a437eaf834c36e8bdb38d5831c48","sha256:c61721dc79f83ec226469fb43d197cdeef908836feabdd1c49c80350a47188f3","sha256:2243339de67233085c400ab9494ff3caed877e365e7eebe67b379d304f24ab9c"]
+      - values: {"p":"2x^{3} + 5","q":"4x^{2} + x - 5","op":"+","k":"el término independiente"}
+        answers: ["sha256:6c741e553ac5e95a58412d1b1c99e26a77ce52fdf5094bc4b346123ecea70a7c","sha256:6e7deda33b24da42098f23ccebc5c93e6a27de4070a67ff588bffa916f96d4ea","sha256:6ff8f1aea1d3a2f93b00127c5393f1ad93b0ca0230690b46d244a14460e48a41"]
       - values: {"p":"3x^{2} + 3x + 3","q":"3x^{2} + 2x + 1","op":"-","k":"el coeficiente de $x^{2}$"}
         answers: ["sha256:4f3ce603f598188b7bf5d08279b0a0676946442edc1427f81c54c67477dfa0c0","sha256:0b88cac5d943c18745d752fb608de2631df4df8d1c967082cc85b1534331f7fb","sha256:9cbbfdfb935e583b46406dcf71b5a7c4bd4e938ed67d29211d652183d56a8739"]
       - values: {"p":"x^{3} + 4x - 2","q":"-x^{3} + x^{2} - 4x + 7","op":"+","k":"el término independiente"}
@@ -112,14 +112,14 @@ exercises:
     variants:
       - values: {"p":"2x + 3","q":"4x^{2} + x - 1","k":"el coeficiente de $x^{2}$"}
         answers: ["sha256:39d4f9138d55cf25407c60d7923ca4aac7ab2f112a3875692170216ab7c966e7","sha256:b5ece7c365e58e54b4e8e159dc85cab547a1f6bae225f8acc2531d1d1129a5ab","sha256:5e3c5ff716985592125666d9537b7c98771d5c70a13ef7634907ca802edb94e1"]
-      - values: {"p":"x^{2} - x + 1","q":"x + 1","k":"el coeficiente de $x^{3}$"}
-        answers: ["sha256:6a12b084e497e9fd95b63ccfd279cbb9556c52e939ef2f12d1a14cc33ebc81e5","sha256:a9707afbab33e50362da44d01591dea7d34df845d10066fe53ba06cf95d1a122","sha256:e500a5772d5ff41d9dde6adea36a5ae316ada843cbd92323b1c7db9060e07afb"]
+      - values: {"p":"x^{2} - x + 1","q":"x + 1","k":"el coeficiente de $x^{2}$"}
+        answers: ["sha256:dee4ead7cb6edf1b3b6d217e15eb787ab5b1e474d3cacff27a79b13720066a9f","sha256:12b919b64c75ebb0d6e040fce1bb6b88b51bd4dd852a344a918af58bb1897678","sha256:45beb1425ba71f2469e5af5eefc51a91d0277cd85a376ed531e87a3abb723c3e"]
       - values: {"p":"-3x^{2} + 2","q":"4x + 5","k":"el coeficiente de $x$"}
         answers: ["sha256:c669d632470437d8d9e77b4102c730e19ca89645c67e39d8f8acac38570e00ce","sha256:3c589b5f5d50e171a5bda0406fce055b5e94978a09855e320ad2c78d822c07d2","sha256:b3d0eddb0d83104543136f41d7ae36e1035bd9d9b119378c3657a6dfdee6ffdd"]
       - values: {"p":"x - 4","q":"x - 4","k":"el coeficiente de $x$"}
         answers: ["sha256:9bf0b6ca941242932fb648caa29b739b2d47f6fd653a49b10936624d934decd7","sha256:3e47b4eda67a4c55c46257a2e601cdb83bcf164a3814cf70850c95a7d890c180","sha256:f7c53a4673ce0b411ca3270801935359cfc3bd951e2a5575a9b1be1cb81e6f38"]
-      - values: {"p":"3x^{2} + 2x + 1","q":"x^{2} + 2x + 3","k":"el coeficiente de $x^{2}$"}
-        answers: ["sha256:e89b4f8550bbc8c94c711ba8a79c8af7ff6bf3eb797aced94ef6124bfb7d6aff","sha256:35727d7f55616f4812c42ea5b920f8f598f3bc996c3387d28252792a0d753983","sha256:f6483fb6c02e7796e222f8310e5613ee771646d0d1f5782f196318f6a37e641d"]
+      - values: {"p":"3x^{2} + 2x + 1","q":"x^{2} + 2x + 3","k":"el coeficiente de $x^{3}$"}
+        answers: ["sha256:63a7b87fc2645c8b91c3a48e2970ddeb6c423bdeea0a00586947f5cce5ddabcc","sha256:d05f57aa367666d96116089a01687475660b700bea1f5ae3b77f1eb3698dcd5d","sha256:595a53afbbb0e08bc845ae810aa13e42bf46d30e422fe8cbf310cf99e36899cb"]
       - values: {"p":"x^{2} + x","q":"x^{2} - 3x + 2","k":"el coeficiente de $x^{2}$"}
         answers: ["sha256:d45e6aa1ded3681016bb70e293af7b086d1ccbbce6fe242e3d7b24ebf20dde88","sha256:2e027f01c3c21c65cd950b331ad0629392649e76644dacbfb3ec3281ca3217ec","sha256:6ad89c985165a5a3cf68a15611dd21cb096c47c9e3ca2ccd4849d6b3cf5fc9ab"]
   - id: cuadrado-de-un-binomio
@@ -213,23 +213,22 @@ exercises:
         answers: ["sha256:fc4d72f3e07e7746511e9f976351665364eecae2647a6d2e9da188ef9954341d","sha256:0c09c9678b1ea24439221ed27db91dfa6db2767632f2ca34ac88b0e0f852ea7b","sha256:7ffb954a65c39bd8f149b8e828b85a4b5797f7f04bcd6c9c378087578bd9a858"]
   - id: area-con-letras
     tier: 2
-    type: numero
-    sig: 10
     prompt: |
       Un rectángulo mide ${{l}}$ de largo y ${{a}}$ de ancho. Escribe su área como un polinomio y calcula su valor para $x = {{x}}$.
+      Respuesta: `A;valor`, donde $A$ es el coeficiente de $x^2$ del polinomio del área.
     variants:
       - values: {"l":"2x + 3","a":"x + 1","x":4}
-        answers: ["sha256:a3affb7a8e4072a66b89299ceacc4e1cddf67fa84208a7d1c31256aaea045972","sha256:62c727c882410aa6f98135944e5bbecdc82f23bd6276a8c8fe46bc6509561281","sha256:a3881c218e65cd6196d847928f1463238c6b4d2969df0aff15e62e844e2fbb75"]
+        answers: ["sha256:eb6abc8a5da92fc8d85ed093a114665ad31383786bbfe1992711355bf20a92bc"]
       - values: {"l":"5x + 1","a":"2","x":3}
-        answers: ["sha256:99f2352edfdf6e0b6f28d197faf101c10b651f0ef4c894dafe10a197761ea1bd","sha256:fcf7dcd3f514ae1e9f309ef954ae06b61505cf7b7b427999979ba9eb01ef2284","sha256:0c0160358c70ec9a3dcf0331d9a535a19370e9083e43da326e959aea88d86b42"]
+        answers: ["sha256:6a8f478e262c1222dcfa580b96fb922f24b79db593b040c4f98bf56a4cd69f1d"]
       - values: {"l":"3x - 1","a":"2x","x":6}
-        answers: ["sha256:53535bb67ccf3599602927ffade31e092720f0462ec047668ea1e6af2d825ce9","sha256:4515af256b31063cd6137dfcf3e10ca4b1ca44d4df26249e55a4527704d235d7","sha256:3ee55e481538dd5aefe310f8cef7a04d49ad705caabe5c65973121b2e8b49a8d"]
-      - values: {"l":"x + 4","a":"x - 2","x":7}
-        answers: ["sha256:0b586f3bb500462d784dff7fdd47f1ed4a11ab08a064d86b9f406ef6cc6d9fad","sha256:cf198793a05de335aa097ec7019b635457d271af2540b42705f66f6446979259","sha256:7b72a5d77d9dea47e8109367877040f5b530bbb73e364d7b4e51c43f0ca87604"]
+        answers: ["sha256:adf1ed2e05b5a9ba1676fca14dfc2a250b9d70a364ecae25dfe22a0b4edcca8c"]
+      - values: {"l":"x + 4","a":"x - 2","x":8}
+        answers: ["sha256:0ee5c53c5817c394d1af40ba4f39e102cdaa8952fdc38387cd1fa747226f2f0c"]
       - values: {"l":"4x + 2","a":"3x + 1","x":2}
-        answers: ["sha256:352c9969ba54aa6e5b4c5b884da1fcf8010a0a8e42b8c411b19c147d0b6c9f7f","sha256:f00e860ae3187e3a1e41cd8dc484f2d4587080f877cb8b65a83cfaac6d85a025","sha256:3221a7aa95029a406cd11c86e51e3b89c5492a4ac609db65a4a27527aae46fa0"]
+        answers: ["sha256:b07c5d2bc07028138fd1923341403d0e25c344bfeb46a84a9f92a8f60cc0b0ee"]
       - values: {"l":"2x + 5","a":"x + 3","x":10}
-        answers: ["sha256:8c26e68545d156929e676e5bbdcef0a7e071b949cfc7a9c5fcfc310e970c91a5","sha256:bd83504776d854e45030c186986f79ad265b6a81a7caf21a0fa3abca5e4c164a","sha256:5fe5bab19f951acffff70f429c865e6540cfbd48576bed9e9b32541ac507f3b9"]
+        answers: ["sha256:8bbcfd3e6407e33e048b06cc9c135acc08c6b317174af1c8ab987a5ad5198417"]
   - id: cociente-de-monomios
     tier: 1
     prompt: |
@@ -274,11 +273,11 @@ exercises:
     prompt: |
       Saca factor común en ${{e}}$ y escribe el resultado como ${{par}}(Ax + C)$. Respuesta: `A;C`.
     variants:
-      - values: {"e":"3x(x - 2) + 5(x - 2)","par":"(x - 2)"}
+      - values: {"e":"3x(x - 2) - 5(2 - x)","par":"(x - 2)"}
         answers: ["sha256:dc43bb75e55bd1a41d407b63447508e12314ff83f23995acb7e87412cad54f0d"]
       - values: {"e":"2x(x + 4) - 7(x + 4)","par":"(x + 4)"}
         answers: ["sha256:271a80fe2633c86cd8f3ac57a000d05c296b8b62eba45dc5c382215c35c4a084"]
-      - values: {"e":"5x(x - 1) - 3(x - 1)","par":"(x - 1)"}
+      - values: {"e":"5x(x - 1) + 3(1 - x)","par":"(x - 1)"}
         answers: ["sha256:3602065ec0fe907c175db44be7e18df7cdb87b20d97ed2b960f0ca59cc39c317"]
       - values: {"e":"-4x(x - 3) + (x - 3)","par":"(x - 3)"}
         answers: ["sha256:0834233093bec287f06bd85842a2c6f2428fbb38d7f470914eb85250735af3fd"]
@@ -305,7 +304,7 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cuál de estas parejas son monomios **semejantes** (se pueden sumar en uno solo)?
+      ¿Cuál de estas parejas está formada por monomios **semejantes** (se pueden sumar en uno solo)?
     options:
       - |
         $3x$ y $3y$
@@ -321,7 +320,7 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cómo se escribe «el doble de la suma de un número y cinco»?
+      ¿Cómo se escribe «la suma del doble de un número y cinco»?
     options:
       - |
         $2x + 5$
@@ -331,7 +330,7 @@ exercises:
         $x + 10$
       - |
         $2x \cdot 5$
-    answers: ["sha256:2442d3f944cc660762c641581a8a37253c7818b33ed61fedf52789f62cd0500f"]
+    answers: ["sha256:b00381d5fb44f6631356991489ec0764d380a6455fa41136548df3b0fd880cdb"]
   - id: r-cuadrado-error
     tier: 1
     type: opcion
@@ -489,8 +488,11 @@ mismo modo, tres enteros consecutivos se pueden escribir $n - 1$, $n$ y $n + 1$ 
 > valor concreto pero desconocido que se quiere averiguar ([[mat-ecuaciones-primer-grado]]); un **parámetro** o **constante** es un valor fijo pero no
 > especificado (en $y = mx + b$, $m$ y $b$ fijan la recta y $x$ varía).
 >
-> Dos expresiones son **equivalentes** si dan el mismo valor para **todos** los valores de las letras en que ambas están definidas:
-> $2(x + 3)$ y $2x + 6$ son equivalentes; $\frac{x^2}{x}$ y $x$ lo son para $x \neq 0$ (en $x = 0$ la primera no está definida). Todo el
+> Dos expresiones son **equivalentes** si están definidas para los mismos valores de las letras y, en todos ellos, dan el mismo valor:
+> $2(x + 3)$ y $2x + 6$ son equivalentes. En cambio, $\frac{x^2}{x}$ y $x$ **no** lo son: la primera no está definida en $x = 0$. Solo son
+> **equivalentes en el conjunto** de los $x \neq 0$, y hay que decirlo: cambiar una por otra sin avisar cambia los valores permitidos, y
+> esa es la causa de que, al buscar valores desconocidos, a veces aparezcan soluciones falsas o se pierdan algunas
+> ([[mat-ecuaciones-primer-grado]], sección 3). Todo el
 > cálculo algebraico consiste en sustituir una expresión por otra equivalente, y solo se permite hacerlo con las propiedades de las
 > operaciones, que valen para cualesquiera números $a$, $b$, $c$:
 >
@@ -525,7 +527,7 @@ valor**: el denominador vale $0$ y no se puede dividir entre $0$.
 > [!formal] Con rigor: la expresión como regla de cálculo y su dominio
 > Una expresión en la letra $x$ define una regla que a cada número $x$ le asigna un único valor numérico (estas reglas se estudian a
 > fondo en [[mat-funciones-graficas]]). Se escribe con un nombre, $P(x) = 3x^2 - x$, y $P(2)$ es su valor para $x = 2$. El conjunto de valores
-> para los que la expresión tiene sentido es su **dominio**: en los polinomios, todos los números reales; en una expresión con la
+> para los que la expresión tiene sentido es su **dominio**: en los polinomios, cualquier número; en una expresión con la
 > letra en un denominador hay que quitar los valores que lo anulan (en el ejemplo 6, $x \neq -2$), y con raíces cuadradas, los que
 > dejan un radicando negativo.
 
@@ -573,7 +575,7 @@ $768 : 48 = 16$, y $2 \cdot 1 \cdot 2^3 = 16$ ✓.
 ## 5. Polinomios
 
 > [!practico]
-> Un polinomio es una suma de monomios distintos, como una lista de la compra en la que cada línea es un tipo de producto:
+> Un polinomio es una suma de monomios no semejantes (ya reducidos), como una lista de la compra en la que cada línea es un tipo de producto:
 > «$2$ de $x^3$, quita $5$ de $x$, y $7$ sueltos» es $2x^3 - 5x + 7$. Para leerlo de un vistazo se ordena de la potencia más alta a la
 > más baja.
 
@@ -594,11 +596,11 @@ Dos atajos útiles: $P(0)$ es el término independiente (todos los demás térmi
 coeficientes** (cada $x^k$ vale $1$). Para $Q$: $Q(0) = \frac12$ y $Q(1) = -1 + 3 - 1 + \frac12 = \frac32$.
 
 > [!formal] Con rigor: polinomio, grado e igualdad de polinomios
-> Un **polinomio** en $x$ con coeficientes reales es una expresión
+> Un **polinomio** en $x$ es una expresión
 > $$
 > P(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0 = \sum_{k=0}^{n} a_k x^k ,
 > $$
-> con $a_0, \dots, a_n$ números reales (el símbolo $\sum_{k=0}^{n}$ se lee «suma para $k$ desde $0$ hasta $n$»). Si $a_n \neq 0$, el grado de
+> con $a_0, \dots, a_n$ números cualesquiera, los **coeficientes** (el símbolo $\sum_{k=0}^{n}$ se lee «suma para $k$ desde $0$ hasta $n$»). Si $a_n \neq 0$, el grado de
 > $P$ es $n$ y $a_n$ es su coeficiente principal. El **polinomio nulo**, con todos los coeficientes $0$, no tiene grado. Los polinomios
 > de grado $1$ se llaman lineales; de grado $2$, cuadráticos; de grado $3$, cúbicos.
 >
@@ -688,7 +690,8 @@ estar **seguro**.
 > distintos, son iguales: su diferencia sería un polinomio de grado $\le n$ con $n + 1$ raíces, y eso solo le pasa al polinomio nulo (un
 > polinomio no nulo de grado $n$ tiene como mucho $n$ raíces; se demuestra en [[mat-polinomios-factorizacion]]). Por eso, para
 > **asegurar** un producto de grado $3$ bastan $4$ valores distintos; uno solo detecta casi todos los errores, pero no los descarta todos.
-> Esto prueba también lo anunciado en la sección 5: dos polinomios que dan el mismo valor para todo $x$ tienen los mismos coeficientes.
+> Con esto queda probado también lo anunciado en la sección 5 (dos polinomios que dan el mismo valor para todo $x$ tienen los mismos
+> coeficientes), en cuanto se demuestre en [[mat-polinomios-factorizacion]] que un polinomio no nulo de grado $n$ tiene como mucho $n$ raíces.
 
 ## 8. Productos notables
 
