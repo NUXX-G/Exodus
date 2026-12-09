@@ -8,6 +8,9 @@ academic_sources:
   - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 2: «Potencias y raíces. Logaritmos», secciones 3 (potencias de exponente racional) y 6.1-6.2 (logaritmos: definición y propiedades). Apuntes Marea Verde, autor José Antonio Encabo de Lucas. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/02_POTENCIAS_4B.pdf"
   - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 12: «Funciones exponenciales, logarítmicas y trigonométricas», secciones 1.1-1.3 (crecimiento exponencial, el número e) y 2.1-2.2 (definición, cálculo elemental y propiedades de los logaritmos). Apuntes Marea Verde, autor Miguel Ángel Paz. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/12_Exponencial_4B.pdf"
   - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 4: «Ecuaciones y sistemas», sección 2.4 (ecuaciones logarítmicas y exponenciales). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/04_Ecuaciones_4B.pdf"
+  - "Jay Abramson y otros, College Algebra 2e, OpenStax (Rice University), sección 6.3: «Logarithmic Functions» (el logaritmo como exponente, logaritmos decimales y neperianos). https://openstax.org/books/college-algebra-2e/pages/6-3-logarithmic-functions"
+  - "Jay Abramson y otros, College Algebra 2e, OpenStax (Rice University), sección 6.5: «Logarithmic Properties» (reglas del producto, del cociente y de la potencia; cambio de base). https://openstax.org/books/college-algebra-2e/pages/6-5-logarithmic-properties"
+  - "Jay Abramson y otros, College Algebra 2e, OpenStax (Rice University), sección 6.6: «Exponential and Logarithmic Equations» (igualar bases, tomar logaritmos, soluciones que no valen). https://openstax.org/books/college-algebra-2e/pages/6-6-exponential-and-logarithmic-equations"
 hints:
   - "Concepto: el logaritmo es la operación inversa de la potencia: log_b x es el exponente al que hay que elevar b para obtener x. Por eso sus propiedades son las de las potencias leídas al revés: el logaritmo de un producto es la suma de logaritmos, y el de una potencia, el exponente por el logaritmo."
   - "Herramienta: en una ecuación exponencial, intenta escribir los dos miembros como potencias de la misma base; si no se puede, toma logaritmos; si aparecen b^(2x) y b^x, haz el cambio t = b^x. En las logarítmicas, junta los logaritmos en uno solo, quítalos y COMPRUEBA que los argumentos son positivos."
@@ -115,8 +118,8 @@ exercises:
     prompt: |
       Resuelve ${{b}}^x = {{N}}$ tomando logaritmos. Respuesta con al menos cuatro cifras significativas.
     variants:
-      - values: {"b":"2","N":"10"}
-        answers: ["sha256:937f0d8eb0cbcc3710f3702962e9f83172bd7e12e8dc389032fd29cae43bb016","sha256:d3eb6bf312ce6de63e92896a59b1ba15221dc24289a74048dca0fc0d5a1abfbd","sha256:440f82c9a118f4c936de38cf279193a5de422f1c5d7a1ff416dd38248461c739"]
+      - values: {"b":"2","N":"12"}
+        answers: ["sha256:9f4eadc40a77b00598ef2f11dc525c1a2c4a09685ce7526a22d731ffd2ad7ccb","sha256:8a3907da65c31157003fa2f48105c95e84a9b9525ea28d5dde5f8cad7d931b8b","sha256:d7ecad04eeb48d308d085a91b39e3ea6fdc3ab0177ca4555ca92769834664067"]
       - values: {"b":"5","N":"40"}
         answers: ["sha256:3ca4f5c7fda8d7d85793eecbe293119712adbc29271ea3442423498ba48ac8be","sha256:5b8dcbdf1c095baefbe883a9c6787768c422a8b9128f9d16a70f87b8b3c86164","sha256:aa58ec6224284d130c72f6dd94dfa22197ba325bb80629f78b396bd10554bb7d"]
       - values: {"b":"1{,}05","N":"2"}
@@ -135,8 +138,8 @@ exercises:
     variants:
       - values: {"B":4,"b":2,"ts":"- 18 \\cdot ","tp":"+ 32"}
         answers: ["sha256:2192dfe7c072e51bc665f3cf7966dd5260acafe140c94ddbd3e647a592956039"]
-      - values: {"B":9,"b":3,"ts":"- 10 \\cdot ","tp":"+ 9"}
-        answers: ["sha256:4678a16a156b8b96e70f49eb04791bcbb641f47e8000b01a5abd834c58bf319f"]
+      - values: {"B":9,"b":3,"ts":"- 28 \\cdot ","tp":"+ 27"}
+        answers: ["sha256:29146eb203a325319fce1b33a3812e9fd3662bf8589143019f76c13a2901b0cf"]
       - values: {"B":4,"b":2,"ts":"- 4{,}5 \\cdot ","tp":"+ 2"}
         answers: ["sha256:08165339490e6089b8c9706d04c057083734242352c1c09d94b9091a87e3c9a1"]
       - values: {"B":9,"b":3,"ts":"- 5 \\cdot ","tp":"- 36"}
@@ -265,7 +268,7 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Un isótopo tiene una semivida de ${{T}}$ años (cada ${{T}}$ años queda la mitad). ¿Cuántos años pasan hasta que quede el ${{pc}}\,\%$
+      Un isótopo radiactivo tiene una semivida de ${{T}}$ años (cada ${{T}}$ años queda la mitad). ¿Cuántos años pasan hasta que quede el ${{pc}}\,\%$
       de la cantidad inicial? Respuesta con al menos cuatro cifras significativas.
     variants:
       - values: {"T":"8","pc":"10"}
@@ -285,7 +288,7 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      El pH de una disolución es $\text{pH} = -\log [\text{H}^+]$, con la concentración en mol/L. Calcula el pH si $[\text{H}^+] = {{c}}$ mol/L.
+      El pH de una disolución es $\text{pH} = -\log [\text{H}^+]$, con la concentración en mol/L. Calcula el pH si $[\text{H}^+] = {{c}}$ mol/L. Respuesta con al menos cuatro cifras significativas.
     variants:
       - values: {"c":"3{,}2 \\cdot 10^{-4}"}
         answers: ["sha256:98b909a6cd989f4b69d8610032245bcf9d5480757a421d12762a1612deaa5bfd","sha256:b60c7714f3c11575691d294e867743845cd0ad8deb932f2b6fde5f5e37bc7ee8","sha256:3fa20bc22d315e4bd5b94cbb2c5ea86efd36e800d12e7e0ef7ef97faee01e021"]
@@ -335,16 +338,16 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cómo se simplifica $\log(3 + 4)$ con las propiedades de los logaritmos (sin calcularlo)?
+      ¿Es cierto que $\log(3 + 4) = \log 3 + \log 4$?
     options:
       - |
-        $\log 3 + \log 4$
+        Sí, siempre
       - |
-        $\log 3 \cdot \log 4$
+        Sí, pero solo con logaritmos decimales
       - |
-        $\log 12$
+        Solo de forma aproximada
       - |
-        No se puede simplificar con las propiedades
+        No: $\log 3 + \log 4 = \log 12$, que no es $\log 7$
     answers: ["sha256:cfc28ecad78540eb48f018daffa6ab84d405f5083b1d001e9968ec193c6aab33"]
   - id: r-exponencial-positiva
     tier: 1
@@ -479,7 +482,10 @@ $\log_{1/2} 8 = -3$ porque $\left(\frac12\right)^{-3} = 8$.
 porque $b^y$ siempre es positivo. Se excluye $b = 1$ porque $1^y = 1$ para todo $y$: no serviría para obtener otros números.
 
 > [!formal] Con rigor: por qué el logaritmo está bien definido
-> La definición necesita dos hechos sobre las potencias de base $b > 0$, $b \neq 1$, con exponente real $y$: (a) son **estrictamente monótonas**: si
+> La definición necesita dos hechos sobre las potencias de base $b > 0$, $b \neq 1$, con exponente real $y$. (Con $y$ irracional, $b^y$ es el número al
+> que se acercan las potencias $b^q$ cuando el exponente racional $q$ se acerca a $y$: $2^{\sqrt2}$ es el número al que se acercan $2^{1}$, $2^{1{,}4}$, $2^{1{,}41}$,
+> $2^{1{,}414}$… Que así queda bien definido y que conserva todas las reglas de las potencias se admite aquí; se justifica en
+> [[mat-funciones-exponencial-logaritmica]]. Las demostraciones de esta sección y de la siguiente usan esas reglas.) (a) son **estrictamente monótonas**: si
 > $b > 1$ e $y < y'$, entonces $b^y < b^{y'}$ (porque $b^{y'} = b^y \cdot b^{y' - y}$ y una potencia de base mayor que $1$ con exponente positivo es mayor que $1$); si
 > $0 < b < 1$, el orden se invierte; (b) **toman todos los valores positivos**. El hecho (a) da la **unicidad**: dos exponentes distintos dan
 > potencias distintas, así que $b^u = b^v \Rightarrow u = v$. El hecho (b) da la **existencia**: para cada $x > 0$ hay un $y$ con $b^y = x$. El (b) se demuestra
@@ -560,8 +566,8 @@ $2^x = 2$, $x = 1$. Comprobación: $4 + 2 - 6 = 0$ ✓.
 > uno solo a cada lado, y entonces se «quitan». La trampa: las propiedades se aplican como si todos los logaritmos existieran, y
 > al final puede salir un número para el que alguno no existe. Por eso **siempre** se comprueba.
 
-Se usan las propiedades para dejar un solo logaritmo en cada miembro, $\log_b A = \log_b B$, y se pasa a $A = B$ (porque dos exponentes con la
-misma potencia son iguales, sección 3); o, si queda $\log_b A = k$, se pasa a $A = b^k$ por la definición. Como la ecuación inicial solo tiene
+Se usan las propiedades para dejar un solo logaritmo en cada miembro, $\log_b A = \log_b B$, y se pasa a $A = B$ (si $\log_b A = \log_b B = y$, por la definición
+$A = b^y$ y $B = b^y$, así que $A = B$); o, si queda $\log_b A = k$, se pasa a $A = b^k$ por la definición. Como la ecuación inicial solo tiene
 sentido si **todos los argumentos son positivos**, hay que **comprobar** cada solución en la ecuación de partida.
 
 *Ejemplo resuelto 15.* $\log_5(x - 2) = 2 \Rightarrow x - 2 = 5^2 = 25 \Rightarrow x = 27$. Comprobación: $\log_5 25 = 2$ ✓.
@@ -576,8 +582,21 @@ Solución: $x = 2$ (comprobación: $2\log 2 = \log 4$ y $2\log 1 + \log 4 = \log
 > [!formal] Con rigor: de dónde salen las soluciones falsas
 > Las propiedades del producto y de la potencia valen solo para argumentos positivos. Al pasar de $\log x + \log(x - 3)$ a $\log[x(x - 3)]$, la nueva
 > expresión existe también cuando $x$ y $x - 3$ son **los dos negativos** (su producto es positivo), y ahí la original no existe. Así se cuela
-> $x = -2$: es solución de $\log[x(x - 3)] = 1$, pero no de la ecuación de partida. Igual, $\log x^2$ existe para $x < 0$ y $2\log x$ no. El paso contrario,
-> $\log_b A = \log_b B \Rightarrow A = B$, sí es seguro (sección 3). $\blacksquare$
+> $x = -2$: es solución de $\log[x(x - 3)] = 1$, pero no de la ecuación de partida. Igual, $\log x^2$ existe para $x < 0$ y $2\log x$ no. El paso
+> $\log_b A = \log_b B \Rightarrow A = B$ es correcto (si los dos valen $y$, $A = b^y = B$), pero **no tiene vuelta atrás**: $A = B$ también puede
+> cumplirse con $A = B \le 0$, donde los logaritmos no existen. Así, $\log(x - 3) = \log(2x - 1)$ lleva a $x - 3 = 2x - 1$, $x = -2$, que daría $\log(-5)$:
+> la ecuación no tiene solución. Por eso se comprueba siempre en la ecuación de partida. $\blacksquare$
+
+*Ejemplo resuelto 18 (inecuación exponencial).* $2^x > 20$. Como la base es mayor que $1$, las potencias crecen con el exponente (sección 3):
+$2^x > 2^{\log_2 20}$ equivale a $x > \log_2 20 = \frac{\log 20}{\log 2} = 4{,}3219\ldots$ Con base menor que $1$ el sentido **se invierte**, porque las potencias
+decrecen: $\left(\frac12\right)^x > \frac18 = \left(\frac12\right)^3 \iff x < 3$ (con $x = 0$: $1 > \frac18$ ✓).
+
+*Ejemplo resuelto 19 (inecuación logarítmica).* $\log(x - 1) < 2$. Primero, el logaritmo tiene que existir: $x - 1 > 0$. Como $10^y$ crece con $y$,
+$\log(x - 1) < 2 = \log 100$ equivale a $x - 1 < 100$. Juntando las dos condiciones: $1 < x < 101$, el intervalo $(1, 101)$.
+
+*Ejemplo resuelto 20 (sistema con logaritmos).* $\log x + \log y = 3$, $\log x - \log y = 1$. Con $u = \log x$ y $v = \log y$ es un sistema lineal
+([[mat-sistemas-dos-incognitas]]): $u + v = 3$, $u - v = 1$; sumando, $2u = 4$, $u = 2$ y $v = 1$. Por la definición, $x = 10^2 = 100$ e $y = 10$.
+Comprobación: $\log 100 + \log 10 = 3$ ✓ y $\log 100 - \log 10 = 1$ ✓ (los dos números son positivos, así que los logaritmos existen).
 
 ## 7. Problemas y escalas logarítmicas
 
@@ -587,26 +606,27 @@ t = \frac{\log(M / C_0)}{\log\left(1 + \frac r{100}\right)} .
 $$
 Si $t$ cuenta años completos, se redondea hacia arriba.
 
-*Ejemplo resuelto 18 (la pregunta del principio).* $1{,}04^x = 2 \Rightarrow x = \frac{\log 2}{\log 1{,}04} \approx \frac{0{,}30103}{0{,}017033} \approx 17{,}67$: el capital se duplica a
+*Ejemplo resuelto 21 (la pregunta del principio).* $1{,}04^x = 2 \Rightarrow x = \frac{\log 2}{\log 1{,}04} \approx \frac{0{,}30103}{0{,}017033} \approx 17{,}67$: el capital se duplica a
 lo largo del año $18$ (con $17$ años, $1{,}04^{17} \approx 1{,}948$; con $18$, $1{,}04^{18} \approx 2{,}026$). Una regla rápida conocida, la «regla del $72$», dice que con un
 $r\,\%$ anual el capital se duplica en unos $\frac{72}{r}$ años: $\frac{72}{4} = 18$. Funciona porque $\ln 2 = 0{,}693\ldots$ y, para porcentajes pequeños,
 $\ln\left(1 + \frac r{100}\right)$ es casi $\frac r{100}$ (con $r = 4$, $\ln 1{,}04 = 0{,}0392$): sale $t \approx \frac{69{,}3}{r}$, y se usa $72$ porque tiene muchos divisores y corrige
 en parte la aproximación.
 
-*Ejemplo resuelto 19.* $5\,000$ € al $4\,\%$ anual compuesto, ¿cuándo llegan a $8\,000$ €? $t = \frac{\log 1{,}6}{\log 1{,}04} = 11{,}98\ldots$: hacen falta $12$ años.
+*Ejemplo resuelto 22.* $5\,000$ € al $4\,\%$ anual compuesto, ¿cuándo llegan a $8\,000$ €? $t = \frac{\log 1{,}6}{\log 1{,}04} = 11{,}98\ldots$: hacen falta $12$ años.
 
 **Semivida.** Si queda la mitad cada $T$ años, la cantidad es $C_0 \left(\frac12\right)^{t/T}$, y queda una fracción $f$ al cabo de $t = T \cdot \frac{\log f}{\log \frac12}$ años.
 
-*Ejemplo resuelto 20.* Un isótopo tiene una semivida de $30$ años. ¿Cuándo queda el $10\,\%$? $t = 30 \cdot \frac{\log 0{,}1}{\log 0{,}5} = 30 \cdot \frac{-1}{-0{,}30103} \approx 99{,}66$ años.
+*Ejemplo resuelto 23.* Un isótopo radiactivo (una variedad de un elemento químico cuyos átomos se van transformando
+en otros con el tiempo) tiene una semivida de $30$ años. ¿Cuándo queda el $10\,\%$? $t = 30 \cdot \frac{\log 0{,}1}{\log 0{,}5} = 30 \cdot \frac{-1}{-0{,}30103} \approx 99{,}66$ años.
 
-*Ejemplo resuelto 21 (datación).* El carbono 14 tiene una semivida de unos $5\,730$ años. Si a un hueso le queda la cuarta parte del carbono 14
+*Ejemplo resuelto 24 (datación).* El carbono 14 tiene una semivida de unos $5\,730$ años. Si a un hueso le queda la cuarta parte del carbono 14
 que tenía, han pasado dos semividas: unos $11\,460$ años. (Si quedara una fracción que no sea una potencia de $\frac12$, se usa la fórmula.)
 
 **Escalas logarítmicas.** Cuando las cantidades van de muy pequeñas a enormes, se mide su logaritmo:
 
 - El **pH** es $-\log[\text{H}^+]$, donde $[\text{H}^+]$ es la concentración de iones hidrógeno en moles por litro. El agua pura a $25$ °C tiene pH $7$;
-  bajar una unidad de pH significa multiplicar por $10$ la concentración de $\text{H}^+$. *Ejemplo:* con $[\text{H}^+] = 10^{-3}$, pH $= 3$ (un líquido ácido, como
-  un refresco de cola).
+  bajar una unidad de pH significa multiplicar por $10$ la concentración de $\text{H}^+$. *Ejemplo:* con $[\text{H}^+] = 10^{-3}$, pH $= 3$: un líquido ácido, con una
+  concentración de $\text{H}^+$ diez mil veces mayor que la del agua pura ($10^{-3} / 10^{-7} = 10^4$).
 - El **nivel sonoro** en decibelios es $L = 10 \log \frac{I}{I_0}$, con $I_0$ la intensidad más débil que se oye. Sumar $10$ dB es multiplicar la intensidad
   por $10$, y sumar unos $3$ dB es duplicarla ($10 \log 2 = 3{,}01$).
 - La **magnitud** de un terremoto sube $1$ cuando la amplitud de las ondas registradas se multiplica por $10$; la energía liberada se
@@ -640,5 +660,5 @@ que tenía, han pasado dos semividas: unos $11\,460$ años. (Si quedara una frac
 
 ## Siguiente
 
-[[mat-numeros-reales]] y [[mat-algebra-secundaria]] repasan el bloque de álgebra; después empieza la geometría con
+[[mat-algebra-secundaria]] repasa el bloque de álgebra; después empieza la geometría con
 [[mat-rectas-angulos]].

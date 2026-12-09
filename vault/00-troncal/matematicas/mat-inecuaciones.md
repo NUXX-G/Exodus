@@ -145,8 +145,8 @@ exercises:
         answers: ["sha256:d653546ccf82d46ec1b1840bd3372fcfabdd849787bcf2b632d97de731c53e5f","sha256:37302a586fea30a0916b42c4f407a0612a42a1e346e7b1878ddc11a33541a884","sha256:e63582fdd15b11963cfaffb271c905977666f89f8a0e42a17bd9a4ae28ad5ec9"]
       - values: {"p":"(x + 3)(x - 2)(x - 6) < 0"}
         answers: ["sha256:5b040687aeddc51eeea6f3717267c2ec088017d980513ba2aaf1ff5347bbea19","sha256:2ba571360ed470c708ae3ce5e5965bc3078f71f96d28586c46b1657268d886a2","sha256:a44d56b20c95478346391f822e4a8daa525d41601979425ea9bdd19be0b5e6d8"]
-      - values: {"p":"(x + 9)(x + 6)(x - 3) < 0"}
-        answers: ["sha256:915f0ba2257efcb82c37cb1919abc297416bb5e2d883f8112f9e6da3082271f4","sha256:8c5f45b67906b4cbb9b55521e15e23bf33ff73ed224e58e7226eb13495d48018","sha256:8e22c8493dd8e72c970cc6297171992d471960e88239c83311c2e1352e4fbc04"]
+      - values: {"p":"(x + 9)(x + 1)(x - 3) < 0"}
+        answers: ["sha256:84c145b2cfa24d56716fe5d59d497492de084239273d3d9fb0ed6ac2ddfc0006","sha256:911c433e3ce6ca9f478b0b748673feb114764dab5aabf36438fa61764f6f1743","sha256:26634d506fead509f2fd4d0b35f1b5ba2af17a3766e51c3b28638fe6c4213e63"]
   - id: comparar-tarifas
     tier: 2
     type: numero
@@ -212,8 +212,8 @@ exercises:
       ¿Qué longitud tiene la intersección de los intervalos ${{I}}$ y ${{J}}$? (La longitud de un intervalo de extremos $a < b$ es $b - a$; si la
       intersección es vacía, su longitud es $0$.)
     variants:
-      - values: {"I":"[-3, 5]","J":"[1, 9]"}
-        answers: ["sha256:a7781723d243100849d8fcf94ac58405c2df739c8523735f22e0241c6314b52f","sha256:c59a008ab3695c34d8a34173ce9d4e2fe570bbab619e6ba346cf3f37d95bfd91","sha256:45ddfa99eacf5640c8d8dcc67b80abf8349761694c9a8a82e64583ee076fd2c3"]
+      - values: {"I":"[-4, 6]","J":"[1, 9]"}
+        answers: ["sha256:1cf8819e69c19deb5b85bfe374176be972fe403f71b3e7bbe524ae7592d0871b","sha256:5504041bbfdc002682ff8052cea10841f2763113c1ea743cfeea9702442f9d1c","sha256:d5f1751907dce015105f697199c54105c1c6b72321df98d831b48ef08ae1f163"]
       - values: {"I":"[-7, 2]","J":"[-4, 6]"}
         answers: ["sha256:07eda6229c15d7aabb5da614f562b9c4ca7ce16f4137a1b46b500a65d891f816","sha256:d8f31f48fd88947bef0713ac0446fc7de7e6676fd6140e60517a6f84296d1c85","sha256:8e8c51c8ece3a7d20156081d5b5c56caf64814348972fc955235f37ecb795ff9"]
       - values: {"I":"[0, 10]","J":"[2{,}5, 4]"}
@@ -364,7 +364,7 @@ exercises:
       - |
         Una recta
       - |
-        Un semiplano, uno de los dos lados de la recta $x + y = 3$
+        Un semiplano: la recta $x + y = 3$ y uno de sus dos lados
       - |
         Un punto
       - |
@@ -523,13 +523,19 @@ Solución: $[2, 3]$ (con los extremos, porque ahí el producto vale $0$).
 *Ejemplo resuelto 8 (coeficiente principal negativo).* $-x^2 + x + 6 > 0$. Multiplicando por $-1$ y **cambiando el sentido**: $x^2 - x - 6 < 0$, es decir,
 $(x - 3)(x + 2) < 0$, que es negativo entre las raíces: solución $(-2, 3)$. Comprobación con $x = 0$: $6 > 0$ ✓.
 
+**Lectura gráfica.** Los puntos $(x, y)$ con $y = x^2 - 5x + 6$ forman una curva en forma de U (una **parábola**, que se estudia en
+[[mat-funciones-lineales-cuadraticas]]) que corta al eje horizontal en $x = 2$ y $x = 3$. Resolver $x^2 - 5x + 6 \le 0$ es buscar dónde la curva está
+**por debajo** del eje o sobre él: entre los dos cortes, $[2, 3]$, como en el ejemplo 6. Con coeficiente principal negativo la U se abre hacia abajo,
+y la curva queda **por encima** del eje entre las raíces: es lo que dice el ejemplo 8.
+
 **Sin raíces o con raíz doble.** Si el polinomio de segundo grado no tiene raíces (discriminante negativo), tiene siempre el signo de su
 coeficiente principal: $x^2 + 1 > 0$ para todo $x$, y $x^2 + 1 < 0$ no tiene solución. Si tiene una raíz doble, es un cuadrado por un número:
 $x^2 - 6x + 9 = (x - 3)^2$ es positivo en todas partes salvo en $3$, así que $(x - 3)^2 > 0$ tiene solución $\mathbb{R} \setminus \{3\}$ (todos los reales menos el
 $3$) y $(x - 3)^2 \le 0$ solo la tiene en $x = 3$.
 
 > [!formal] Con rigor: por qué funciona la tabla de signos
-> (1) Un factor $x - r$ es negativo si $x < r$ y positivo si $x > r$: solo cambia de signo en $r$. (2) Un factor $(x - r)^k$ con $k$ **par** es positivo para
+> (0) Factorizado ([[mat-polinomios-factorizacion]]), $P(x)$ es su coeficiente principal $a_n$ por un producto de factores de los tres
+> tipos siguientes, y el signo de un producto es el producto de los signos: basta conocer el signo de cada factor. (1) Un factor $x - r$ es negativo si $x < r$ y positivo si $x > r$: solo cambia de signo en $r$. (2) Un factor $(x - r)^k$ con $k$ **par** es positivo para
 > todo $x \neq r$: **no** cambia de signo en $r$. Con $k$ impar, tiene el signo de $x - r$. (3) Un factor $ax^2 + bx + c$ con $\Delta = b^2 - 4ac < 0$ no cambia
 > nunca de signo: completando el cuadrado ([[mat-ecuaciones-segundo-grado]]),
 > $$
@@ -551,6 +557,9 @@ alternar los signos «$+, -, +$» de forma automática, como si en $1$ cambiara 
 > Si la incógnita está en un denominador, no se puede multiplicar por él para quitarlo, porque no se sabe si es positivo o
 > negativo y, por tanto, si hay que cambiar el sentido. En su lugar se deja todo como una sola fracción comparada con $0$: una
 > fracción tiene el mismo signo que un producto (positiva si numerador y denominador tienen el mismo signo).
+
+*Por qué la fracción tiene el signo de un producto:* donde $Q(x) \neq 0$, $\dfrac{P}{Q} = \dfrac{P \cdot Q}{Q^2}$, y $Q^2 > 0$; dividir entre un número positivo
+no cambia el signo, así que $\frac PQ$ tiene el mismo signo que $P \cdot Q$, y la tabla de signos de la sección 5 sirve tal cual.
 
 Se pasa todo a un miembro, se escribe como una sola fracción $\frac{P(x)}{Q(x)}$ y se hace la tabla con las raíces del numerador **y** del
 denominador. Los ceros del denominador **nunca** se incluyen (la expresión no existe ahí).
@@ -576,9 +585,11 @@ Recuerda la definición: $|u| = u$ si $u \ge 0$, y $|u| = -u$ si $u < 0$. Para $
 
 > [!formal] Con rigor: demostración por casos
 > Sea $b > 0$. Si $u \ge 0$, $|u| < b$ es $u < b$, y como $u \ge 0 > -b$, equivale a $-b < u < b$ dentro de este caso. Si $u < 0$, $|u| < b$ es $-u < b$, es decir, $u > -b$,
-> y como $u < 0 < b$, de nuevo equivale a $-b < u < b$. Juntando los dos casos, $|u| < b \iff -b < u < b$. La segunda equivalencia sale de la primera
-> negando: $|u| > b$ es lo contrario de $|u| \le b$, es decir, de $-b \le u \le b$. Si $b \le 0$, los casos son triviales: $|u| < b$ no tiene solución (una distancia
-> no es negativa), $|u| \le 0$ solo se cumple si $u = 0$, y $|u| > b$ con $b < 0$ se cumple siempre. $\blacksquare$
+> y como $u < 0 < b$, de nuevo equivale a $-b < u < b$. Juntando los dos casos, $|u| < b \iff -b < u < b$. Con $\le$ la demostración es la misma
+> cambiando cada $<$ por $\le$. La segunda equivalencia sale de la primera
+> negando: $|u| > b$ es lo contrario de $|u| \le b$, es decir, de $-b \le u \le b$. Si $b \le 0$, los casos son triviales porque una distancia
+> nunca es negativa: $|u| < b$ no tiene solución; $|u| \le b$ no tiene solución si $b < 0$, y si $b = 0$ solo se cumple para $u = 0$; $|u| > 0$ se cumple
+> exactamente cuando $u \neq 0$; y $|u| > b$ con $b < 0$, igual que $|u| \ge b$ con $b \le 0$, se cumple siempre. $\blacksquare$
 
 *Ejemplo resuelto 13.* $|x - 1| < 3 \iff -3 < x - 1 < 3 \iff -2 < x < 4$, el intervalo $(-2, 4)$.
 
@@ -605,7 +616,11 @@ Un **sistema** de varias inecuaciones da la región común a todos los semiplano
 $(0, 4)$; la recta $x + 2y = 6$, por $(6, 0)$ y $(0, 3)$; el origen cumple las dos. La región es un cuadrilátero con vértices $(0, 0)$, $(4, 0)$, $(0, 3)$ y el
 punto donde se cortan las dos rectas: restando las ecuaciones, $y = 2$, y entonces $x = 2$: el vértice $(2, 2)$. En programación lineal se busca,
 por ejemplo, el mayor valor de $3x + 4y$ en la región; se demuestra que se alcanza en un vértice: vale $0$, $12$, $12$ y $14$ en $(0, 0)$, $(4, 0)$,
-$(0, 3)$ y $(2, 2)$, así que el máximo es $14$, en $(2, 2)$.
+$(0, 3)$ y $(2, 2)$, así que el máximo es $14$, en $(2, 2)$. *Idea de la prueba* (es el teorema fundamental de la programación lineal): al
+recorrer un segmento a velocidad constante, $3x + 4y$ cambia también a ritmo constante (sube siempre, baja siempre o no cambia), así que
+su mayor valor en el segmento está en uno de sus extremos. Por un punto interior de la región pasa un segmento horizontal que llega a dos
+lados; el valor en el punto no supera el de uno de esos dos extremos, y el valor en un punto de un lado no supera el de uno de los
+vértices de ese lado. Así que ningún punto supera al mejor vértice.
 
 ## 9. Problemas
 

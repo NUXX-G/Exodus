@@ -26,13 +26,16 @@ registro de sesiones (una línea) o a `docs/`.
 - **Fase actual**: FASE 9B — Troncal por temas (un nodo por tema, extenso). La FASE 10 queda en pausa tras el tramo 1 y se retoma por temas.
 - **Tarea actual**: 9B d) revisión independiente por bloques (la redacción de los 68 temas, 9B c, terminó el 2026-11-22).
 - **Estado al 2026-12-09 (léelo primero)**:
-  1. **Trabajo sin guardar**: la revisión del **bloque 2 (álgebra, temas 11-17)** está a medio aplicar en 7 archivos
-     de `vault/00-troncal/matematicas/` (`mat-ecuaciones-primer-grado`, `-segundo-grado`, `mat-exponenciales-logaritmos`,
-     `mat-expresiones-algebraicas`, `mat-inecuaciones`, `mat-polinomios-factorizacion`, `mat-sistemas-dos-incognitas`),
-     sin commit, sin regenerar y sin anotar en `docs/contenido/troncal-temas.md` §f. (Lo de CRLF era un error de
-     diagnóstico: todo el repo está en LF, ver decisión 22.) Revisa con `git diff` que lo aplicado es correcto, comprueba
-     con un revisor si faltan hallazgos del bloque, termínalo y guárdalo.
-  2. **Bloques revisados en 9B d**: solo el 4 (geometría). Faltan 11: 1, 2 (a medias), 3, 5-12.
+  1. ✅ **Bloque 2 (álgebra, temas 11-17) cerrado** el 2026-12-09: cuerpos reescritos, dos revisiones independientes
+     aplicadas, anotado en `docs/contenido/troncal-temas.md` §f.
+  2. **Bloques revisados en 9B d**: 2 y 4 cerrados. **Bloque 1 (aritmética) en curso**: revisión hecha; aplicados y
+     reescritos los temas 1-2 (`mat-resolucion-problemas`, `mat-sistema-decimal-operaciones`); faltan los temas 3-10
+     (divisibilidad, potencias, enteros, fracciones, decimales, sistema métrico, proporcionalidad, porcentajes), que hay
+     que **reescribir** con la escalera completa y aplicar sus hallazgos, y llegar a ≥ 15 ejercicios (enteros +2,
+     decimales +1, métrico +2, porcentajes +2). Los hallazgos están en `.soluciones/revision-9b/` (no versionado, porque
+     traen respuestas): `hallazgos-bloque-aritmetica.md`; también está ya hecha la revisión del bloque de funciones y
+     estadística (`hallazgos-bloque-funciones-estadistica.md`) y la plantilla del revisor (`revisor-plantilla.md`).
+     Después: bloques 3 y 5-12.
   3. ✅ (reparado el 2026-12-09) **`STATUS.md` estaba estropeado** desde la fase 8B (un reemplazo con `$` en la decisión 20): la decisión 20 está
      cortada, §7, §8 y §9 aparecen dos veces (la primera copia, dentro de §6) y el registro de sesiones (§9) perdió
      las filas de las fases 9, 10 y 9B. Repáralo **antes de nada**: reconstruye la decisión 20 a partir de un commit
@@ -260,11 +263,20 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
    se reescribieron (ejemplos verificados con scripts en el scratchpad) y los 7 specs tienen ya 15-17 ejercicios
    graduados, con los hallazgos del primer revisor aplicados y reinyectados. *Pendiente*: segunda revisión independiente
    del bloque, anotarlo en `docs/contenido/troncal-temas.md` §f y cerrar el bloque. *Por qué se guarda antes*: se
-   agotó el uso de la sesión y no se debe perder el trabajo.
+   agotó el uso de la sesión y no se debe perder el trabajo. *Cerrado el 2026-12-09* con la segunda revisión aplicada.
+27. **2026-12-09 · En la revisión 9B d no se añaden prerrequisitos ni se mueven ejercicios entre temas.** Cuando un
+   tema usa una idea de otro posterior (la «escalera circular» de aritmética: exponentes en divisibilidad, negativos en
+   potencias…), la idea se explica en el propio tema, en lenguaje llano y con un ejemplo, y se enlaza el tema donde se
+   estudia a fondo. *Por qué*: cambiar prerrequisitos o ids rompe el progreso guardado de los usuarios (regla de la v2)
+   y la explicación local basta para que el tema se lea sin saltos.
+28. **2026-12-09 · Los hallazgos de los revisores se guardan en `.soluciones/revision-9b/`.** *Por qué*: el scratchpad
+   puede borrarse y los hallazgos incluyen respuestas de ejercicios, que nunca se versionan.
 
 ## 7. Preguntas abiertas
 
 - Ninguna todavía. (Las ⛔ de la fase 1 se preguntarán al llegar a ellas.)
+- Entorno: `npm run vault:soluciones` sin filtro salta los nodos de IA y cuántica porque faltan las imágenes de Docker
+  `exodus-torch` y `exodus-qiskit` en esta máquina. No bloquea (se verifican por nodo); construirlas cuando se toquen esos nodos.
 
 ## 8. Reportes «creo que esto está mal» pendientes
 
@@ -275,6 +287,7 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
 | Fecha | Qué se hizo | Commit |
 | --- | --- | --- |
 | 2026-12-09 | Arranque tras la pausa: `STATUS.md` reparado (decisión 20 reconstruida, una sola copia de §7-§9, registro rehecho con `git log`); tarea cron recreada; ampliación del 2026-12-09 (calidad de las explicaciones y FASE 9C, demo para el portfolio) en el roadmap | (en curso) |
+| 2026-12-09 | Fase 9B d: bloque 2 (álgebra) reescrito y cerrado con dos revisiones (75 hallazgos de la segunda aplicados); bloque 1 (aritmética): revisión hecha, temas 1-2 reescritos; revisión del bloque de funciones y estadística hecha (sin aplicar) | `59b3c6e`, `f597c5e` y cierre |
 | 2026-11-22 | Fase 9B d: revisión independiente del bloque 4 (geometría, temas 18-22): 18 hallazgos aplicados | `1b34e8d` |
 | 2026-11-21/22 | Fase 9B c: redacción de los 68 temas del troncal (46 de matemáticas, 20 de física, 2 de programación), un commit por tema; `STATUS.md` reparado del primer reemplazo con dólares | `5d2bee7` … `9766bf7` |
 | 2026-11-21 | Decisión del usuario: un nodo por tema, extenso (FASE 9B; la FASE 10 se replanifica por temas). Fase 9B a-b: mapa y plan de 68 nodos de tema; FASE 18 añadida (README y ampliación sencilla de ramas) | `9c9b1b4`, `de20e33`, `c0ce6bb` |
