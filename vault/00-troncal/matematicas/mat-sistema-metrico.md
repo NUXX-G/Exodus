@@ -5,8 +5,8 @@ area: matematicas
 trunk_level: 2
 prerequisites: [mat-decimales, mat-potencias-raices]
 academic_sources:
-  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 7: «Sistemas de medida», secciones 1 (magnitud y Sistema Internacional), 2.1-2.7 (el metro: longitud, superficie, unidades agrarias, volumen y cambios de unidad), 3.1-3.3 (el litro y su relación con el m³) y 4.1-4.2 (el kilogramo). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2007%20Unidades%20medida.pdf"
-  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 5: «Sistemas de medida» (incluido el sistema sexagesimal). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_05_Medida.pdf"
+  - "Suberviola Serrano, P. L. Matemáticas 1.º de ESO (LOMLOE), capítulo 7: «Sistemas de medida», secciones 1 (magnitud y Sistema Internacional), 2.1-2.7 (el metro: longitud, superficie, unidades agrarias, volumen y cambios de unidad), 3.1-3.3 (el litro y su relación con el m³) y 4.1-4.2 (el kilogramo). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2007%20Unidades%20medida.pdf"
+  - "Suberviola Serrano, P. L. Matemáticas 2.º de ESO (LOMLOE), capítulo 5: «Sistemas de medida» (incluido el sistema sexagesimal). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_05_Medida.pdf"
   - "BIPM. The International System of Units (SI Brochure), 9.ª ed., 2019, secciones 2 (unidades básicas) y 3 (prefijos). https://www.bipm.org/en/publications/si-brochure"
 hints:
   - "Concepto: en el sistema métrico cada unidad es 10 veces la siguiente en longitud, capacidad y masa; 100 veces en superficie (son dos dimensiones) y 1000 veces en volumen (tres). Un litro es un decímetro cúbico."
@@ -152,7 +152,7 @@ exercises:
     sig: 12
     prompt: |
       Una pecera mide ${{a}}$ cm por ${{b}}$ cm de base y ${{c}}$ cm de altura. Llena de agua, ¿cuántos kilogramos de agua contiene?
-      ($1$ litro de agua pesa $1$ kg.)
+      ($1$ litro de agua tiene una masa de $1$ kg.)
     variants:
       - values: {"a":"50","b":"30","c":"40"}
         answers: ["sha256:2ee2ac02edba564912f5642299fbfd2fc36a5c6c511fdadcfee1032a927f3bf1","sha256:4675b3252f437b2eeb0319d4e5ec3023ff054a3b2d76fd42b9d509c707e8b639","sha256:0b19c06429319f75626a5d350ef3023969895e325fcf612146713c8336c99215"]
@@ -224,7 +224,7 @@ exercises:
     type: numero
     sig: 12
     prompt: |
-      En un mapa de escala $1 : {{E}}$, dos pueblos están a ${{cm}}$ cm. ¿A qué distancia real están, en km?
+      En un mapa o plano de escala $1 : {{E}}$, dos puntos están a ${{cm}}$ cm. ¿A qué distancia real están, en km?
     variants:
       - values: {"cm":"3{,}5","E":"50\\,000"}
         answers: ["sha256:d6387031b62ad3940e1ad822f5b96365128ecd62a9859fbbbb00da7f9c391061","sha256:e3a60cba24a2a70fc7e897eb24741eda18293c287036d0917e1167b0fb143fb2","sha256:79997f637f560c29af1026afdef45ffa2371123df47d6b2c6d3206daebaaaa76"]
@@ -238,6 +238,43 @@ exercises:
         answers: ["sha256:a896f7ecef113e0e4be2368356b91d487d0e1b5fa72dcc76416b5b2b5802cba4","sha256:dbd1d20567e52918567800497aa21fbd974738d9f279fc40229af668fdccd00b","sha256:ffa7685fcea7f480337084e05d2beec7f1057df7b7b9f6b9da5fdb9a98b61934"]
       - values: {"cm":"2{,}8","E":"75\\,000"}
         answers: ["sha256:50e16c03ab744c9277d4b910543b3e2c4f5b452eea3beddb64a051e69481c256","sha256:9d45042458278d4d505f245f4369d616e94c4422355a9d55c8f69739c66a47b8","sha256:098f977a2386758031691b357dd7db6fc2cd01afa49aa74f6edfd5b9db8a3f2a"]
+  - id: restar-tiempos
+    tier: 2
+    prompt: |
+      Una película dura ${{A}}$ y ya has visto ${{B}}$. ¿Cuánto te queda? Respuesta:
+      `h;min;s` (con minutos y segundos menores que $60$).
+    variants:
+      - values: {"A":"4\\ \\mathrm h\\ 20\\ \\mathrm{min}\\ 15\\ \\mathrm s","B":"1\\ \\mathrm h\\ 35\\ \\mathrm{min}\\ 40\\ \\mathrm s"}
+        answers: ["sha256:cae4606211edbea4a8948f77345db0a84e1b719cb8324756a2ac40704fbd924f"]
+      - values: {"A":"3\\ \\mathrm h\\ 0\\ \\mathrm{min}\\ 0\\ \\mathrm s","B":"1\\ \\mathrm h\\ 12\\ \\mathrm{min}\\ 45\\ \\mathrm s"}
+        answers: ["sha256:ba90554c78a2978f65e75b7c437f34b296e733cca23d6b6b604aaf91641a429c"]
+      - values: {"A":"6\\ \\mathrm h\\ 5\\ \\mathrm{min}\\ 20\\ \\mathrm s","B":"2\\ \\mathrm h\\ 50\\ \\mathrm{min}\\ 35\\ \\mathrm s"}
+        answers: ["sha256:b8ef9da0afcbc356f05158dbb6413444ccdf51414272e999b0c010003583fa23"]
+      - values: {"A":"2\\ \\mathrm h\\ 30\\ \\mathrm{min}\\ 0\\ \\mathrm s","B":"0\\ \\mathrm h\\ 45\\ \\mathrm{min}\\ 50\\ \\mathrm s"}
+        answers: ["sha256:45166c918de784ce69a2a38516b8b423a2223e06d4031cd9062cd0b3f33f232b"]
+      - values: {"A":"8\\ \\mathrm h\\ 0\\ \\mathrm{min}\\ 10\\ \\mathrm s","B":"3\\ \\mathrm h\\ 25\\ \\mathrm{min}\\ 30\\ \\mathrm s"}
+        answers: ["sha256:6bcbf9491edfb024abc009885ae1450fc09291609dd4c807c5abbbb6530986c1"]
+      - values: {"A":"1\\ \\mathrm h\\ 15\\ \\mathrm{min}\\ 5\\ \\mathrm s","B":"0\\ \\mathrm h\\ 59\\ \\mathrm{min}\\ 30\\ \\mathrm s"}
+        answers: ["sha256:a9f3f328edc4657e4dda805c45673b233f828e5a5b8f7b928ec4b9313708f8ac"]
+  - id: area-con-escala
+    tier: 2
+    type: numero
+    sig: 12
+    prompt: |
+      En un plano de escala $1 : {{E}}$, una zona ocupa ${{A}}\ \mathrm{cm}^2$. ¿Cuál es su superficie real, en $\mathrm m^2$?
+    variants:
+      - values: {"A":"15","E":"200"}
+        answers: ["sha256:0d299e8cd23a561ec8a4b704ed8945751613417fb5379418837096b8a03b1f8c","sha256:ac11a4dfe5e7a56901c318fe8211da6f4b8786fbfa9c5e1e0a738a4a90816d47","sha256:f9ea1a0e8e29830e76fec9ff1c29097af368f457a0ac9bcf331f218885433b9d"]
+      - values: {"A":"20","E":"50"}
+        answers: ["sha256:a0e4c1d288fcbf4f947ddf923afc8249f04f4642f83f2d4fc33bcf21504d91cb","sha256:bb1fd99610f7f10445da7aec095c925910db9009f377d39ad0425ad86f69d831","sha256:f2c316553a5508605ca959ad8a0d5527e267a330623736d59d8a446e4ac96590"]
+      - values: {"A":"8","E":"250"}
+        answers: ["sha256:acd4366164afc4d291d1c4f341e6dfd7e38b7fa53856d6898ace1dbca6c357fc","sha256:26a71974c3d115a84906b7b3529b6d685264be7a89a85f8ef3e34c8a7edc2b67","sha256:f5a166979995505452de65ec05f6f8f478e7c9c80bbf914cfd72be081d183f2f"]
+      - values: {"A":"3","E":"1\\,000"}
+        answers: ["sha256:633143129e96d47d94955577e8a670d00d602a87cadfc6008a5854d18956ca9a","sha256:5f9946a2d7013032a0c30ffe83d1ab9823e3e4f3b3ff426cbfb895cc2f9e7e49","sha256:774419ac16371fe21ae9c1a25da1b160ff393c3b9261886d9e6e7df6b82c3af2"]
+      - values: {"A":"7","E":"300"}
+        answers: ["sha256:766119d5643bcc7581d030fb6b00496fe503f715b2f2c0898907297d304fcd0c","sha256:20968129b10e1a1d96b792312fae25fe665b6fa3a7fc273bbf502fb1347acaf3","sha256:c2c2dfea8368b623065dfd6c248396f9b30a9f0e1aca98a4b8e98b5390cf6c1c"]
+      - values: {"A":"45","E":"20"}
+        answers: ["sha256:1be1c1d7ce54ad0b02c91f00b2c91fa69e0757e7c4b065c18a823d56145e096d","sha256:22cc261cf04705b882df775065132f933e498f3f9e5bc93cd4d3c8606cb8a646","sha256:35b4771567e123c9ca10cf8ccfcea5e6569dff0f80d5e61c0528b2d1f5fb4d05"]
   - id: por-que-cien
     tier: 2
     type: desarrollo
@@ -323,24 +360,25 @@ exercises:
 
 Medir es comparar con una unidad: «esta mesa mide $1{,}2$ metros» quiere decir que el metro cabe $1{,}2$ veces en ella. Para que
 las medidas sirvan entre personas y países hacen falta unidades comunes; el **Sistema Internacional** las fija, y el **sistema
-métrico** las organiza de diez en diez, lo que hace que cambiar de unidad sea correr la coma. Este nodo enseña a pasar de unas
-unidades a otras sin errores, también en superficies y volúmenes (donde la mayoría se equivoca), y a trabajar con el tiempo, que
-se cuenta de sesenta en sesenta.
+métrico** las organiza de diez en diez, lo que hace que cambiar de unidad sea correr la coma. Este tema enseña a pasar de unas
+unidades a otras sin errores, también en superficies y volúmenes (donde la mayoría se equivoca, y aquí se demuestra por qué), y a
+trabajar con el tiempo y los ángulos, que se cuentan de sesenta en sesenta.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Distinguir magnitudes y unidades y conocer las unidades básicas del Sistema Internacional y sus prefijos.
-2. Cambiar de unidad en longitud, capacidad y masa.
-3. Cambiar de unidad en superficie y volumen, entendiendo por qué los escalones valen $100$ y $1\,000$.
-4. Relacionar volumen, capacidad y masa del agua ($1\ \mathrm{dm}^3 = 1$ L, que pesa $1$ kg).
-5. Operar con horas, minutos y segundos, y pasar velocidades de km/h a m/s.
-6. Usar escalas de mapas y planos.
+2. Cambiar de unidad en longitud, capacidad y masa, y pasar de forma compleja a incompleja.
+3. Cambiar de unidad en superficie y volumen, **demostrando** por qué los escalones valen $100$ y $1\,000$.
+4. Relacionar volumen, capacidad y masa del agua ($1\ \mathrm{dm}^3 = 1$ L, con una masa de $1$ kg).
+5. Sumar, restar, multiplicar y dividir tiempos y ángulos en el sistema sexagesimal, y pasar velocidades de km/h a m/s.
+6. Usar escalas de mapas y planos, también para calcular superficies.
 
 ## Qué debes dominar antes
 
-[[mat-decimales]] (correr la coma al multiplicar por potencias de $10$) y [[mat-potencias-raices]] (potencias de $10$).
+[[mat-decimales]] (correr la coma al multiplicar por $10$, $100$, $1\,000$…) y [[mat-potencias-raices]] (potencias de $10$, también con
+exponente negativo: $10^{-3} = 0{,}001$).
 
 > [!question] Test de entrada
 > 1. ¿Cuánto es $3{,}45 \cdot 100$?
@@ -362,13 +400,18 @@ Al terminar sabrás:
 > [!practico]
 > Se puede medir lo que se puede comparar con una cantidad fija: la longitud (con una regla), la masa (con una báscula), el
 > tiempo (con un reloj). La belleza o la simpatía no son magnitudes: no hay una «unidad de simpatía». Antes cada región tenía
-> sus varas, palmos y arrobas; el sistema métrico se inventó en Francia en el siglo XVIII para que todo el mundo midiera igual.
+> sus varas, palmos y arrobas; el sistema métrico se inventó en Francia a finales del siglo XVIII para que todo el mundo midiera igual.
 
 Una **magnitud** es una propiedad que se puede medir (longitud, masa, tiempo, temperatura…); una **unidad** es la cantidad de
-referencia con la que se compara (metro, kilogramo, segundo…). El **Sistema Internacional de Unidades** (SI) tiene siete
-unidades básicas: el **metro** (m, longitud), el **kilogramo** (kg, masa), el **segundo** (s, tiempo), el **amperio** (A,
-corriente eléctrica), el **kelvin** (K, temperatura), el **mol** (mol, cantidad de sustancia) y la **candela** (cd, intensidad
-luminosa). Las demás se derivan de ellas (el m² de superficie, el m/s de velocidad…).
+referencia con la que se compara (metro, kilogramo, segundo…). Una **medida** es un número y una unidad: $1{,}2$ m.
+
+El **Sistema Internacional de Unidades** (SI) tiene siete unidades básicas: el **metro** (m, longitud), el **kilogramo** (kg, masa), el
+**segundo** (s, tiempo), el **amperio** (A, intensidad de corriente eléctrica), el **kelvin** (K, temperatura termodinámica), el **mol**
+(mol, cantidad de sustancia) y la **candela** (cd, intensidad luminosa). Las demás se derivan de ellas: el m² de superficie, el m/s de
+velocidad… Desde 2019 las siete se definen fijando el valor exacto de constantes de la naturaleza: por ejemplo, el metro es la
+distancia que recorre la luz en el vacío en $\frac{1}{299\,792\,458}$ de segundo, y el segundo se define con el ritmo al que vibra una radiación
+del átomo de cesio-133. Así, cualquier laboratorio del mundo puede reproducirlas sin depender de un objeto guardado en un museo.
+(La temperatura de la vida diaria se da en grados Celsius: una temperatura en kelvin es la de grados Celsius más $273{,}15$.)
 
 **Prefijos.** Los múltiplos y submúltiplos se forman con prefijos que indican potencias de $10$:
 
@@ -379,6 +422,8 @@ luminosa). Las demás se derivan de ellas (el m² de superficie, el m/s de veloc
 | kilo | k | $10^3$ | | mili | m | $10^{-3}$ |
 | hecto | h | $10^2$ | | micro | µ | $10^{-6}$ |
 | deca | da | $10$ | | nano | n | $10^{-9}$ |
+
+Así, $1$ km $= 10^3$ m $= 1\,000$ m y $1$ mm $= 10^{-3}$ m $= 0{,}001$ m.
 
 ## 3. Longitud, capacidad y masa: escalones de $10$
 
@@ -395,6 +440,10 @@ $$
 La **capacidad** (kL, hL, daL, **L**, dL, cL, mL) y la **masa** (kg, hg, dag, **g**, dg, cg, mg) siguen la misma escalera:
 $750$ mL $= 0{,}75$ L; $2{,}35$ kg $= 2\,350$ g. Además, la **tonelada** es $1\,000$ kg: $2{,}5$ t $= 2\,500$ kg.
 
+**Forma compleja e incompleja.** Una medida con varias unidades, como $3$ km $6$ hm $25$ m, está en **forma compleja**; pasarla a una sola
+unidad es escribirla en **forma incompleja**: $3$ km $= 3\,000$ m, $6$ hm $= 600$ m, así que $3$ km $6$ hm $25$ m $= 3\,625$ m $= 3{,}625$ km. Al revés,
+$3{,}625$ km se lee cifra a cifra en la escalera: $3$ km, $6$ hm, $2$ dam, $5$ m.
+
 ## 4. Superficie: escalones de $100$
 
 > [!practico]
@@ -406,10 +455,12 @@ $$
 \mathrm{km}^2 \xrightarrow{\times100} \mathrm{hm}^2 \xrightarrow{\times100} \mathrm{dam}^2 \xrightarrow{\times100} \mathrm m^2 \xrightarrow{\times100} \mathrm{dm}^2 \xrightarrow{\times100} \mathrm{cm}^2 \xrightarrow{\times100} \mathrm{mm}^2
 $$
 
-En la práctica, cada escalón corre la coma **dos** lugares: $2{,}4\ \mathrm m^2 = 24\,000\ \mathrm{cm}^2$ (dos escalones, $\times 10\,000$).
+En la práctica, cada escalón corre la coma **dos** lugares: $2{,}4\ \mathrm m^2 = 24\,000\ \mathrm{cm}^2$ (dos escalones, $\times 10\,000$);
+$0{,}35\ \mathrm{km}^2 = 350\,000\ \mathrm m^2$ (tres escalones, $\times 1\,000\,000$).
 
-**Unidades agrarias.** Para terrenos se usan la **hectárea** ($1$ ha $= 1\ \mathrm{hm}^2 = 10\,000\ \mathrm m^2$, aproximadamente un campo y
-medio de fútbol), el **área** ($1$ a $= 1\ \mathrm{dam}^2 = 100\ \mathrm m^2$) y la **centiárea** ($1$ ca $= 1\ \mathrm m^2$).
+**Unidades agrarias.** Para terrenos se usan la **hectárea** ($1$ ha $= 1\ \mathrm{hm}^2 = 10\,000\ \mathrm m^2$), el **área** ($1$ a $= 1\ \mathrm{dam}^2 = 100\ \mathrm m^2$)
+y la **centiárea** ($1$ ca $= 1\ \mathrm m^2$). Para hacerse una idea: un campo de fútbol de $105 \times 68$ m tiene $7\,140\ \mathrm m^2$, así que una
+hectárea es aproximadamente $1{,}4$ campos ($10\,000 : 7\,140 \approx 1{,}40$).
 
 ## 5. Volumen: escalones de $1\,000$, y su relación con la capacidad
 
@@ -422,16 +473,18 @@ $$
 $$
 
 Cada escalón corre la coma **tres** lugares. **Relación con la capacidad:** $1\ \mathrm{dm}^3 = 1$ L, luego $1\ \mathrm m^3 = 1\,000$ L y
-$1\ \mathrm{cm}^3 = 1$ mL. Para el agua, además, $1$ L pesa (casi exactamente) $1$ kg.
+$1\ \mathrm{cm}^3 = 1$ mL. *Ejemplo:* $0{,}045\ \mathrm m^3 = 45\ \mathrm{dm}^3 = 45$ L. Para el agua, además, $1$ L tiene una masa de casi exactamente $1$ kg
+(a $4$ °C, $0{,}999\,97$ kg; para los cálculos se toma $1$ kg).
 
-**Ejemplo resuelto 1.** Un acuario de $60$ cm $\times$ $30$ cm $\times$ $40$ cm tiene un volumen de $72\,000\ \mathrm{cm}^3 = 72\ \mathrm{dm}^3 = 72$ L, y
-lleno de agua pesa unos $72$ kg (más el cristal). *Atajo:* pasar las medidas a dm antes de multiplicar ($6 \cdot 3 \cdot 4 = 72$ dm³).
+*Ejemplo resuelto 1.* Un acuario de $60$ cm $\times$ $30$ cm $\times$ $40$ cm tiene un volumen de $72\,000\ \mathrm{cm}^3 = 72\ \mathrm{dm}^3 = 72$ L, y
+lleno de agua, unos $72$ kg de agua. *Atajo:* pasar las medidas a dm antes de multiplicar ($6 \cdot 3 \cdot 4 = 72$ dm³).
 
 > [!formal] Con rigor: por qué el factor se eleva a la dimensión
-> Si una unidad de longitud $u$ equivale a $k$ unidades $v$ ($u = k\,v$), un cuadrado de lado $u$ tiene área $u^2 = (kv)^2 = k^2v^2$ y un
-> cubo de arista $u$ tiene volumen $u^3 = k^3v^3$. Con $k = 10$ salen los factores $100$ y $1\,000$; con $k = 100$ (de m a cm), $10^4$ y
-> $10^6$. Es la misma razón por la que, en una semejanza de razón $k$, las áreas se multiplican por $k^2$ y los volúmenes por $k^3$
-> ([[mat-semejanza-tales]]). $\blacksquare$
+> Si una unidad de longitud $u$ equivale a $k$ unidades $v$ ($u = k\,v$), un cuadrado de lado $u$ se divide en $k$ filas de $k$ cuadrados de lado
+> $v$: su área es $u^2 = k^2 v^2$. Un cubo de arista $u$ se divide en $k$ capas de $k \cdot k$ cubitos: $u^3 = k^3 v^3$. Con $k = 10$ salen los factores $100$
+> y $1\,000$; con $k = 100$ (de m a cm), $10^4$ y $10^6$. Para cualquier figura, no solo cuadrados y cubos, vale lo mismo, porque el área y el
+> volumen se calculan sumando cuadraditos y cubitos cada vez más pequeños. Es la misma razón por la que, en una semejanza de razón $k$, las
+> áreas se multiplican por $k^2$ y los volúmenes por $k^3$ ([[mat-semejanza-tales]]). $\blacksquare$
 
 ## 6. El tiempo y los ángulos: el sistema sexagesimal
 
@@ -439,13 +492,35 @@ lleno de agua pesa unos $72$ kg (más el cristal). *Atajo:* pasar las medidas a 
 > El reloj no es decimal: $60$ segundos hacen un minuto y $60$ minutos una hora (herencia de los babilonios, que contaban de $60$
 > en $60$). Por eso $2{,}5$ horas no son $2$ horas y $50$ minutos, sino $2$ horas y $30$ minutos: el «$0{,}5$» es media hora.
 
-$1$ h $= 60$ min $= 3\,600$ s. Para pasar **horas decimales** a horas, minutos y segundos, se multiplica la parte decimal por $60$ (minutos),
-y la parte decimal de los minutos otra vez por $60$ (segundos): $2{,}75$ h $= 2$ h y $0{,}75 \cdot 60 = 45$ min. Al **sumar tiempos** se suman
-segundos con segundos y minutos con minutos, y cada $60$ se lleva una unidad a la siguiente: $1$ h $50$ min $+ 25$ min $= 1$ h $75$ min
-$= 2$ h $15$ min. Los ángulos usan el mismo sistema: $1° = 60'$ (minutos) y $1' = 60''$ (segundos).
+$1$ h $= 60$ min $= 3\,600$ s. Los ángulos usan el mismo sistema: $1°$ (grado) $= 60'$ (minutos) y $1' = 60''$ (segundos).
 
-**Velocidades.** Para pasar de km/h a m/s se multiplica por $\frac{1\,000}{3\,600} = \frac{5}{18}$ (o se divide entre $3{,}6$):
-$72$ km/h $= 72 \cdot \frac{5}{18} = 20$ m/s.
+**De decimal a sexagesimal.** Se multiplica la parte decimal por $60$ (minutos), y la parte decimal de los minutos otra vez por $60$
+(segundos): $2{,}75$ h $= 2$ h y $0{,}75 \cdot 60 = 45$ min. Con ángulos: $35{,}42° = 35°$ y $0{,}42 \cdot 60 = 25{,}2'$, es decir, $25'$ y $0{,}2 \cdot 60 = 12''$:
+$35{,}42° = 35°\,25'\,12''$.
+
+**De sexagesimal a decimal.** Cada minuto es $\frac{1}{60}$ de hora y cada segundo $\frac{1}{3\,600}$:
+$3$ h $12$ min $36$ s $= 3 + \frac{12}{60} + \frac{36}{3\,600} = 3 + 0{,}2 + 0{,}01 = 3{,}21$ h.
+
+**Sumar y restar.** Se opera columna a columna (segundos con segundos, minutos con minutos). Al sumar, cada $60$ se lleva una unidad a
+la columna siguiente: $1$ h $50$ min $+ 25$ min $= 1$ h $75$ min $= 2$ h $15$ min. Al restar, si arriba hay menos, se **pide prestada** una unidad
+de la columna siguiente, que vale $60$ en esta:
+
+| | h | min | s |
+| --- | ---: | ---: | ---: |
+| | $5$ | $10$ | $0$ |
+| $-$ | $2$ | $45$ | $30$ |
+
+Como $0 < 30$, se pasa $1$ min a $60$ s: $5$ h $9$ min $60$ s. Como $9 < 45$, se pasa $1$ h a $60$ min: $4$ h $69$ min $60$ s. Ahora,
+$60 - 30 = 30$ s, $69 - 45 = 24$ min y $4 - 2 = 2$ h: **$2$ h $24$ min $30$ s**. Comprobación: $2$ h $24$ min $30$ s $+ 2$ h $45$ min $30$ s $= 4$ h $69$ min $60$ s
+$= 5$ h $10$ min ✓.
+
+**Multiplicar y dividir por un número.** Se multiplica cada columna y después se pasan los excesos de $60$:
+$3 \cdot (1\ \mathrm h\ 25\ \mathrm{min}\ 50\ \mathrm s) = 3$ h $75$ min $150$ s $= 3$ h $77$ min $30$ s $= 4$ h $17$ min $30$ s. Para dividir, se empieza por la
+unidad mayor y lo que sobra se pasa a la siguiente multiplicado por $60$: $(5\ \mathrm h\ 20\ \mathrm{min}) : 4$: $5 : 4 = 1$ h y sobra $1$ h $= 60$ min,
+que con los $20$ son $80$ min; $80 : 4 = 20$ min. Resultado: $1$ h $20$ min.
+
+**Velocidades.** Para pasar de km/h a m/s se multiplica por $\frac{1\,000}{3\,600} = \frac{5}{18}$ (o se divide entre $3{,}6$), porque $1$ km $= 1\,000$ m y
+$1$ h $= 3\,600$ s: $72$ km/h $= 72 \cdot \frac{5}{18} = 20$ m/s.
 
 ## 7. Escalas
 
@@ -454,22 +529,28 @@ $72$ km/h $= 72 \cdot \frac{5}{18} = 20$ m/s.
 > Para saber una distancia real se mide en el mapa, se multiplica por el número de la escala y se pasa a la unidad cómoda.
 
 En una escala $1 : E$, una longitud $d$ en el plano corresponde a $d \cdot E$ en la realidad (con la misma unidad). *Ejemplo:* $3$ cm en un
-mapa $1 : 50\,000$ son $150\,000$ cm $= 1{,}5$ km. Las superficies reales, en cambio, son las del plano multiplicadas por $E^2$ (sección 5).
+mapa $1 : 50\,000$ son $150\,000$ cm $= 1{,}5$ km.
+
+**Superficies a escala.** Las superficies reales son las del plano multiplicadas por $E^2$, no por $E$: cada uno de los dos lados se multiplica
+por $E$ (sección 5). *Ejemplo:* en un plano $1 : 100$, una habitación de $6\ \mathrm{cm}^2$ ocupa en realidad $6 \cdot 100^2 = 60\,000\ \mathrm{cm}^2 = 6\ \mathrm m^2$.
+Comprobación con lados: si en el plano mide $2$ cm por $3$ cm, en la realidad mide $2$ m por $3$ m, $6\ \mathrm m^2$ ✓.
 
 ## 8. Errores típicos
 
 - Usar escalones de $10$ en superficie o volumen ($1\ \mathrm m^2 \neq 100\ \mathrm{cm}^2$).
 - Confundir capacidad y volumen sin pasar por $1\ \mathrm{dm}^3 = 1$ L.
 - Leer $2{,}5$ h como $2$ h $50$ min.
+- Al restar tiempos, pedir prestadas $10$ unidades en vez de $60$.
+- Multiplicar una superficie del plano por $E$ en vez de por $E^2$.
 - Mezclar unidades en una misma operación (sumar metros con centímetros sin convertir).
 - Olvidar la unidad en la respuesta, o dar un número absurdo sin comprobarlo (una piscina de $3$ litros).
 
 ## 9. Resumen
 
-- Magnitud y unidad; siete unidades básicas del SI; prefijos de giga a nano.
-- Longitud, capacidad y masa: escalones de $10$; superficie: de $100$; volumen: de $1\,000$.
+- Magnitud y unidad; siete unidades básicas del SI, definidas con constantes de la naturaleza; prefijos de giga a nano.
+- Longitud, capacidad y masa: escalones de $10$; superficie: de $100$; volumen: de $1\,000$ (el factor se eleva a la dimensión).
 - $1$ ha $= 10\,000\ \mathrm m^2$; $1\ \mathrm{dm}^3 = 1$ L; $1\ \mathrm{cm}^3 = 1$ mL; $1$ L de agua $\approx 1$ kg; $1$ t $= 1\,000$ kg.
-- Tiempo de $60$ en $60$; km/h $\times \frac{5}{18}$ = m/s.
+- Tiempo y ángulos de $60$ en $60$: pasar a decimal y al revés, sumar llevando, restar pidiendo $60$; km/h $\times \frac{5}{18}$ = m/s.
 - Escala $1 : E$: longitudes por $E$, áreas por $E^2$.
 
 ## Repaso: lo que debe quedarte dentro de un mes
@@ -477,8 +558,8 @@ mapa $1 : 50\,000$ son $150\,000$ cm $= 1{,}5$ km. Las superficies reales, en ca
 1. La escalera de unidades y cuántos lugares se corre la coma en cada tipo de magnitud.
 2. Por qué en superficie el escalón vale $100$.
 3. La relación litro-decímetro cúbico-kilogramo de agua.
-4. Cómo se pasan horas decimales a horas y minutos.
-5. Cómo se usa una escala.
+4. Cómo se pasan horas decimales a horas y minutos, y cómo se restan tiempos.
+5. Cómo se usa una escala, para longitudes y para áreas.
 
 ## Siguiente
 

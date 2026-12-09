@@ -5,8 +5,8 @@ area: matematicas
 trunk_level: 2
 prerequisites: [mat-fracciones]
 academic_sources:
-  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 6: «Expresiones decimales», secciones 1.1-1.8 (expresiones decimales, conversión a fracción, recta, suma, resta, producto y división), 2.1-2.3 (periódicos puros y mixtos, fracción generatriz, operaciones) y 3.1-3.2 (aproximaciones, truncamientos y redondeos). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2006%20Decimales.pdf"
-  - "Matemáticas 3.º de ESO (LOMLOE), capítulo 1: «Números racionales» (expresión decimal de un racional y fracción generatriz). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/01%20Racionales%203.pdf"
+  - "Cuchillo, E. Matemáticas 1.º de ESO (LOMLOE), capítulo 6: «Expresiones decimales», secciones 1.1-1.8 (expresiones decimales, conversión a fracción, recta, suma, resta, producto y división), 2.1-2.3 (periódicos puros y mixtos, fracción generatriz, operaciones) y 3.1-3.2 (aproximaciones, truncamientos y redondeos). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2006%20Decimales.pdf"
+  - "Moya, P. Matemáticas 3.º de ESO (LOMLOE), capítulo 1: «Números racionales» (expresión decimal de un racional y fracción generatriz). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/01%20Racionales%203.pdf"
 hints:
   - "Concepto: un decimal es una fracción con denominador potencia de 10. Al dividir numerador entre denominador, o la división termina (decimal exacto) o los restos se repiten y aparece un periodo (decimal periódico)."
   - "Herramienta: para la generatriz, llama x al número, multiplícalo por la potencia de 10 que corre la coma hasta el final del primer periodo y por la que la corre hasta su principio, y resta: el periodo desaparece. Para la cifra lejana de un periódico, calcula el periodo y el resto de dividir la posición entre su longitud."
@@ -155,8 +155,8 @@ exercises:
         answers: ["sha256:47ba35745effadff9e578cbc46df1652bbf082998fb90393de64b5c1f5bd1fa6"]
       - values: {"e":"1","a":"2","p":"7"}
         answers: ["sha256:1f2dcfac29419a0e017f47a7117d0da40f8f126ee66e1e6c29ae8cd3b4b3dc44"]
-      - values: {"e":"0","a":"45","p":"9"}
-        answers: ["sha256:403388bfd823de592a1a86853a7c919cdd3257515bdad33ba2f4f875138c2508"]
+      - values: {"e":"0","a":"45","p":"6"}
+        answers: ["sha256:cb7cbe84e86e61f443c4523b0cc7263ec5a0f7b836fc7e3e8adf001caa48494a"]
       - values: {"e":"3","a":"1","p":"36"}
         answers: ["sha256:904fa7759560bff56c3a8fb5029b22d3b7a4cf6b53038119fd047167457a4a32"]
   - id: longitud-del-periodo
@@ -183,14 +183,14 @@ exercises:
     prompt: |
       Trunca y redondea ${{s}}$ a ${{k}}$ cifras decimales. Respuesta: `truncado;redondeado` (con punto decimal).
     variants:
-      - values: {"s":"2{,}71828","k":3}
-        answers: ["sha256:0f980801cdc63aa1cf595dbbf7ae8d667d9a8ce5cf8380fcbe6172fb4e1b2376"]
-      - values: {"s":"0{,}4545","k":2}
-        answers: ["sha256:89e845196b5ad913515ed065c1c584d82ff0316664946d442ef03a8e41375cf6"]
+      - values: {"s":"2{,}71828","k":2}
+        answers: ["sha256:0c617f6e6c09901315e3844e1650158773db4e1a9b42f01b1d05c75687bf27cd"]
+      - values: {"s":"0{,}4545","k":3}
+        answers: ["sha256:ac4db3f869e0a90b71145185ae877a4180caa2daa04c58f0d731e4e16f61863c"]
       - values: {"s":"9{,}99961","k":3}
-        answers: ["sha256:314a2baa0cd64546f618ac00e41d02018ffcdc84f438ce7377278a0ebf019a73"]
-      - values: {"s":"1{,}41421","k":1}
-        answers: ["sha256:68612e65e6ad788f04156e50938c714a1be396b7572f68f79a2a43b7f0190547"]
+        answers: ["sha256:314a2baa0cd64546f618ac00e41d02018ffcdc84f438ce7377278a0ebf019a73","sha256:b88bede232ce9ed2a0bed6cb3a9b77a5abe4f36b8e57acc655f630f70f9e6735"]
+      - values: {"s":"1{,}61803","k":2}
+        answers: ["sha256:ed854da378dfbb2c5cdd90c5fde8d9e66365d650e62f086343da50562d04e9dd"]
       - values: {"s":"0{,}06149","k":2}
         answers: ["sha256:aec895edc5f5145d5c12ef3be9342e942e74b47983c5e1e91ca2afa29a91a091"]
       - values: {"s":"12{,}34567","k":4}
@@ -251,6 +251,24 @@ exercises:
         answers: ["sha256:828daaf6aec433c52f3886f6994838da752a27d2ec42f311b7afd02a08bbc9ee","sha256:270bc5636b3939064134d537b9b6e5ed81162c4becd5df9456dc9222c831fce4","sha256:c0a5a46c08e2d01b734700426fce77ec9b8bcb0e32b1cab8de8553c54d7a7298"]
       - values: {"a":4,"b":41,"n":25}
         answers: ["sha256:f8bb301f751da86993380f11fa7729aacb7450e9a30994b47360ac620aae5f60","sha256:21b3db6989edbe31412828949c099d1b1be6b662e461684646be2013de4b9fcb","sha256:f4ac27cd0327eeb990eddc01b6bebb2f3856caa607769a17468a2ba4032f3763"]
+  - id: periodo-de-una-fraccion
+    tier: 2
+    prompt: |
+      Haz la división larga de ${{a}} : {{b}}$ hasta que se repita un resto. ¿Cuál es el periodo del decimal? Escribe sus cifras seguidas, sin
+      coma (por ejemplo, para $0{,}1\overline{36}$ escribe `36`).
+    variants:
+      - values: {"a":3,"b":7}
+        answers: ["sha256:e2414378f6af0ee765b652740b9114155fd466fce3da423ecd32b42c90b298dc"]
+      - values: {"a":5,"b":11}
+        answers: ["sha256:811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"]
+      - values: {"a":1,"b":13}
+        answers: ["sha256:755bdbbad36e55601af67676e97d80fe009261fe64c85df5389bcb227ee378ed"]
+      - values: {"a":7,"b":12}
+        answers: ["sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"]
+      - values: {"a":5,"b":27}
+        answers: ["sha256:61a229bae1e90331edd986b6bbbe617f7035de88a5bf7c018c3add6c762a6e8d"]
+      - values: {"a":13,"b":18}
+        answers: ["sha256:d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"]
   - id: cero-nueve-periodico
     tier: 2
     type: desarrollo
@@ -341,7 +359,7 @@ exercises:
 # Expresiones decimales: posiciones, operaciones, decimales periódicos, fracción generatriz y redondeo
 
 Los precios ($2{,}35$ €), las medidas ($1{,}72$ m), las notas ($7{,}5$) y casi todo lo que sale de una calculadora son **números
-decimales**. Son otra forma de escribir fracciones: $0{,}75 = \frac34$. Este nodo explica cómo se leen, cómo se opera con ellos (y
+decimales**. Son otra forma de escribir fracciones: $0{,}75 = \frac34$. Este tema explica cómo se leen, cómo se opera con ellos (y
 dónde poner la coma), por qué algunas fracciones dan decimales que nunca terminan ($\frac13 = 0{,}333\ldots$) y cómo se vuelve de
 esos decimales infinitos a la fracción. Termina con el redondeo, imprescindible para dar resultados con sentido.
 
@@ -350,14 +368,15 @@ esos decimales infinitos a la fracción. Termina con el redondeo, imprescindible
 Al terminar sabrás:
 
 1. Leer decimales por posiciones (décimas, centésimas, milésimas…) y compararlos.
-2. Pasar de decimal exacto a fracción y de fracción a decimal, y saber de antemano si será exacto o periódico.
-3. Sumar, restar, multiplicar y dividir decimales colocando bien la coma.
-4. Hallar la fracción generatriz de un decimal periódico puro o mixto.
-5. Truncar y redondear, y estimar el error que se comete.
+2. Pasar de decimal exacto a fracción y de fracción a decimal, y **demostrar** cuándo será exacto, periódico puro o periódico mixto.
+3. Sumar, restar, multiplicar y dividir decimales colocando bien la coma, incluida la división larga con decimales.
+4. Hallar la fracción generatriz de un decimal periódico puro o mixto, y la cifra que ocupa una posición lejana.
+5. Truncar y redondear, y acotar el error que se comete.
 
 ## Qué debes dominar antes
 
-[[mat-fracciones]] (equivalencia, simplificación) y la división entera de [[mat-sistema-decimal-operaciones]].
+[[mat-fracciones]] (equivalencia, simplificación) y la división entera de [[mat-sistema-decimal-operaciones]]. Algunas fórmulas se
+escriben con potencias de $10$; se recuerda en cada sitio lo que significan ([[mat-potencias-raices]]).
 
 > [!question] Test de entrada
 > 1. ¿Cuánto es $\frac{3}{10}$ escrito como decimal?
@@ -368,8 +387,7 @@ Al terminar sabrás:
 
 ## 1. Para qué sirve
 
-- **Dinero y medidas**: todos los precios y casi todas las medidas son decimales; un error con la coma multiplica o divide por
-  $10$.
+- **Dinero y medidas**: todos los precios y casi todas las medidas son decimales; un error con la coma multiplica o divide por $10$.
 - **Calculadoras y ordenadores**: muestran decimales, y saber si un resultado es exacto o un redondeo evita errores. Los
   ordenadores tampoco guardan exactamente $0{,}1$ ([[prog-pensamiento-computacional]]).
 - **Ciencias**: los datos experimentales se dan con un número de decimales que indica su precisión ([[fis-magnitudes-medida]]).
@@ -381,14 +399,19 @@ Al terminar sabrás:
 > después de la coma vale **diez veces menos** que la anterior, igual que hacia la izquierda cada posición valía diez veces
 > más. Las décimas, centésimas y milésimas son las «monedas pequeñas» del sistema decimal.
 
-Las posiciones a la derecha de la coma son las **décimas** ($\frac1{10}$), **centésimas** ($\frac1{100}$), **milésimas** ($\frac1{1000}$),
-diezmilésimas… En $3{,}725$: $3$ unidades, $7$ décimas, $2$ centésimas y $5$ milésimas, es decir $3 + \frac7{10} + \frac2{100} + \frac5{1000}$.
+Las posiciones a la derecha de la coma son las **décimas** ($\frac1{10}$), **centésimas** ($\frac1{100}$), **milésimas** ($\frac1{1\,000}$),
+diezmilésimas… En $3{,}725$ hay $3$ unidades, $7$ décimas, $2$ centésimas y $5$ milésimas:
+$$
+3{,}725 = 3 + \frac{7}{10} + \frac{2}{100} + \frac{5}{1\,000} = \frac{3\,725}{1\,000} .
+$$
+**Definición.** Un **decimal exacto** (con un número finito de cifras tras la coma) es una fracción cuyo denominador es $10$, $100$, $1\,000$…
+(un $1$ seguido de tantos ceros como cifras decimales; con potencias, $10^k$): el número sin coma entre esa unidad.
 
-**Comparar**: se comparan primero las partes enteras y después cifra a cifra; añadir ceros a la derecha no cambia el número
-($0{,}5 = 0{,}50$), así que $0{,}5 > 0{,}45$ aunque $45 > 5$.
+**Decimal exacto → fracción**: se escribe así y se simplifica: $0{,}35 = \frac{35}{100} = \frac{7}{20}$.
 
-**Decimal exacto → fracción**: el número sin coma entre la potencia de $10$ que indica la última cifra, y se simplifica:
-$0{,}35 = \frac{35}{100} = \frac{7}{20}$.
+**Comparar.** Añadir ceros a la derecha no cambia el número: $0{,}5 = \frac{5}{10} = \frac{50}{100} = 0{,}50$ (fracciones equivalentes). Así que, con el
+mismo número de cifras decimales, se comparan como enteros: $0{,}5 = 0{,}50 > 0{,}45$, aunque $45 > 5$. En la práctica: primero la parte
+entera y después cifra a cifra, de izquierda a derecha.
 
 **En la recta**: se divide cada unidad en $10$ (décimas) y cada décima en $10$ (centésimas), como en una regla con milímetros.
 
@@ -399,35 +422,69 @@ $0{,}35 = \frac{35}{100} = \frac{7}{20}$.
 > se puede olvidar la coma, multiplicar como enteros y al final contar cuántas cifras decimales había entre los dos.
 
 - **Suma y resta**: se alinean las comas (completando con ceros) y se opera como con enteros: $2{,}4 + 0{,}75 = 2{,}40 + 0{,}75 = 3{,}15$.
+  *Por qué:* son $240$ centésimas más $75$ centésimas.
 - **Producto**: se multiplica sin comas y el resultado lleva tantas cifras decimales como los dos factores juntos:
   $1{,}2 \cdot 0{,}35$: $12 \cdot 35 = 420$, con $1 + 2 = 3$ cifras decimales, $0{,}420 = 0{,}42$.
 - **Multiplicar o dividir por $10, 100, 1\,000$**: la coma se corre a la derecha o a la izquierda tantos lugares como ceros.
-- **División**: si el divisor tiene decimales, se multiplican dividendo y divisor por la misma potencia de $10$ hasta que el
-  divisor sea entero (el cociente no cambia, como en las fracciones equivalentes): $7{,}5 : 0{,}25 = 750 : 25 = 30$.
+- **División**: si el divisor tiene decimales, se multiplican dividendo y divisor por $10$, $100$… hasta que el divisor sea entero
+  (el cociente no cambia, como en las fracciones equivalentes): $7{,}5 : 0{,}25 = 750 : 25 = 30$.
 
-> [!formal] Con rigor: por qué funciona la regla del producto
-> $1{,}2 = \frac{12}{10}$ y $0{,}35 = \frac{35}{100}$, así que $1{,}2 \cdot 0{,}35 = \frac{12 \cdot 35}{10 \cdot 100} = \frac{420}{1000} = 0{,}420$. El número de cifras
-> decimales del producto es el exponente de la potencia de $10$ del denominador, que es la suma de los exponentes de los dos
-> factores. Del mismo modo, en la división, $\frac{7{,}5}{0{,}25} = \frac{7{,}5 \cdot 100}{0{,}25 \cdot 100}$ porque multiplicar arriba y abajo por lo mismo
-> da una fracción equivalente. $\blacksquare$
+> [!formal] Con rigor: por qué funcionan las reglas del producto y de la división
+> $1{,}2 = \frac{12}{10}$ y $0{,}35 = \frac{35}{100}$, así que $1{,}2 \cdot 0{,}35 = \frac{12 \cdot 35}{10 \cdot 100} = \frac{420}{1\,000} = 0{,}420$. El número de ceros del
+> denominador del producto (las cifras decimales) es la suma de los de los dos factores, porque $10 \cdot 100 = 1\,000$. En la división,
+> $\frac{7{,}5}{0{,}25} = \frac{7{,}5 \cdot 100}{0{,}25 \cdot 100} = \frac{750}{25}$, porque multiplicar dividendo y divisor por lo mismo no cambia el cociente. $\blacksquare$
+
+**División larga con decimales.** Cuando la división de enteros no es exacta, se puede seguir: se pone la coma en el cociente, se
+añade un cero al resto y se sigue dividiendo. *Ejemplo:* $5 : 7$. $5 : 7 = 0$, resto $5$; coma. $50 : 7 = 7$, resto $1$; $10 : 7 = 1$, resto $3$;
+$30 : 7 = 4$, resto $2$; $20 : 7 = 2$, resto $6$; $60 : 7 = 8$, resto $4$; $40 : 7 = 5$, resto $5$. El resto $5$ ya salió al principio: desde aquí todo se
+repite. Por tanto $\frac57 = 0{,}714285\,714285\ldots$
 
 ## 4. De fracción a decimal: exactos y periódicos
 
 > [!practico]
 > Si repartes $3$ pizzas entre $8$ personas, la división termina: $0{,}375$ por persona. Si repartes $1$ entre $3$, nunca termina:
-> $0{,}333\ldots$ Y no es casualidad: al hacer la división, los restos solo pueden ser $0, 1, 2$; si nunca sale $0$, tarde o temprano
-> se repite uno, y desde ahí las cifras se repiten para siempre.
+> $0{,}333\ldots$ Y no es casualidad: al dividir entre $3$, los restos solo pueden ser $0$, $1$ o $2$; si nunca sale $0$, tarde o temprano
+> se repite uno, y desde ahí las cifras se repiten para siempre, como en $\frac57$.
 
-Para pasar una fracción a decimal se divide el numerador entre el denominador: $\frac38 = 0{,}375$ (**decimal exacto**); $\frac13 = 0{,}333\ldots = 0{,}\overline{3}$
-(**periódico puro**: el periodo empieza justo tras la coma); $\frac16 = 0{,}1666\ldots = 0{,}1\overline{6}$ (**periódico mixto**: hay un
-**anteperiodo**, $1$, antes del periodo).
+Para pasar una fracción a decimal se divide el numerador entre el denominador. Hay tres resultados posibles:
 
-**Saber el tipo sin dividir.** Se simplifica la fracción. Si el denominador solo tiene los factores primos $2$ y $5$, el decimal es
-**exacto** (porque se puede convertir en una potencia de $10$: $\frac38 = \frac{375}{1000}$). Si tiene algún otro primo ($3$, $7$, $11$…), es
-**periódico**. Por eso $\frac{7}{20}$ es exacto ($20 = 2^2 \cdot 5$) y $\frac{5}{12}$ es periódico ($12 = 2^2 \cdot 3$).
+- **Decimal exacto**: la división termina. $\frac38 = 0{,}375$.
+- **Periódico puro**: un grupo de cifras, el **periodo**, se repite desde justo después de la coma: $\frac13 = 0{,}333\ldots = 0{,}\overline{3}$;
+  $\frac57 = 0{,}\overline{714285}$ (la raya encima marca el periodo).
+- **Periódico mixto**: antes del periodo hay cifras que no se repiten, el **anteperiodo**: $\frac16 = 0{,}1666\ldots = 0{,}1\overline{6}$.
 
-**La longitud del periodo** de $\frac1n$ es como mucho $n - 1$ (hay $n - 1$ restos posibles distintos de $0$): $\frac17 = 0{,}\overline{142857}$
-tiene periodo de $6$ cifras.
+**Saber el tipo sin dividir.** Se simplifica la fracción hasta la irreducible y se mira su denominador $b$:
+
+1. Si $b$ solo tiene los factores primos $2$ y $5$, el decimal es **exacto**. ($\frac{7}{20}$: $20 = 2 \cdot 2 \cdot 5$.)
+2. Si $b$ no tiene ni el $2$ ni el $5$, es **periódico puro**. ($\frac{5}{7}$, $\frac{4}{11}$.)
+3. Si $b$ tiene algún $2$ o $5$ y además otros primos, es **periódico mixto**. ($\frac{5}{12}$: $12 = 2 \cdot 2 \cdot 3$; $\frac{1}{6}$.)
+
+> [!formal] Con rigor: demostración del criterio
+> Sea $\frac ab$ irreducible ($\operatorname{mcd}(a, b) = 1$) y positiva.
+>
+> **Exacto si y solo si $b$ solo tiene doses y cincos.** Si $b = 2^i \cdot 5^j$ (con $i$ doses y $j$ cincos), multiplicando arriba y abajo por los
+> doses o cincos que falten para igualar los dos exponentes, el denominador se convierte en $10 \cdot 10 \cdots 10$: por ejemplo
+> $\frac38 = \frac{3 \cdot 125}{8 \cdot 125} = \frac{375}{1\,000}$. Recíprocamente, si $\frac ab = \frac{N}{10^k}$ (un decimal exacto), entonces $a \cdot 10^k = N \cdot b$, así
+> que $b$ divide a $a \cdot 10^k$. Como $b$ no comparte primos con $a$, por la unicidad de la factorización ([[mat-divisibilidad]]) todos los
+> primos de $b$ están en $10^k = 2^k \cdot 5^k$: solo pueden ser $2$ y $5$.
+>
+> **Si no es exacto, es periódico.** En la división larga, cada resto es menor que $b$ y distinto de $0$: hay como mucho $b - 1$ valores
+> posibles, así que en como mucho $b - 1$ pasos alguno se repite. Cada resto decide el siguiente (se le añade un cero y se divide), así que
+> desde la primera repetición todo se repite: cifras y restos. El periodo tiene como mucho $b - 1$ cifras.
+>
+> **Puro si $b$ no tiene ni $2$ ni $5$.** Si $b$ no comparte primos con $10$, dos restos distintos $r \neq r'$ no pueden dar el mismo resto
+> siguiente: si $10r$ y $10r'$ dejaran el mismo resto al dividir entre $b$, $b$ dividiría a $10(r - r')$ (suponiendo $r > r'$), luego a $r - r'$, que es
+> menor que $b$ y no es $0$: imposible. Así, cada resto tiene un único «anterior» posible, y el primer resto que se repite tiene que ser el
+> primero de todos: el periodo empieza justo tras la coma. Si $b$ tiene doses o cincos y otros primos, multiplicar por $10$ unas
+> cuantas veces quita los doses y cincos del denominador y deja una fracción con periodo puro: esas primeras cifras forman el
+> anteperiodo. $\blacksquare$
+
+**La longitud del periodo** de $\frac ab$ es, por lo anterior, como mucho $b - 1$: $\frac17 = 0{,}\overline{142857}$ tiene periodo de $6$ cifras, el máximo
+posible.
+
+**Una cifra lejana.** Como el periodo se repite, la cifra que ocupa una posición muy lejana se calcula con la división entera. *Ejemplo:*
+¿qué cifra ocupa el lugar $45$ tras la coma en $\frac{5}{13} = 0{,}\overline{384615}$? El periodo tiene $6$ cifras y es puro; $45 = 6 \cdot 7 + 3$: después de
+$7$ periodos completos vienen $3$ cifras más, así que es la tercera del periodo, un $4$.
 
 ## 5. De decimal periódico a fracción: la fracción generatriz
 
@@ -436,19 +493,28 @@ tiene periodo de $6$ cifras.
 > corres un periodo a la izquierda, las dos colas infinitas son idénticas, y al restar desaparecen.
 
 **Periódico puro.** $x = 0{,}\overline{36} = 0{,}363636\ldots$ Multiplicando por $100$ (dos cifras de periodo), $100x = 36{,}3636\ldots$ Restando,
-$99x = 36$ y $x = \frac{36}{99} = \frac4{11}$. **Regla:** el periodo entre tantos nueves como cifras tiene, más la parte entera.
+$100x - x = 99x = 36$ y $x = \frac{36}{99} = \frac4{11}$. **Regla:** el periodo entre tantos nueves como cifras tiene, más la parte entera.
 
 **Periódico mixto.** $x = 1{,}2\overline{3} = 1{,}2333\ldots$ Se multiplica por $100$ (hasta el final del primer periodo) y por $10$ (hasta su
 principio): $100x = 123{,}333\ldots$ y $10x = 12{,}333\ldots$ Restando, $90x = 111$ y $x = \frac{111}{90} = \frac{37}{30}$. **Regla:** (el número sin
-coma hasta el final del primer periodo menos el número sin coma hasta el anteperiodo) entre tantos nueves como cifras de periodo
-seguidos de tantos ceros como cifras de anteperiodo: $\frac{123 - 12}{90}$.
+coma hasta el final del primer periodo menos el número sin coma hasta el final del anteperiodo) entre tantos nueves como cifras de
+periodo seguidos de tantos ceros como cifras de anteperiodo: $\frac{123 - 12}{90}$.
 
-> [!formal] Con rigor: todo decimal periódico es una fracción, y toda fracción da un decimal exacto o periódico
-> Lo segundo es el argumento de los restos de la sección 4. Lo primero es el cálculo de la generatriz: restar elimina la cola
-> porque las dos colas son la **misma** serie infinita. (Si se quiere evitar «restar infinitos», $0{,}\overline{36} = \frac{36}{100} + \frac{36}{100^2} + \dots$ es
-> una serie geométrica de razón $\frac1{100}$, cuya suma es $\frac{36/100}{1 - 1/100} = \frac{36}{99}$; ver [[mat-sucesiones-progresiones]].)
-> Así, los números racionales (fracciones) son exactamente los decimales exactos o periódicos; los decimales infinitos no
-> periódicos, como $\sqrt 2 = 1{,}41421\ldots$, son los irracionales ([[mat-numeros-reales]]). $\blacksquare$
+**Caso general.** Si $x$ tiene $m$ cifras de anteperiodo y $p$ de periodo, se multiplica por $10^{m+p}$ (un $1$ seguido de $m + p$ ceros) y por $10^m$
+(un $1$ seguido de $m$ ceros): los dos resultados tienen detrás de la coma exactamente la misma cola, y al restarlos queda
+$(10^{m+p} - 10^m)\,x$ igual a un entero. El factor $10^{m+p} - 10^m$ es $p$ nueves seguidos de $m$ ceros, que es la regla.
+
+**Un caso que sorprende.** $0{,}45\overline{9} = 0{,}4599\ldots$ da, por la regla, $\frac{459 - 45}{900} = \frac{414}{900} = \frac{23}{50} = 0{,}46$: un periodo de nueves no
+da un decimal periódico, sino exacto. Es el mismo fenómeno que $0{,}\overline 9 = 1$ (lo demuestras en el ejercicio de desarrollo); por eso, al
+escribir la expresión decimal de una fracción, nunca se usa un periodo de nueves.
+
+> [!formal] Con rigor: racionales y decimales
+> La generatriz muestra que **todo decimal periódico es una fracción**; la sección 4, que **toda fracción da un decimal exacto o periódico**.
+> En la resta, las dos colas se cancelan porque son la **misma** sucesión infinita de cifras. (Si se quiere evitar «restar infinitos»,
+> $0{,}\overline{36} = \frac{36}{100} + \frac{36}{100^2} + \dots$ es una suma infinita cuyos términos se multiplican cada vez por $\frac1{100}$; su valor,
+> $\frac{36/100}{1 - 1/100} = \frac{36}{99}$, se justifica en [[mat-sucesiones-progresiones]].) Así, los números que se escriben como fracción (los
+> **racionales**) son exactamente los decimales exactos o periódicos; los decimales infinitos no periódicos, como $\sqrt 2 = 1{,}41421\ldots$, son
+> los **irracionales** ([[mat-numeros-reales]]). $\blacksquare$
 
 ## 6. Aproximaciones: truncar y redondear
 
@@ -456,12 +522,15 @@ seguidos de tantos ceros como cifras de anteperiodo: $\frac{123 - 12}{90}$.
 > Nadie paga $3{,}14159$ €: se redondea a céntimos. Truncar es cortar sin mirar lo que viene después; redondear es quedarse con el
 > valor más cercano, mirando la primera cifra que se quita. Redondear se equivoca menos.
 
-**Truncar** a $k$ decimales es quitar todas las cifras después de la $k$-ésima: $\pi \approx 3{,}14159$ truncado a centésimas es $3{,}14$.
+**Truncar** a $k$ decimales es quitar todas las cifras después de la $k$-ésima: $\pi = 3{,}14159\ldots$ truncado a centésimas es $3{,}14$.
 **Redondear** es truncar y, si la primera cifra quitada es $5$ o más, sumar una unidad a la última conservada: $\pi$ redondeado a
-milésimas es $3{,}142$ (la siguiente cifra es $5$). Al redondear puede haber arrastre: $9{,}9996$ a milésimas es $10{,}000$.
+milésimas es $3{,}142$ (la siguiente cifra es $5$). A veces coinciden (a centésimas, $\pi$ da $3{,}14$ de las dos maneras) y a veces no. Al
+redondear puede haber arrastre: $4{,}9997$ a milésimas es $5{,}000$ (se escriben los ceros para indicar la precisión).
 
-El **error absoluto** es la diferencia (en valor absoluto) entre el valor real y la aproximación; redondeando a $k$ decimales nunca
-pasa de media unidad de la última cifra ($0{,}5 \cdot 10^{-k}$), mientras que truncando puede llegar casi a una unidad.
+El **error absoluto** es la diferencia, sin signo, entre el valor real y la aproximación. **Redondeando a $k$ decimales nunca pasa de media
+unidad de la última cifra** (con $k = 2$, de $0{,}005$), mientras que truncando puede llegar casi a una unidad entera de esa cifra.
+*Por qué:* el valor real está entre dos aproximaciones consecutivas con $k$ decimales, separadas por una unidad de la última cifra; el
+redondeo elige la más cercana, que dista como mucho la mitad; el truncamiento elige siempre la de abajo, aunque esté casi a una unidad.
 
 ## 7. Errores típicos
 
@@ -469,17 +538,19 @@ pasa de media unidad de la última cifra ($0{,}5 \cdot 10^{-k}$), mientras que t
 - Alinear a la derecha en vez de alinear las comas al sumar.
 - Contar mal las cifras decimales del producto, o poner la coma del cociente sin ajustar el divisor.
 - Escribir la generatriz de un periódico mixto como si fuese puro.
+- Decidir si una fracción es exacta sin simplificarla antes ($\frac{3}{6} = \frac12$ es exacta aunque $6$ tenga un $3$).
 - Truncar cuando se pide redondear (o redondear mirando la cifra equivocada).
 - Creer que $0{,}\overline 9$ es «un poco menos» que $1$ (son el mismo número; ver el desarrollo).
 
 ## 8. Resumen
 
-- Posiciones: décimas, centésimas, milésimas…; un decimal exacto es una fracción con denominador potencia de $10$.
-- Suma y resta con comas alineadas; producto contando cifras decimales; división haciendo entero el divisor.
-- Fracción → decimal: exacto si el denominador irreducible solo tiene $2$ y $5$; si no, periódico (puro o mixto).
-- Generatriz: restar copias corridas del número para eliminar el periodo; puro $\frac{\text{periodo}}{99\ldots9}$.
+- Posiciones: décimas, centésimas, milésimas…; un decimal exacto es una fracción con denominador $10$, $100$, $1\,000$…
+- Suma y resta con comas alineadas; producto contando cifras decimales; división haciendo entero el divisor; división larga añadiendo ceros.
+- Fracción irreducible → decimal: exacto si el denominador solo tiene $2$ y $5$; periódico puro si no tiene ninguno de los dos; mixto si
+  tiene alguno y otros primos. Periodo de $\frac ab$: como mucho $b - 1$ cifras.
+- Generatriz: restar copias corridas del número para eliminar el periodo; puro $\frac{\text{periodo}}{99\ldots9}$; mixto $\frac{\text{todo} - \text{anteperiodo}}{99\ldots900\ldots0}$.
 - Racionales = decimales exactos o periódicos.
-- Truncar corta; redondear mira la primera cifra que se quita; error de redondeo $\le 0{,}5 \cdot 10^{-k}$.
+- Truncar corta; redondear mira la primera cifra que se quita; error de redondeo $\le$ media unidad de la última cifra.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
