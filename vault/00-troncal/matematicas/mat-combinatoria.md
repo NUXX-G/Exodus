@@ -489,10 +489,10 @@ $$
 $\binom nk = \binom{n-1}{k-1} + \binom{n-1}{k}$ (regla de Pascal); $\sum_{k=0}^n \binom nk = 2^n$ (número de subconjuntos de un conjunto de $n$ elementos: cada
 elemento está o no está, $2 \cdot 2 \cdots 2 = 2^n$ posibilidades, y agrupándolas por tamaño salen los $\binom nk$).
 
-*Ejemplo resuelto 5 (la lotería primitiva).* Se eligen $6$ números de $49$ sin orden: $\binom{49}{6} = \frac{49 \cdot 48 \cdot 47 \cdot 46 \cdot 45 \cdot 44}{6!} = \frac{10\,068\,347\,520}{720} = 13\,983\,816$.
+*Ejemplo resuelto 5 (la lotería primitiva).* Se eligen $6$ números de $49$ sin orden: $\binom{49}{6} = \frac{49 \cdot 48 \cdot 47 \cdot 46 \cdot 45 \cdot 44}{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1} = 13\,983\,816$.
 Con una sola apuesta se acierta una combinación entre casi $14$ millones.
 
-*Ejemplo resuelto 6 (usar la simetría).* $\binom{20}{18} = \binom{20}{2} = \frac{20 \cdot 19}{2} = 190$: elegir los $18$ que entran es elegir los $2$ que se quedan fuera, y la cuenta
+*Ejemplo resuelto 6 (usar la simetría).* $\binom{25}{23} = \binom{25}{2} = \frac{25 \cdot 24}{2} = 300$: elegir los $18$ que entran es elegir los $2$ que se quedan fuera, y la cuenta
 es mucho más corta.
 
 **Triángulo de Pascal** (o de Tartaglia): cada número es la suma de los dos de encima; la fila $n$ contiene $\binom n0, \dots, \binom nn$.
