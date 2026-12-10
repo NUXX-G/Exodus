@@ -10,6 +10,7 @@ academic_sources:
   - "Vidal, M. M. A. Matemáticas 3.º de ESO (LOMLOE), capítulo 7: «Educación financiera», secciones 1.1-1.4 (interés simple y compuesto, capitalización mensual) y 2.1-2.3 (préstamos, amortización con cuotas de amortización constantes, comisiones bancarias). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/07%20Educacion%20financiera%203.pdf"
   - "Banco de España, Portal del Cliente Bancario: «TAE de un depósito o producto de ahorro» (TIN frente a TAE, gastos y comisiones, reinversión de los intereses). https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/tiposinteres/guia_textual/latae/tae_deposito.html"
   - "Circular 5/2012, de 27 de junio, del Banco de España, a entidades de crédito y proveedores de servicios de pago, sobre transparencia de los servicios bancarios y responsabilidad en la concesión de préstamos, norma decimotercera y anejo 7 (cálculo de la TAE). BOE núm. 161, de 6 de julio de 2012. https://www.boe.es/buscar/act.php?id=BOE-A-2012-9058"
+  - "Ley 16/2011, de 24 de junio, de contratos de crédito al consumo, art. 6 a) (coste total del crédito: todos los gastos que el prestamista conozca, con excepción de los gastos de notaría) y art. 32 y anexo I (cálculo de la TAE). BOE núm. 151, de 25/06/2011. https://www.boe.es/buscar/act.php?id=BOE-A-2011-10970"
 hints:
   - "Concepto: un porcentaje es una fracción con denominador 100. Aumentar un p % es multiplicar por 1 + p/100 y disminuirlo, por 1 − p/100 (índice de variación); varias variaciones seguidas se multiplican, no se suman. En el interés compuesto los intereses se suman al capital y generan intereses."
   - "Herramienta: para el compuesto, C·(1 + r/100)^t; para la TAE sin comisiones, [(1 + r/(100k))^k − 1]·100 %; con comisiones, compara lo que se recibe con lo que se devuelve; para duplicar, prueba años o usa la regla del 72 como estimación. Si dudas, simula año a año en una tabla."
@@ -100,14 +101,14 @@ exercises:
     variants:
       - values: {"Q":"90","op":"bajar","p":25}
         answers: ["sha256:9f919695a7e63f58457cfbba6d1f4824037710ec5a998ad2a6257c44362139e6","sha256:6c5c1bc332c5f9ffd49cb12276de253a711a5cea6c98acd8621f3896b0a45aeb","sha256:24dd8bcf7a59bf3acc0d36b46f4d46188c1c254446a90a998642f01215d0c714"]
-      - values: {"Q":"145{,}2","op":"subir","p":21}
-        answers: ["sha256:db5367241f6ac2e4cef60918def960de8ff314afa9cb15a365f107dcaa9cc4b3","sha256:0db3eb62baf732225dfaf456c6f7afb9d848dedebfe8036c748c00469a5e5d8c","sha256:09474348d9e60763befdb81ae7788813622b28f39f69e25a541fb26352ca8d5f"]
-      - values: {"Q":"56","op":"bajar","p":30}
-        answers: ["sha256:688ed5c8d51357f92f547dcc3edf7c0a067cb3823cc5d43701968e0ab227c8fb","sha256:eb394d4ca5737ded2264f0fb584f73471933f7fedb64e502f435176b00e3eca4","sha256:d2ff1dfceb76b70f34a4f0db237098f943309acdf07fd4674c12b3755a6c9fff"]
-      - values: {"Q":"132","op":"subir","p":10}
-        answers: ["sha256:871ad7704d67c343b90ab6e32000d26a79b047f455658e029462d5e93a9bd540","sha256:47a905da290c9bb22640e431c4f361a737f50ee0f12e3647a5740f5c09b7a570","sha256:4b1d36223deca9a0763ec114584bcc54fb952b62bacf041e0e2f09725ebb4c31"]
-      - values: {"Q":"68","op":"bajar","p":15}
-        answers: ["sha256:8e84bdc5e32218cc3a82a164a38927ea423d53afac774699840bdd44ea472cb3","sha256:0ccc1834775af10d48036df96fc702f2b4b5cdabc9951e92f03cb41a13381ceb","sha256:ed1a76cebe80ae84c9df963c3cac9f9b530252c2e6108392ac24d89a06792c54"]
+      - values: {"Q":"176","op":"subir","p":10}
+        answers: ["sha256:72389b48a3b5675d3ff1b74d69c66dfe8d247e6d3dae36425f22cceb6ab60415","sha256:48a6e6a18a04601d823ddd93d9a047d4915097997d003112af523d7bbdd3bbc7","sha256:344d96af9a79e4cbec04710544b880b030304096a4e9afd78e4fdde66dda8267"]
+      - values: {"Q":"61{,}2","op":"bajar","p":15}
+        answers: ["sha256:f17489fa59eb3cb9a40e1ac8e2f47dd9b409b69f6634d5c8925657511318dd3a","sha256:61dc5976355d692fd68721129804a60d489c8ca7254b3acfb2c21b9366503a78","sha256:0df3f9d4c5a0a6d4022c0947bee68a230891dfe634076445273a9c75d4232ef9"]
+      - values: {"Q":"151{,}2","op":"subir","p":12}
+        answers: ["sha256:63efb12ecce26b5ab01b230133fb89a5db0736cb38a993c2b65a3c197ae81c1a","sha256:916392f1972ead5b84b417f57f106d8beec3b90c1b9ffecf8cd6f1df1a716b67","sha256:63639b0b8726170fa9061fe23739119d530275179e752829382475b5f3fa6b8a"]
+      - values: {"Q":"46{,}8","op":"bajar","p":22}
+        answers: ["sha256:12ccd12fc91a115229c80ff4fac3723ec04f2c5c72d5406cc14fcb1122d11b08","sha256:4d5d20792660ad8a65ac3e246a40a371c64ca944e37f468c0192a118835b5391","sha256:671aca1e2692bbad73bb84aa13758dab732f8e6772e9d5a726025284953cd373"]
       - values: {"Q":"208","op":"subir","p":4}
         answers: ["sha256:edbb8b60d482b8d07a9cf9a0e8a293d469e67442ad19f8824ae42f0b3f2e8a57","sha256:ff28a1b013b3e0ae9e83bc43210c6df3936a5456ea9fa8d5bf2e784e774740e5","sha256:f98d2d202adb120609d572f2559e3d36c6fcbb839bddb43ec9a5e683b4443ca3"]
   - id: variaciones-encadenadas
@@ -164,8 +165,8 @@ exercises:
         answers: ["sha256:540376321f127f0febb8f2ffb7c9d14a55cfcf174d057a04e0bc190824236478","sha256:0e34d7e25c1e646dfbba80dce1846c32f333b457a5f0983a4bdd5a8badc57960","sha256:18d8d6da75502a998f8de78ecd196fcf76ac95a826eda5cc45a23c1e6a8d5cf3"]
       - values: {"C":1500,"r":"2{,}5","t":4}
         answers: ["sha256:3fe9309b24e208a9bedfa2ed8f79e31a39e69314733b4eb30e8bd72e06c28e07","sha256:37a794ccf7f88374405ae0d2d697311640c95bcd0016682de2e61f500e8ea182","sha256:6bf9d6cece6f34643fe0692660784c6be25ceb5aa40948342fd4881cecca781f"]
-      - values: {"C":8000,"r":"5","t":3}
-        answers: ["sha256:cd7ed9822fd6b75a11a9599ab07f637cdc76911135acc05eb7b66718518a590c","sha256:615f5b24370083435efb3ef7c75dfa70dc0c02b89d391a6ad5d384a6a7338ee7","sha256:68235b27ba0e5eb8cb3bc7e84a90522e40cecfce1dbfb022680d97c950c73d41"]
+      - values: {"C":7000,"r":"4{,}5","t":3}
+        answers: ["sha256:9e632a0ab8b0ff70912cbeda91c7d8224f7b9ce8d34a2e7868cabb9fcdd00a82","sha256:0c4a6f1a32bdbb9ef52e6a9a154928ed359acb181da0b8d0f513246a9f6c330e","sha256:cb1c25f4fd32c5b8306522e802d1ea9f785e4c928012b5c87177abf01b1af8df"]
       - values: {"C":3000,"r":"7","t":6}
         answers: ["sha256:60aabcf974b68c8878ffb4faf2ac00047249dcf515a9e156abc588ad3d9e1a93","sha256:73de1d5daa1bf492e2c4b526d64a85c058302ce72adad7efbddd907b239581b3","sha256:4bb960b1019a7e6d29ee4abe4053fb3c48b6fee62395ef0ec48791f3ecb9727c"]
   - id: tae
@@ -173,8 +174,8 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Un depósito sin comisiones ofrece un TIN (tipo de interés nominal) anual del ${{r}}\,\%$ con liquidación ${{k}}$ veces al año (cada
-      periodo se aplica el ${{r}}/{{k}}\,\%$). ¿Cuál es la TAE (el porcentaje que crece de verdad en un año)? Respuesta en porcentaje con dos
+      Un depósito sin comisiones ofrece un TIN (tipo de interés nominal) anual del ${{r}}\,\%$ con liquidación ${{k}}$ veces al año (en cada
+      periodo se aplica la parte proporcional: un tipo del ${{r}} : {{k}}$ por ciento). ¿Cuál es la TAE (el porcentaje que crece de verdad en un año)? Respuesta en porcentaje con dos
       decimales; no redondees los pasos intermedios.
     variants:
       - values: {"r":12,"k":12}
@@ -337,7 +338,7 @@ exercises:
       - |
         Un impuesto
       - |
-        El porcentaje que realmente crece el dinero en un año, incluyendo el efecto de capitalizar varias veces
+        El coste o rendimiento efectivo en un año: incluye el efecto de liquidar los intereses varias veces y las comisiones y gastos obligatorios
       - |
         La comisión del banco
     answers: ["sha256:cbd289d5dd53551516ed3587fe8d1bd1a26cab817ecf8a0535ed77a3ca6edfd3"]
@@ -363,8 +364,15 @@ exercises:
     review: true
     sig: 6
     prompt: |
-      Con la regla del $72$ (años para duplicar $\approx 72 : r$), ¿cuántos años, aproximadamente, tarda en duplicarse un capital al $6\,\%$?
-    answers: ["sha256:7f0f90af5b8fb868610c6da7750972c09c2065cfbd699f04df2e6b8c13c74da7","sha256:93e6e29a5fc924bf9282833363a8c658a0eb94a59c8c1e5ff136d87706c8dac3","sha256:34b3e35e9be56408baa4875d31ad6dcbec6c72c84b59447063893e96dd6a5eeb"]
+      Con la regla del $72$ (años para duplicar $\approx 72 : r$), ¿cuántos años, aproximadamente, tarda en duplicarse un capital al $9\,\%$?
+    answers: ["sha256:88328ff016b923d28eba26523b87465e3764d26d7ad25dfdf06f0c44f8c4becc","sha256:bd53739591cb29302c8035b6410b879384c51b24b96ea0e681a5d12ee194b725","sha256:23c2e424401d76c69b543a100b06f42dfb4b0e0dd20768159c93af0a9d683f53"]
+  - id: r-puntos-porcentuales
+    tier: 2
+    review: true
+    prompt: |
+      El paro de una ciudad baja del $12\,\%$ al $9\,\%$. ¿Cuántos puntos porcentuales ha bajado, y cuál es la variación porcentual de la tasa
+      de paro? Respuesta: `puntos;variación` (la variación, negativa si baja).
+    answers: ["sha256:688476a10c471c1333571a59aafe38e5d39154e5c87915a389de12a3a740c99f","sha256:f576ec8dc44faa6ea3ecc88d5a809a093fcade6664969a4161a1df07b82b75c5"]
 ---
 
 # Porcentajes y educación financiera: aumentos, descuentos, interés simple y compuesto, TAE, préstamos y comisiones
@@ -466,7 +474,7 @@ encadenadas, cuyo índice total es el producto de $t$ índices iguales,
 $$
 C_t = C \left(1 + \frac{r}{100}\right)^{t} .
 $$
-*Ejemplo:* $1\,000$ € al $5\,\%$ compuesto durante $3$ años: $1\,000 \cdot 1{,}05^3 = 1\,157{,}63$ € (en simple serían $1\,150$). Si los intereses se
+*Ejemplo:* $1\,000$ € al $5\,\%$ compuesto durante $3$ años: $1\,000 \cdot 1{,}05^3 = 1\,157{,}63$ € redondeando a céntimos (el valor exacto es $1\,157{,}625$; en simple serían $1\,150$). Si los intereses se
 **liquidan** (se pagan y se suman al capital) varias veces al año, se aplica en cada periodo la parte proporcional del tipo: $1\,000$ € al
 $6\,\%$ anual con liquidación mensual durante $2$ años crecen al $6 : 12 = 0{,}5\,\%$ cada mes durante $24$ meses, $1\,000 \cdot 1{,}005^{24} = 1\,127{,}16$ €.
 
@@ -505,15 +513,18 @@ redondear los pasos intermedios.
 
 **Leer un anuncio.** «Depósito: TIN $3\,\%$, liquidación mensual, TAE $3{,}04\,\%$». Comprobación: cada mes se aplica $3 : 12 = 0{,}25\,\%$, y
 $1{,}0025^{12} = 1{,}030416\ldots$, una TAE del $3{,}04\,\%$ ✓. Como no hay más diferencia entre TIN y TAE que la debida a la liquidación
-mensual, el depósito no cobra comisiones. Si dos ofertas tienen el mismo TIN, la de TAE mayor es mejor para ahorrar; en un préstamo,
+mensual, el depósito no cobra comisiones que entren en la TAE. Si dos ofertas tienen el mismo TIN, la de TAE mayor es mejor para ahorrar; en un préstamo,
 la de TAE menor es más barata.
 
 **TAE con comisiones.** En España, la Circular 5/2012 del Banco de España (norma 13.ª y anejo 7) obliga a incluir en la TAE los intereses,
-las comisiones y los demás gastos que el cliente esté obligado a pagar **a la entidad** (y algunos más que la norma añade, como los seguros
-que exige el banco para garantizarse el cobro); los pagos a otros, como los gastos de notaría, no forman parte de la TAE.
+las comisiones y los demás gastos que el cliente esté obligado a pagar a la entidad, y algunos pagos a terceros que la norma añade, como
+los seguros que exige el banco para garantizarse el cobro. En los créditos al consumo, la Ley 16/2011 (art. 6) va más allá: entra en el
+coste todo gasto ligado al crédito que el prestamista conozca, se pague a quien se pague, **con excepción de los gastos de notaría**.
 *Ejemplo:* un préstamo de $1\,000$ € a devolver de una vez dentro de un año, con TIN del $6\,\%$ y una comisión de apertura del $1\,\%$ que se
 descuenta al entregar el dinero. El cliente **recibe** $1\,000 - 10 = 990$ € y **devuelve** $1\,060$ €: por cada euro recibido devuelve
-$\frac{1\,060}{990} = 1{,}0707\ldots$, una TAE del $7{,}07\,\%$, bastante más que el $6\,\%$ del TIN.
+$\frac{1\,060}{990} = 1{,}0707\ldots$, una TAE del $7{,}07\,\%$, bastante más que el $6\,\%$ del TIN. (Esta cuenta tan sencilla solo vale porque hay
+un único pago al cabo de exactamente un año. En general, el anejo 7 define la TAE como el tipo anual que hace que el valor actual de todo
+lo que el cliente recibe sea igual al valor actual de todo lo que paga; con varios pagos se calcula a partir de esa igualdad.)
 
 ## 6. Préstamos y comisiones
 
@@ -566,5 +577,5 @@ la operación; conviene leer la letra pequeña, también en pagos con tarjeta en
 
 ## Siguiente
 
-[[mat-numeros-naturales]], [[mat-enteros-fracciones]] y [[mat-proporcionalidad-porcentajes]] repasan el bloque de aritmética; después
-empieza el álgebra con [[mat-expresiones-algebraicas]].
+Con este tema termina el bloque de aritmética, que [[mat-enteros-fracciones]] y [[mat-proporcionalidad-porcentajes]] repasan con otros
+problemas; después empieza el álgebra con [[mat-expresiones-algebraicas]].

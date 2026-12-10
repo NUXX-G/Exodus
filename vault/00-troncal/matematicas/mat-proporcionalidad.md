@@ -56,17 +56,17 @@ exercises:
     prompt: |
       ¿Son directamente proporcionales las magnitudes de esta tabla? Primera: ${{A}}$; segunda: ${{B}}$. Respuesta: `si` o `no`.
     variants:
-      - values: {"A":"2,\\ 5,\\ 8","B":"7,\\ 17{,}5,\\ 28"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
-      - values: {"A":"3,\\ 6,\\ 9","B":"10,\\ 20,\\ 31"}
+      - values: {"A":"2;\\ 5;\\ 8","B":"7;\\ 17{,}5;\\ 28"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"A":"3;\\ 6;\\ 9","B":"10;\\ 20;\\ 31"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
-      - values: {"A":"4,\\ 10,\\ 14","B":"6,\\ 15,\\ 21"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
-      - values: {"A":"1{,}5,\\ 3,\\ 4{,}5","B":"2,\\ 4,\\ 7"}
+      - values: {"A":"4;\\ 10;\\ 14","B":"6;\\ 15;\\ 21"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"A":"1{,}5;\\ 3;\\ 4{,}5","B":"2;\\ 4;\\ 7"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
-      - values: {"A":"5,\\ 12,\\ 20","B":"8,\\ 19{,}2,\\ 32"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
-      - values: {"A":"6,\\ 9,\\ 15","B":"4,\\ 6,\\ 11"}
+      - values: {"A":"5;\\ 12;\\ 20","B":"8;\\ 19{,}2;\\ 32"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"A":"6;\\ 9;\\ 15","B":"4;\\ 6;\\ 11"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
   - id: regla-de-tres-directa
     tier: 1
@@ -91,18 +91,18 @@ exercises:
     tier: 1
     prompt: |
       ${{q}}$ litros de un zumo cuestan ${{p}}$ €. ¿Cuál es la constante de proporcionalidad (euros por litro) y cuánto cuestan ${{Q}}$
-      litros? Respuesta: `constante;precio` (con punto decimal).
+      litros? Respuesta: `constante;precio`, solo los números, con punto decimal y sin ceros sobrantes.
     variants:
-      - values: {"q":8,"p":"20","Q":14}
-        answers: ["sha256:883cdf0eebcdea0fe4c2ab308ce0bd3b5a63b9ac841db1b493bca84afb1268a1"]
+      - values: {"q":8,"p":"14","Q":14}
+        answers: ["sha256:ebfd7a0cdcf3e2a472a8a6ec3b2f310ca63d49084769c0bb8997c07fb96e1226"]
       - values: {"q":15,"p":"9","Q":25}
         answers: ["sha256:e8f95c5d33d82e35cd7d9d7dec93eef4854d05c6ad26db3ab6a462b5088d04d2"]
       - values: {"q":6,"p":"4{,}5","Q":10}
         answers: ["sha256:20fb042cb8f464cbc8849166e686209eb17bf91ea926f70b03991dad9d3a0910"]
-      - values: {"q":20,"p":"50","Q":7}
-        answers: ["sha256:7adb558621b5150201d8b1efa05fbce3ee4133d395ca9b10f80334d8fbff4c95"]
-      - values: {"q":12,"p":"30","Q":18}
-        answers: ["sha256:bc41a76044474050cac2889a1b5870a43b6b8f238108febc737e455539eece3d"]
+      - values: {"q":20,"p":"64","Q":7}
+        answers: ["sha256:84ad2a8bda082e56095ff47e2a912bbf3add19aba9e562626cb81126cf4d7c79"]
+      - values: {"q":12,"p":"27","Q":18}
+        answers: ["sha256:0a16ea6eadd275d1310837d0ae022b592bb0c96566924611bfaf3ca567d00527"]
       - values: {"q":40,"p":"6","Q":90}
         answers: ["sha256:9193e164706bc38988281da316d64446a8225ed18c859f93e6e89bd07c9e26bb"]
   - id: regla-de-tres-inversa
@@ -137,8 +137,8 @@ exercises:
         answers: ["sha256:0facbb485833364219ecc57bff10ee2848b97f7e43cd7212889d91455317b8e6","sha256:46972c39dd3829459d7a8a6cf6176a8ea4deb1a8a245e43ca6c2a46540a37a94","sha256:22b8cac456b830a64eccd6fec683f5821788557ec8e8e20e8a5e4e7651278b95"]
       - values: {"v":100,"t":"1{,}5","V":80}
         answers: ["sha256:6ecb0d828a2cb9a32b1eb8fc2d08045a15c3488707fa4f25f50b7eeda82b83a3","sha256:52482a52c201a8bac9c0092b0cceb364c3ea0608b6517e9f17f0314e16f7424d","sha256:9f48204c124e942210165c614c0171c48b0ab2a3b44b476f68e787e59d79eeb7"]
-      - values: {"v":80,"t":"4","V":64}
-        answers: ["sha256:721f5cbb6e4ab76e308985f0ae662ee475a5b8b9c89cc10afe9840886c376c72","sha256:45d355f76a191d6a762b46cab10a9b9ecbe531240ea3eabf74e7ca3726becc70","sha256:691915c8f773c2d1cf9deafe40b0cc374ad061c1903fd4aa70eda8f68c83c063"]
+      - values: {"v":80,"t":"4","V":100}
+        answers: ["sha256:f9e001ecbb3e099698e93db4601f81daa97f1caa3a5ad43cace32df170a6f693","sha256:956aaf5cc855389aec8e2fb97542e7da32a7373d102ede8a6798794d3317bdc1","sha256:cc354900ba10c0e7a152edc9ad0f761aa2474c62b4a5d87a70d8fc2ddf7d9613"]
       - values: {"v":120,"t":"2{,}5","V":96}
         answers: ["sha256:8eafb292d258b8adcb72c81f304fd1e48a6034f0da219f232a935eba4238110e","sha256:c7cf802dfd9c1714c047d310fe9a8d5c7c499379f951cc90b30492cb1f7e3a5c","sha256:b043559b393930186f48fd8a9a887fd0927f1e91f9cdb1553e25695b31083588"]
       - values: {"v":50,"t":"6","V":80}
@@ -153,10 +153,10 @@ exercises:
     variants:
       - values: {"o":8,"h":6,"m":120,"d":15,"O":10,"H":8,"M":280}
         answers: ["sha256:cde420c96101675e6f1e3d683f8a6eed403c3ad2fe749ef48b4425d009d2e263","sha256:9cd8ec87a9950c316c50394c27575f6fd7b9186dd14673a883769347bfdce665","sha256:580bd5ae2b5fd1f693ff23d040a784229029c3467e1166ccb96c18964378deee"]
-      - values: {"o":5,"h":8,"m":300,"d":12,"O":4,"H":8,"M":360}
-        answers: ["sha256:a807f2fee4f25bbb587d7032a6001c61e4a91def02bceebbb7115dc7315763a8","sha256:3be3f3c9d9f1433bcbd8d5411dd3df495ff73b968289165a62edea0f6c2a6cec","sha256:0af2f474fc3a4dbb7295e05b5f4366c2c5d9a748a78ec24db30867320957844f"]
-      - values: {"o":12,"h":7,"m":240,"d":10,"O":8,"H":7,"M":400}
-        answers: ["sha256:399f8e0cd1fe2be277018a38a27180cc97f888912faf08063d966dc45b0e886b","sha256:aba0303067e61003520f56b2ab47eb00a90dd410544a5e5feaaa2050481196cc","sha256:fc5bd8f3e30d2ba90e60b7f8a546f214a4be47550ca0047360b335e4142cf8fc"]
+      - values: {"o":5,"h":8,"m":300,"d":12,"O":4,"H":6,"M":360}
+        answers: ["sha256:746d7f56cdaedff87c4dd63c677cae582507c3c28ba60edb1921034e00da9383","sha256:733ddcbb2ec5632f3469fccd3ed99163246d736fe9084080e0279ec0cc5a3d31","sha256:fba0fb1540f6e33e5d6a3e9d53bb40b44b660dfaf5cc8f6416cb0d0d46f47a2d"]
+      - values: {"o":12,"h":6,"m":240,"d":10,"O":9,"H":8,"M":360}
+        answers: ["sha256:6fe9b94d1b523ab53545172332d75bebe5d7eaa5657d6f5b250e5ec68cb6dc6b","sha256:f63a436b3fd685163ac5130616f915863a73f75ea907c3cb5d8f27f8a1c37229","sha256:ba4533be0211741939fe15074d238662a187df8bc8c81d6d2e916991d177f28b"]
       - values: {"o":6,"h":9,"m":90,"d":20,"O":9,"H":8,"M":72}
         answers: ["sha256:ab9ef95d30b1c852ef68fdb40e5d5538b889aa49a87e903ec2e5608bd3b361ec","sha256:6fc11f5d7587c12da62c7fb931d0301f1f5c574770d8dcab59d696069318594d","sha256:9921ebaa6d92c90c7e90f101e6f9cee1b843524103b8207a5c7728c06a6b5d21"]
       - values: {"o":8,"h":6,"m":500,"d":18,"O":9,"H":4,"M":625}
@@ -249,8 +249,8 @@ exercises:
     variants:
       - values: {"E":500,"t":"1{,}1","c":2}
         answers: ["sha256:16758682dbc560ad91c4f56ec995fa877dad37628db7b1ee643fe4f6e0eb99bc","sha256:3ac46a26b09c43ebddc28dcc2170ae5056a3003fde0ea5e8385246cc00af3fd1","sha256:ef06530e4077f8b8a1708b89fbd31d2a95c2d25cf839cadc3f541cc3d54fc98c"]
-      - values: {"E":1200,"t":"1{,}05","c":1}
-        answers: ["sha256:c4345efb2c878421903e6e9de36ef3b134f4a7047bca44d7edd5e74e486d425c","sha256:ca67ccb38cf3c44360f18bc1541b63a7a73f733eaf4016efb5da4328ed8d9438","sha256:0f59b704e9db2885c97b1d75e8cd627fecb6fe24d4eef36f508591c7e670e862"]
+      - values: {"E":1200,"t":"1{,}05","c":3}
+        answers: ["sha256:3629032cc132dc5ed0a2780e8fab1c9bb0066c2541abb090acd05ab40008c5be","sha256:26957e637957d3c713fd2eff65ef1aaa31bf3fd9a466573063da79413949c52a","sha256:560d0c7bddb8aa6eca9f00238dac7f54fa2e775ee4108ab45ed968126531e970"]
       - values: {"E":250,"t":"1{,}2","c":4}
         answers: ["sha256:6ed9f4ef0bdcefe49abc1403023d7769ee1b818afbf6e452f68ce64fe8234e22","sha256:432bddc548512baea39be7c6e8d722120cf7524a0ba82a4c8c8df7f92b552da8","sha256:a71ac354e0834b31756e36dd61da3bac60496c08a7db611c58ba0c0d79a4b3e4"]
       - values: {"E":800,"t":"1{,}15","c":5}
@@ -362,8 +362,8 @@ exercises:
     review: true
     sig: 6
     prompt: |
-      Si se dobla la escala de un plano (todo se dibuja el doble de grande), ¿por cuánto se multiplica el área dibujada de cada
-      habitación?
+      Se redibuja un plano de modo que **todas las longitudes** salen el doble de largas que antes. ¿Por cuánto se multiplica el área
+      dibujada de cada habitación?
     answers: ["sha256:414e5e16565711f0390975ff8ebdb053364a82a8afaccf8308fb13becfcbde00","sha256:8c1787b99606857d6f7537fd83040495a39f7e6b06bcafc75a715e7c3aa37249","sha256:1eeae3459cfe8d6b1a18302fc89ebd6c57c065618078e7ea4d6bc8ac1b68a896"]
 ---
 
@@ -419,6 +419,10 @@ son los **extremos**, $b$ y $c$ los **medios**.
 *Demostración.* Si $\frac ab = \frac cd$, multiplicando los dos lados por $b \cdot d$ (que no es $0$): $\frac ab \cdot bd = a \cdot d$ y $\frac cd \cdot bd = c \cdot b$, luego
 $ad = bc$. Al revés, si $ad = bc$, dividiendo los dos lados entre $b \cdot d$ se vuelve a $\frac ab = \frac cd$. $\blacksquare$ (Es el criterio de los
 productos cruzados de [[mat-fracciones]].)
+
+**Serie de razones iguales.** Si $\frac ab = \frac cd$ (con $b + d \neq 0$), entonces también $\frac{a + c}{b + d} = \frac ab$: sumando antecedentes y
+consecuentes se obtiene la misma razón. *Demostración:* si las dos razones valen $k$, $a = kb$ y $c = kd$, luego $a + c = k(b + d)$ y
+$\frac{a + c}{b + d} = k$. $\blacksquare$ *Ejemplo:* $\frac{2}{5} = \frac{6}{15}$, y $\frac{2 + 6}{5 + 15} = \frac{8}{20} = \frac25$. Es lo que hace funcionar los repartos de la sección 6.
 
 - **Cuarto proporcional**: el término desconocido de una proporción. En $\frac{3}{4} = \frac{9}{x}$, la propiedad da $3 \cdot x = 4 \cdot 9 = 36$, así que
   $x = 12$.
@@ -478,9 +482,11 @@ de grifos iguales y tiempo de llenado, número de personas y días que dura una 
 > (inversa); más metros que hacer, más días (directa). Luego se combinan los efectos multiplicando.
 
 **Método.** Se parte del dato conocido de la magnitud buscada y se multiplica por una fracción por cada otra magnitud: si es
-**directa**, por $\frac{\text{nuevo}}{\text{viejo}}$; si es **inversa**, por $\frac{\text{viejo}}{\text{nuevo}}$. *Por qué funciona:* se cambia una magnitud cada vez, dejando
-las demás fijas; cada cambio es una regla de tres simple, que multiplica el resultado por esa fracción, y al encadenar los cambios
-las fracciones se multiplican.
+**directa**, por $\frac{\text{nuevo}}{\text{viejo}}$; si es **inversa**, por $\frac{\text{viejo}}{\text{nuevo}}$. *Por qué funciona:* la **hipótesis** es que la magnitud
+buscada es proporcional (directa o inversamente) a cada una de las otras **cuando las demás se mantienen fijas**; en el ejemplo, con las
+horas y los metros fijos, días y obreros son inversamente proporcionales, y así con cada par. Con esa hipótesis, se cambia una magnitud
+cada vez, dejando las demás fijas; cada cambio es una regla de tres simple, que multiplica el resultado por esa fracción, y al encadenar
+los cambios las fracciones se multiplican.
 
 *Ejemplo resuelto 3 (dos inversas).* $6$ obreros, trabajando $8$ horas al día, tardan $10$ días. ¿Cuánto tardarán $4$ obreros trabajando
 $6$ horas al día? Obreros, inversa: $\frac64$; horas, inversa: $\frac86$. Días $= 10 \cdot \frac64 \cdot \frac86 = 20$. *Comprobación con el producto:* el
@@ -530,6 +536,9 @@ $1\,000 \cdot 2 = 400 \cdot 5 = 200 \cdot 10 = 2\,000$ son iguales, como debe oc
   donde $a$ y $b$ son las cantidades y $p_a$, $p_b$ los precios por unidad. Es una **media ponderada**: una media en la que cada valor
   cuenta tantas veces como indica su «peso» (aquí, su cantidad), en lugar de contar todos igual. *Ejemplo:* $30$ kg de café a $8$ €/kg con
   $10$ kg a $12$ €/kg cuestan $240 + 120 = 360$ € por $40$ kg: $9$ €/kg, más cerca de $8$ que de $12$. (La media simple, $10$ €/kg, estaría mal.)
+  *El problema al revés:* ¿cuántos kg de café de $12$ €/kg hay que añadir a $20$ kg de $7$ €/kg para que la mezcla salga a $9$ €/kg? Cada kg
+  barato queda $2$ € por debajo del precio final y cada kg caro $3$ € por encima; para que se compensen, $20 \cdot 2 = x \cdot 3$, y $x = \frac{40}{3} \approx 13{,}3$ kg.
+  Comprobación: $(20 \cdot 7 + \frac{40}{3} \cdot 12) : (20 + \frac{40}{3}) = (140 + 160) : \frac{100}{3} = 9$ ✓.
 - **Aleaciones.** La **ley** es la proporción de metal precioso en la mezcla. El oro se mide en **quilates**: $24$ quilates es oro puro y $18$
   quilates significa $18$ partes de oro de cada $24$, es decir, $\frac{18}{24} = \frac34$: tres cuartas partes de la joya son oro.
 - **Divisas.** Un tipo de cambio es una constante de proporcionalidad: si $1$ € equivale a $1{,}08$ dólares, $250$ € son $250 \cdot 1{,}08 = 270$
@@ -537,6 +546,7 @@ $1\,000 \cdot 2 = 400 \cdot 5 = 200 \cdot 10 = 2\,000$ son iguales, como debe oc
 - **Escalas.** En un plano a escala $1 : E$, las longitudes reales son las del plano multiplicadas por $E$. Las superficies, en cambio, por
   $E \cdot E$ (que se escribe $E^2$): un rectángulo del plano tiene sus **dos** lados multiplicados por $E$. Y para pasar de $\mathrm{cm}^2$ a $\mathrm m^2$ hay
   que dividir entre $100 \cdot 100 = 10\,000$, porque un cuadrado de $1$ m de lado tiene $100$ cm por $100$ cm ([[mat-sistema-metrico]]).
+  *Ejemplo:* a escala $1 : 300$, un salón que ocupa $5$ cm² en el plano mide $5 \cdot 300^2 = 450\,000$ cm² $= 45$ m² en la realidad (y no $5 \cdot 300 = 1\,500$ cm²).
 
 ## 8. Errores típicos
 

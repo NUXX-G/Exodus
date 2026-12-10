@@ -8,7 +8,7 @@ academic_sources:
   - "Lorente, A. Matemáticas 1.º de ESO (LOMLOE), capítulo 3: «Potencias y raíces», secciones 1.1-1.5 (concepto, cuadrados y cubos, potencias de 1, de 0 y de 10), 2.1-2.3 (producto, cociente y potencia de potencias) y 3.1-3.6 (cuadrados perfectos, raíz cuadrada, raíz n-ésima, introducir y extraer factores, suma de radicales). Apuntes Marea Verde, rev. 11/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2003%20Potencias.pdf"
   - "Lorente, A. (revisora: I. García Saavedra). Matemáticas 2.º de ESO (LOMLOE), capítulo 3: «Potencias y raíces», secciones 1.5 (notación científica) y 2.4-2.6 (potencia de un producto y de un cociente, potencias de números enteros). Apuntes Marea Verde, rev. 10/08/2024. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_03_Potencias.pdf"
   - "Garmendia, Á. Matemáticas 3.º de ESO (LOMLOE), capítulo 2: «Potencias y raíces», secciones 2.1 (exponente negativo), 3 (notación científica de números grandes y pequeños) y 4.6 (raíces cuadradas). Apuntes Marea Verde, rev. 27/08/2022. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/02%20potencias%203.pdf"
-  - "IEC 80000-13:2008, «Quantities and units — Part 13: Information science and technology»: prefijos binarios (kibi, mebi…; 1 KiB = 1 024 bytes) frente a los decimales del SI (1 kB = 1 000 bytes)."
+  - "IEC 80000-13:2025 (2.ª edición; sustituye a la de 2008), «Quantities and units — Part 13: Information science and technology»: prefijos binarios (kibi, mebi…; 1 KiB = 1 024 bytes) frente a los decimales del SI (1 kB = 1 000 bytes)."
 hints:
   - "Concepto: una potencia es un producto de factores iguales; las propiedades salen de contar factores (al multiplicar con la misma base se suman los exponentes; al dividir, se restan; al elevar una potencia, se multiplican). La raíz cuadrada pregunta lo contrario: qué número multiplicado por sí mismo da el radicando."
   - "Herramienta: escribe las potencias como productos si dudas; para extraer factores de una raíz, factoriza el radicando y saca de dos en dos los primos repetidos; para estimar una raíz, busca los cuadrados perfectos que la rodean y prueba decimales."
@@ -21,14 +21,14 @@ exercises:
     prompt: |
       Calcula ${{a}}^{{{n}}}$.
     variants:
-      - values: {"a":3,"n":5}
-        answers: ["sha256:2d1eec1dd5b78f1f36a63c5a51b4008dd024c97e217a7640ef8e688c6ba80dc8","sha256:2b0dad60d5bbec6dc1e7a31ecaf78404a00f83d7675d9d0c22123cf2c312c01a","sha256:3826034c441ee01e167d6091dde60a6b52d131972b42f5eed69e178e69e3a688"]
-      - values: {"a":2,"n":10}
-        answers: ["sha256:89d57664421fcdff0ba31ce78539494013ebac1575c7de136cd733d2413219d5","sha256:ac1c32e07a7258d117573d2a2d3badd14b07158cf5b77e983caa7791b689553a","sha256:b7842da211b440ff326f5fc999b688ce833679febe96ec9871be0219f0a0b6d5"]
-      - values: {"a":7,"n":3}
-        answers: ["sha256:d0e6a55a3f2c2b95e7f292778c14d8e29a5691ea120863e05cc77676e4bb84b5","sha256:43f32f7893e4b4e002bc312868a532554e74302d2a519c31e75172a3d3358298","sha256:187b679349f58db9cc17a5cc8da9dee366e960dd51f812228cbbfb75a2f1b492"]
-      - values: {"a":10,"n":6}
-        answers: ["sha256:d470e1bde2906b4c13e7b41cadf09effd660549b27bd5878b8c6d17811617a43","sha256:6c29c59bd1cc829cbcbdeb72632181a5c22dd674919bd50711db4b3147047eff","sha256:bab3155b99301053b472957ded8151603d12f3183d329c9e7b0ac6caf7e704b8"]
+      - values: {"a":3,"n":7}
+        answers: ["sha256:139fd3f81ad88f1ea79bf48a3ec0300228ac6601b35a6b46b485a2302b4854e3","sha256:3b2b424443f6c48aadbb514b610bd25fdeca2b9997505a4faced8d7286439b76","sha256:29e985055342ab3e12ce0aba7b365d8de448e7f4e145a06f480c4ee869be1340"]
+      - values: {"a":2,"n":11}
+        answers: ["sha256:11901464d6c9ee97dabe342fa1874074610d3efbde638977a9f05b7bdebfbbf6","sha256:266a5542d0dff1988c7d5c1a966f5f33ddbbcfb59e04849e4ff89644c5dbd3e7","sha256:b14bda43a24574fdaa7bc78e1a37ff22ed6df11cafffa369ecbd1289be01b854"]
+      - values: {"a":6,"n":4}
+        answers: ["sha256:ecafc7dac5b10f2794584e59acbbd2f2095fbd09db83af205223f7e6fcb20c45","sha256:5a4cba94d6c658bac826aa5d9bec9f5567f420ab663c98a810173b0c5a7e2f0b","sha256:28ba59481a2ef1e35eaaa343da0e5b42a46be70694bde9068d1c4d8e219df47b"]
+      - values: {"a":10,"n":7}
+        answers: ["sha256:f6386b5876ea2233f00c2504328080e1705174c1c6519a0274cc9feb6d8907d3","sha256:2ffef8d32ede4ac95da6453064b2e031e7c04127ec6aa3faf0a57e023e818e48","sha256:fc2d238a90bd4251105706eedfcbabd51b888e1dfe3434362e4d2f1aa3e03169"]
       - values: {"a":4,"n":4}
         answers: ["sha256:11db4115e040e4ea3870e1d976636eff8ffee0c7edde326dc14a90eacd77c0cc","sha256:c1e9a97739a337a96f4dd69144f286ede889a7e0c29d52bd896696093c2f855b","sha256:4fe8dfd7a0d0ae62634bf5bacb55411d19a08b8ce8999a1a102c9149d5f3bc5f"]
       - values: {"a":5,"n":5}
@@ -39,8 +39,8 @@ exercises:
       Un cuadrado tiene ${{l}}$ cm de lado y un cubo tiene ${{l}}$ cm de arista. ¿Cuánto miden el área del cuadrado (en cm²) y el volumen
       del cubo (en cm³)? Respuesta: `area;volumen`.
     variants:
-      - values: {"l":7}
-        answers: ["sha256:bf9f76e96c5abbc97e5094414ec2fd200668d106e7d17f6d539aa820708a3600"]
+      - values: {"l":8}
+        answers: ["sha256:490f3e0711c06b69fb8f0733f5a25170e26100fdf3b6c7bc68529f14663e9bc0"]
       - values: {"l":12}
         answers: ["sha256:6757c21950409db16aafabc294693427f8c05c23ec77a1eb24de932b7d37f198"]
       - values: {"l":15}
@@ -60,12 +60,12 @@ exercises:
     variants:
       - values: {"a":5,"m":2,"n":4,"p":3}
         answers: ["sha256:d94b94f178f8b88fe07ad4a92f51acdad3fe29cc48a2d5395d94e5253c5aa488","sha256:82c5ec995e0e3df51a375b20810669b76c39ea082ae5b7c2a052e480e7b78b35","sha256:c199323e2ad3fc8e968ffdd464c9b9d5d8e6ed6203b133556aa70345b71425f9"]
-      - values: {"a":7,"m":3,"n":1,"p":5}
-        answers: ["sha256:b470c47fc203773fb7749d088e71ef5bd017de3933111721f73a50ba86671313","sha256:7edb5703705435ededb7ea17c744824d25dda8151c195b17e2daa50d4d52e108","sha256:ba6b64c278f30daa1329e297767907c91e880fdce54f2a5f240973a067263892"]
+      - values: {"a":7,"m":3,"n":4,"p":5}
+        answers: ["sha256:b8eb51c52487d6f96d1c891bde7384cd1ecc76fb084dcbe16bab5387657a4460","sha256:a7467ec146f43ae55a395999c396a3c9dc1ed00614f8f79b14d2d4bd32058afe","sha256:fe4dd27991db0d246862a54f5c0eafa998eebfd68f99cd0e90fabbb84f19f381"]
       - values: {"a":2,"m":6,"n":6,"p":2}
         answers: ["sha256:8443a9a142a9d6aa16382ccf027f8278d8d70a831e4137b7e8b9651bf7044195","sha256:2e3454ce607a760cda6f7ffebe3fd8ba443a4435909c567890ee8de0bc9fb1a7","sha256:7c21afa1c7f5beac9b3bf84c9a339713a529af587becc777a25e4d20c890d242"]
-      - values: {"a":11,"m":2,"n":3,"p":4}
-        answers: ["sha256:219880c3a4fa08a3837ad7c1b89350973368a31f63cfa8a4898b011516132dd5","sha256:c7f410359de71347388d8a42dffd0c0ff6639f2792dea6814abdbcee88f7d726","sha256:016ebeb940edf4b590ffbb603672ab23d6c4bcd5e351783da8466f6ab9638128"]
+      - values: {"a":11,"m":2,"n":5,"p":6}
+        answers: ["sha256:54cd518bacab5411640b4c423a7eea80422270889ee8740fb8615547110c0be8","sha256:8288af2adea9291c6e5a0ebbce134b314953352638d8982a21b1687f30347974","sha256:b888ce45e730948a1edbedd245c75f4e3cb5548455d5353708b50d92b0fd17ed"]
       - values: {"a":3,"m":1,"n":2,"p":3}
         answers: ["sha256:5856e4a61c74a64d760dd29bd8ab01b5c43076448628ffd8ff7efe4be5136873","sha256:bc9c573c582fe04bda41840d955f363f07f70082f0433582d30f51541a8f665f","sha256:44001efe27f5449f6b6fea304e1c45e9fc9505541c2e5767518f30fa0e2dd475"]
       - values: {"a":10,"m":4,"n":5,"p":2}
@@ -85,8 +85,8 @@ exercises:
         answers: ["sha256:756defcca21509476162cdb25cca3cd558d47b4212865226ae18cb93ffe7cbe4","sha256:aef44c3de8535d99d8155c300f742f03f197e9db1af742b00fb5afff85f1f5f9","sha256:04e5b336b3c608bf140f16764bf2b327ff3d2f33bd24aee9bbe9e043cefd16a2"]
       - values: {"a":5,"m":6,"n":4}
         answers: ["sha256:6b68bed152edb857cfbc2ef9bebb7cc4fcd3721d59728313c5ec08954e8fb9be","sha256:08c83ba428fba11cf40e6cc9cedb8fa5b51e5c36189b1a418968ee32bf895482","sha256:cb2250c8feaa188bb529096903d4317e4ee8824a8173f59e38dd8be6c3b96721"]
-      - values: {"a":7,"m":5,"n":2}
-        answers: ["sha256:8aadb718afb09fff22c6781307951049df22027eab42729e617ae24b79dc783b","sha256:d20710c02ab0ee629101c17d35b66da7548f0f84d845071b421fcdcf555c9251","sha256:79d02b858194bd47654a914707902347e9311ff71cc7bf17df828c6955419327"]
+      - values: {"a":6,"m":5,"n":2}
+        answers: ["sha256:f848b01750f75ec9db3e65f795d1c3a0b1bed722c708b9694fb9c022a1abf232","sha256:6b116ac70e1ca2c0b3b4d3b1a1e2470471f8d54f06baff23e0736379bd52a357","sha256:d3e01ac78d59ff7704aba1efc5d284543037ba899da0709bdb2e2bb8c1da04ce"]
       - values: {"a":4,"m":6,"n":3}
         answers: ["sha256:486c0ed300b1d1e41148b029f9fc8d3774348626358ca75cdc73b7bc16604f90","sha256:d337444190658832882c9d020ea1fa9b93b6131e9eee2d17d614e6a7ce326ae6","sha256:1970536763e14dbe3eb6e21233295d4dddec835e94244668f324b4c1540347d0"]
   - id: potencia-de-potencia
@@ -125,8 +125,8 @@ exercises:
         answers: ["sha256:1bf4300d4775fd03a5ce72d5fe27d7655e7299c06ec10ec40f0c7475c5d5d422","sha256:97ffe1bbdd4f5985bb797590999048bd7d8c141412896cb700b2ad27ca5912f5","sha256:6da7aaac731e42f60a6935efcd54887340c5d910a27f4a00752b7b7e77ba107c"]
       - values: {"a":2,"m":9,"n":2,"p":4,"q":2}
         answers: ["sha256:2db8a95508afb9fed890d06dd7f329c74f1a989aa80fc8eb87163f9cf63651c2","sha256:7192b76af94ceada5f14389835545e4e2ff7fd75f978e2adb572844a628e6207","sha256:432a27461f658a02ae3dde8926807ea8fd85b918bc10b744fadea015cf477d4c"]
-      - values: {"a":7,"m":5,"n":4,"p":2,"q":3}
-        answers: ["sha256:3b413ad8b4fb16075d1a85932323e0b741105a1ca97fa3db45b72cb435df9fca","sha256:dfb318e0072a86da47fd7f7836cd0a3dc489581a4836997fe8eb8bde552b444e","sha256:b90361096aaa3d028924978f7bc363fe27eec0d569c1b6af5025ad24cb78e15a"]
+      - values: {"a":6,"m":5,"n":4,"p":2,"q":3}
+        answers: ["sha256:484f1f1608b12284bbc07733c4b2e7fb4b6cccd20e9fcff805e79e1362a7c319","sha256:e2525d6f518d656257177ea3f925fe245fec8f79b3a40afdfda3c1825368b6a6","sha256:9466c4966fb1380aba09a8a1beb0ae0c2385d67916a6d59ff04b5c718882cf94"]
   - id: potencia-de-un-producto
     tier: 1
     type: numero
@@ -138,14 +138,14 @@ exercises:
         answers: ["sha256:18a0b80e3d07f0c9f99085223eff525056c040c8f7b1d21957e0c6fc6c0f9fbd","sha256:0147bd8bba78531de7d7960d90128def01252376a9780d6e53183b0fe6e0a18b","sha256:2394568b695497a6c20272a0af31f71edb177b5a2264304ebd329a1c3468f51a"]
       - values: {"a":3,"b":4,"n":3}
         answers: ["sha256:65df82d2315689f5a34b52ecb6ed538fc6b44774ee7de90405849106c31a24f7","sha256:338e56474edefcb43885f39ae1be381a2ceb3a82eb9d142b09636404d046586e","sha256:ac131e484373cade7f51c2413d29d4f23970aba563430f3f7e9913f11eea8e1a"]
-      - values: {"a":4,"b":25,"n":2}
-        answers: ["sha256:fb8a7e2e7c023131b1c67ccb683b61a93271dd668995c325007be50c3aff9873","sha256:0efa162f41528da46c4c919b27c0762e3e94256c81ec3f4ca4a9d285640a4bd7","sha256:b32991ee7d9a2e7e4af2d06cb65f95e5d1c85c3fb6f68bb12524adbabbe5b47d"]
+      - values: {"a":4,"b":5,"n":3}
+        answers: ["sha256:f198bb35df19aa76e16b48ac95c97e22be785b400d581e829f76fba3b01629af","sha256:d1ee6ba47f3a03c88ac16646831df6481d71cadba7f9f69b43d2251a668b0636","sha256:df0240592e5c941b57d6dc97a227dae349c32f46c9a574af2d4695a977e524dc"]
       - values: {"a":6,"b":5,"n":3}
         answers: ["sha256:2dbebabc419e65d9d642824fe12edd8d972b431aeea2e923230a65c775ac69b1","sha256:a11deace62d6602338e39ae26b0554f056bed9b612a22893976e83880d178633","sha256:d408d40ea2bff7aa1a7e10469e7cbb92e5f22389854c809cf790b873fbf59b7f"]
       - values: {"a":2,"b":3,"n":5}
         answers: ["sha256:f6f952859cfa64bf2a885bb5e7174f69a2a3f553f0b18a130d3186f99fc2617e","sha256:577f79abb7973ee59a81203e82a9b984d15e220f9e8597f12077258657be59bd","sha256:3f993269a94e9ad80f997c6a23ccb5586134acb68fd5b259924618a315f0c209"]
-      - values: {"a":8,"b":125,"n":1}
-        answers: ["sha256:f06d14bc634808d95ca8247703ab6048ceaf9674aaad4e303c5a78173c30b7b3","sha256:121f6b42b5a327094cdbc870d7def62c4e2c61b38b1a8cedef10badd53e927aa","sha256:f8ec956625787cffeaa713b411ebb36b5d0ebf94274ee935bdf2d134b951e0bd"]
+      - values: {"a":3,"b":7,"n":2}
+        answers: ["sha256:49a0022a823b4ff5771462ceb52b43da7bd483ac43519eda444b73fa2218e09c","sha256:7e55266daeb0db3998eb715a2766fcd9e0ddd36f697c3af0f495739b8644dd27","sha256:9513ab066e4cce203962e72114181a02f058b2a45dd972712acad5e2f27ce0cb"]
   - id: notacion-cientifica
     tier: 2
     prompt: |
@@ -166,23 +166,22 @@ exercises:
         answers: ["sha256:425c64be92149e8d7d3e11c5b69e5eb60bf5ef284298ce4cf301d99370d320cf","sha256:28e9f6d9a44aad2272a5e831ae9bd288419fb9bad0d7f1970f23d17a5c45573e"]
   - id: producto-notacion-cientifica
     tier: 2
-    type: numero
-    sig: 8
     prompt: |
-      Calcula $({{a}} \cdot 10^{{{m}}}) \cdot ({{b}} \cdot 10^{{{n}}})$ y escríbelo en notación científica. ¿Cuál es el exponente de $10$?
+      Calcula $({{a}} \cdot 10^{{{m}}}) \cdot ({{b}} \cdot 10^{{{n}}})$ y escríbelo en notación científica, $c \cdot 10^{e}$ con $1 \le c < 10$.
+      Respuesta: `c;e` (con punto decimal si $c$ lleva decimales).
     variants:
-      - values: {"a":"3","m":5,"b":"4","n":2}
-        answers: ["sha256:e116645a6aebb0f6c093930f66cc34a9accf0153c7bf2370a373fe33fdb77f8d","sha256:ae5a572820b3074270c7b00ca2221429be35d36a928eeb3926a1aa1706ca8a2f","sha256:126e7a3508cf3f7adb079fbefb78cd5f26367a8b04e4e281e3e541dfa24b24ab"]
+      - values: {"a":"4","m":6,"b":"5","n":3}
+        answers: ["sha256:3a8f6a1b6278065402c68f7d0f7050f5bddea6526b945e90ed6e575da162a020","sha256:cf22bd4b4b36978d301fbfc3027b7663721a89a9b85b76151b90fedceb940677"]
       - values: {"a":"6","m":7,"b":"5","n":3}
-        answers: ["sha256:2d51201cd11b98270dc2421f2391f002101b8f7be536ac0419ebbd238d068bc7","sha256:e43bbf3e38c053d20bf35e11c1327dc730d76f9dfc4918d23ca9d43a4575de72","sha256:9153a5c3558884499b69a7308950f71b109bfa584dacae3b9f936d0fdb96cd00"]
+        answers: ["sha256:0144bbdb4ae82e5098208c8ff5773b783d61361d343c853f8984c3aac3fec2ed","sha256:930d15ce5d0937ba99007da5f395f3c1c34bcb7aca0427a732d33c28a3b3dd06"]
       - values: {"a":"2","m":8,"b":"3","n":4}
-        answers: ["sha256:a62a3709e14a41fa8654c8ca480cfd8136e67bd173d026e69e9960ebe5eeb1f9","sha256:8158c2cd5aa0975e66ab636d6d123806b807c2372b7ae5312c7687436dd0923a","sha256:d31fbb17bd2cf54e4e62ffbd723c47046b8bb38bcf133dfb5ab79e4b9b1b2192"]
+        answers: ["sha256:de8d624befeafac594ccaefa0b039990d22f5a543860b24938a9c2bcf70a9510","sha256:7fc7f01dbc897adaa41359c3bb1041edbf540529f5f6802c9554dd504e67f95e"]
       - values: {"a":"7","m":6,"b":"8","n":2}
-        answers: ["sha256:8b33adc52fae3427c7f79cef92e93197365f91feb4a49621023fef48e0e1ae41","sha256:ad5902be111bb6e2b3bc64d5c2513e6f4c2c969a517589b4ef7157d80d6c1efc","sha256:bc6965b2eb6a998f531cf86ab6209779c8b53089f6ec8317a231bfe7afb5453b"]
+        answers: ["sha256:003133f3df86c2b308bf09f2146edcaa94c4c0acbca0538246cec293321c896a"]
       - values: {"a":"1{,}5","m":4,"b":"2","n":9}
-        answers: ["sha256:a40d426b654de41376e7278976317b09d52b8bff1dd079852c041772b0ca617c","sha256:675f39c81d87c2b36c1e3a1437d0210c74da31aafe0cd361bf5ed01ef6df956d","sha256:1f447c7f216969be6019f2adc05702261396cd1a056cf22dcee76148492e5bea"]
+        answers: ["sha256:46de623b6608c21f0f3dd3c12b2e0ecb82764107f82433a4d854bd2ab463bd07","sha256:ec7a1af06ba8dc4526cfe4a7a1bf2b46c208830a2f2da2653e347ac72d8552aa"]
       - values: {"a":"4","m":3,"b":"2{,}5","n":5}
-        answers: ["sha256:82a42730ab627aedbe7f5b0db8708554cf9f5ebea76f6c32413134e881a2bf51","sha256:60c720d99c3a8bb628566081dea64a03565bf875e1390a1819505f21b4c172fc","sha256:6750f095dbc52b9e8fd13c6aee5c6f8ca6380f895e045e809cce0546082c614e"]
+        answers: ["sha256:1762a6b859ceda5a80a741c7d8881ef0722cb76eb483d310bcf42246ffd761b8","sha256:e531ccc9c4ecd0755157d1e912b7a21c30e1eb72b7f7bbe9dbb77a5ae71a2192"]
   - id: exponente-negativo
     tier: 2
     prompt: |
@@ -213,10 +212,10 @@ exercises:
         answers: ["sha256:0864f4510829193a51443c80dba867a7fe1f80923ea1e393d51d13ec7f7a2cd2","sha256:a9d330fb6eecea5bb666019b3f6861ae9304c5f94c17be124fcc5cecc643828e","sha256:d91d08200c6bb6637b81e375b7af257b95d6bff6492b5ac35ad27d5a7567188d"]
       - values: {"N":"1\\,000"}
         answers: ["sha256:2dcd0ea04799c5121ea2a5c42e1cfeca357fd91b4754ef8b7094e5f6a9eaabf3","sha256:6aab1bce27209a3fc39ee3b0e8680c40de0df1b1914f0792456a326e1ce50c67","sha256:9a7a8baa31899d9dcc070910dba6dba2031a4526e7fb2f131b3d63d4e93fc04f"]
-      - values: {"N":"2\\,025"}
-        answers: ["sha256:162a98958ff5a04615f9749acf74d2526265d9eb46ab6cf8b06836cc3e73f6f6","sha256:51559df9c64c61b9ce7d922b266e777e1f57d435e4f4318c3bf3397d23267a59","sha256:99fa8cf97249c014a221221b09cc93aa33b3b0c129dd95a68373219fbd123edf"]
-      - values: {"N":"50"}
-        answers: ["sha256:cb61752ec965c2e6ea63bf935ab2dfd306990b88a03dc41cd19a2c409614a5c9","sha256:d6ef6f0a186d6bc5fd7890e5bd4880422c5cd3e5448d0bd99b891fd9590bd8fe","sha256:b63a62edadf7beb2dd52d2b9a59ed8ec4ffe7cdcb8eb26c315ef0c97a61a13d0"]
+      - values: {"N":"2\\,500"}
+        answers: ["sha256:93ae17fef3854cd5800d2878f93942ebded951f2356983c4aaa4a8da5588c320","sha256:fbf2bca6f90d132f50efbc594f12f5943457f99a15fc859651f09b07862275d6","sha256:3c94e1c1cbd3c12e774fce85f72a40145c1738fe4a104d6c91d309868b1af9e0"]
+      - values: {"N":"80"}
+        answers: ["sha256:d562b126d7ef721d8047cf484957e308b3d33de4ac6c3c9258f06cbd5db83619","sha256:bc5355ffa1c8dd0f32dc7cc91722d8f641864d9238e758b7bd280a943a5f9306","sha256:aa69b720c26432f59788399ebaebbbf81d62a1f1eb539c8d9ea3fd87c8ad9130"]
   - id: raiz-entera-y-resto
     tier: 2
     prompt: |
@@ -259,8 +258,8 @@ exercises:
     prompt: |
       Calcula $\sqrt[{{n}}]{{{N}}}$ (es exacta).
     variants:
-      - values: {"n":3,"N":"343"}
-        answers: ["sha256:3c0fde82f32a0065ee55e917c682554010cb4c1a8360e90d5e38efbb460c4c51","sha256:85ee7bb42173b98f1d83ae1ba3cda4adb99d9ddb85776c707f18a4b2cec9858c","sha256:70257262d1739fef70b06c199b8ea4d1590ece15c2a5149fa1cc868ffbfb2783"]
+      - values: {"n":3,"N":"2\\,744"}
+        answers: ["sha256:e38791aa354811b317fbe8e9d0431dfde865eb814a2a8629f962d33703cb2df9","sha256:2509e03b051f30902267b98b347964cdc3b4d759e564c27e23a05d5cb083874b","sha256:4753c305e10a7601d6823849af72af408540925d618cd3026a0310dee028e765"]
       - values: {"n":3,"N":"1\\,728"}
         answers: ["sha256:dc719e137eab2dec2a0bf5c605314ea52437bfb5ee9a7938dadb9071713186fa","sha256:655d633f81d0f39d6f316a1f043bf295bb593534de5701cec2dbf231af5df2ed","sha256:c5c9b8cfbe030f6493314062d7b6052c3894e0f7ab92529ed51b4e55efbb704a"]
       - values: {"n":4,"N":"625"}
@@ -349,10 +348,10 @@ exercises:
     tier: 2
     type: desarrollo
     prompt: |
-      **Desarrollo.** Explica, contando factores, por qué $a^m \cdot a^n = a^{m+n}$ y por qué $\left(a^m\right)^n = a^{m \cdot n}$. Después
-      explica por qué, para que la regla del cociente $a^m : a^n = a^{m-n}$ siga funcionando cuando $m = n$, hay que definir $a^0 = 1$
-      (con $a \neq 0$).
-    sealed: "gz64:H4sIAAAAAAACCn1Tu27bMBT9lQOBg+0qgqOgHQx4KIosnQp0rCqAIa9dGtSlQlJBDMOflKlbV/9YQUp2Hmi6iOJDh+elQxGcHaJxXKwKIdtOgAIGRu+dHlR00ATRCWykis5TgNkO0lKAhJCixB5CtizyMRYVPlt0g42mt0ZJb11AIOwGjpIhOnwAv491PxAoNCxke+g+8FFUWNzuqOutWy0g6vYGTaO0i6jbGmvM6nF6HubjeFmeY426/SiqhhsWTWNpE2ey7ZrGm+2vOE+8KWCU/cxaO/TOI5ye0JnQuSQMD6QorBAc5+nWD70Lb80pQYzoorRJ68SVX+2nb5Txk8jzkbdSJ651e3PhWmcxLxy4yQufRnXfpJcgC+WUIY5UQlpo82C08ZNA4uhpSisQgul6azZGyVHRJRRNkN6bOwnlGClBMeYr7+TOYZ9i0mOaV0iRfzfpfQ0WZZbVYYX0XONaYBadduDTn468gzYhGh5bpcaFRFG7id2z51pCXIt5KpiV8LS1Etr401PqSnvorroj1pDtUlTI4lN5zicbDmYrEQyxdlCGfJQlFotA0LQxTItFQllmihVmX1KqEmssBdgld/qBNJ0NzC1ftsvsm6ZdQuYRyXjI++H0VM2LsvDDnTeqWP04FMqbSN64YlV8HULMPuccpvhky5n+2PPkdJSJ6yWFWTLf5Yto7MW8KsqiHzi6UKzqY/neJanh8wv8iD6V+N+t/R/u7WP+JbK7F8dSi1Mc2QBlTr8573eSoyGmF4G9aCT6lNJUFOxBj8oOezr7/prEz+NfO+lE2pkEAAA="
+      **Desarrollo.** (a) Demuestra, contando factores, que $\left(\dfrac ab\right)^n = \dfrac{a^n}{b^n}$ (con $b \neq 0$). (b) Explica por qué, si se quiere
+      que la regla $a^m \cdot a^n = a^{m+n}$ siga valiendo con exponentes negativos, **tiene** que ser $a^{-n} = \dfrac{1}{a^n}$ (pista: calcula $a^{-n} \cdot a^n$).
+      (c) Di en qué pasos hace falta $a \neq 0$.
+    sealed: "gz64:H4sIAAAAAAACCn2TsW7bMBCGX+WHwMFWFcdxhhYqPBRo1i4Zqxo4kbTDljoqpBTUEPQwfYAORbaserGCtqXYKdCJ5JH/kff9xy4JzraNcZzkSZrOaJ6mEEVh9baZFYXaepKgsii82T008w0L6ABtUXunWtk4KA3BAluSjfM6wOxasjqAYppRLxb4ZFG1tjG1NZI84oY0jnVA0Gc7DG4r7Ukdku0LVppdZfgYyEBh+I3HVsc3TCfjmwShKKRyDcZJAAnMzh83zyBowyLDPurPUkOUo7yc5KXIIMoNiwXSu++6qq3L04Lf4FndTnRuscYp2q2OWcah726Ps3Hoz85+6LvV+14sCi44TWdlNOHewBK83lnCE1mNmjxBVFjjKlYgaNNdcT8VvWGscYi94/4wXWKNm0h+RHaSjBby8FJp7w5brwYohzryiJygCOJG5NC2YMNP2oej4UeIOkBpaXw2Wd3d9B1tuBcLfHF4oD1c4wm1C6Y01ihSeVRZwvDCRhKU3ho20gzPDOmqmhpTWg3peKp+pCIjlTvGjKKN0SXWj1iKI5hYhKVTW8Vs+qcJDS0OivJg/KTIEUxcr7E8guTDFHuw4d3wwhOaf7EsRygfCyalq+FXbL0Ta+wp3rvT57ctIp3SkvwRHlvyWiRZ4tvSG5nkX7tEetNob1ySJ5911eoQgYkZXZfzk6V8HXswMmmIlYN14fW7qYt/sD+sz/p6kWRJ3XLjQpKv+uzNdaqVU1fEAq6Ppk+xN711KnJ26oT5/5Lf6+EPWYIanllpPJDUjC3Zhi6821+Qusj3rf8L24FjlJ0EAAA="
   - id: r-base-exponente
     tier: 1
     type: opcion
@@ -414,14 +413,14 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cuánto vale $\sqrt{-25}$ en los números reales?
+      ¿Cuánto vale $\sqrt{-25}$ con los números de este tema (positivos, negativos, fracciones y decimales)?
     options:
       - |
         $-5$
       - |
         $5$
       - |
-        No existe ningún número real cuyo cuadrado sea $-25$
+        No existe ningún número de los que conoces cuyo cuadrado sea $-25$
       - |
         $\pm 5$
     answers: ["sha256:3bc3b02e99e8dff78bbd8078a0d7f099dfacdc6072c4d86b0c0790bff17aea46"]
@@ -430,7 +429,7 @@ exercises:
     review: true
     prompt: |
       Escribe $0{,}004$ en notación científica $c \cdot 10^{e}$. Respuesta: `c;e`.
-    answers: ["sha256:797d51480bf41ed921b2763a2c61f089d94da2c1d0d7adea3df77c741a061063"]
+    answers: ["sha256:797d51480bf41ed921b2763a2c61f089d94da2c1d0d7adea3df77c741a061063","sha256:3f804c812274be47614f43d8c39a1b7d9fd2565ad5154a16483879164792fafa"]
   - id: r-raiz-entre
     tier: 1
     review: true
@@ -484,8 +483,8 @@ cada sitio lo justo para usarlos, y se estudian a fondo en [[mat-numeros-enteros
 ## 2. Qué es una potencia
 
 > [!practico]
-> Si una noticia se reenvía a $3$ amigos, cada uno la reenvía a otros $3$, y así, en la séptima ronda la reciben
-> $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 = 2\,187$ personas. Escribirlo así es pesado: se escribe $3^7$ («tres elevado a siete»). El número de
+> Si una noticia se reenvía a $3$ amigos, cada uno la reenvía a otros $3$, y así, en la quinta ronda la reciben
+> $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 = 243$ personas. Escribirlo así es pesado: se escribe $3^5$ («tres elevado a cinco»). El número de
 > abajo es el que se multiplica y el de arriba dice cuántas veces aparece.
 
 **Definición.** Para un número $a$ y un natural $n \ge 2$, la **potencia** $a^n$ es el producto de $n$ factores iguales a $a$:
@@ -595,7 +594,9 @@ antes de la coma) y $e$ un número entero. $c$ se llama **mantisa** y $e$, **exp
   $70$ milésimas de milímetro de grosor mide $0{,}000\,07$ m $= 7 \cdot 10^{-5}$ m; $0{,}000\,325 = 3{,}25 \cdot 10^{-4}$.
 
 **Comparar.** Entre dos números positivos en notación científica, es mayor el de **mayor exponente**; si el exponente es el mismo, el de
-mayor mantisa. $9{,}9 \cdot 10^5 < 1{,}1 \cdot 10^6$, porque el primero no llega a un millón y el segundo pasa.
+mayor mantisa. $9{,}9 \cdot 10^5 < 1{,}1 \cdot 10^6$, porque el primero no llega a un millón y el segundo pasa. *Por qué:* como $1 \le c < 10$,
+el número $c \cdot 10^e$ está entre $10^e$ (incluido) y $10^{e+1}$ (excluido). Si $e < e'$, entonces $e + 1 \le e'$ y $c \cdot 10^e < 10^{e+1} \le 10^{e'} \le c' \cdot 10^{e'}$.
+(Con negativos se invierte: $-3 \cdot 10^4 < -2 \cdot 10^2$. Si hay que hablar del tamaño sin signo, se compara $|c|$, el valor absoluto de la mantisa.)
 
 **Operar.**
 
@@ -622,7 +623,8 @@ $\sqrt{49} = 7$ porque $7^2 = 49$. Los números $1, 4, 9, 16, 25, \dots$ (cuadra
 naturales con raíz cuadrada natural.
 
 > [!formal] Con rigor: la raíz cuadrada es una sola
-> Si $r$ y $s$ son dos números $\ge 0$ distintos, por ejemplo $r < s$, entonces $r \cdot r < s \cdot s$ (multiplicar por un número mayor da más): sus
+> Si $r$ y $s$ son dos números $\ge 0$ distintos, por ejemplo $r < s$, entonces $r \cdot r \le r \cdot s < s \cdot s$ (el primer paso multiplica $r < s$ por
+> $r \ge 0$, que no lo invierte; el segundo multiplica por $s > 0$, que lo conserva estricto): sus
 > cuadrados son distintos. Por tanto **no puede haber dos números no negativos con el mismo cuadrado**, y la definición de $\sqrt N$ no es
 > ambigua. Consecuencias: $\left(\sqrt N\right)^2 = N$, y $\sqrt{r^2} = r$ si $r \ge 0$. $\blacksquare$
 >
