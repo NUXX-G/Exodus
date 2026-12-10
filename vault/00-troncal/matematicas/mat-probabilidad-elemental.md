@@ -56,13 +56,14 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      ¿Cuál es la probabilidad de que {{txt}}, en ${{n}}$ intentos independientes? (Calcula primero la del suceso contrario.)
+      ¿Cuál es la probabilidad de que {{txt}}? Cada lanzamiento, pregunta, pieza, bebé o día es independiente de los demás. (Calcula
+      primero la probabilidad del suceso contrario.)
     variants:
-      - values: {"n":3,"txt":"salga al menos una cara al lanzar una moneda"}
+      - values: {"n":3,"txt":"salga al menos una cara al lanzar una moneda 3 veces"}
         answers: ["sha256:58af94eab30923bf26b94c0ba88b4f9bf1efc9ea7cd1a900099164abc0f6e0d6","sha256:88a40f1a8f9d33fbd846a1c24c83389e7194f4c50e1b7e86a2f490c4b6bbcb75","sha256:4918f4201be3ada88c19276180599e3691d5241140f75a5d675066a9085cc6c8"]
-      - values: {"n":5,"txt":"salga al menos un 6 al lanzar un dado"}
+      - values: {"n":5,"txt":"salga al menos un 6 al lanzar un dado 5 veces"}
         answers: ["sha256:59bb94e47fb06738a8a3069d73f29614c80fe8cd9334a2dcc36c791f05981174","sha256:bf4a0c071219240338a4937d5a71fb5270bece630df7a393ec8bc2b50df3396d","sha256:591014fee592be14a4440b738a4163bc417c979a8e3bfc7ce6ce9979822b5901"]
-      - values: {"n":2,"txt":"acierte al menos una vez un concursante que responde al azar preguntas de 4 opciones"}
+      - values: {"n":2,"txt":"un concursante que responde al azar 2 preguntas de 4 opciones acierte al menos una"}
         answers: ["sha256:bfcc71a022c81e84afa5dd4790f1e521f5fb5993dda583103be660be79319fc6","sha256:3f15c64db8a0b18b458175dedc65ebda1077aa1a8b7b6beffb4e9b07fd3424fb","sha256:4ede60d8835cd6cb7604ad1580c5e3e35b5c8ed19f8c4b073264d53a8913d024"]
       - values: {"n":10,"txt":"falle al menos una de 10 piezas, si cada una falla con probabilidad 0,1"}
         answers: ["sha256:142a4457634ffbe74e06a5c4b9facc0af701254b19ab8d51d5b8313089613855","sha256:2087096aa727a4e3fae991cab9f815f8ca8b3569395e8f72b91ac6d608404b38","sha256:254558ae46b569cf2d38396b43d51af33cbd8d0bff2575431fde4b921cb6db6d"]
@@ -209,6 +210,46 @@ exercises:
         answers: ["sha256:da0f3cf599f5a1562810757ce1c9a2f695933ccd1bf3ee8c31459389cbde3895","sha256:a4c57d95f643fcd2cd6ed449ddea3968ffb340eb0b6cf30a9488ccb337b40bb6","sha256:7714ab1de50e3d4a26cd359d8d43d41033ceb05a1750e0debb544c089b149f19"]
       - values: {"pr":"0{,}1","se":"99{,}9","es":"99"}
         answers: ["sha256:352cfafbac2612b6f1d4908ff75305d387c03df95a74c68d3c349c455aaa84ca","sha256:f9139b70fd6d446ac54de39213ad35a10a8467bb501b4f5fccfd926f2fc1777b","sha256:4c8a07f3761f2f8e0accd15347f8ce37005e36287d22a2abad214f1e07a6b8eb"]
+  - id: ni-uno-ni-otro
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Si $P(A) = {{a}}$, $P(B) = {{b}}$ y $P(A \cap B) = {{c}}$, ¿cuál es la probabilidad de que no ocurra ni $A$ ni $B$?
+    variants:
+      - values: {"a":"0{,}45","b":"0{,}3","c":"0{,}15"}
+        answers: ["sha256:f22fbf2a2839b9270cfc1088c64908bcf9fe8c3554122d84e9c95ec62ca7f33c","sha256:9fae068d3ee3e21a4bb6c6d5db7e47a5610ab25d383176a5933e367c47b4cdf0","sha256:b7370756e69ee7bf265d33984ede86707306576b778e168dfa3759e6e2eddfd9"]
+      - values: {"a":"0{,}6","b":"0{,}5","c":"0{,}3"}
+        answers: ["sha256:ae62c919244f9bef1188737df919cf2b7d91bdfa0bfb131bddc705d995cbe2d6","sha256:c60b058441cda860a71f9b1875ce77bc77a141b084eb852c6a17eaadd8c23a40","sha256:feecf91dce5ba00e7e1ef20451224e94e07f7f0c9b496b5ded5fa652022990e4"]
+      - values: {"a":"0{,}25","b":"0{,}35","c":"0{,}1"}
+        answers: ["sha256:e24d3466385e2777450a0a64106547e8685e028d36a8c16ab4e95f387ee8a578","sha256:64123f917e495192f4e1f236b7e7eeb34d8d60b6f6924105e066f0e3bd4b0221","sha256:a5f1120e7053736e82b7e4deff003a840c46b631775252bb8b1690a737661b53"]
+      - values: {"a":"0{,}7","b":"0{,}2","c":"0{,}14"}
+        answers: ["sha256:f35c7b6d22485ffabab4d1b245698ac71a4c287847dbec422fa6e75c3e6cdd23","sha256:0b45bc009079953c3c44cd8b844602318aed4d8351c13e4c92506384740c74ae","sha256:3596759c13732d52add2878edcbb7d2af5dd1a31baab6745fb9eb7b31213b662"]
+      - values: {"a":"0{,}38","b":"0{,}42","c":"0{,}12"}
+        answers: ["sha256:3c90b3aa625adbd80b3a788ad531c8fd8ce2a9cd02467914de3747916c12ad50","sha256:11dacf595d426bbc6af991746ac611e730eaad9d6965acf94d6c6fdf80ed41f3","sha256:22c4c7db54246d9f35f1eff99a563cfddf1d05d89a0035c99fb2245def43b504"]
+      - values: {"a":"0{,}15","b":"0{,}55","c":"0"}
+        answers: ["sha256:9259915ebfc528e69b562b605a9e3975d435c084b96efa514d70d3f53cfb667d","sha256:0e4261e958e2910aaf65c061dfbba83e61c90b205e12a507c0be334a5417de7d","sha256:2baba231cdb2b29598b5e5b38d5b23f75375a0cf7286f610e2ff2a9bebf55691"]
+  - id: pasar-una-bola
+    tier: 3
+    type: numero
+    sig: 4
+    prompt: |
+      La urna 1 tiene ${{r1}}$ bolas rojas y ${{a1}}$ azules; la urna 2, ${{r2}}$ rojas y ${{a2}}$ azules. Se pasa una bola al azar de la urna 1 a la urna 2 y,
+      después, se saca una bola al azar de la urna 2. ¿Cuál es la probabilidad de que sea roja? (Haz un árbol: primer paso, color de la bola
+      que se pasa.)
+    variants:
+      - values: {"r1":3,"a1":2,"r2":4,"a2":4}
+        answers: ["sha256:3d97248f177c4afa91c82f652ab55f0dfff636761965a8cea53e540a721ec489","sha256:a1e0a3d07aed3e7b238a7cc9c3d0922587f27a323a69538428f91407c39f07cd","sha256:67c566f5f3c0aa2940dd5c84f951fab92fe08c2cec6f8b85c7acd0eb911a170b"]
+      - values: {"r1":1,"a1":4,"r2":2,"a2":3}
+        answers: ["sha256:18faf6046a0fcaaac22c6e51c7b10f78b6c572bbb8547f02de6c36649034bed1","sha256:72d4d9c858294399daf98740e4e433d116f0bbb0b7705a0ee6df95b06fd2f417","sha256:f473826e66694ff912071e5ee614e33187bb55622e2986065329aea6b148846f"]
+      - values: {"r1":5,"a1":1,"r2":0,"a2":5}
+        answers: ["sha256:f35159243132a1053cc24be5dc8c7c2d0c3435451ac1cf038e45d88c42f425f7","sha256:3dcdfabf8b490f87d00db14ed7747b76de8a12d593f4d6f1bdab3ebdcb5625db","sha256:8dd34e67d4892ab7a65e644e68a5d46f8e75724569ff45299298b724f1f7acd3"]
+      - values: {"r1":2,"a1":2,"r2":6,"a2":1}
+        answers: ["sha256:e9aa8cc2735f6276f18d4726d66d8e65bea6141ef000aa61902468dae8d0d7a1","sha256:b08a707c5ea07089280ddb93bfcf63a06aaa74520d11c117897dca6c696ba5b5","sha256:379115ade82ec11a7c86b94b464dca6ce3ed9ea4e889f2e0665ccd4e9ba9f0c7"]
+      - values: {"r1":4,"a1":6,"r2":3,"a2":7}
+        answers: ["sha256:eb66574e5c701f9148717c120b3f4aee6f4e7a7b728671d0c16a874683acee6e","sha256:3df18d5f45a6e9106a7b4310b8cc626a3b94ba116c4f6c127c00105bca5d1c9e","sha256:804296524531f03d01156d3931e01be0386f9fb460322b4984b3e86a7a0975cb"]
+      - values: {"r1":7,"a1":3,"r2":1,"a2":1}
+        answers: ["sha256:732296abebb74f6ad6685151a9f5d35ff46dcd278daf1bcb46fda0435a73e921","sha256:69365f3236e179ec8947f201ab1704397f48fd65528afd64b7b74b3b9d3b8daf","sha256:d9d858832f25707f3797c177418987ab730f9a7f2438930bb89848f27847bbb2"]
   - id: premiados-en-un-sorteo
     tier: 3
     type: numero
@@ -418,6 +459,11 @@ favorables de $36$, $\frac16$. Para contar casos se usa la combinatoria ([[mat-c
 **Cuidado**: si los resultados no son equiprobables, Laplace no vale (al sumar dos dados, el $7$ es más probable que el $2$; contar «sumas
 posibles» del $2$ al $12$ como $11$ casos iguales es un error).
 
+*Ejemplo resuelto 1 (Laplace con combinatoria).* De $10$ papeletas, $3$ tienen premio, y se cogen $4$ al azar. ¿Probabilidad de que exactamente $2$
+tengan premio? Casos posibles: los grupos de $4$ papeletas, $\binom{10}{4} = 210$, todos igual de probables. Casos favorables: $2$ de las $3$ premiadas
+y $2$ de las $7$ sin premio, $\binom32 \cdot \binom72 = 3 \cdot 21 = 63$ (principio del producto). $P = \frac{63}{210} = 0{,}3$. El orden en que se cogen no importa, y
+por eso se cuentan grupos (combinaciones) tanto arriba como abajo.
+
 ## 4. Propiedades
 
 > [!practico]
@@ -428,7 +474,20 @@ posibles» del $2$ al $12$ como $11$ casos iguales es un error).
 - **Contrario**: $P(\bar A) = 1 - P(A)$. Muy útil para «al menos uno»: $P(\text{al menos un 6 en 4 tiradas}) = 1 - \left(\frac56\right)^4 \approx 0{,}518$.
 - **Unión**: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$; si son incompatibles, $P(A \cup B) = P(A) + P(B)$.
 
-Estas propiedades son las reglas de partida que eligió Kolmogórov (y sus consecuencias) para dar a la probabilidad una base rigurosa ([[mat-probabilidad]]).
+*Ejemplo resuelto 2 (unión).* Con un dado, $A$ = «par» $= \{2, 4, 6\}$ y $B$ = «múltiplo de $3$» $= \{3, 6\}$. El $6$ está en los dos:
+$P(A \cup B) = \frac36 + \frac26 - \frac16 = \frac46 = \frac23$. Comprobación directa: $A \cup B = \{2, 3, 4, 6\}$, $4$ casos de $6$. Sin restar, saldría $\frac56$: el $6$ contado dos veces.
+
+> [!formal] Con rigor: las propiedades salen de tres reglas
+> Kolmogórov (1933) tomó como punto de partida tres reglas, que se aceptan sin demostración, para un espacio muestral finito: **(1)** $P(A) \ge 0$ para todo suceso; **(2)** $P(E) = 1$;
+> **(3)** si $A \cap B = \emptyset$, $P(A \cup B) = P(A) + P(B)$. Todo lo demás se demuestra:
+>
+> - **Contrario.** $A$ y $\bar A$ son incompatibles y $A \cup \bar A = E$. Por (3) y (2), $P(A) + P(\bar A) = 1$. En particular, con $A = E$: $P(\emptyset) = 1 - 1 = 0$.
+> - **Acotación.** Por (1), $P(\bar A) \ge 0$, así que $P(A) = 1 - P(\bar A) \le 1$.
+> - **Unión.** Se parte $A \cup B$ en dos trozos sin solape: $A$ y «$B$ pero no $A$», $B \cap \bar A$. Por (3), $P(A \cup B) = P(A) + P(B \cap \bar A)$. A su vez
+>   $B = (B \cap A) \cup (B \cap \bar A)$, también sin solape, así que $P(B \cap \bar A) = P(B) - P(A \cap B)$. Sustituyendo,
+>   $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. $\blacksquare$
+> - **Laplace cumple las tres reglas.** Si los $n$ resultados son equiprobables, cada uno vale $\frac1n$ (suman $1$), y por (3) un suceso con $k$ resultados
+>   vale $\frac kn$. La regla de Laplace no es otra definición: es lo que obligan esas tres reglas cuando hay simetría. Se amplía en [[mat-probabilidad]].
 
 ## 5. Experimentos compuestos, árboles y probabilidad condicionada
 
@@ -448,6 +507,11 @@ mismo, $P(A \cap B) = P(A)\,P(B)$. Los lanzamientos sucesivos de un dado son ind
 confundir independientes con incompatibles: dos sucesos incompatibles con probabilidad positiva **nunca** son independientes (si ocurre
 uno, el otro ya no puede).
 
+*Ejemplo resuelto 3 (comprobar la independencia).* Con un dado, $A$ = «par» $= \{2, 4, 6\}$ y $C = \{1, 2\}$. $P(A) = \frac12$, $P(C) = \frac13$ y $A \cap C = \{2\}$, con
+$P(A \cap C) = \frac16 = \frac12 \cdot \frac13$: son independientes. Dicho con la condicionada: sabiendo que ha salido $1$ o $2$, la probabilidad de par sigue
+siendo $\frac12$. En cambio, «par» y «múltiplo de $3$» (ejemplo 2): $P = \frac16$ frente a $\frac12 \cdot \frac13 = \frac16$… ¡también lo son! Y «par» y $\{2, 4\}$ no:
+$P(A \cap \{2, 4\}) = \frac26$, pero $\frac12 \cdot \frac26 = \frac16$. La independencia se comprueba con números, no se adivina.
+
 **Tablas de contingencia**: cuando los datos vienen en una tabla de doble entrada, $P(A \mid B)$ es la proporción de $A$ **dentro de la columna** $B$.
 
 ## 6. Probabilidad total y teorema de Bayes
@@ -458,7 +522,14 @@ Si $B_1, \dots, B_n$ son incompatibles y cubren todos los casos (un **sistema co
 - **Teorema de Bayes**: $P(B_i \mid A) = \dfrac{P(B_i)\, P(A \mid B_i)}{P(A)}$. Permite **invertir** una condicionada: de «probabilidad de dar positivo si se está
   enfermo» a «probabilidad de estar enfermo si se da positivo».
 
-*Ejemplo:* una enfermedad con prevalencia del $1\,\%$, una prueba con sensibilidad del $99\,\%$ y especificidad del $95\,\%$. En $10\,000$ personas: $100$
+*Ejemplo resuelto 4 (probabilidad total con dos urnas).* Se lanza un dado: si sale $1$ o $2$ se usa la urna A ($2$ rojas y $3$ azules); si no, la urna B ($4$
+rojas y $1$ azul). Se saca una bola. El árbol tiene dos ramas en el primer paso, $P(A) = \frac13$ y $P(B) = \frac23$, y en el segundo, $P(R \mid A) = \frac25$ y $P(R \mid B) = \frac45$:
+$$ P(R) = \tfrac13 \cdot \tfrac25 + \tfrac23 \cdot \tfrac45 = \tfrac{2}{15} + \tfrac{8}{15} = \tfrac{10}{15} = \tfrac23 . $$
+*Ejemplo resuelto 5 (Bayes con las mismas urnas).* Ha salido roja: ¿probabilidad de que viniera de la urna A? Es la parte del total que aporta la
+rama de A: $P(A \mid R) = \frac{2/15}{10/15} = \frac{2}{10} = \frac15$. Antes de ver la bola, A tenía probabilidad $\frac13$; saber que es roja la baja, porque A tiene
+pocas rojas.
+
+*Ejemplo resuelto 6 (prueba diagnóstica):* una enfermedad con prevalencia del $1\,\%$, una prueba con sensibilidad del $99\,\%$ y especificidad del $95\,\%$. En $10\,000$ personas: $100$
 enfermas, de las que $99$ dan positivo; $9\,900$ sanas, de las que $495$ dan positivo. $P(E \mid +) = \frac{99}{99 + 495} \approx 0{,}167$: ¡solo un $17\,\%$! Contar con
 **frecuencias naturales** (personas en lugar de porcentajes) es la forma más segura de no equivocarse.
 
