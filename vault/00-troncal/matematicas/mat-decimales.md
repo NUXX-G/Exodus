@@ -51,21 +51,21 @@ exercises:
   - id: exacto-o-periodico
     tier: 2
     prompt: |
-      Sin hacer la división, ¿la fracción $\dfrac{{{a}}}{{{b}}}$ da un decimal `exacto` o `periodico`? (Simplifícala y mira los factores
+      Sin hacer la división, ¿la fracción $\dfrac{{{a}}}{{{b}}}$ da un decimal `exacto` o `periódico`? (Simplifícala y mira los factores
       primos del denominador.)
     variants:
       - values: {"a":7,"b":40}
         answers: ["sha256:dcf2ab8588c5770102e62bd109c6d6cbcfa74ae1a8958db52f3d8284d3604254"]
       - values: {"a":5,"b":12}
-        answers: ["sha256:e0d493fe11293f73eb91190803e84e02c95cbd103f39fea59dd967881126e980"]
-      - values: {"a":9,"b":25}
+        answers: ["sha256:91e6b6a75835c1479d0f95558669de9a2763ef6eabb0e183097a9c20dc03d0bf","sha256:e0d493fe11293f73eb91190803e84e02c95cbd103f39fea59dd967881126e980"]
+      - values: {"a":21,"b":60}
         answers: ["sha256:dcf2ab8588c5770102e62bd109c6d6cbcfa74ae1a8958db52f3d8284d3604254"]
       - values: {"a":11,"b":30}
-        answers: ["sha256:e0d493fe11293f73eb91190803e84e02c95cbd103f39fea59dd967881126e980"]
+        answers: ["sha256:91e6b6a75835c1479d0f95558669de9a2763ef6eabb0e183097a9c20dc03d0bf","sha256:e0d493fe11293f73eb91190803e84e02c95cbd103f39fea59dd967881126e980"]
       - values: {"a":13,"b":64}
         answers: ["sha256:dcf2ab8588c5770102e62bd109c6d6cbcfa74ae1a8958db52f3d8284d3604254"]
       - values: {"a":8,"b":15}
-        answers: ["sha256:e0d493fe11293f73eb91190803e84e02c95cbd103f39fea59dd967881126e980"]
+        answers: ["sha256:91e6b6a75835c1479d0f95558669de9a2763ef6eabb0e183097a9c20dc03d0bf","sha256:e0d493fe11293f73eb91190803e84e02c95cbd103f39fea59dd967881126e980"]
   - id: sumar-restar-decimales
     tier: 1
     type: numero
@@ -111,10 +111,10 @@ exercises:
     prompt: |
       Calcula ${{a}} : {{b}}$ (multiplica dividendo y divisor por la misma potencia de $10$ para que el divisor sea entero).
     variants:
-      - values: {"a":"9{,}6","b":"0{,}32"}
-        answers: ["sha256:1a761db43ad9e361efbcd816a6abb058e10f03311232709f0c863c5e9e39348d","sha256:f14737c9ddd2ca10260b396fe7acdd103fd6c28ffceefd1d75f06eb31077773e","sha256:9a4cd3637fb0b5ed71725e3b7a6b0f74a6bc6f2fa5490b71af9c4d94f2195420"]
-      - values: {"a":"4{,}5","b":"0{,}15"}
-        answers: ["sha256:bbb74483534d7f7898836e99a4d963d5128c524b751ebf241673d2b42a5adc25","sha256:cd1604374d1f4d1acddb888c0a31e9edecb7973dd68d703586234616a5d53444","sha256:b57b5e1fc959b1b2dce40e774d13a29ffa2c6b3e6c4b1760c68b67b0a77d920e"]
+      - values: {"a":"9{,}6","b":"0{,}4"}
+        answers: ["sha256:84d89b853c9bc3fefde4ed17f325577abacacc80e020492313d5b15d5b179433","sha256:73f4b896d585737dc0455f05e786a6b74b5c605d0a66a58f8210ae7118850c46","sha256:3c888699c03241da9dae646a96ce216e0f1e03fa961c5f266f55d1a67adc30e3"]
+      - values: {"a":"4{,}5","b":"0{,}125"}
+        answers: ["sha256:528eea5da8903541b5e3403641945d4b99917a19a5a589cc2b4074e68d3fd624","sha256:9575784b6783effd65422eeb48aeffe16cf40759722d19c4c5141acf0fa3225f","sha256:bf70364339c23dd0b293b2c9668422e5868dfee16aa6af9450ae5b81e9bf7ecc"]
       - values: {"a":"0{,}84","b":"1{,}2"}
         answers: ["sha256:094047262b83c7e5d7185f632e5822240f813f9cc82f2a7e660d879d28b1a7c6","sha256:af78e98455ef8ad3ae53ee1e0a6b1d0c02a28ddb68d19f6bf4042b22cb68fe76","sha256:268f0c7e9df9840807d1ce4061b843ddf1713920698c9eb0745e8df9b4fb404e"]
       - values: {"a":"17{,}5","b":"0{,}7"}
@@ -126,7 +126,7 @@ exercises:
   - id: generatriz-periodico-puro
     tier: 2
     prompt: |
-      Halla la fracción generatriz (irreducible) del decimal periódico puro ${{e}},\overline{{{p}}}$ (el periodo, que se repite sin fin,
+      Halla la fracción generatriz (irreducible) del decimal periódico puro ${{e}}{,}\overline{{{p}}}$ (el periodo, que se repite sin fin,
       es ${{p}}$). Respuesta: `p/q`.
     variants:
       - values: {"e":"0","p":"27"}
@@ -135,8 +135,8 @@ exercises:
         answers: ["sha256:6523f09afbc5ba27530a3abe3ff0f5db40b2b859346f4425d64edd6d596c6eb5"]
       - values: {"e":"2","p":"18"}
         answers: ["sha256:0e9e99055ec6eda46d2da45ab28211184594d054ea02e8bba8c9d053fe98976a"]
-      - values: {"e":"0","p":"142857"}
-        answers: ["sha256:2da190e578ddcfcde27e772094a620aacca6b6b5f26f3ce58a42640b4363b509"]
+      - values: {"e":"0","p":"285714"}
+        answers: ["sha256:55ba88e4b6928dfded4e47a08bd074de25cc6253504c6cc6669c4d7912418723"]
       - values: {"e":"1","p":"6"}
         answers: ["sha256:fdfc31f701148d549f3f9896f8f8f0f5a931199186715bf4a8557d1c266dc139"]
       - values: {"e":"0","p":"054"}
@@ -144,11 +144,11 @@ exercises:
   - id: generatriz-periodico-mixto
     tier: 3
     prompt: |
-      Halla la fracción generatriz (irreducible) del decimal periódico mixto ${{e}},{{a}}\overline{{{p}}}$ (anteperiodo ${{a}}$, periodo ${{p}}$).
+      Halla la fracción generatriz (irreducible) del decimal periódico mixto ${{e}}{,}{{a}}\overline{{{p}}}$ (anteperiodo ${{a}}$, periodo ${{p}}$).
       Respuesta: `p/q`.
     variants:
-      - values: {"e":"0","a":"1","p":"6"}
-        answers: ["sha256:8f854692d8bc8def84a88d511dd150de9dd8b6bfe000d5a417dde49e4a3d12c2"]
+      - values: {"e":"0","a":"8","p":"3"}
+        answers: ["sha256:6527243b137e313aee168954360944e5a3bdd5e700e74a5b1ac6a44bd24dd652"]
       - values: {"e":"2","a":"3","p":"45"}
         answers: ["sha256:aee7d39bfe25815fa9f7c5d64282a799f586693ca7589cda1a1b3b54ad7f20af"]
       - values: {"e":"0","a":"08","p":"3"}
@@ -166,8 +166,8 @@ exercises:
     prompt: |
       ¿Cuántas cifras tiene el periodo de $\dfrac{1}{{{n}}}$? (Haz la división larga y observa cuándo se repite un resto.)
     variants:
-      - values: {"n":7}
-        answers: ["sha256:c2a53ce42b46f785996de0a52df9e0b57cf82e27f6dcaf047c450291dd7ab8ac","sha256:44d11e1d1f7d78bae311e35ad5c702e0d8cdbc90864e0f19a95cfe09b13b0af4","sha256:02495ecade15510e1a6ea7db06459a999d3d4009b67e8571619b00af20bfbb4f"]
+      - values: {"n":19}
+        answers: ["sha256:dd3be38d52ff5315b006ddc820d94df38544f6303c3d21cc42c30bb7e5a04fb3","sha256:5671ea97c06da2a2a219e664c4d64d224506eda52b20ee98625ed2987a3e8e64","sha256:9024c8bb5f8379911ae0a3cf124ba57c6162b03708b28066eedce3f5a9c92af0"]
       - values: {"n":13}
         answers: ["sha256:8108d61f66c9335f10890e3a86f8de267de93e494811a0d43cd9c9fe854b3757","sha256:c50e31b862b9d1381b9cfe4e067330d9851fe3e599101fb4ca79527bb2d635fa","sha256:5909fdac692fad43b8cad7159a4c94baeb54a4966bda9ef5f33b4e2ef710de30"]
       - values: {"n":17}
@@ -181,7 +181,7 @@ exercises:
   - id: truncar-y-redondear
     tier: 1
     prompt: |
-      Trunca y redondea ${{s}}$ a ${{k}}$ cifras decimales. Respuesta: `truncado;redondeado` (con punto decimal).
+      Trunca y redondea ${{s}}$ a ${{k}}$ cifras decimales. Respuesta: `truncado;redondeado` (con punto decimal y los dos con ${{k}}$ cifras decimales, aunque sean ceros).
     variants:
       - values: {"s":"2{,}71828","k":2}
         answers: ["sha256:0c617f6e6c09901315e3844e1650158773db4e1a9b42f01b1d05c75687bf27cd"]
@@ -255,14 +255,14 @@ exercises:
     tier: 2
     prompt: |
       Haz la división larga de ${{a}} : {{b}}$ hasta que se repita un resto. ¿Cuál es el periodo del decimal? Escribe sus cifras seguidas, sin
-      coma (por ejemplo, para $0{,}1\overline{36}$ escribe `36`).
+      coma e incluidos los ceros del principio (por ejemplo, para $0{,}1\overline{36}$ escribe `36`).
     variants:
       - values: {"a":3,"b":7}
         answers: ["sha256:e2414378f6af0ee765b652740b9114155fd466fce3da423ecd32b42c90b298dc"]
       - values: {"a":5,"b":11}
         answers: ["sha256:811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"]
       - values: {"a":1,"b":13}
-        answers: ["sha256:755bdbbad36e55601af67676e97d80fe009261fe64c85df5389bcb227ee378ed"]
+        answers: ["sha256:755bdbbad36e55601af67676e97d80fe009261fe64c85df5389bcb227ee378ed","sha256:4088d8bbdbaf0f04a8ac6426f578277bc5693bf60fb3ddf5c2a5036050af7144"]
       - values: {"a":7,"b":12}
         answers: ["sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"]
       - values: {"a":5,"b":27}
@@ -298,8 +298,8 @@ exercises:
     review: true
     sig: 6
     prompt: |
-      Calcula $3{,}725 \cdot 100$.
-    answers: ["sha256:eabf55c3b8e3f5cee3817c7f93d80bee644500a00e3a9a94fc498ed1c4010921","sha256:6fd06fd9905667e0005a1cb122fb93c0a1f71514ac70f116a6b6ba23fba93f11","sha256:dcf99b936c510cf6e7adbfed4071e268ea1850ca342ca6cef9838d16d8aa8978"]
+      Calcula $4{,}185 \cdot 100$.
+    answers: ["sha256:b50ee9eb54f2a97b959ada19033121ce9dfa9b926d5ef88a2be9b1dd5fab1252","sha256:582699052ee09f948b1bfe05ae1459b4296631489f471c83703e681a6ec5e063","sha256:1e2186034cfea1e43cd2c55302055212035c4f617af4fc027866063b4c6fe0d8"]
   - id: r-cuando-exacto
     tier: 2
     type: opcion
@@ -411,7 +411,8 @@ $$
 
 **Comparar.** Añadir ceros a la derecha no cambia el número: $0{,}5 = \frac{5}{10} = \frac{50}{100} = 0{,}50$ (fracciones equivalentes). Así que, con el
 mismo número de cifras decimales, se comparan como enteros: $0{,}5 = 0{,}50 > 0{,}45$, aunque $45 > 5$. En la práctica: primero la parte
-entera y después cifra a cifra, de izquierda a derecha.
+entera y después cifra a cifra, de izquierda a derecha. Con **negativos** se invierte, como en los enteros ([[mat-numeros-enteros]]): está
+más a la izquierda en la recta el que está más lejos del $0$, así que $-0{,}7 < -0{,}65$ porque $0{,}7 > 0{,}65$.
 
 **En la recta**: se divide cada unidad en $10$ (décimas) y cada décima en $10$ (centésimas), como en una regla con milímetros.
 
@@ -469,15 +470,22 @@ Para pasar una fracción a decimal se divide el numerador entre el denominador. 
 > primos de $b$ están en $10^k = 2^k \cdot 5^k$: solo pueden ser $2$ y $5$.
 >
 > **Si no es exacto, es periódico.** En la división larga, cada resto es menor que $b$ y distinto de $0$: hay como mucho $b - 1$ valores
-> posibles, así que en como mucho $b - 1$ pasos alguno se repite. Cada resto decide el siguiente (se le añade un cero y se divide), así que
-> desde la primera repetición todo se repite: cifras y restos. El periodo tiene como mucho $b - 1$ cifras.
+> posibles, así que, entre los $b$ primeros restos, alguno está repetido (si hay más objetos que cajas, alguna caja tiene dos). Cada resto
+> decide el siguiente (se le añade un cero y se divide), así que desde la primera repetición todo se repite: cifras y restos. Entre dos
+> apariciones del mismo resto solo caben restos distintos, como mucho $b - 1$: el periodo tiene como mucho $b - 1$ cifras.
 >
 > **Puro si $b$ no tiene ni $2$ ni $5$.** Si $b$ no comparte primos con $10$, dos restos distintos $r \neq r'$ no pueden dar el mismo resto
-> siguiente: si $10r$ y $10r'$ dejaran el mismo resto al dividir entre $b$, $b$ dividiría a $10(r - r')$ (suponiendo $r > r'$), luego a $r - r'$, que es
-> menor que $b$ y no es $0$: imposible. Así, cada resto tiene un único «anterior» posible, y el primer resto que se repite tiene que ser el
-> primero de todos: el periodo empieza justo tras la coma. Si $b$ tiene doses o cincos y otros primos, multiplicar por $10$ unas
-> cuantas veces quita los doses y cincos del denominador y deja una fracción con periodo puro: esas primeras cifras forman el
-> anteperiodo. $\blacksquare$
+> siguiente: si $10r$ y $10r'$ dejaran el mismo resto al dividir entre $b$, $b$ dividiría a $10(r - r')$ (suponiendo $r > r'$); como $b$ no tiene
+> ni el $2$ ni el $5$, por la factorización única ([[mat-divisibilidad]]) dividiría a $r - r'$, que es menor que $b$ y no es $0$: imposible. Así, cada
+> resto tiene un único «anterior» posible, y el primer resto que se repite tiene que ser el primero de todos: el periodo empieza justo tras
+> la coma.
+>
+> **Mixto si $b$ tiene algún $2$ o $5$ y otros primos.** Escribamos $b = 2^i \cdot 5^j \cdot m$, con $m > 1$ sin doses ni cincos, y sea $s$ el mayor de $i$ y $j$.
+> Multiplicar por $10^s$ corre la coma $s$ lugares y quita los doses y cincos del denominador: $10^s \cdot \frac ab$ tiene denominador $m$, así que, por lo
+> anterior, es periódico puro. Luego tras las primeras $s$ cifras decimales de $\frac ab$ empieza un periodo. Y $\frac ab$ **no** puede ser periódico puro:
+> si lo fuera, con periodo de $p$ cifras, al restar $\frac ab$ de $10^p \cdot \frac ab$ las colas se cancelarían (sección 5) y $(10^p - 1)\frac ab$ sería
+> entero; $b$ dividiría a $a(10^p - 1)$ y, sin primos comunes con $a$, a $10^p - 1$, que no es múltiplo ni de $2$ ni de $5$ (acaba en $9$). Pero $b$ tiene
+> un $2$ o un $5$: contradicción. Así que hay anteperiodo (de como mucho $s$ cifras). $\blacksquare$
 
 **La longitud del periodo** de $\frac ab$ es, por lo anterior, como mucho $b - 1$: $\frac17 = 0{,}\overline{142857}$ tiene periodo de $6$ cifras, el máximo
 posible.
@@ -531,6 +539,10 @@ El **error absoluto** es la diferencia, sin signo, entre el valor real y la apro
 unidad de la última cifra** (con $k = 2$, de $0{,}005$), mientras que truncando puede llegar casi a una unidad entera de esa cifra.
 *Por qué:* el valor real está entre dos aproximaciones consecutivas con $k$ decimales, separadas por una unidad de la última cifra; el
 redondeo elige la más cercana, que dista como mucho la mitad; el truncamiento elige siempre la de abajo, aunque esté casi a una unidad.
+
+El **error relativo** es el error absoluto dividido entre el valor real; dice si el error es grande **para lo que se mide**. Equivocarse en
+$1$ cm al medir una mesa de $2$ m es un error relativo de $\frac{0{,}01}{2} = 0{,}005$ (cinco milésimas del total); equivocarse en $1$ cm
+al medir un tornillo de $4$ cm es un error relativo de $0{,}25$: el mismo error absoluto, mucho más grave.
 
 ## 7. Errores típicos
 

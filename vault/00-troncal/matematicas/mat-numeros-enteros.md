@@ -177,10 +177,10 @@ exercises:
         answers: ["sha256:74180807cc8cb30328d9070d6d4e8a429d2a9d5fae415c35cb06ec29c693b173","sha256:a76228452fcb550a713262767f72e0c95163a758ce4418663c7e372b17a55c2d","sha256:57e43ab90e9378de8895b7f9d4181dbd76625bb378d1db4a2a31bc1e69e4d518"]
       - values: {"s0":"0","mov":"-50,\\ -25,\\ +80,\\ -10"}
         answers: ["sha256:cd22cfdfad4881bb45031cd906f09a4c01f4cfeb46122e3f7b3fcceada328bd1","sha256:0695f5b0ffbbb6e9fa3538b583b17aa3807721958dc042b3f5aaaec6e4818ccb","sha256:e9794a41c077bc537ffdf7d03b36e0ca590c53968f86b97c47a6999953e4e48d"]
-      - values: {"s0":"+500","mov":"-320,\\ -250,\\ +60,\\ +5"}
-        answers: ["sha256:ec41ca508ae2ca924624c58947df00b55e6f20d72e1f92d570029c549eedad16","sha256:113d1ee0d44837d9de4c54fefc3079ea818f92938c88379ada22753e3d9ae43b","sha256:3419aeded5b620ea097b257ac4fa5dcfab74c11ea3411e5fcbad70e4b66bb235"]
-      - values: {"s0":"-80","mov":"-20,\\ +150,\\ -60,\\ +5"}
-        answers: ["sha256:8f15e4796b314dff51636ae3864430f8500f7b2b03f1cb4292dfad1ed03f3fbc","sha256:2baf91d78c61a2efb2167ef9b1af72678eafd4a8a5f678906321ca1246a03c06","sha256:5795592e744768575232e2dd3f458049bb543b0db1d7f46dcd191813cb9c1416"]
+      - values: {"s0":"+500","mov":"-320,\\ -250,\\ +60,\\ -15"}
+        answers: ["sha256:6a73d7e2c12e03024b0701949afdddc17182fae03b0d6d50967772049ebd1852","sha256:7326c67468d845abf0217ec09b079b3c286be165d476f49a08c11f315f8ca6ae","sha256:a2bcc1854447594fb84638ef6c1977f5bf2246a87055fab388050146e88d6cef"]
+      - values: {"s0":"-80","mov":"-20,\\ +150,\\ -60,\\ +25"}
+        answers: ["sha256:d891b84f05d40e8d92d7bf349c45cd237b8845290c913e5e2dcacf06b2659805","sha256:b758cfd26962f6a06f91dd49ed8e39ddc805590bdc284c70eb48489ea9d94dea","sha256:cc3d72d52c7524a2d70615952d7b327774c4ebc41df55520af6e427ab41281fd"]
       - values: {"s0":"+45","mov":"-45,\\ -45,\\ +90,\\ -12"}
         answers: ["sha256:59423a66a50236e6cf8dce6df10b8b8c51b07366c20abbb6ce7a405216c05129","sha256:6279cb69b3ae05a314c9b8ed562aa6b9d9b3c27e0f9297e1f56625037d1036a6","sha256:76f6c09dea6780c365caaef134243d29424a36e8c7b0152086a36117b2891d29"]
   - id: anos-antes-y-despues
@@ -215,8 +215,8 @@ exercises:
         answers: ["sha256:87f2ad3c5a8c286fce04e666f701946b807046183d85aed2b285e883a8cdd453","sha256:3820a1b8994203e3b95929fa63c6540581eac42f3026ec04ae35f44e6800a5f1","sha256:6f203f8a77e6cac3b426cfcb340ba1db52cce04877bba9a919ce8873ffcfbea8"]
       - values: {"p":"+5","mov":"-6,\\ -2,\\ +9,\\ -10"}
         answers: ["sha256:d9e91b9b0f6e7705c78e9ea54cfee12435da9ace4b45a27de3381a80619baf92","sha256:7111910f92311b1146dfefe26cd7ce2221bd3c8471c2c7c2879f4dea0e94729e","sha256:8b5ce3d2090cd456dab30576148feb7fcf425efefc47f3aba7d6797faab473fd"]
-      - values: {"p":"0","mov":"-4,\\ +12,\\ -15,\\ +3"}
-        answers: ["sha256:721d3a85e797b55ec156c2ad39485b3042261eb44e0b66961227ad47189de79f","sha256:b0b3ad0a7bfe4552795239c54d1859c646a01dbdacc15db58a2726c3e311055a","sha256:b2880a0e31cad00d8e3acdbe76216df54b7d4dc1cbd581ad39c9f2dc90d414f8"]
+      - values: {"p":"0","mov":"-4,\\ +12,\\ -15,\\ -2"}
+        answers: ["sha256:34b08a493c2a093f5c2e09207ef40f693b0c9f50d18161ff484176675704bf9e","sha256:00557266b865242044b3e52f5ff8b02292d365a2f6da84862c0d3903e746d198","sha256:17cc04a4cf5981b41123bcfa942370fb3eba92334c42ab8bf8d70ba55f0f5461"]
       - values: {"p":"-1","mov":"-2,\\ +6,\\ +6,\\ -11"}
         answers: ["sha256:7a078a2e7552e9ce598b4ae5974f03ea42d82f6ea26a5fe463d328ecfd3ca540","sha256:eaa049d277619111c1933c3b613b4d9e0d1daeb1977cdc40c6e5f653b2fccebe","sha256:b6f8146e1b40a9b99dceb53a52c8688f7afb7850e1f5eb5393fe9d129a4b7eea"]
       - values: {"p":"+8","mov":"-9,\\ +1,\\ -3,\\ +5"}
@@ -237,7 +237,7 @@ exercises:
         answers: ["sha256:9a1a0382675c4ee59a8e764ebb1478b3e8b13b1031ddf2c5610ae427add45128"]
       - values: {"neg":20,"pos":9}
         answers: ["sha256:3dfffc07b1b320450a31dcd508b3f254d8be773956005b35beba66379540f9dd"]
-      - values: {"neg":1,"pos":0}
+      - values: {"neg":11,"pos":2}
         answers: ["sha256:9a1a0382675c4ee59a8e764ebb1478b3e8b13b1031ddf2c5610ae427add45128"]
       - values: {"neg":9,"pos":4}
         answers: ["sha256:9a1a0382675c4ee59a8e764ebb1478b3e8b13b1031ddf2c5610ae427add45128"]
@@ -283,9 +283,9 @@ exercises:
     tier: 2
     type: desarrollo
     prompt: |
-      **Desarrollo.** Usa la propiedad distributiva para explicar por qué $(-3) \cdot (-4)$ tiene que valer $+12$. (Pista: calcula de dos
-      formas $(-3) \cdot \bigl(4 + (-4)\bigr)$.)
-    sealed: "gz64:H4sIAAAAAAACCo2SsW7bMBCGX+WHwMFBZCNxMgnoEGQrMnSvOpypq0OU4ik80mgR5GE6F32BdItfrKBkN7ETBJ2k45Eff/7331cqPicnoWqqTxKRAzx1UsNc4hSz+eUJPuDM1CDd/sZdZpjZ/OIEbWs7SWjblVv72X7vWMZy5OWmsxGxaEMbyhWSotRQV2iRe9ER6wlDlMFxRx06pym6VU5uQ1C3JmzIOw6dwEqAF0XgNSW3Ea3bYEwb/lvVbs/U3Je7h87Pl6+XF9MFN6ToRMHfh8jqJLBCJcCtM3nWGj7zWmDeZEwesqJj62I9mfjcN6XFHmH72HOU0RDNPXUCGokGHcGcmaYN7CFDZk2CjqdmPR5ghTk9X5oFTNuuPNlvepcpsinGz65CKoIZWel5jv/MGN++AymDQyp2M6z0MkqJsJlSFGzYlpvmF6bZZWF67dFnAi5wQ4i89oSnXz0H0TYMEjH+FsX99qc+/UGQUuQAS0N09laaUnvC9jE4OwnuaRT1TlQWJ1VdxbyKzlbN5/vKRpc4Oqma6pq8zZ4OjN/nYxoPBomjLwfBX1R1NeSQRKvm/KE+YF4NvmjzdCCiOXL2OAsHyOUR8mPW5L4W6lvjeU/MtQTr8w8+nu3LeL3OzT6RMEf45cOXh78OuRFxHQQAAA=="
+      **Desarrollo.** (a) Sin usar la regla de los signos, demuestra con la propiedad distributiva que $(-5) \cdot (-7) = 35$, citando cada
+      propiedad que uses. (b) Demuestra que, para enteros cualesquiera $a$, $b$, $c$, $(-a) \cdot (-b) \cdot (-c) = -(a \cdot b \cdot c)$.
+    sealed: "gz64:H4sIAAAAAAACCo1Tu27cMBD8lYHAQlKkg53DwcAFLgLDXYo0qaIUK2p9YUKRMh8GBMMfkw9IlS7t/VhA6ZR7OEUqgcvVcHZm9jnzVsegrMm2WVnmVJQl7mxvIW7wBnl9U+AWVwIjZCT9GBU7mP3vnp3FYB3ElUBH6VNB5PWmQNPIzgY0Tat2Ol9QpqObwVb4aB00oVM+ONXGoJ6oasz//Z+aDj3z5XJMbaLCeM7jBreo1xuBnD187MnBKw6MJ5bsIeqNKFb4EHlnIer15hXkRHkL1svcB6Inj064nQVNCEdBRsgkpbfa4iuNiMbiMTK0hYz9oAm5JpRlNEqqjjp0rGGHyD7YstyCfVLJsQ8JEDXyer1JMyYQ9tj/NkpSUTWGPY6/ouOZSJWaOpbKVRDrjVhBNE2rSX73j5Eci8Y0pizzNrl+8IS8lYomR5KQVOR1W+S1TDocPFmqB08WIWRxdNbxLvnLvfXBUUdgk8qBrdv/PEXGLagV7zBOaWKNgbzFdRqBPTVmgZBq/8sgl3bCkdb0MUwsiwRG7QmLZPjCdLqo5DE9dU7tRPRCCeT3k4QyPd8xovkb87JU/UCuLFP9gWSwjn1jDO8SAetnOzrCUlkVWZW52Dols+3n50w6Fdgpm22zT56m7tMELRG/CPfVvCtZlQ3RBOuz7fVLdQb2ftBK0uUiYcS36IN6SHfibFvmTTiFfHsBeWeN1HFkHIT+VzJfDTAvyQXyJdl7g7wtKtDOxYEW/GPaMIKWeTw66+cMeUgV9j9MZzX5c+ZfXv4AUXP6Hb4EAAA="
   - id: r-mayor-negativo
     tier: 1
     type: opcion
@@ -338,7 +338,7 @@ exercises:
     tier: 2
     review: true
     prompt: |
-      Calcula $(-2)^4$ y $-2^4$. Respuesta: `primero;segundo`.
+      Calcula $(-4)^2$ y $-4^2$. Respuesta: `primero;segundo`.
     answers: ["sha256:f82f23319a6221162dfe232a0ee0b551749bcffbcf0c62a9833b82479bcedc0c"]
   - id: r-jerarquia-negativos
     tier: 2
@@ -390,7 +390,7 @@ estudian en [[mat-potencias-raices]]; allí mismo se recuerda lo necesario.
 
 ## 1. Para qué sirve
 
-- **Temperaturas, altitudes y plantas**: $-5$ °C; la orilla del mar Muerto, a unos $-430$ m (por debajo del nivel del mar); el sótano $-2$.
+- **Temperaturas, altitudes y plantas**: $-5$ °C; la orilla del mar Muerto, a unos $-440$ m (por debajo del nivel del mar, y bajando cerca de un metro al año); el sótano $-2$.
 - **Dinero**: saldos negativos (deudas), pérdidas, cargos en una cuenta.
 - **Tiempo histórico**: años antes de Cristo; **física**: velocidades con sentido, hacia delante o hacia atrás ([[fis-cinematica-rectilinea]]).
 - **Álgebra**: sin negativos no tiene respuesta una pregunta tan sencilla como «¿qué número sumado a $7$ da $3$?».
@@ -456,6 +456,9 @@ $$
 **Quitar paréntesis.** Un signo $+$ delante de un paréntesis lo deja igual; un signo $-$ cambia el signo de **todo** lo de dentro, porque
 restar una suma es sumar el opuesto de cada sumando: $10 - (4 - 6) = 10 - 4 + 6 = 12$. Con corchetes se empieza por dentro:
 $15 - \left[4 - (-6)\right] = 15 - [4 + 6] = 15 - 10 = 5$.
+*Por qué:* restar $a + b$ es sumar su opuesto, $-(a + b)$, y ese opuesto es $(-a) + (-b)$, porque sumado a $a + b$ da $0$: reordenando
+(conmutativa y asociativa), $(a + b) + \bigl((-a) + (-b)\bigr) = \bigl(a + (-a)\bigr) + \bigl(b + (-b)\bigr) = 0 + 0 = 0$, y solo hay un número que sumado
+a $a + b$ dé $0$ (es la resta $0 - (a + b)$, que es única por el recuadro anterior).
 
 **Estrategia para sumas largas:** por la conmutativa y la asociativa, suma por un lado todos los positivos y por otro todos los
 negativos, y al final resta: $-12 + 5 - 3 + 20 - 7 = (5 + 20) - (12 + 3 + 7) = 25 - 22 = 3$.
@@ -505,6 +508,9 @@ la del producto: $(-12) : (-4) = 3$, ya que $3 \cdot (-4) = -12$; $(+20) : (-5) 
 - **No siempre es un entero**: $(-7) : 2$ no lo es (ningún entero por $2$ da $-7$); su valor, $-3{,}5$, vive en los decimales ([[mat-decimales]]).
 - **No se divide entre $0$**: $5 : 0$ pediría un $c$ con $c \cdot 0 = 5$, y $c \cdot 0$ es siempre $0$; y $0 : 0$ lo cumpliría cualquier $c$, así que no
   daría un resultado concreto.
+- **División entera con resto.** Si se quiere un cociente entero y un resto, se exige, como con los naturales, que el resto no sea negativo y
+  sea menor que el divisor sin signo: $-7 = 2 \cdot (-4) + 1$, cociente $-4$ y resto $1$ (no $-3$ y resto $-1$). Es la convención de las
+  matemáticas; algunos lenguajes de programación dan otro resto con negativos, así que conviene comprobarlo.
 
 ## 5. Potencias de números enteros
 
@@ -535,7 +541,7 @@ $(-10) \cdot (-2) = 20$, y $20 - 5 = 15$.
 *Ejemplo resuelto 7.* $-2 \cdot \left[3 - (-4)\right]^2 + 10 : (-5) = -2 \cdot 7^2 + (-2) = -2 \cdot 49 - 2 = -98 - 2 = -100$.
 
 *Ejemplo resuelto 8 (el número que falta).* ¿Qué entero cumple $\square + 5 = -3$? Es el que sumado a $5$ da $-3$: $-3 - 5 = -8$. ¿Y
-$(-6) \cdot \square = 30$? Es $30 : (-6) = -5$. Comprobación: $-8 + 5 = -3$ ✓ y $(-6)(-5) = 30$ ✓.
+$(-6) \cdot \square = 42$? Es $42 : (-6) = -7$. Comprobación: $-8 + 5 = -3$ ✓ y $(-6)(-7) = 42$ ✓.
 
 **Con calculadora**: los números negativos se introducen con la tecla del signo (`(-)` o `+/-`), no con la de restar, y conviene
 poner paréntesis en las bases negativas: para $(-3)^2$ hay que escribir los paréntesis, o la calculadora calculará $-3^2 = -9$.

@@ -44,8 +44,8 @@ exercises:
         answers: ["sha256:484aa6ccd17c9fe96eb955b9b56ed0c883b275301479deec1b817afe2abdaf72"]
       - values: {"a":150,"b":210}
         answers: ["sha256:a524479da1a7b96f24eecaa8da1cf07eb7fb144cdca7625825bffb3bdefd0c37"]
-      - values: {"a":99,"b":165}
-        answers: ["sha256:e8692ca200b54ddada768e71960a0511416137a374776dcfd1aa8305d0a96fa3"]
+      - values: {"a":91,"b":143}
+        answers: ["sha256:6bbc2e197b33c9264fb156ad7d312ff230cf23ba8b4b8ac23f404798f4e0496d"]
       - values: {"a":128,"b":320}
         answers: ["sha256:0b9db2ecfb8de65fb248232d099982a827055c98d6372e9b4e1fa81d98dc1cc2"]
   - id: termino-que-falta
@@ -112,8 +112,8 @@ exercises:
         answers: ["sha256:9d5d5c10c5dfaa296101bfabcab5d27d45675232f717d055b60662578d31e64c"]
       - values: {"p":"\\dfrac{5}{6}","q":"\\dfrac{9}{10}"}
         answers: ["sha256:5132a20379415fe98f3a0700afc2a901e9b01af839b5454a8659152f0782c223"]
-      - values: {"p":"\\dfrac{2}{3}","q":"\\dfrac{3}{2}"}
-        answers: ["sha256:6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"]
+      - values: {"p":"\\dfrac{9}{16}","q":"\\dfrac{8}{27}"}
+        answers: ["sha256:8f854692d8bc8def84a88d511dd150de9dd8b6bfe000d5a417dde49e4a3d12c2"]
       - values: {"p":"\\dfrac{14}{15}","q":"\\dfrac{10}{21}"}
         answers: ["sha256:2b4a3397494a9e1bf65517b40760ebeb3313a738a9eabd4e73f0ddbf1df441a5"]
       - values: {"p":"\\dfrac{8}{25}","q":"\\dfrac{5}{12}"}
@@ -150,8 +150,8 @@ exercises:
         answers: ["sha256:2d0ba250dbdb3e61c40f6500fcb6cd35f793a14e94bacab7197ab693092f3521"]
       - values: {"e":"\\left(\\dfrac34 - \\dfrac12\\right) : \\left(\\dfrac23 + \\dfrac16\\right)"}
         answers: ["sha256:088ae5cc7815cf98be130c0421b8ba0cb92125b5a50045e0aff058e5e04bfe94"]
-      - values: {"e":"3 \\cdot \\dfrac29 + \\dfrac{5}{12} : \\dfrac58"}
-        answers: ["sha256:88a09c48f589386b2d18d8be987cffe6a938c9e22314f3542082f7f6243efdb5"]
+      - values: {"e":"3 \\cdot \\dfrac29 + \\dfrac{5}{12} : \\dfrac{10}{9}"}
+        answers: ["sha256:75796a167c4483b7a98938c56d835299d3ee18deaa14cb2f2d4dc81033ecfbb2"]
   - id: cuanto-tenia
     tier: 3
     prompt: |
@@ -164,10 +164,10 @@ exercises:
         answers: ["sha256:69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"]
       - values: {"pq":"\\dfrac{1}{4}","rs":"\\dfrac{3}{5}","Q":54}
         answers: ["sha256:7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405"]
-      - values: {"pq":"\\dfrac{3}{8}","rs":"\\dfrac{2}{5}","Q":45}
-        answers: ["sha256:2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"]
-      - values: {"pq":"\\dfrac{1}{6}","rs":"\\dfrac{1}{4}","Q":75}
-        answers: ["sha256:2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"]
+      - values: {"pq":"\\dfrac{3}{8}","rs":"\\dfrac{2}{5}","Q":60}
+        answers: ["sha256:a512db2741cd20693e4b16f19891e72b9ff12cead72761fc5e92d2aaf34740c1"]
+      - values: {"pq":"\\dfrac{1}{6}","rs":"\\dfrac{1}{4}","Q":50}
+        answers: ["sha256:48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"]
       - values: {"pq":"\\dfrac{2}{7}","rs":"\\dfrac{3}{10}","Q":70}
         answers: ["sha256:dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b"]
   - id: fraccion-de-fraccion
@@ -218,8 +218,8 @@ exercises:
         answers: ["sha256:7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405"]
       - values: {"pq":"\\dfrac{3}{8}","rs":"\\dfrac{7}{8}","L":60}
         answers: ["sha256:2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"]
-      - values: {"pq":"\\dfrac{1}{4}","rs":"\\dfrac{2}{3}","L":50}
-        answers: ["sha256:2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"]
+      - values: {"pq":"\\dfrac{1}{4}","rs":"\\dfrac{2}{3}","L":40}
+        answers: ["sha256:7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"]
       - values: {"pq":"\\dfrac{2}{7}","rs":"\\dfrac{5}{7}","L":39}
         answers: ["sha256:1da51b8d8ff98f6a48f80ae79fe3ca6c26e1abb7b7d125259255d6d2b875ea08"]
       - values: {"pq":"\\dfrac{3}{10}","rs":"\\dfrac{4}{5}","L":45}
@@ -239,8 +239,8 @@ exercises:
         answers: ["sha256:2e96b5de46e5936d858bafc1abe4050882dbab1e54fffbc55fd98b977356c938"]
       - values: {"p":"\\dfrac{7}{12}","op":"-","q":"\\dfrac{5}{4}"}
         answers: ["sha256:527a7f0844472f3cc7360c10db36011507264f496f7e8f147317b11256624805"]
-      - values: {"p":"\\left(-\\dfrac{2}{5}\\right)","op":"\\cdot","q":"\\dfrac{15}{4}"}
-        answers: ["sha256:2e96b5de46e5936d858bafc1abe4050882dbab1e54fffbc55fd98b977356c938"]
+      - values: {"p":"\\left(-\\dfrac{2}{5}\\right)","op":"\\cdot","q":"\\dfrac{25}{6}"}
+        answers: ["sha256:9092f2c4bfa6a5f7502e7bfac90de9c2dc4470c74321be0c870edc341658bf08"]
   - id: fracciones-irreducibles
     tier: 3
     type: numero
@@ -252,22 +252,22 @@ exercises:
         answers: ["sha256:c83bf7e9ebe7bcfe421292c2e4c8ff50ac20ad00db25baef57fb259cdd5deb1f","sha256:ab6638f9693d649f1b96613005d459c6662b0487f02bd1e4948811c204dee24a","sha256:5bc7d8fe300f6280ef8110ebdc546fb8250019dc57d044dbe7d0c7a9f0b48994"]
       - values: {"n":15}
         answers: ["sha256:fc440b4406292dc447649e2a03cbdc833fdb96e4f85eac16dffcd6cbffa7f4da","sha256:0f8d7a356599da4d301e6cbda0577c1f26da0532c302543dc5bf79a42c3b3b77","sha256:9f7191adfbfb039d8f485c03ea6078078a884be90da45c75518dd89cabb15ecb"]
-      - values: {"n":20}
-        answers: ["sha256:a28dd6567640f3728efe447d678087b6e1dffa28e5b2ef25dc3fce0c5f16ad48","sha256:6cfe79e80d0c939f5b9b0e1c584e60afd5a57120cfc4c56b050a5b8de861ad77","sha256:50674c61adf4fc57e0872e7e2144e1f75b9a1f2e67bc7963b59b0a9819885179"]
+      - values: {"n":21}
+        answers: ["sha256:05f537d65449b9b7892860ff5230af8c8a22526ed5213fb18e110a3a16088012","sha256:e7bc97ef1f1a20dfadfa2f663f269e37c3b04e91ded314d4f913e4231de18d75","sha256:ecf58af0aa377372b55dbaf4ba44fb39a499cf526af551ab39e3f4fc8eb21ade"]
       - values: {"n":9}
         answers: ["sha256:837690373e60803046da815028b55cdcc8f5ac354f73c558a4a3a4a67df78081","sha256:6a5af8265609200485fa445d5d46b0dfc54b41a4a2b35573aa46eabe4de5c645","sha256:496e6063fc67ef8198e30b124f8b7a23ea5f52c25ba9fff0df04083156b05be8"]
-      - values: {"n":30}
-        answers: ["sha256:45c8775fbd6214be0b7209436cd999de8c24ef619449b8eaa6c84a68273a24d9","sha256:06691b0acb239ff2c9ab8649a193a83f29de2ad66ac586e4ef9cceec2c99f281","sha256:d801033fe824603ad2244d76cf621cea9b72ef5c6a4584acd2c55b5aaaea745b"]
-      - values: {"n":16}
-        answers: ["sha256:1d4ef1a5cf3fab4d568cd88cc9562f0daf190a92e3ed7379723a9cc89261ca63","sha256:3e89d5c36c8e954c60c773484d9b7de88ac08f2a5ea2082e9e1fa8d44802ce51","sha256:5961bde1d9d7221f6cd83d28d9111ce706025385e999c9ff88c65d3f592e0887"]
+      - values: {"n":25}
+        answers: ["sha256:363c134cfbd583cc51f917bc179b8a0c7b3b73e3b8a4cde612c49f38e49c5b95","sha256:c7f61943359d5b96212d1ab484d8d4358428f9f8265504d91bcef702c09c359f","sha256:a80963fcacd9b7a600a1e24e98f6342d93d171db696fe9c0a621d2ab09a1be7a"]
+      - values: {"n":11}
+        answers: ["sha256:cfb0aa5a3f8b8297ae485f5e3cf20c1198be18d1b67475218d66f424d853e096","sha256:ad127be4c0c27ae266415ae14554b0a9c493d06eac9cd21c7837e1c854a16bb5","sha256:912278335f837f2b89f1e69501d4f46415df06f4abe6d8002a93f6ade0000340"]
   - id: por-que-se-multiplica-cruzado
     tier: 2
     type: desarrollo
     prompt: |
-      **Desarrollo.** Explica por qué, para dividir entre una fracción, se multiplica por su inversa: $\dfrac ab : \dfrac cd = \dfrac ab \cdot \dfrac dc$.
-      (Pista: dividir es preguntar «¿cuántas veces cabe…?», o bien: el cociente es el número que multiplicado por el divisor da el
-      dividendo.) Comprueba tu explicación con $\dfrac34 : \dfrac18$.
-    sealed: "gz64:H4sIAAAAAAACCpVSPW8TQRD9K0+nLRLLshQSWdFJKRBQ0NFzFHuzE2lhvXPeDyuO5V9BS0ONqOigi/8JvwSt7TvbIQqi3Jn33r55M6sqisvJiq/q6rVdWGMD1B1qLBU4os2RdAA7+M3PGQeBmisk7TDPDDVH05CRhCVucKcmeBek5ZlEkPjSvkHTmNugCbrtsX3FkKobr1Tj54fWtkNmS/yLt6f9B3plaL0is34KcXFSnOysvIyb77vZnjVesvmYY9Iz9omP8yncWXbJds6SNoJOwkGMjILRx+KqLlrsQEK2iE1Kt3WaPsV51oFV4xs/Gr2SWRek1WQ3P3w9Gg0al1eoe2sX14fEL69636U4VRO88eBbpiTjgXxxrWAYnb2/1yDdMtRUYcFUPPmjP45gZylwBGUdksTGR/GIbCOEkl5IPB9jCTV9FNqxs+mJS4XfXz5PqnEVchssVfX7VUXBJg5Wqrp66xOHLnDScBrGLmwsCYBkJv/Mnd2OIaGkvn8Z9kZwJjuJh2+UN1990nE/dknh4dd5cdRlnyRW9Yv1+MTTdheZW91fyn6Xu5GHO1VPHsKjO+jP4Nn/tKPsBvh+40OsU4UlnMAOUZ2KfVj/ARnI9AHnAwAA"
+      **Desarrollo.** Explica por qué, para dividir entre una fracción distinta de $0$ ($c \neq 0$), se multiplica por su inversa:
+      $\dfrac ab : \dfrac cd = \dfrac ab \cdot \dfrac dc$. Justifica también que ese cociente es el **único** número que sirve, y por qué hace falta $c \neq 0$.
+      (Pista: el cociente es el número que multiplicado por el divisor da el dividendo.) Comprueba tu explicación con $\dfrac34 : \dfrac18$.
+    sealed: "gz64:H4sIAAAAAAACCpVUPWsbQRD9K8OxYFsIIcVGmAMVITEkqdLnUuztjsgmezu6/TCWhX5F2jSuQ6p0Tmf9k/ySMHc66SQbmzSCm9mZefPeG62yQDZFQy7Ls7fm2mjjQdxADksBGKBMQUkPaMFt7iv0BKIWEKWFOiGIGopCaYqwhBnciBF89FRiRQEUOU7PoCj03EsFsuzedhGtRF44IQpX71NNRumm8FHdtuw/Xq+0Wq+UXj/1YnIQHLVQXofNr3a3Z4EzN19TiLJCF7HPD9dWyUazsEZJTbAgv2+mtAAt+81Fzr3QgiJluNmocIUbDK6a4ObeGUX5YADBAEVPPR1OBKhULSzrcHKMcUvKbsqwB8ppAksBNAWwkn8PMPJ6dUKG+agvc8mcwgzqk5fUHfEe76RCmEsbJQhWzmENYzEY8EzmKhiOz2AswErgUmU2v90hHEeANyZEHMISpMZqcxd67hu39S45JY/p5QEYIjY9AoixgFNHEBA02x0BXfTI8bMRF5ZWqm+hTtKjaJV4Q9XCUykbXCxF1/78AvJu38nlno3ziw4YB6diBFcOcI4q0nBXPLkUoBEW5vZWgpIlgpgKuEbFbnC9Gb1np9FjAJWkjxQKF8hBQBOAVJTXFM6YHTE9UqKPbHqAUsDfH99H2TDzqfRGZfmnVaa8iegNZXn23kX0C49RsjLMVmiUUVTRi45H21aQZ0G2XxrZeqfUtnj4qdLmzkUZtmszCw9/zhjRIrlIIctfrYcHmBotEpayu9GtzO3Ku38I8eQJHl1g55Dn5n1IIZq5Ue283pWyl9rjhGWT+/Kkz5/dRVqV7A7K1k07yaYClmAJzE6GfrPJ+vP6Hx2RMDS9BQAA"
   - id: r-equivalentes
     tier: 1
     type: opcion
@@ -289,16 +289,16 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cuánto vale $\dfrac12 + \dfrac13$?
+      ¿Cuánto vale $\dfrac13 + \dfrac14$?
     options:
       - |
-        $\dfrac{2}{5}$
+        $\dfrac{2}{7}$
       - |
-        $\dfrac{5}{6}$
+        $\dfrac{7}{12}$
       - |
-        $\dfrac{1}{5}$
+        $\dfrac{1}{7}$
       - |
-        $\dfrac{2}{6}$
+        $\dfrac{2}{12}$
     answers: ["sha256:65fa73cfc731e0217ed3fe6de68ca7c0b922ebdedbb53fa5c202d1b32b00b71b"]
   - id: r-inversa
     tier: 1
@@ -327,10 +327,10 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      ¿Cómo es $20 \cdot \dfrac35$ comparado con $20$?
+      ¿Cómo es $15 \cdot \dfrac23$ comparado con $15$?
     options:
       - |
-        Más pequeño, porque se toma una parte de $20$
+        Más pequeño, porque se toma una parte de $15$
       - |
         Más grande, porque multiplicar siempre aumenta
       - |
@@ -349,7 +349,7 @@ exercises:
     type: opcion
     review: true
     prompt: |
-      Compara $-\dfrac34$, $\dfrac{-3}{4}$ y $\dfrac{3}{-4}$.
+      Compara $-\dfrac56$, $\dfrac{-5}{6}$ y $\dfrac{5}{-6}$.
     options:
       - |
         Todas distintas
@@ -434,10 +434,14 @@ $b$ trozos en $k$, hay $bk$ trozos, y lo que antes eran $a$ trozos ahora son $ak
 > \frac ab = \frac{ad}{bd}, \qquad \frac cd = \frac{bc}{bd} .
 > $$
 > Ahora las dos hablan de la misma porción, $\frac{1}{bd}$ de la unidad: la primera toma $ad$ porciones y la segunda $bc$. Son la misma cantidad
-> exactamente cuando toman el mismo número de porciones, es decir, cuando $ad = bc$. $\blacksquare$
+> exactamente cuando toman el mismo número de porciones, es decir, cuando $ad = bc$. $\blacksquare$ (Contar porciones exige $b, d > 0$; si algún
+> denominador es negativo, primero se pasa el signo al numerador, $\frac{3}{-4} = \frac{-3}{4}$, y el criterio sigue valiendo.)
 >
-> Una consecuencia: entre todas las fracciones equivalentes hay **una sola irreducible** con denominador positivo, y las demás se obtienen
-> de ella multiplicando arriba y abajo por un mismo entero ([[mat-conjuntos-numeros]] define así los números racionales).
+> **Una sola irreducible.** Entre todas las fracciones equivalentes hay **una sola irreducible** con denominador positivo. *Demostración:* si
+> $\frac ab = \frac cd$ son irreducibles con $b, d > 0$, por el criterio $ad = bc$. Entonces $b$ divide a $ad$ y no comparte primos con $a$, así que, por la
+> factorización única ([[mat-divisibilidad]]), todos sus primos están en $d$: $b$ divide a $d$. Por lo mismo, $d$ divide a $b$. Dos números
+> positivos que se dividen mutuamente son iguales: $b = d$, y de $ad = bc$ sale $a = c$. $\blacksquare$ Las demás fracciones de la familia se
+> obtienen de ella multiplicando arriba y abajo por un mismo entero ([[mat-conjuntos-numeros]] define así los números racionales).
 
 **Simplificar** es dividir los dos términos por un divisor común. Si se divide por el **máximo común divisor**, se obtiene la
 **fracción irreducible**, que ya no se puede simplificar (numerador y denominador quedan primos entre sí): $\frac{12}{18}$, con
@@ -511,6 +515,10 @@ $$
 > $\frac ab \cdot \frac cd$) ocupa $a$ columnas y $c$ filas, es decir, $a \cdot c$ de esos rectángulos: su área es $\frac{ac}{bd}$. $\blacksquare$
 >
 > La misma cuenta dice que «$\frac ab$ de $\frac cd$» es $\frac ab \cdot \frac cd$: tomar $a$ de las $b$ partes de una cantidad que ya son $c$ porciones de $d$.
+>
+> El dibujo solo vale si las dos fracciones son positivas y menores que $1$ (el rectángulo cabe en el cuadrado). Para **cualquier** fracción
+> sirve este argumento: $\frac ab$ es el número que multiplicado por $b$ da $a$. Si $x = \frac ab$ e $y = \frac cd$, entonces $bx = a$ y $dy = c$, y reordenando
+> (conmutativa y asociativa) $(xy)\cdot(bd) = (bx)(dy) = ac$: $xy$ es el número que multiplicado por $bd$ da $ac$, es decir, $\frac{ac}{bd}$. $\blacksquare$
 
 Conviene simplificar antes de multiplicar: $\frac35 \cdot \frac{10}{9} = \frac{3 \cdot 10}{5 \cdot 9} = \frac{30}{45} = \frac23$, o mejor, tachando antes el $3$ con el $9$
 y el $5$ con el $10$: $\frac{1 \cdot 2}{1 \cdot 3}$. Otro: $\frac47 \cdot \frac{21}{8} = \frac{1 \cdot 3}{1 \cdot 2} = \frac32$ ($4$ con $8$, $7$ con $21$).
@@ -526,10 +534,14 @@ $$
 primera es preguntar cuántas veces caben $bc$ porciones en $ad$ porciones del mismo tamaño: $ad : bc = \frac{ad}{bc}$, que es justo
 $\frac ab \cdot \frac dc$. (En el ejercicio de desarrollo se demuestra de otra manera, con la definición de la división.)
 
-*Ejemplos.* $\frac47 : \frac23 = \frac47 \cdot \frac32 = \frac{12}{14} = \frac67$; $\frac23 : \frac16 = \frac23 \cdot 6 = 4$ (en dos tercios caben cuatro sextos).
+*Ejemplos.* $\frac47 : \frac23 = \frac47 \cdot \frac32 = \frac{12}{14} = \frac67$; $\frac34 : \frac18 = \frac34 \cdot 8 = 6$ (en tres cuartos caben seis octavos).
 
 **Multiplicar un número positivo por una fracción propia lo hace más pequeño** (se toma una parte): $20 \cdot \frac35 = 12 < 20$. Y dividir
 entre una fracción propia lo hace más grande: $3 : \frac12 = 6$ (en $3$ pizzas caben $6$ medias pizzas).
+
+**Potencia de una fracción.** Como una potencia es un producto repetido, y en cada producto se multiplican numeradores y denominadores,
+$\left(\frac ab\right)^n = \frac{a^n}{b^n}$: $\left(\frac23\right)^3 = \frac{8}{27}$. Con exponente negativo ([[mat-potencias-raices]]), $\left(\frac ab\right)^{-n} = \frac{1}{(a/b)^n} = \frac{b^n}{a^n} = \left(\frac ba\right)^n$
+(dividir $1$ entre una fracción es multiplicar por su inversa): $\left(\frac25\right)^{-2} = \left(\frac52\right)^2 = \frac{25}{4}$.
 
 ## 7. Operaciones combinadas y problemas
 
