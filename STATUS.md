@@ -29,8 +29,11 @@ registro de sesiones (una línea) o a `docs/`.
   1. ✅ **Bloque 2 (álgebra, temas 11-17) cerrado** el 2026-12-09: cuerpos reescritos, dos revisiones independientes
      aplicadas, anotado en `docs/contenido/troncal-temas.md` §f.
   2. **Bloques revisados en 9B d**: 2 y 4 cerrados. **Bloque 1 (aritmética)**:
-     - Los 10 temas están reescritos con la escalera completa y tienen 15 ejercicios cada uno; los hallazgos de la primera revisión están aplicados.
-     - **Falta**: la segunda revisión independiente y aplicar lo que encuentre, como en el bloque 2.
+     - ✅ **Cerrado el 2026-12-10**: 10 temas reescritos (15-19 ejercicios cada uno) y dos revisiones independientes aplicadas
+       (la segunda en `hallazgos-arit2-a/b/c.md`); anotado en `docs/contenido/troncal-temas.md` §f.
+     - **Siguiente**: aplicar los hallazgos medios de `hallazgos-bloque-funciones-estadistica.md` (6 temas: gráficas, lineales y
+       cuadráticas, descriptiva, combinatoria, probabilidad elemental, binomial; la normal ya está), reescribir esos cuerpos con la
+       escalera completa hasta ≥ 15 ejercicios y hacer la segunda revisión.
      - Los hallazgos están en `.soluciones/revision-9b/`, sin versionar porque traen respuestas: `hallazgos-bloque-aritmetica.md`.
      - En la misma carpeta están la revisión del bloque de funciones y estadística (`hallazgos-bloque-funciones-estadistica.md`, sin aplicar) y la plantilla del revisor (`revisor-plantilla.md`).
      - Después: bloques 3 y 5-12.
@@ -269,6 +272,10 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
    y la explicación local basta para que el tema se lea sin saltos.
 28. **2026-12-09 · Los hallazgos de los revisores se guardan en `.soluciones/revision-9b/`.** *Por qué*: el scratchpad
    puede borrarse y los hallazgos incluyen respuestas de ejercicios, que nunca se versionan.
+29. **2026-12-10 · Antes de editar un cuerpo, se copia del vault a la copia de trabajo** (`saca-cuerpo.cjs` en el scratchpad).
+   *Por qué*: en la segunda revisión del bloque 1, cuatro copias de trabajo estaban desfasadas y al reinstalarlas deshicieron
+   arreglos ya guardados («Propiedad» en lugar de «Teorema», un ejemplo que coincidía con el desarrollo…). Se detectó comparando
+   con `git diff` y se restauró. Tras cada reinstalación se revisan las líneas borradas del diff.
 
 ## 7. Preguntas abiertas
 
@@ -284,6 +291,7 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
 
 | Fecha | Qué se hizo | Commit |
 | --- | --- | --- |
+| 2026-12-10 | Fase 9B d: bloque 1 (aritmética) cerrado con la segunda revisión (tres revisores) aplicada en los 10 temas; normal reescrita y graves de funciones/estadística corregidos | `ff3514d`, `46d2443` y cierre |
 | 2026-12-09 | Arranque tras la pausa: `STATUS.md` reparado (decisión 20 reconstruida, una sola copia de §7-§9, registro rehecho con `git log`); tarea cron recreada; ampliación del 2026-12-09 (calidad de las explicaciones y FASE 9C, demo para el portfolio) en el roadmap | (en curso) |
 | 2026-12-09 | Fase 9B d: bloque 2 (álgebra) reescrito y cerrado con dos revisiones (75 hallazgos de la segunda aplicados); bloque 1 (aritmética): revisión hecha, temas 1-2 reescritos; revisión del bloque de funciones y estadística hecha (sin aplicar) | `59b3c6e`, `f597c5e` y cierre |
 | 2026-11-22 | Fase 9B d: revisión independiente del bloque 4 (geometría, temas 18-22): 18 hallazgos aplicados | `1b34e8d` |

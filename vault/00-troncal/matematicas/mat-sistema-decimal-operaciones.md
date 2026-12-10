@@ -23,8 +23,8 @@ exercises:
         answers: ["sha256:1baac2c12766f0b99e139b6654559a5701efa19a91dbaa5a4a44894d448276a2","sha256:741d2efa32bb8be219ba034fb063287a137ee0e08fbbf4e017569bba55525a62","sha256:0a15c2c3763997f879514a6a5b0a2bbcfbf6acc1e8453dd5d8cf2d51c8da5f8b"]
       - values: {"N":"508\\,744","d":5}
         answers: ["sha256:596964761009c8573f9a0f3ef32bf0b8dfcc9c9da39dfe227ce012c7770a3ecc","sha256:4884c07d883e1a3893b29a900eeb4332cff9082922eb56a25af78a22cfaba026","sha256:e684fd5f7b2e5e73ebec29e709ba1b188669dde6f6e62dbc44832047a88dc2ba"]
-      - values: {"N":"9\\,210","d":2}
-        answers: ["sha256:6a8773002427533a5fc9ee9b1abe66332a493d88fb21037b20a35c8b90416b0e","sha256:77f4d2975ebaaf39f5395e16a5d491ca94ad51198ba7617f583d5c96ef00f783","sha256:10a4ab71805045d7da7605d2a5b4e21770bb3d9df4437fe1ce25a9b73199d1f8"]
+      - values: {"N":"68\\,210","d":6}
+        answers: ["sha256:e1a363a32736b481c63578bb4e6bb0c776d14fdedc02343be327ab8e7e669387","sha256:a8dce518d783401558d1a78b1aef1b999c2b32003d9bb8d36cc33c32b4925510","sha256:8a035f5513d8176fc33ed1a7436ec27e9137ab85f5664e22633a2bc65662c489"]
       - values: {"N":"36\\,047\\,152","d":6}
         answers: ["sha256:151783b05eee4b30bbe164d7995af8bc5a31ab59f949367ab26e9d6d780e6742","sha256:698a8b6e4c3042277f99290ed59aa945ac8bc30dec3ec49a56f113daf338cba4","sha256:333f21f4316cf872765176b61e91c53517615c631d57317eac9699f67943ce6c"]
       - values: {"N":"480","d":8}
@@ -65,10 +65,10 @@ exercises:
         answers: ["sha256:26983a30b5a0d44c346aa1715950e67989de6ce7f6651d17878058905eca1326","sha256:fd2e10f2ba3bcfcab15234ffaca258d9c8d33faea8abb85bef39cb17815cdc79","sha256:b573af3c8e09ae33a85e06619baf97d6a80a6bb703bb0120acff24179d459d8e"]
       - values: {"s":"DCCLXXXVIII"}
         answers: ["sha256:954f17ac9efb8332056a78f9f7b3c022f2ef4b9787bbdc63dbcd7f94839d5bbb","sha256:8c664d059dd1d1bca4931f181d035512c55e11f14d478c7b0135e55171408f6b","sha256:a13694b2095448d72f19767153e951f8454dd6f0b4c23594c2be675222f9934d"]
-      - values: {"s":"XCIX"}
-        answers: ["sha256:a9904ba24e209bd263ba0301e261c4b4b6d70a424010a1ed51705e2115c3043e","sha256:34eaf87a6d3a2c2976a03c4cd623b72218bd43ae4699ad6b34a8ea2e8bf1200c","sha256:c25a7397b647a5ec9f154bf15f06b9dcf326100a46e1d991abf20220058bd3f0"]
-      - values: {"s":"MMMCMXCIX"}
-        answers: ["sha256:234e04e06c5b6728f6b63fe03e7ee6930f1decdcdb28ec55566ccd6aa0e5b5d6","sha256:80972ef072b14ee7457b7c92b4bdf439e6f8cb4c9d5cbff07b8665bac39428ba","sha256:3b1d30f212475807d8a51438d7965e01e9ffbdb0fc049180fc089a616d288fa8"]
+      - values: {"s":"XCIV"}
+        answers: ["sha256:dc17e3ff1f0de191c23e1bac79374cee805a98b6c3057d7f5fb02af599dacb8a","sha256:2430b1a7df783fd3352f17fc449f318543215edc5e69e1c2d741c2a02acb0891","sha256:6ff2fe3c656d4586cdf6236ea747309b4be0660d704da41824b8461a444d7548"]
+      - values: {"s":"MMMDCCXLIX"}
+        answers: ["sha256:04d0c99f93b2bf057a959c85a8ba799595e5351ade46d3d1aa2e0ab1b41055f1","sha256:607492d8ac94a3dd7ff270678e36bbba4c6e1d584f221d7aca387e9a00e6dbfb","sha256:ccf22cc4b67a4dbce2b721c0846e8c1c816a278a8c787623d40caa747e6a028c"]
   - id: decimal-a-romano
     tier: 2
     prompt: |
@@ -201,16 +201,17 @@ exercises:
     type: numero
     sig: 8
     prompt: |
-      Con una calculadora que solo da decimales, ¿cómo obtienes el **resto** de ${{D}} : {{d}}$? Calcúlalo.
+      Calcula el **resto** de la división entera ${{D}} : {{d}}$ usando una calculadora que solo da el cociente con decimales
+      (piensa qué hay que hacer con la parte entera del cociente).
     variants:
       - values: {"D":"500","d":13}
         answers: ["sha256:ba10bbdcc9134bef275031e2c83d4124f28ce2e72f513c8734964054ac8191e4","sha256:cfdc4b54e18ec537a499972ad9e07643889d0c90082b3fe00d35e049f08bc9fe","sha256:015798ed8f956cc974e153d8801468877b383f162d6e4c7e0b95cec6aed9aa50"]
-      - values: {"D":"2\\,025","d":17}
-        answers: ["sha256:6c244046b4c302bbeae3d79a02070467eaab60b76e968783a5086a78cc83bb8a","sha256:cc82dc7503ff73aeb0b915941597d4f5874d81d00401f2cf2d08f147e651183e","sha256:b52fd0b1c2a46731f9ada04c01b590c9efcdbf823ba2d1f7b9093e39fddf3b04"]
+      - values: {"D":"2\\,026","d":17}
+        answers: ["sha256:f1d56ad628415610e09171df8c446b1df52d5ea3df52d6c7ace9d0384e676af1","sha256:6fc05d7c71cbd4c1a1a9d66a897a2a11920399c51dd1ad2859852ddf4f5ec818","sha256:3bec3275311f0c31a60cdef46b70df3894d574b36ea6f485902667176176400b"]
       - values: {"D":"7\\,777","d":25}
         answers: ["sha256:d2668f8f8ab9b33281d09959662cdfc41683354e2b1ccf213e0e346b07ded48b","sha256:722a0f75a8608928cac5f8bc075481a2bfb08d424f1f98c7f364c7122ca1c680","sha256:aa9767ef3479c12ed6b41a9615c8a93fe7725347cc4a91b13c696bd8e4d23ab3"]
-      - values: {"D":"1\\,234","d":56}
-        answers: ["sha256:1e413ffcd992d97e5055585b380c4f535561486a5954dede5c2110f4b4f975c9","sha256:988f158430c560c1bffe5ff5de5ec1dfbe1e0da5ada0d28b62da0484b035632e","sha256:21131936d5e14f7f76f6f1c8e3c0b0594b9f483a8b7cb5d2bdf0c2ecb7d132a3"]
+      - values: {"D":"1\\,240","d":56}
+        answers: ["sha256:057d8d5a730b7b89c2b3715b2ca3550b808d58615a73cda93ca93807a618b149","sha256:29dfd56f5e9982c6ccee447f2ec419f0701b0e72950150c2f2f3efc5cee940a0","sha256:6d344c040647aedfca8d2267a8eb2a3564d20b0fc5cdca0834ecf19f78894649"]
       - values: {"D":"600","d":35}
         answers: ["sha256:c0be7858ff01bbdd0f0237b38f7f9aa5ca4794fafdcde5c8d91887a4462cebba","sha256:0aa89a690902b4bf5b37718ab2491879db80449293eb056c093e98cbffff3211","sha256:5b8826349408f5f24800f5f105101571d5350e81a7b60ee59e7d4ebd31d72396"]
       - values: {"D":"10\\,000","d":37}
@@ -239,19 +240,19 @@ exercises:
     type: numero
     sig: 8
     prompt: |
-      Hay que llevar a ${{n}}$ personas en {{cosa}}. ¿Cuántas hacen falta como mínimo?
+      Hay que {{verbo}} a ${{n}}$ personas en {{cosa}}. ¿Cuántas hacen falta como mínimo?
     variants:
-      - values: {"n":45,"cosa":"mesas de 8 plazas"}
+      - values: {"n":45,"cosa":"mesas de 8 plazas","verbo":"sentar"}
         answers: ["sha256:1884c659a3ff275febef0cdac0ed0d9de2d0d7699ba1c55bf8f2977aefdc27f8","sha256:9c4fecee8d7af556ee67d6b7af3243f1ac6dd46df3c75664565872b3ea8ede6f","sha256:96877a1bf4d033b72ef5bddd0ad2f6a67837a45f03f0b15e2718f4a232f6e31a"]
-      - values: {"n":100,"cosa":"furgonetas de 12 plazas"}
+      - values: {"n":100,"cosa":"furgonetas de 12 plazas","verbo":"transportar"}
         answers: ["sha256:074743da64efd4b2e4c65d88faadec624afb3d4da3f102bd8ec20b06a0de66c6","sha256:6e7c23b201781dc6da00e66c30b960eca288e2b2fe14bec538c0d64fcc1514a8","sha256:cc0a02d9ff450786181da065c928e57acc4e8d0deefb29021a103eccd258da1a"]
-      - values: {"n":64,"cosa":"mesas de 4 plazas"}
+      - values: {"n":64,"cosa":"mesas de 4 plazas","verbo":"sentar"}
         answers: ["sha256:33fa95b7457905c2bffa623d61e176bc4bb155d18aa255ea710c7cf9a4b7d4cc","sha256:c509bf30f700fbee46f9e545c463de53ab336955c6025f1ff6ca624c28e6c2e2","sha256:b53fd0f67662cac93b39d85b147f5a7a2cfeedff0249bffaf1141c719dd6a526"]
-      - values: {"n":250,"cosa":"autobuses de 55 plazas"}
+      - values: {"n":250,"cosa":"autobuses de 55 plazas","verbo":"transportar"}
         answers: ["sha256:5c83f55fb7ba106dd9829988034c8d8bf806e4b0d17a18223b7f5b87c25b71bf","sha256:5d9bdacbaf6eb8fefe9cf483bfdf8222329be154c81daeaeeff091bf4ccf17b9","sha256:133e31396a00acd59a12ac94b9d286e11d6045e6e73c24f0a8ed16826219c264"]
-      - values: {"n":31,"cosa":"barcas de 6 plazas"}
+      - values: {"n":31,"cosa":"barcas de 6 plazas","verbo":"transportar"}
         answers: ["sha256:934435d93f8f0c6cd2ab39db5e6773a69c24e63dfa3c817277e24c1942bd6190","sha256:9ba99620177513853b57f6de6f32ae3327c47b68a38371cc1366cbaaf92e5e3d","sha256:d7d2c224feca18ea73c99287ad7093c361fde689a5a2f4ec5939ee8b8a5da4e9"]
-      - values: {"n":1000,"cosa":"autobuses de 48 plazas"}
+      - values: {"n":1000,"cosa":"autobuses de 48 plazas","verbo":"transportar"}
         answers: ["sha256:3463721c89f44321e36681a44f262828ad8f2461d5b65c090bc1017b3bd0c5c5","sha256:2f26022d68d0e371470b91be143e951982b1a757882cdc0b5c5afd989c1626d8","sha256:e94c77029a4315406ed60ce4cb55751cbcf1a5b35a67d5889560ab31ef893722"]
   - id: numeros-de-k-cifras
     tier: 2
@@ -428,7 +429,8 @@ $$
 Las posiciones, de derecha a izquierda, son unidades, decenas, centenas, unidades de millar, decenas de millar, centenas de
 millar, unidades de millón… En español, los números grandes se agrupan de tres en tres con un espacio fino: $4\,652\,031$
 (cuatro millones seiscientos cincuenta y dos mil treinta y uno). No se usa el punto para separar los miles, porque en
-España la coma es el separador decimal y el punto se confundiría con ella (norma de la RAE y del Sistema Internacional).
+España la coma es el separador decimal y el punto se confundiría con ella (lo recomiendan el Sistema Internacional y la RAE; la
+*Ortografía* de la RAE no separa los números de cuatro cifras, $3507$, mientras que el SI lo permite, y aquí escribimos $3\,507$).
 
 **Ejemplo resuelto 1.** En $4\,652\,031$, el $5$ está en las decenas de millar y **vale** $5 \cdot 10\,000 = 50\,000$; el $0$ de las
 centenas vale $0$, pero es imprescindible: sin él, el número sería $465\,231$. El **cero** como cifra que marca «aquí no hay
@@ -458,7 +460,8 @@ $10^3 = 1\,000$, y por convenio $10^0 = 1$. (Es la potencia «$10$ multiplicado 
 > $c_0$ es **el** resto de dividir $N$ entre $10$, que es único (sección 6). Quitado $c_0$ y dividido entre $10$, se repite el
 > argumento con las demás cifras. $\blacksquare$
 >
-> Lo mismo vale con cualquier base $b \ge 2$ en lugar de $10$: cifras de $0$ a $b - 1$ y posiciones $1, b, b \cdot b, \dots$
+> Lo mismo vale con cualquier **base** $b \ge 2$ en lugar de $10$ (la base es cuántas unidades de una posición forman una de la
+> siguiente; se ve con calma en la sección 4): cifras de $0$ a $b - 1$ y posiciones $1, b, b \cdot b, \dots$
 
 ## 3. Redondear y estimar
 

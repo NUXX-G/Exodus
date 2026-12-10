@@ -262,4 +262,18 @@ Un subagente revisor por bloque, sin acceso a la redacción, que recalcula con `
     - +2 ejercicios.
 - Autores de Marea Verde comprobados en los PDF y añadidos a las fuentes.
 - La «escalera circular» (temas 3-7 usan ideas de temas posteriores) se resuelve explicando cada idea donde se usa, sin cambiar prerrequisitos (decisión 27).
-- Pendiente: segunda revisión independiente del bloque reescrito.
+- **Segunda revisión independiente (2026-12-10)**, en tres revisores (a: resolución de problemas, sistema decimal, divisibilidad;
+  b: potencias, enteros, fracciones, decimales; c: métrico, proporcionalidad, porcentajes). Todo aplicado y reinyectado:
+  - Graves: «periódico» con tilde no se aceptaba (decimales); la paga de 8 €/semana «no llega en un año» era falsa (416 > 300).
+  - Demostraciones completadas: caso mixto del criterio de decimales; unicidad de la fracción irreducible; producto de fracciones
+    para cualquier signo; cociente único con $c 
+eq 0$; potencias negativas y de una fracción; $r cdot r le r cdot s < s cdot s$; comparación en notación
+    científica; múltiplo común ⇒ múltiplo del mcm; lema de Euclides con 0 y 1; serie de razones iguales; hipótesis de la compuesta;
+    TAE general (anejo 7) y Ley 16/2011, art. 6 a) (notaría, comprobado en el BOE).
+  - Desarrollos nuevos que no se copian de la teoría: (−5)(−7) y (−a)(−b)(−c); cociente único; $(a/b)^n$ y $a^{-n}$; km² = 100 ha y maqueta
+    1:50; criterio del 99; Pólya con «el cuádruple».
+  - Métrico: +4 ejercicios (ángulos, forma compleja, multiplicar tiempos, prefijos); h;min;s acepta ceros a la izquierda.
+  - Unas 30 variantes cambiadas por fugas o respuestas repetidas; fugas a 0 en los 10 temas.
+  - Aviso de proceso: las copias de trabajo de los cuerpos (scratchpad) estaban desfasadas en 4 temas y deshicieron arreglos
+    anteriores; se detectó con `git diff` y se restauró. Desde ahora se sincroniza el cuerpo desde el vault antes de editarlo.
+- ✅ Bloque 1 cerrado el 2026-12-10.

@@ -283,9 +283,10 @@ exercises:
     tier: 2
     type: desarrollo
     prompt: |
-      **Desarrollo.** Demuestra el criterio de divisibilidad por $3$ para números de tres cifras: $N = 100a + 10b + c$ es divisible por
-      $3$ si y solo si $a + b + c$ lo es. (Pista: $100 = 99 + 1$ y $10 = 9 + 1$.) ¿Sirve el mismo argumento para el $9$?
-    sealed: "gz64:H4sIAAAAAAACCoVTTW/TQBD9K0/WHuLUjWKChByUA1J74RAhOGKQ1vYUrbof7o5dEVX9MT1WiD9QbvUfq3aLi9MUuO3M7Mx782bmKmGn+045m6yTU669qpRxDLHFBvlyKXGEfFnhCDU2mBVFsNPgnT0+J6HgLao0xMIzRlKxKG1pTzVarwx5tNIPt7YjVpxBjEnYoCjLbJbnMTMVGYhhhjvdqVY7NARRiAw7tM6jk7Zz6KSp1HBrY3AlFnjHw09c9ASxFSH9/kdvn9VYCZjhhksrnhiK+18LfFKYeA6xVyIbq3JvZPA1bvKJx+o7aAfit2A1JhxWIts5W9MeDWywxfFExpjbqDPyZGsVIV+Ce1Ih4i4gyrLSsj7ni156EkH8+fxUwyg2DtJ/602AByt/SWEaEqSDuPN5FsSN+o0kxEtTWI+NNepSsao0xaGIQoSmd2CnQ/lHQtByVKy03DNqdeYlLzDbHnB4LWDVH/ONmBAKrYqiELAO7OwzKUhrx4sUH0KuHe4Meceo47+bERNM6FmWNlbMl1/PcYw8bF5RlrpxHccOyLSeXup7kWSJ7yuv6mT9+SqpverIK5eskxPi2pnWWXq8m7/eQsC3jQvoywgcTii2lkc7mgGn7W3nOFm/us72kN733KkzVUv8b04rgdnuN/N0WjJ/VvKETE/ceQktOW61Mq1WtayVs8SYTYeaRlHDQBk7eOJO8v5m/ov9R+LW2YYi+XCsB0uIHeh7RI87ddEPt/vcv1w/AN9EXd2yBAAA"
+      **Desarrollo.** Un número de cuatro cifras se parte en dos bloques de dos cifras: $N = 100x + y$, con $x$ el número formado por las dos
+      primeras cifras e $y$ el de las dos últimas (para $4\,653$, $x = 46$ e $y = 53$). (a) Demuestra que $N$ es divisible por $99$ si y solo si
+      $x + y$ lo es. (b) Aplícalo a $4\,653$. (c) ¿Sirve el mismo criterio para el $33$? ¿Y para el $7$? Justifícalo.
+    sealed: "gz64:H4sIAAAAAAACCn1Tu27cMBD8lYHA4k5WDlJ09uEUXBE4bo0AKaMUlEQHTCiuTEqGL4a/Im1+wIWrdGn1J/mSgJTuIdtxJYrcnZ3Z2b0LLKmulaSDLAjDGZ+HIc6pJrAkjrHBeo0TJCwCu8QGSRzf4gRb/+BOM/87ZwtcKNiu5roisPX6lkFY1P0f1cpGESrhbtkCnySYz3k5wNVxL7l2YO62oqMwu4vDFoog7DtYOaa8CLZje4k32LGq5JUwQpfydfyW14XsH/RQaAGW54Xi5Xd73XEjWK5zHYazwjWMLc9wgtPUt4VFLzHhtn/EdSfAlnkenZ2mI5UbaWWhBBoyY4fOqW4MFbyU/W+duUvkeVlRi+UKG+zT//76uRhJlI7ER244hAJLU4YwtP1jGGYovZfrNTZIdzhpyiIXOfVrr/dZK3381mXU0tYEw3+Q5rUUuiVUshSDsNG4J5ocGyuxhSVF3q3Rft9WzOTXjiuUpD33JBmoMW+BV8OioU1kxN6e+eIgd+XUanJivXOanitYsSjXBwu8Xk1opdADzeuuf4AVRpEzQLeGi2+ibhRlYEmeR3GcYIPVroPJMmX/qdIIQ4e5S2K3Pu6Q+IpedOZ4l0a2wkjCFVeKm/6RL4IoMF1hZBlkn++CXUCQBRe2NLIQww5OFw+dHTycrKuDajrdkg2yt/fRBOyDqDthW8OhuPXjL+tGyZKXkrRz5NituXfGDYrFFkbYlnsTDhvzWqn3Hneilh8twGy6N/NhqUs3/50o+DFy8gT54naAdnZaaW4EGjcPftpmblwq4UqNqJrG5xWLvKBOu8/BZZCfbmrlDU3Lfrn/B051nqUjBQAA"
   - id: r-multiplo-divisor
     tier: 1
     type: opcion
@@ -616,7 +617,9 @@ como producto de primos, y esa escritura es **única** salvo el orden de los fac
 
 Del teorema salen tres consecuencias que se usan continuamente:
 
-1. **Lema de Euclides.** Si un primo $p$ divide a un producto $a \cdot b$, divide a $a$ o a $b$. *Por qué:* $a \cdot b = p \cdot k$; descomponiendo $a$,
+1. **Lema de Euclides** (un *lema* es un resultado auxiliar, que sirve sobre todo para demostrar otros). Si un primo $p$ divide a un
+   producto $a \cdot b$, divide a $a$ o a $b$. *Por qué:* si $a$ o $b$ es $0$, $p$ lo divide ($0 = p \cdot 0$); si $a = 1$, el producto es $b$ y $p \mid b$ (y
+   lo mismo si $b = 1$). En otro caso, $a \cdot b = p \cdot k$; descomponiendo $a$,
    $b$ y $k$, el producto de las descomposiciones de $a$ y $b$ y la de $p \cdot k$ son dos descomposiciones del mismo número, que por la
    unicidad coinciden; como en la segunda está $p$, también está en la primera, es decir, en la de $a$ o en la de $b$. *Cuidado:* para
    un divisor no primo es falso: $6 \mid 4 \cdot 9$, pero $6 \nmid 4$ y $6 \nmid 9$.
@@ -652,6 +655,11 @@ divisor común (y ninguno pasa del menor de los dos), y $a \cdot b$ es siempre m
 *Por qué:* por la consecuencia 2, un divisor común solo puede llevar primos que estén en los dos, y con exponente que no pase de
 ninguno de los dos: el mayor posible es el que toma justo el menor de los exponentes. Un múltiplo común tiene que llevar todos los
 primos de los dos con exponente al menos el de cada uno: el menor posible toma justo el mayor.
+
+De ese mismo argumento sale algo más fuerte, que se usa en los problemas: **todo múltiplo común es múltiplo del mcm**, y **todo divisor
+común divide al mcd**. En efecto, un múltiplo común lleva cada primo con exponente al menos el mayor de los dos, que es el del mcm, así
+que por la consecuencia 2 el mcm lo divide; y un divisor común lleva cada primo con exponente como mucho el menor, que es el del mcd.
+*Ejemplo:* los múltiplos comunes de $4$ y $6$ son $12, 24, 36, \dots$, todos múltiplos de $\operatorname{mcm}(4, 6) = 12$.
 
 *Ejemplo resuelto 3.* $154 = 2 \cdot 7 \cdot 11$ y $220 = 2^2 \cdot 5 \cdot 11$. $\operatorname{mcd} = 2 \cdot 11 = 22$; $\operatorname{mcm} = 2^2 \cdot 5 \cdot 7 \cdot 11 = 1\,540$.
 Comprobación: $22 \cdot 1\,540 = 33\,880 = 154 \cdot 220$.
@@ -692,7 +700,8 @@ $80 : 40 = 2$ de la grande.
 
 *Ejemplo resuelto 8 (con resto).* Un grupo de menos de $700$ excursionistas se cuenta de $7$ en $7$, de $8$ en $8$ y de $9$ en $9$, y siempre
 sobra $1$. ¿Cuántos son? Quitando ese $1$, el número es múltiplo de $7$, de $8$ y de $9$, es decir, de $\operatorname{mcm}(7, 8, 9) = 7 \cdot 2^3 \cdot 3^2 = 504$
-(no comparten primos). Los candidatos son $505$, $1\,009$… y con menos de $700$ solo queda **$505$**. Comprobación: $505 = 7 \cdot 72 + 1 = 8 \cdot 63 + 1 = 9 \cdot 56 + 1$ ✓.
+(no comparten primos). Los números que cumplen las tres condiciones son, por tanto, $504k + 1$: $1$, $505$, $1\,009$…; el $1$ no es un grupo de excursionistas, y
+con menos de $700$ solo queda **$505$**. Comprobación: $505 = 7 \cdot 72 + 1 = 8 \cdot 63 + 1 = 9 \cdot 56 + 1$ ✓.
 
 ## 8. Errores típicos
 

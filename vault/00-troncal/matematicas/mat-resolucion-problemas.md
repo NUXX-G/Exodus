@@ -86,8 +86,8 @@ exercises:
         answers: ["sha256:56371b185f54435571ea63dac1e4dfd4a45cf35f5cda44537f5ad0f908d21ace","sha256:a51490afc08c3f97b004c19c905f7928309767be31dbff7a310bc20d905de4eb","sha256:4c1a0040828045d1a9d2ed0338cf4d8da84090e4378a07e8d2759cad32169e3f"]
       - values: {"a":42,"frac":"tres cuartos"}
         answers: ["sha256:a926f3099fc752c40865315b335d7d69f833956cb30118dd630878592ef36736","sha256:4898dd790fbf9d0eb508ca3ec7e3981911683f92448931190062dd3d82f1cb5e","sha256:7418c74d50d750b6cc95c157155f66d5bd41640033175989882ad1ec1d145c7c"]
-      - values: {"a":100,"frac":"un tercio"}
-        answers: ["sha256:ac49cbc4e304ba91f27db4a7cf2f776e38c47d03e17540cb0638b6775e2ea697","sha256:2f28129d78ada6338e5ba1be9376bb8811f51c52987ef9323416454a2ea44296","sha256:b3cc6fd4c38dcbb5c9dff6d65feaecfd68655c5183efcab02b06c397e8d697ed"]
+      - values: {"a":104,"frac":"un tercio"}
+        answers: ["sha256:3a0df1d528511776fd3afe7849291940ba597e7e31ab7a450dc5c04bd97dd609","sha256:5ec6e511fc409f1685ea516800b8eb740f3cf7b9c61c3b78ea36c779304807de","sha256:9cc9d2aac74ff97ad2b6bcf6f120a23b4ed0682891540f0fbef28faf55ac1846"]
       - values: {"a":35,"frac":"cuatro quintos"}
         answers: ["sha256:8c3e11dc3eaad3f7d5134291f06750f7a738fdead165b6d612bfd52740c49661","sha256:4396e94f82f793bbb60212002776ee7111ea1f27fd58c54643c9cef67382ea34","sha256:1f95d87875d0230be5f8949fa0740d9ae22a175cab7e486a41537287c9be66cc"]
       - values: {"a":111,"frac":"un cuarto"}
@@ -101,10 +101,10 @@ exercises:
       grande sobre uno pequeño. ¿Cuántos movimientos hacen falta como mínimo? (Empieza con $1$, $2$ y $3$ discos y busca la
       regla.)
     variants:
-      - values: {"n":4}
-        answers: ["sha256:6ef46c0dd285d0fe12bf6153b3d7985d2194e6d29c303f3420fdfcc444ee73bc","sha256:e0316304e1ded771b606a52cf190195f55b9f1ab242ff4a33632a68f5e5e5133","sha256:0ddb0315b217e0bb275ab049e0e7b1304b366793e7091dbbc33a8dfb280c4508"]
-      - values: {"n":5}
-        answers: ["sha256:681c0a96ccf912aff638058f33ab6a2ae8e1424a2edf560b760a8f7e0a9bbda6","sha256:712b9da29776beaecbb576820dcaaf4d1eb1d228e2ce61a518bd25707dab6b40","sha256:885cd22161b82e92fc32ace0e8bf56ecc37d000e3853216ae68c0847c4a492e4"]
+      - values: {"n":9}
+        answers: ["sha256:38bd73b9ac479dbd1c32e31894dfd31c7f403c96d9f1d2e699a354f67522cf70","sha256:218d5640d3275bd0c438edc025b23bf4331ffd1e0e4d3c5b2ecfa8698c62d05f","sha256:3dbff6c7ab39f0607d2fff05ba858bc77b49f9c1c494ee7a2c87873bcf6e8474"]
+      - values: {"n":11}
+        answers: ["sha256:b0cffa228fcc7fff84ca83bdfb59312873621195b98b57ff46fa5669d52f7aaf","sha256:cfc74d6012c7dade91fae09854f57ae3112f1640f2a114212ef46524bdad3696","sha256:f5253b548e411cbe74c8c3f32ed7aca6a9dd67d0019d6a2721ef6345785c7d73"]
       - values: {"n":6}
         answers: ["sha256:804e6439ebffc4bc1429d690f04f18bf86b8118bea94ec34474b621a10d64540","sha256:99ff7cb66b9d865bec78d583327841383cfa5fdf19f43da76b4b3f4eaf299e14","sha256:462fd761109a1f8894f17874f3082c0206c58dab257058f5e1fac169ba23f51a"]
       - values: {"n":8}
@@ -326,7 +326,7 @@ exercises:
     tier: 2
     type: opcion
     prompt: |
-      Un grano de arroz pesa unos $0{,}02$ g. ¿Cuántos granos hay, aproximadamente, en un paquete de $1$ kg?
+      Unos $50$ granos de arroz pesan $1$ g. ¿Cuántos granos hay, aproximadamente, en un paquete de $1$ kg ($1\,000$ g)?
     options:
       - |
         Unos $500$
@@ -351,9 +351,9 @@ exercises:
     type: desarrollo
     prompt: |
       **Desarrollo.** Resuelve este problema y escribe **cada una de las cuatro fases** de Pólya por separado (qué datos hay y qué
-      se pide; qué estrategia eliges y por qué; la ejecución; la comprobación): *Ana tiene el triple de cromos que Luis. Si Ana le
-      da $10$ cromos a Luis, los dos tienen los mismos. ¿Cuántos cromos tiene cada uno?*
-    sealed: "gz64:H4sIAAAAAAACCoVTPW/UQBD9K0/WFRdjWblLKkcUEYSKAil0HMV4d3LaaG/W2fFGOqJI/AdaGhokCgpa2vsn+SXR2r4kBCQ6a3f2vXkfvik0+NS7IEVTlOWixquw6SKL5ViXJV5TH7TBqRB6x8Jgjz66zjOuEuNtcnoCdcOAJcwWh7Mq31gSuHUiTzZojXNG5yzDpN036YNOYIYsIUlYSVmSRxedGNe5UJb1SvLhssY7T5I3OdM+Us9rRw2SoCxZrxJvCJbRUoykZVkPC4EVSWg8PcmrVegj6zQ27sVa49SjI6U4rA0TwyZohjsVWgmNWE+1sFYg3f0cpHuCdRccWYwjOHHGkcfchj3PATRIhsYLLA7xEssHkhrz97Rp3e6H4Jo8g0VpG7AFxxjiSkK0LGQDTJBBS0+tp/pgdOWoxtklm9TTmNED5ci4zBn4xOvwaMN+l1kzyhr9H3Rvh/BmR4ezyfTjqQShHfHzVfb0MXo7Pb37+qXG+bP0J+jlAD2QDd/D7JlHZE2+z9pYEelTEGo9Yy673xuOQVfS8VXi3a+g2Q/p82EFEzYBhloGa8eR4kFdVEVMbXSmaD7cFCa6nqMLRVO8IWUsGjjL0rsLZwg+J5u7jC18GALUqZNzTwpD0jtLlnUfJevA0KXc16JZ3FZ/cywbsHdrxhaXSSeq7Dk/lBXzqafVmGH1LGvso777/P3/hEcNvOc1YWrnswCHumSpHWlQXDt1bW76E9jlv2CPm+xvFxO3hGxHbrEJYp1xQTj/FB4sKVd9KiU/SfJP/I+395MuwttVBAAA"
+      se pide; qué estrategia eliges y por qué; la ejecución; la comprobación): *Ana tiene el cuádruple de cromos que Luis. Si Ana
+      le da $15$ cromos a Luis, los dos tienen los mismos. ¿Cuántos cromos tiene cada uno?*
+    sealed: "gz64:H4sIAAAAAAACCoVTPW/UQBT8KyPriouxrLt8NI4oIggVBVLScRTPuy+njfbeOvu8kY4oEv+BloYGiYKClvb+SX4JWtshHyDRWW93Z+bNjG8KDT71LkjRFGW5rPEqbLrIYjnWZYnX1AdtcCKE3rEw2MOk3VcbU+cZV4nxNjk9hrrhkiXMlkezKp9YErh1Ik82aI0zRucsD8+lDzoBGrKEJGElZUkeXXRiXOdCWdYrycP9Gu88SVZzqn2knteOGiRBWbJeJd4QLKOlGEnLsh4EgRVJaJweZ2kVTKI+huniqIy1xolHR0pxEA4TwyZoBjwRWgmNaI+3Ya1AuvsxLO8J1l1wZDGO4MQZRx7zPrJORHvQIBkbL7A8wkscLO5ZaszPadO63XfBNXkGi9I2YAuOMcSVhGhZyAaYIMM6PbWe6r3RmIMap5dsUk9DVOcPnCPlwWJWwSdehwcrJjGLWTMuNmaQB9gOAc4OF7PJ+MOpDKEdCfJR9vVpBez0/O7L5xpnz1owwe8fZfiBcPge7p56RNbk+7wgKyJ9DEKtZ8xl92vDMehKOr5KvPsZNJsifR5WMGETYKhlsHYcKe7VRVXE1EZniub9TWGi6zm6UDTFG1LGsoGzLL27cIbgc76519jChyFGnbo596QwJL2zZFnvA2UdGLqUe1s0y9vqb479BuzdmrHFZdKJKvvOf0qL+dTXagyyehY47vO++/Tt/4QHDbznNWHq6LMQh87kVTvSoLh26trc90ew+/+CPWyyv11M3BKyHTZoxrLOuCCcfw0PlpQLPzWTHyX5FP/D7W83loCWYQQAAA=="
   - id: r-fases-polya
     tier: 1
     type: opcion
@@ -610,7 +610,8 @@ segundo aprovecha un lado del primero); $3$, $16$; $4$, $21$. Regla: el primero 
 
 **Ejemplo resuelto 8 (el truco del 1089).** Piensa un número de tres cifras con la primera y la última distintas, por ejemplo
 $742$. Escríbelo al revés ($247$) y resta el menor del mayor: $742 - 247 = 495$. Escribe el resultado al revés ($594$) y súmalo:
-$495 + 594 = 1089$. Con $821$: $821 - 128 = 693$, $693 + 396 = 1089$. ¡Siempre sale $1089$!
+$495 + 594 = 1089$. Con $821$: $821 - 128 = 693$, $693 + 396 = 1089$. ¡Siempre sale $1089$! (Un detalle: si la primera y la última
+cifra se diferencian en $1$, la resta da $99$; hay que escribirlo con tres cifras, con un $0$ delante, y seguir igual.)
 
 > [!formal] Con rigor: por qué siempre sale 1089
 > Sea el número $100a + 10b + c$, con cifras $a > c$ (si $c > a$, se intercambian los papeles). Al revés es $100c + 10b + a$, y
@@ -645,7 +646,7 @@ hacen falta como mínimo?*
 - Con $3$: pasar los dos de arriba a la aguja del medio ($3$ movimientos), el grande a la tercera ($1$) y los dos encima ($3$):
   $3 + 1 + 3 = 7$.
 
-Se ve la regla: con un disco más, hacen falta «el doble de antes más uno»: $1, 3, 7, 15, 31, \dots$ Cada número es uno menos que
+Se ve la regla: con un disco más, hacen falta «el doble de antes más uno»: $1, 3, 7, \dots$ Cada número es uno menos que
 $2, 4, 8, 16, 32, \dots$ (multiplicar $2$ por sí mismo tantas veces como discos haya); en la notación de las potencias, que
 verás en [[mat-potencias-raices]], $2^n - 1$. Con los $64$ discos de la leyenda salen $18\,446\,744\,073\,709\,551\,615$
 movimientos, unos $18$ trillones: a uno por segundo, unos $585\,000$ millones de años, más de cuarenta veces la edad del
@@ -709,6 +710,7 @@ hacen falta $16 : 2 = 8$ conejos y $12$ gallinas. En forma de tabla:
 
 | menor | mayor | producto |
 | ---: | ---: | ---: |
+| $0$ a $4$ | $20$ a $16$ | $0$, $19$, $36$, $51$, $64$ (poco) |
 | $5$ | $15$ | $75$ (poco) |
 | $6$ | $14$ | $84$ |
 | $7$ | $13$ | $91$ |
@@ -832,7 +834,8 @@ palomar garantiza dos del mismo color. Respuesta: $3$ (y no menos, porque con $2
 
 - **Con el enunciado**: sustituye el resultado en **todas** las condiciones (como en los ejemplos).
 - **Con el tamaño**: ¿es razonable? Una persona de $1{,}60$ m sí; una de $16$ m, no. Una paga semanal de $8$ € no compra un móvil
-  de $300$ € en un mes ($4 \cdot 8 = 32$ €), ni siquiera en un año ($8 \cdot 52 = 416$ €, apenas).
+  de $300$ € en un mes ($4 \cdot 8 = 32$ €); en un año sí ($8 \cdot 52 = 416$ €), pero hacen falta $38$ semanas ($300 : 8 = 37{,}5$, y
+  con $37$ semanas solo se juntan $296$ €).
 - **Con las unidades**: si sumas metros y euros, algo va mal. Si te piden euros, la respuesta lleva euros.
 - **Con un caso extremo**: si una fórmula vale para cualquier número de discos, debe dar $1$ con un solo disco.
 - **Con otro método**: resolver de dos formas distintas y obtener lo mismo es la comprobación más fuerte.

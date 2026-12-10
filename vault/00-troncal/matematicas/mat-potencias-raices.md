@@ -21,8 +21,8 @@ exercises:
     prompt: |
       Calcula ${{a}}^{{{n}}}$.
     variants:
-      - values: {"a":3,"n":7}
-        answers: ["sha256:139fd3f81ad88f1ea79bf48a3ec0300228ac6601b35a6b46b485a2302b4854e3","sha256:3b2b424443f6c48aadbb514b610bd25fdeca2b9997505a4faced8d7286439b76","sha256:29e985055342ab3e12ce0aba7b365d8de448e7f4e145a06f480c4ee869be1340"]
+      - values: {"a":3,"n":5}
+        answers: ["sha256:2d1eec1dd5b78f1f36a63c5a51b4008dd024c97e217a7640ef8e688c6ba80dc8","sha256:2b0dad60d5bbec6dc1e7a31ecaf78404a00f83d7675d9d0c22123cf2c312c01a","sha256:3826034c441ee01e167d6091dde60a6b52d131972b42f5eed69e178e69e3a688"]
       - values: {"a":2,"n":11}
         answers: ["sha256:11901464d6c9ee97dabe342fa1874074610d3efbde638977a9f05b7bdebfbbf6","sha256:266a5542d0dff1988c7d5c1a966f5f33ddbbcfb59e04849e4ff89644c5dbd3e7","sha256:b14bda43a24574fdaa7bc78e1a37ff22ed6df11cafffa369ecbd1289be01b854"]
       - values: {"a":6,"n":4}
@@ -483,8 +483,8 @@ cada sitio lo justo para usarlos, y se estudian a fondo en [[mat-numeros-enteros
 ## 2. Qué es una potencia
 
 > [!practico]
-> Si una noticia se reenvía a $3$ amigos, cada uno la reenvía a otros $3$, y así, en la quinta ronda la reciben
-> $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 = 243$ personas. Escribirlo así es pesado: se escribe $3^5$ («tres elevado a cinco»). El número de
+> Si una noticia se reenvía a $3$ amigos, cada uno la reenvía a otros $3$, y así, en la séptima ronda la reciben
+> $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 \cdot 3 = 2\,187$ personas. Escribirlo así es pesado: se escribe $3^7$ («tres elevado a siete»). El número de
 > abajo es el que se multiplica y el de arriba dice cuántas veces aparece.
 
 **Definición.** Para un número $a$ y un natural $n \ge 2$, la **potencia** $a^n$ es el producto de $n$ factores iguales a $a$:

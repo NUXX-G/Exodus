@@ -534,7 +534,7 @@ $$
 primera es preguntar cuántas veces caben $bc$ porciones en $ad$ porciones del mismo tamaño: $ad : bc = \frac{ad}{bc}$, que es justo
 $\frac ab \cdot \frac dc$. (En el ejercicio de desarrollo se demuestra de otra manera, con la definición de la división.)
 
-*Ejemplos.* $\frac47 : \frac23 = \frac47 \cdot \frac32 = \frac{12}{14} = \frac67$; $\frac34 : \frac18 = \frac34 \cdot 8 = 6$ (en tres cuartos caben seis octavos).
+*Ejemplos.* $\frac47 : \frac23 = \frac47 \cdot \frac32 = \frac{12}{14} = \frac67$; $\frac23 : \frac16 = \frac23 \cdot 6 = 4$ (en dos tercios caben cuatro sextos).
 
 **Multiplicar un número positivo por una fracción propia lo hace más pequeño** (se toma una parte): $20 \cdot \frac35 = 12 < 20$. Y dividir
 entre una fracción propia lo hace más grande: $3 : \frac12 = 6$ (en $3$ pizzas caben $6$ medias pizzas).
