@@ -19,8 +19,8 @@ exercises:
     prompt: |
       Si $Z \sim N(0, 1)$, calcula $P(Z \le {{z}})$ (con la tabla o la calculadora; al menos cuatro cifras significativas).
     variants:
-      - values: {"z":"1{,}25"}
-        answers: ["sha256:e7f034e432fc8de19dfaa05f783da2d141b165706006c6744549c580b4d63d56","sha256:835454d27739c2159e8d34320fdc5b4704d478b1463167f49612effbe14e3889","sha256:04178d181d3d66296d012d3bb044d2fd8e7f4e55cae096aadd094aa7809dd6bd"]
+      - values: {"z":"1{,}35"}
+        answers: ["sha256:4965dc97a7d68856487f5915b8b80c484ea76a296e009ec8bcbcba0308f7acf3","sha256:163d50db11586f5669532d14970d3965fa67326457b92da1048f2409b3142b10","sha256:e24371e702cb6a70cc2f667f1dd3e46c39ead18fc4e9ccf3671bee0b1df90305"]
       - values: {"z":"-0{,}84"}
         answers: ["sha256:08788d5f04f12d73e5d4a6e43588d14c5a16105e2320962eec0c3e24566903e4","sha256:29127e5f820466c475fd27f544663b8e1d94e566de6c1bde766cfacbc3be1388","sha256:195797f92683ce5fb5b7b9e98a5afcd8c3ca6692f9bd372ba193a6136146e913"]
       - values: {"z":"2{,}33"}
@@ -55,7 +55,7 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Si $X \sim N({{m}}, {{s}})$ (media ${{m}}$, desviación típica ${{s}}$), calcula $P(X \le {{x}})$ tipificando (al menos cuatro cifras significativas).
+      Si $X \sim N({{m}}, {{s}})$ (media ${{m}}$, desviación típica ${{s}}$), calcula $P(X \le {{x}})$ tipificando (con calculadora para $\Phi$; al menos cuatro cifras significativas).
     variants:
       - values: {"m":"100","s":"15","x":"120"}
         answers: ["sha256:b9d5f9380f19ecd70666bbfd27f50a62b159b0b871a4c47a94f41d9e63f5823f","sha256:bacdfff187e1e9ace0f4ff1e6190466ee18a100037d10157318398017aa6b455","sha256:221b47e600737905da00d4f3bda3c3a92dc819ce97bb04ad40488d602e24f8c0"]
@@ -74,7 +74,7 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Si $X \sim N({{m}}, {{s}})$, calcula $P(X \ge {{x}})$ (al menos cuatro cifras significativas).
+      Si $X \sim N({{m}}, {{s}})$, calcula $P(X \ge {{x}})$ (con calculadora para $\Phi$; al menos cuatro cifras significativas).
     variants:
       - values: {"m":"500","s":"100","x":"650"}
         answers: ["sha256:c7b4d88b0af1980a78506ba4e563f9611d4c93d9e3dd53bce6fa55e5366a41af","sha256:cfde60f0a694b29be69d72032c677d93a9a99e60df43a7a9ad6ff20f76c527f1","sha256:95e46f2aa9df378fbc71914795ae417a3d743bac9671be658d2ccfa2a2dcacb4"]
@@ -93,7 +93,8 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Si $X \sim N({{m}}, {{s}})$, ¿qué valor deja por debajo el ${{q}}\,\%$ de la distribución? (Al menos cuatro cifras significativas.)
+      Si $X \sim N({{m}}, {{s}})$, ¿qué valor deja por debajo el ${{q}}\,\%$ de la distribución? (Con calculadora para la inversa de $\Phi$; al menos cuatro cifras
+      significativas.)
     variants:
       - values: {"m":"100","s":"15","q":"90"}
         answers: ["sha256:10c1e5a397482329e4e7dedd66706d72d2abe2334c3f4f646da49b208f83b17d","sha256:b193aadbca663408a414de1b4409e0b066b0a3237b2457e79516a06a42031908","sha256:ac4b71cf8c09db23507a2bade267791b6d23a17fe8e79314d7ed4af54e31738b"]
@@ -112,7 +113,7 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Una variable sigue $N({{m}}, {{s}})$. ¿Qué proporción de los valores está entre ${{a}}$ y ${{b}}$? (Al menos cuatro cifras significativas.)
+      Una variable sigue $N({{m}}, {{s}})$. ¿Qué proporción de los valores está entre ${{a}}$ y ${{b}}$? (Con calculadora para $\Phi$; al menos cuatro cifras significativas.)
     variants:
       - values: {"m":"65","s":"5","a":"60","b":"72"}
         answers: ["sha256:33ac792c2e09f8669b1b38fb1540b29a169338c70549d6830869058ddaf3737b","sha256:2246cb54f42f2ba58b975afeb9c6754b84f8c97aa40f4303dbd7fcd9ca3e465d","sha256:5a207d94f5a6ed6dc35d11ba3c842f17331eac6e065fde2a72f6515cf3fa09f2"]
@@ -131,8 +132,8 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Si $X \sim B({{n}}; {{p}})$, aproxima $P(X \le {{k}})$ con la normal de la misma media y desviación, usando la corrección por continuidad (${{k}} + 0{,}5$). (Al menos
-      cuatro cifras significativas del valor aproximado.)
+      Si $X \sim B({{n}}; {{p}})$, aproxima $P(X \le {{k}})$ con la normal de la misma media y desviación, usando la corrección por continuidad (${{k}} + 0{,}5$). (Con
+      calculadora para $\Phi$; al menos cuatro cifras significativas del valor aproximado.)
     variants:
       - values: {"n":200,"p":"0{,}3","k":66}
         answers: ["sha256:c4125874507fc66b07bfaacd5edc256bb81ba0e973c72cbab67b768b64cdc549","sha256:256ac78aa95b4003dbdc38622a23cd9d0910b39ab0d0227b77d93d11a19cb98f","sha256:0578f1b485e5d8ac62dbb1f19a11ae3a633407593adf1b00b359e700afe6b8ab"]
@@ -224,6 +225,65 @@ exercises:
         answers: ["sha256:750f166a0855cb85bc73ce6119fc949137fc016abdb41d2e66d28c9a7f46bd06","sha256:e1fdb3f05dbe5251e6a6795eaa0ce0583f505e0455a817eaa3e183ef3cf757ad","sha256:4d0e74b48eac87c16e7589a62a069d130b612e8f65b4f4c839de40af3876d30e"]
       - values: {"p":"75","n":300,"c":"90"}
         answers: ["sha256:6a4589dcd5d39258dd8712dc054721186d5968b5e20e183834a398ecab197045","sha256:22cd4f18214a25fff9193f361302ad42e262160d37a283cd3bcf1de89a53e449","sha256:598ccac5246ad9a6e16c958ad486315e4bf6f9f8c902d2d7bb99ff10d72f4b81"]
+  - id: cola-izquierda-simetria
+    tier: 1
+    type: numero
+    sig: 3
+    prompt: |
+      Si $Z \sim N(0, 1)$, calcula $P(Z \le -{{z}})$ usando la simetría de la campana y la tabla de $\Phi$ (al menos tres cifras significativas).
+    variants:
+      - values: {"z":"0{,}45"}
+        answers: ["sha256:b9de3429d067e6d507d8f3aec70bf2f1196f9490dfdee2e4f62ac19397457907","sha256:063bfcf4cf2daa1737281bfd714a147456bc262f9b50174d34e4cd784ec4634b","sha256:7af7809c70416d55a09711549405633adbc30871005dc900924e9d685ff1f2c9"]
+      - values: {"z":"1{,}12"}
+        answers: ["sha256:f14bd20ef62ec75c5ec1ad64d21e75871f41f8a527e6a3cf1bb1aa25c3209045","sha256:33f0513a240e5205bf0a817119c63e4ee708083fb85f928de1cacc9d5dabae8d","sha256:dedfd1784d96f2938b24badd621893ca615ccf7e6fa7fa257ea83baf5d61769e"]
+      - values: {"z":"2{,}21"}
+        answers: ["sha256:4d2a1b34ecc4d5a864989aa477e51a7536973ed66d802162bda95f65c9ccf93d","sha256:c4154904726c6765717698cec2682252d2155b6ac00222c64e7744270b889e8e","sha256:a7b4be7970c56650278e3a53b8e6d660767853d2cd897ac51f4d93f2606ea0d4"]
+      - values: {"z":"0{,}93"}
+        answers: ["sha256:7579fe9d769f82b270f97ec5d16e426d892c20797879815646101ef3f648c246","sha256:f1cd446393ae50b3985db0b151b49f75ef244f6d22e64eebe3a5d16b7a435bbd","sha256:a77176859c46779101674ee7228e48f6beacca17180bc62f3153a4a919e6652e"]
+      - values: {"z":"1{,}68"}
+        answers: ["sha256:a8b13c4b598f8067afd53ab6ee2da8c5f2150ceb9d71aaa78556983219d84e3e","sha256:5e28ddd113eba71def1120be908d6652ffdd381d08154d803a99b05abe0dd8ff","sha256:080d0fd7521005e48d9065b9467359e95c5fbedcc9c377daadafea33b29acb70"]
+      - values: {"z":"0{,}27"}
+        answers: ["sha256:d626e4611e31b81ebafb1b3f34ce972157718c4712334f3ce4fc148dd4f6ea2b","sha256:abfc686688e3d76d7896a8a222504e8d4550fc755a934230af82e6426870366e","sha256:a1bcd50304869f650b81d0eb76250cae77c9e9664e7aba3646994ebe33db1fe0"]
+  - id: desviacion-de-la-media-muestral
+    tier: 2
+    type: numero
+    sig: 4
+    prompt: |
+      Una población tiene desviación típica $\sigma = {{s}}$. Se toman muestras de ${{n}}$ datos independientes. ¿Cuál es la desviación típica de la media
+      muestral $\bar X$?
+    variants:
+      - values: {"s":"12","n":36}
+        answers: ["sha256:79e5f7039942b142916c6cfec2006217004caa7d3dbecad1d89076f643dd709b","sha256:69834ce93e712c6e2e1a6af184dda10f34b3be67f761eca66ea7e883314c5a23","sha256:506906434a85c1ed2b0f4327d6a4cf2507963a1631c6148e4916cf2f833dbe02"]
+      - values: {"s":"20","n":25}
+        answers: ["sha256:83b8259f429bfe1504c546164263f808ba191345a479d105a77a86df54451305","sha256:e2db155f31297d63910a7f0ece361309efe4f7a8ca68a82430772a8e6c68fb2f","sha256:787d2073ba5da72232b96872179d5f933ac047eb9530c60daefa5aa3dd2f9c08"]
+      - values: {"s":"7{,}5","n":9}
+        answers: ["sha256:a633b6ef5e988230e8ad1b4fe94aa82ee9d4b9a53871a11be2bcfcf1c222dd83","sha256:42c9ba9d3bbba93a5d8b39f7cacf969cc44fab5044b3ad5581a42178cd9c7d38","sha256:99b11775d672eae86e6948d8fb46de6b8f48edb21161f14a686ca7a18ac93005"]
+      - values: {"s":"15","n":100}
+        answers: ["sha256:4f7daf7efa4ce27e3655b9e876d2c43f255d10d6bc7108adfb8320e9aa64f72f","sha256:48c9fd08de28253cfbb3340df5c089ee93a6a4810a5387c82ff6de2b818b3900","sha256:8836f419dd5fa919909928d0eca5be09ead70772c89edd76d5f641cd92ba7cfc"]
+      - values: {"s":"9","n":16}
+        answers: ["sha256:806b8749f00a3c68b752e01b2e014222b608943d9d3c934da0bc2d9fca3202e5","sha256:1b686db21058e67667ed936fa6f086675500b9ae887d62afd7da07d460180e95","sha256:2fd79808267d2406a2f78872d5523e9520afd76c4caf87919f004caed9793c21"]
+      - values: {"s":"42","n":49}
+        answers: ["sha256:538da7b1f20137952a6131429d5b884bf6cd9fdd495b7179d76b30712b4c6b9f","sha256:aceb4718c5b86e592b75d4f61504a63a8742b4ef7aca3c91fc8ef1a2944f7719","sha256:083a1fadc700ec7a58d81cfbbcd90f3d47d4523cb33e0226112c453eb2721037"]
+  - id: binomial-un-valor-exacto
+    tier: 3
+    type: numero
+    sig: 4
+    prompt: |
+      Si $X \sim B({{n}}; {{p}})$, aproxima $P(X = {{k}})$ con la normal de la misma media y desviación y la corrección por continuidad (el valor ${{k}}$
+      ocupa el intervalo de ${{k}} - 0{,}5$ a ${{k}} + 0{,}5$). Con calculadora para $\Phi$; al menos cuatro cifras significativas del valor aproximado.
+    variants:
+      - values: {"n":100,"p":"0{,}5","k":50}
+        answers: ["sha256:0369feac18e48b0936f11343bf948dc1b7bf99d12c9135178d60a3c291556783","sha256:9ee19a06aa24dee46821341fdb5f53ba60e614239aa21989f58d42a0bb5ddbc5","sha256:fda7d8224cd2cd75b398da65804763164a789d06e3fab6c94e90945ba066f32b"]
+      - values: {"n":200,"p":"0{,}4","k":85}
+        answers: ["sha256:e07312bd2c106bf10a0e07d4b89bfa2100512ba74942cfa5262728d6e52db242","sha256:9f0bd32805eed8b7e6b7739a1f88fcbc23f88acabe8a9b1e8064d68f0b260088","sha256:42de335b4e0a831cf3f3d9d3c9c881ed0917382fca7ee7041fafe97e74125e75"]
+      - values: {"n":150,"p":"0{,}2","k":30}
+        answers: ["sha256:4169eae011e0db30ce1624ed6955f8954a8518833940b6f5a8ef82918f66c625","sha256:85ad50163aa37848c8c9b5336ca8e2f2b678355f6eed7097e7adb1849a5fcd52","sha256:8c28062b01069db01a76d245fbdf0a29f778ed93cee8976ae9d687b89504783b"]
+      - values: {"n":400,"p":"0{,}5","k":210}
+        answers: ["sha256:3f06ee38371a80ff4a6f799c4dd1ab26c989b699c946fb3717589f6f57173032","sha256:960606cf88e91e6f72eb6185ed51e40ebb7b5cf27ca2d022a18f27d69516fa3b","sha256:f99d109fc95a647842a2d7ef7dbe9527dec832938d2308d81ae3a0a89da80439"]
+      - values: {"n":90,"p":"0{,}3","k":25}
+        answers: ["sha256:cb1f84209ea9973c0314ce6a42ea424b60d31065324344b57ae90dfb98d40772","sha256:a68fafa1c2498135eb0f8c2771d5054cec872c40eadf7ff5cd8f6d99f0f1ece0","sha256:b932897dc873a0f3dd69641de6de0841ff6c33e8f212ba002f3cacc559c6a542"]
+      - values: {"n":250,"p":"0{,}6","k":150}
+        answers: ["sha256:a1369c62b4bc651de1580783726a82c86ab333fac3fdd6f141c5268393b4e718","sha256:02e3a927b55c3bd3ec703222163430ed7229e82df78e29091fd38a1007acb659","sha256:e81110c4c3e885d29710c004a30c7db2ef359c87e214402fba41bd5c505acb9e"]
   - id: densidad-y-tipificacion
     tier: 3
     type: desarrollo
@@ -327,21 +387,22 @@ exercises:
 Las estaturas de una población, los errores de medida, las notas de un examen numeroso o el peso de los paquetes de una máquina siguen casi siempre la
 misma forma: una **campana** simétrica, con la mayoría de los valores cerca de la media y cada vez menos al alejarse. Es la **distribución normal**,
 la más importante de la estadística, porque aparece siempre que un resultado es la suma de muchos efectos pequeños e independientes (teorema central
-del límite). Este nodo presenta las variables continuas, la normal y su manejo con tablas, y las dos aplicaciones clave: aproximar la binomial y
-estimar con **intervalos de confianza**.
+del límite). Este tema presenta las variables continuas, la normal y su manejo con tablas y calculadora, y las dos aplicaciones clave: aproximar la
+binomial y estimar con **intervalos de confianza**.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Entender las variables continuas, su función de densidad y por qué las probabilidades son áreas.
-2. Calcular probabilidades y percentiles de cualquier normal tipificando y usando la tabla de $N(0, 1)$.
+2. Calcular probabilidades y percentiles de cualquier normal tipificando, con la tabla de $N(0, 1)$ o con calculadora, y **demostrar** por qué
+   tipificar funciona.
 3. Aproximar una binomial por una normal con la corrección por continuidad.
-4. Construir intervalos de confianza para una media y para una proporción, y calcular el tamaño muestral necesario.
+4. Construir intervalos de confianza para una media y para una proporción, calcular el tamaño muestral necesario y justificar el factor $\frac{\sigma}{\sqrt n}$.
 
 ## Qué debes dominar antes
 
-[[mat-distribucion-binomial]] (variables discretas, media, varianza, binomial) y [[mat-integrales-bachillerato]] (áreas como integrales).
+[[mat-distribucion-binomial]] (variables discretas, media, varianza, binomial) y [[mat-integrales-bachillerato]] (áreas como integrales, cambio de variable).
 
 > [!question] Test de entrada
 > 1. Media y desviación de $B(100; 0{,}5)$.
@@ -361,32 +422,65 @@ Al terminar sabrás:
 
 > [!practico]
 > Si eliges al azar una persona, la probabilidad de que mida **exactamente** $1{,}7500000\ldots$ m es cero; lo que tiene sentido es la probabilidad de un
-> intervalo, por ejemplo entre $1{,}70$ y $1{,}80$. Se dibuja una curva (la densidad) y esa probabilidad es el área bajo ella en ese tramo, como en un
-> histograma con columnas infinitamente estrechas.
+> intervalo, por ejemplo entre $1{,}70$ y $1{,}80$. Imagina el histograma de las estaturas de millones de personas, con columnas cada vez más estrechas:
+> su contorno se convierte en una curva, la **densidad**, y la probabilidad de un tramo es el área bajo la curva en ese tramo.
 
-Una variable **continua** toma valores en un intervalo. Se describe con una **función de densidad** $f \ge 0$ con área total $1$, y
+**Definición.** Una variable aleatoria es **continua** si existe una función $f \ge 0$, su **función de densidad**, con $\int_{-\infty}^{\infty} f(x)\,dx = 1$ y
 $$
-P(a \le X \le b) = \int_a^b f(x)\,dx .
+P(a \le X \le b) = \int_a^b f(x)\,dx \quad \text{para todo } a \le b .
 $$
-Por eso $P(X = a) = 0$ y da igual usar $<$ o $\le$. La **media** y la **varianza** se calculan con integrales ($\mu = \int x f$, $\sigma^2 = \int (x - \mu)^2 f$). *Ejemplo:* la
-**uniforme** en $[c, d]$ tiene densidad constante $\frac{1}{d - c}$, y $P(a \le X \le b) = \frac{b - a}{d - c}$.
+Como una integral sobre un intervalo de longitud $0$ vale $0$, $P(X = a) = 0$, y da igual usar $<$ o $\le$. La **función de distribución** es $F(x) = P(X \le x) = \int_{-\infty}^x f(t)\,dt$;
+por el teorema fundamental del cálculo, $F' = f$ donde $f$ es continua. La **media** y la **varianza** se definen como en las discretas, cambiando sumas por
+integrales: $\mu = \int x f(x)\,dx$ y $\sigma^2 = \int (x - \mu)^2 f(x)\,dx$.
+
+*Ejemplo:* la **uniforme** en $[c, d]$ tiene densidad constante $\frac{1}{d - c}$ (para que el área total, un rectángulo, sea $1$), así que $P(a \le X \le b) = \frac{b - a}{d - c}$
+si $c \le a \le b \le d$, y su media es el punto medio $\frac{c + d}{2}$.
 
 ## 3. La distribución normal
 
-La normal $N(\mu, \sigma)$ tiene densidad
+> [!practico]
+> En una población, la estatura media de los hombres adultos puede ser $170$ cm con una desviación típica de $8$ cm. La normal dice cómo se reparten:
+> la mayoría cerca de $170$, igual de probable pasar de $178$ que no llegar a $162$, y cada vez menos personas al alejarse. Dos números, la media y la
+> desviación, bastan para calcular cualquier proporción.
+
+La normal $N(\mu, \sigma)$, de media $\mu$ y desviación típica $\sigma > 0$, tiene densidad
 $$
 f(x) = \frac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{(x - \mu)^2}{2\sigma^2}} :
 $$
-una campana simétrica respecto de $x = \mu$ (media, mediana y moda coinciden), con puntos de inflexión en $\mu \pm \sigma$ y que tiende a $0$ en los extremos.
+una campana simétrica respecto de $x = \mu$ (media, mediana y moda coinciden), con puntos de inflexión en $\mu \pm \sigma$ y que tiende a $0$ en los extremos. La constante
+$\frac{1}{\sigma\sqrt{2\pi}}$ es la que hace que el área total sea $1$. La **normal estándar** es $N(0, 1)$, y su función de distribución se llama $\Phi(z) = P(Z \le z)$.
 
 **Regla 68-95-99,7**: aproximadamente el $68\,\%$ de los valores está a menos de $1\sigma$ de la media, el $95\,\%$ a menos de $2\sigma$ y el $99{,}7\,\%$ a menos de $3\sigma$.
 
-**Tipificación**: si $X \sim N(\mu, \sigma)$, entonces $Z = \dfrac{X - \mu}{\sigma} \sim N(0, 1)$. Así todas las probabilidades se leen en la **tabla** de $\Phi(z) = P(Z \le z)$, que da
-las áreas de la normal estándar (no tienen fórmula elemental; se calculan numéricamente). Reglas de uso:
+**Tipificación**: si $X \sim N(\mu, \sigma)$, entonces $Z = \dfrac{X - \mu}{\sigma} \sim N(0, 1)$. Medir «a cuántas desviaciones de la media» está un valor convierte cualquier
+normal en la estándar, y por eso basta **una sola tabla**, la de $\Phi$, cuyas áreas no tienen fórmula elemental y se calculan numéricamente.
 
-- $P(Z > z) = 1 - \Phi(z)$; $P(Z \le -z) = 1 - \Phi(z)$ (simetría); $P(a \le Z \le b) = \Phi(b) - \Phi(a)$.
-- *Ejemplo:* estaturas $X \sim N(170, 8)$ (cm): $P(X \le 180) = \Phi\!\left(\frac{10}{8}\right) = \Phi(1{,}25) \approx 0{,}894$.
-- **Percentiles**: se busca $z$ en el interior de la tabla y se deshace la tipificación, $x = \mu + z\sigma$. *Ejemplo:* $\Phi(1{,}96) \approx 0{,}975$.
+> [!formal] Con rigor: por qué tipificar da la normal estándar
+> Sea $X \sim N(\mu, \sigma)$ con densidad $f$, y $Z = \frac{X - \mu}{\sigma}$. Para cualquier $z$, como $\sigma > 0$,
+> $$
+> P(Z \le z) = P(X \le \mu + \sigma z) = \int_{-\infty}^{\mu + \sigma z} \frac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{(x - \mu)^2}{2\sigma^2}}\,dx .
+> $$
+> Con el cambio de variable $t = \frac{x - \mu}{\sigma}$ ($dx = \sigma\,dt$; cuando $x = \mu + \sigma z$, $t = z$), la integral queda $\int_{-\infty}^{z} \frac{1}{\sqrt{2\pi}}\,e^{-t^2/2}\,dt = \Phi(z)$. Así, $Z$ tiene la
+> misma función de distribución que $N(0, 1)$: es $N(0, 1)$. $\blacksquare$
+
+**Cómo se usa $\Phi$.** La tabla da $\Phi(z)$ para $z \ge 0$ con dos decimales; lo demás sale de la simetría de la campana:
+
+- $P(Z > z) = 1 - \Phi(z)$ (el área total es $1$).
+- $P(Z \le -z) = 1 - \Phi(z)$ (el área a la izquierda de $-z$ es igual a la de la derecha de $z$). *Ejemplo:* $P(Z \le -0{,}8) = 1 - \Phi(0{,}8) = 1 - 0{,}7881 = 0{,}2119$.
+- $P(a \le Z \le b) = \Phi(b) - \Phi(a)$.
+
+*Ejemplo resuelto 1 (probabilidad).* Estaturas $X \sim N(170, 8)$ (cm): $P(X \le 180) = \Phi\!\left(\frac{180 - 170}{8}\right) = \Phi(1{,}25) \approx 0{,}8944$.
+
+*Ejemplo resuelto 2 (entre dos valores).* ¿Qué proporción mide entre $160$ y $175$ cm? Tipificando, $z_1 = \frac{160 - 170}{8} = -1{,}25$ y $z_2 = \frac{175 - 170}{8} = 0{,}625$:
+$\Phi(0{,}625) - \Phi(-1{,}25) = 0{,}7340 - (1 - 0{,}8944) = 0{,}6284$, un $62{,}8\,\%$.
+
+*Ejemplo resuelto 3 (percentil).* ¿Qué estatura deja por debajo al $90\,\%$? Se busca en el **interior** de la tabla el $z$ con $\Phi(z) = 0{,}90$: $z \approx 1{,}2816$. Se
+deshace la tipificación, $x = \mu + z\sigma = 170 + 1{,}2816 \cdot 8 \approx 180{,}25$ cm. (Otros valores frecuentes: $\Phi(1{,}645) \approx 0{,}95$, $\Phi(1{,}96) \approx 0{,}975$, $\Phi(2{,}576) \approx 0{,}995$.)
+
+**Tabla o calculadora.** La tabla basta cuando $z$ tiene dos decimales; si tiene más (como $0{,}625$ o $\frac{20}{15} = 1{,}333\ldots$), interpolar a mano da solo unas tres cifras
+fiables. Para cuatro cifras se usa la función $\Phi$ de la calculadora científica o de una hoja de cálculo (en la versión en español de Excel,
+`DISTR.NORM.ESTAND.N(z; VERDADERO)` da $\Phi(z)$ e `INV.NORM.ESTAND(p)` da el $z$ con $\Phi(z) = p$). Los ejercicios con cuatro cifras significativas suponen
+calculadora.
 
 ## 4. Aproximación de la binomial por la normal
 
@@ -394,28 +488,55 @@ las áreas de la normal estándar (no tienen fórmula elemental; se calculan num
 > Si dibujas el diagrama de barras de $B(100; 0{,}5)$, ves una campana casi perfecta. No es casualidad: una binomial es la suma de muchos intentos
 > independientes, y las sumas de muchos efectos independientes se parecen a una normal.
 
-Si $n$ es grande (como regla, $np > 5$ y $n(1 - p) > 5$), $B(n, p) \approx N\!\left(np, \sqrt{np(1 - p)}\right)$. Como la binomial es discreta, cada valor $k$ ocupa el intervalo
-$[k - 0{,}5,\ k + 0{,}5]$ (**corrección por continuidad**): $P(X \le k) \approx P(Y \le k + 0{,}5)$. *Ejemplo:* $B(100; 0{,}5)$, $P(X \le 55) \approx \Phi\!\left(\frac{55{,}5 - 50}{5}\right) = \Phi(1{,}1) \approx 0{,}864$
-(el valor exacto es $0{,}864$).
+Si $n$ es grande, $B(n, p) \approx N\!\left(np, \sqrt{np(1 - p)}\right)$: la misma media y la misma desviación. Para decidir si $n$ es «grande» hay varias reglas prácticas;
+una habitual es $np > 5$ y $n(1 - p) > 5$, y otros textos piden $np(1 - p) \ge 9$ (más exigente). Cuanto más lejos esté $p$ de $\frac12$, más grande tiene que ser $n$,
+porque la binomial es más asimétrica.
+
+Como la binomial es discreta, cada valor $k$ ocupa el intervalo $[k - 0{,}5,\ k + 0{,}5]$ de la normal (**corrección por continuidad**): $P(X \le k) \approx P(Y \le k + 0{,}5)$,
+$P(X \ge k) \approx P(Y \ge k - 0{,}5)$ y $P(X = k) \approx P(k - 0{,}5 \le Y \le k + 0{,}5)$.
+
+*Ejemplo resuelto 4.* $B(100; 0{,}5)$ tiene media $50$ y desviación $5$: $P(X \le 55) \approx \Phi\!\left(\frac{55{,}5 - 50}{5}\right) = \Phi(1{,}1) \approx 0{,}8643$ (el valor exacto,
+sumando la binomial, es $0{,}8644$). Sin la corrección saldría $\Phi(1) \approx 0{,}8413$, bastante peor.
 
 > [!formal] Con rigor: el teorema central del límite
 > Si $X_1, \dots, X_n$ son independientes, con la misma distribución, media $\mu$ y varianza $\sigma^2$ finita, entonces la suma tipificada $\frac{X_1 + \dots + X_n - n\mu}{\sigma\sqrt n}$ tiende,
 > cuando $n \to \infty$, a la normal estándar (sus probabilidades se acercan a las de $\Phi$). La binomial es el caso de sumas de variables de Bernoulli (teorema de
-> De Moivre-Laplace). Por eso la normal aparece en tantos fenómenos: cualquier resultado formado por muchas pequeñas contribuciones independientes
-> ([[mat-probabilidad]]). $\blacksquare$
+> De Moivre-Laplace). Por eso la normal aparece en tantos fenómenos: cualquier resultado formado por muchas pequeñas contribuciones independientes.
+> La demostración necesita herramientas universitarias ([[mat-probabilidad]]); aquí se admite. $\blacksquare$
 
 ## 5. Intervalos de confianza
 
-Para estimar la media $\mu$ de una población normal (con $\sigma$ conocida) a partir de una muestra de tamaño $n$ con media $\bar x$: la media muestral sigue $N\!\left(\mu, \frac{\sigma}{\sqrt n}\right)$, y
-el **intervalo de confianza** al nivel $1 - \alpha$ es
-$$
-\left(\bar x - z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \ \bar x + z_{\alpha/2}\frac{\sigma}{\sqrt n}\right),
-$$
-con $z_{\alpha/2}$ tal que $\Phi(z_{\alpha/2}) = 1 - \frac\alpha2$ ($1{,}645$ al $90\,\%$, $1{,}96$ al $95\,\%$, $2{,}576$ al $99\,\%$). El **error máximo** es $E = z_{\alpha/2}\frac{\sigma}{\sqrt n}$, y para no superarlo hace falta
-$n \ge \left(\frac{z_{\alpha/2}\sigma}{E}\right)^2$. Para una **proporción** $\hat p$ en una muestra grande: $\hat p \pm z_{\alpha/2}\sqrt{\frac{\hat p(1 - \hat p)}{n}}$ (el «margen de error» de las encuestas).
+> [!practico]
+> Una encuesta a $1\,000$ personas no da la opinión exacta de todo el país, pero sí un intervalo, como «entre el $29$ y el $35\,\%$», con una confianza
+> del $95\,\%$. Cuanto mayor es la muestra, más estrecho el intervalo; cuanto más seguro quieras estar, más ancho.
 
-Interpretación: si se repitiera el muestreo muchas veces, el $95\,\%$ de los intervalos así construidos contendría la media verdadera. Más confianza o
-menos muestra dan intervalos más anchos.
+**La media de una muestra.** Si se toman $n$ datos independientes de una población con media $\mu$ y desviación $\sigma$, la media muestral $\bar X = \frac{X_1 + \dots + X_n}{n}$ tiene
+media $\mu$ y desviación $\frac{\sigma}{\sqrt n}$. *Por qué:* la varianza de una suma de variables independientes es la suma de las varianzas (se demuestra en
+[[mat-probabilidad]]; aquí se admite), así que $X_1 + \dots + X_n$ tiene varianza $n\sigma^2$; y dividir una variable entre $n$ divide su varianza entre $n^2$ (porque la
+varianza es una media de **cuadrados** de desviaciones). Queda $\frac{n\sigma^2}{n^2} = \frac{\sigma^2}{n}$, y su raíz es $\frac{\sigma}{\sqrt n}$. Si la población es normal, $\bar X$ es exactamente
+normal; si no, lo es aproximadamente para $n$ grande, por el teorema central del límite.
+
+**Intervalo para la media** (población normal, $\sigma$ conocida). Sea $z_{\alpha/2}$ el número con $\Phi(z_{\alpha/2}) = 1 - \frac\alpha2$, de modo que $P(-z_{\alpha/2} \le Z \le z_{\alpha/2}) = 1 - \alpha$
+($1{,}645$ al $90\,\%$, $1{,}96$ al $95\,\%$, $2{,}576$ al $99\,\%$). Tipificando $\bar X$ y despejando $\mu$ de $-z_{\alpha/2} \le \frac{\bar X - \mu}{\sigma/\sqrt n} \le z_{\alpha/2}$ sale el
+**intervalo de confianza** al nivel $1 - \alpha$:
+$$
+\left(\bar x - z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \ \bar x + z_{\alpha/2}\frac{\sigma}{\sqrt n}\right).
+$$
+El **error máximo** es $E = z_{\alpha/2}\frac{\sigma}{\sqrt n}$, y despejando $n$, para no superar un error $E$ hace falta $n \ge \left(\frac{z_{\alpha/2}\sigma}{E}\right)^2$ (redondeando **hacia arriba**).
+
+*Ejemplo resuelto 5.* Una máquina llena botes con $\sigma = 3$ g. Una muestra de $81$ botes da $\bar x = 24{,}6$ g. Al $95\,\%$: $E = 1{,}96 \cdot \frac{3}{9} \approx 0{,}653$, e intervalo
+$(23{,}95;\ 25{,}25)$ g. *Tamaño de muestra:* si $\sigma = 6$ y se quiere un error máximo de $1{,}5$ al $95\,\%$, $n \ge \left(\frac{1{,}96 \cdot 6}{1{,}5}\right)^2 = 61{,}47$: hacen falta $62$ datos.
+
+**Intervalo para una proporción.** En una muestra grande con proporción $\hat p$, la proporción muestral es aproximadamente normal con desviación $\sqrt{\frac{p(1 - p)}{n}}$
+(es una binomial dividida entre $n$), y se estima con $\hat p$:
+$$
+\hat p \pm z_{\alpha/2}\sqrt{\frac{\hat p(1 - \hat p)}{n}} .
+$$
+*Ejemplo resuelto 6.* En una encuesta a $625$ personas, el $32\,\%$ apoya una propuesta. Al $95\,\%$: $1{,}96\sqrt{\frac{0{,}32 \cdot 0{,}68}{625}} \approx 0{,}0366$: entre el $28{,}3$ y el
+$35{,}7\,\%$. Ese $\pm 3{,}7$ puntos es el «margen de error» que publican las encuestas.
+
+**Interpretación.** Si se repitiera el muestreo muchas veces, el $95\,\%$ de los intervalos así construidos contendría la media verdadera. La media es un
+número fijo; lo aleatorio es el intervalo. Más confianza o menos muestra dan intervalos más anchos.
 
 ## 6. Errores típicos
 
@@ -423,22 +544,23 @@ menos muestra dan intervalos más anchos.
 - Olvidar que la tabla da el área a la **izquierda** ($\le z$).
 - Olvidar la corrección por continuidad, o aplicarla al revés.
 - Usar $\frac{\sigma}{n}$ en lugar de $\frac{\sigma}{\sqrt n}$.
+- Redondear hacia abajo el tamaño de muestra.
 - Interpretar el intervalo como «la media está ahí con probabilidad del $95\,\%$» (la media es fija; lo aleatorio es el intervalo).
 
 ## 7. Resumen
 
-- Continua: densidad, probabilidades = áreas, $P(X = a) = 0$; uniforme.
-- Normal $N(\mu, \sigma)$: campana, regla 68-95-99,7; tipificación $z = \frac{x - \mu}{\sigma}$ y tabla $\Phi$.
+- Continua: densidad, probabilidades = áreas, $P(X = a) = 0$, $F' = f$; uniforme.
+- Normal $N(\mu, \sigma)$: campana, regla 68-95-99,7; tipificación $z = \frac{x - \mu}{\sigma}$ (demostrada con un cambio de variable) y $\Phi$, con tabla o calculadora.
 - $B(n, p) \approx N(np, \sqrt{np(1-p)})$ con corrección $\pm 0{,}5$; teorema central del límite.
-- Intervalos de confianza para la media y la proporción; tamaño muestral.
+- $\bar X$ tiene desviación $\frac{\sigma}{\sqrt n}$; intervalos de confianza para la media y la proporción; tamaño muestral redondeando hacia arriba.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Por qué en una variable continua las probabilidades son áreas.
-2. Cómo se tipifica y cómo se usa la tabla de $\Phi$.
+2. Cómo se tipifica, por qué funciona y cómo se usa $\Phi$.
 3. La regla 68-95-99,7.
 4. Cuándo y cómo se aproxima la binomial por la normal.
-5. La fórmula del intervalo de confianza para la media y qué significa.
+5. La fórmula del intervalo de confianza para la media, de dónde sale $\frac{\sigma}{\sqrt n}$ y qué significa el intervalo.
 
 ## Siguiente
 
