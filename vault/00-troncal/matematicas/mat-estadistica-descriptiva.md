@@ -7,7 +7,7 @@ prerequisites: [mat-decimales, mat-porcentajes-finanzas, mat-funciones-graficas]
 academic_sources:
   - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 14: «Estadística», secciones 1 (fases de un estudio estadístico), 2 (población, muestra, individuo, variable), 3 (tablas de frecuencias), 4 (diagramas de barras, histogramas, sectores, análisis crítico de gráficas en los medios), 5 (medidas de centralización y de posición) y 6 (medidas de dispersión). Apuntes Marea Verde, autora Raquel Caro. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/14_Estadistica_4B.pdf"
   - "Matemáticas 1.º de ESO (LOMLOE), capítulo 13: «Estadística y probabilidad», secciones 1.2 (frecuencias absolutas, relativas y acumuladas) y 2 (gráficos estadísticos). Apuntes Marea Verde, autora Nieves Zuasti. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2013%20Estadistica.pdf"
-  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 12: «Estadística». Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_12_Estadistica.pdf"
+  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 12: «Estadística y probabilidad», secciones 1.2 (frecuencias absolutas, relativas y acumuladas), 2 (gráficos estadísticos) y 3 (medidas de centralización). Apuntes Marea Verde, autores Nieves Zuasti y Fernando Blasco, revisores Raquel Caro y Sergio Hernández. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_12_Estadistica.pdf"
 hints:
   - "Concepto: la estadística resume muchos datos en pocos números: uno que diga dónde está el centro (media, mediana, moda) y otro que diga cuánto se separan los datos de ese centro (rango, desviación típica, rango intercuartílico). Ninguno basta solo."
   - "Herramienta: ordena los datos y haz una tabla de frecuencias (con frecuencias acumuladas); media = Σ xᵢ fᵢ / N; mediana = dato central de los ordenados; varianza = media de los cuadrados menos el cuadrado de la media."
@@ -135,8 +135,8 @@ exercises:
     type: numero
     sig: 4
     prompt: |
-      Calcula la varianza y después la desviación típica (de la población, dividiendo entre el número de datos) de ${{L}}$. Da la
-      desviación típica con al menos cuatro cifras significativas.
+      ¿Cuál es la desviación típica $\sigma$ (de la población, dividiendo entre el número de datos) de ${{L}}$? Calcula antes la varianza y
+      después su raíz; da $\sigma$ con al menos cuatro cifras significativas.
     variants:
       - values: {"L":"2,\\ 5,\\ 8,\\ 9"}
         answers: ["sha256:18ff14fa6cbb28751279ed5e33227ab693a5ab50e13fa2773c7bf4bd35549968","sha256:d37f34ecd381ed1d70866e791a599d782009cd4d30bf5077b13d7c6e49f20ab0","sha256:49906f3145017c886eb45c532853fb7acd4b2d02009a73fbe04778d2bd47c605"]
@@ -250,6 +250,69 @@ exercises:
         answers: ["sha256:0e552596997bf5a40326a3ad6447fbd0b277e14e96b337a08b47bd6f480f829c","sha256:b988c843da1799c8a79feacfad71c02cdd22e263a55c8126e4ee9793cb3ce9d0","sha256:6cccbc98b29f8e0967e9c1e6905085811b5cbcadbc40a05c1cb6d7ca83fa0ee3"]
       - values: {"m1":"3{,}5","s1":"0{,}7","m2":"7","s2":"0{,}7"}
         answers: ["sha256:b4cc3a890122c0a986b6aa739da8d382a1c0816f5ae4fb96a36e35739666c1e1","sha256:edb6f0614d9cd02081251f89b84a0f77baf0a8596918d77da8cc44d74fb1c3d8","sha256:72303c497c295ffcd551a7cac012e22aaa09766937df7a55b76ac5aee2af4b17"]
+  - id: mediana-de-una-tabla
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Calcula la mediana de la variable de esta tabla de frecuencias (usa las frecuencias acumuladas para localizar el dato o los datos
+      centrales):
+      $$
+      \begin{array}{|{{cols}}|} \hline x_i & {{x}} \\ \hline f_i & {{f}} \\ \hline \end{array}
+      $$
+    variants:
+      - values: {"x":"0 & 1 & 2 & 3","f":"3 & 6 & 7 & 4","cols":"ccccc"}
+        answers: ["sha256:1fe4079bbb455df96df669b99804d3b213c8d7f8a159e5ee8d69e442156fd77c","sha256:b0cf7f4040e32f140fc8f2b0e3b0eedc4c00c739885e9c1701f45694ec7f998f","sha256:01d736752375b676bac6c505167046fcd65b83613b7f4f9cdfa432c2070f7c1c"]
+      - values: {"x":"1 & 2 & 3 & 4","f":"5 & 2 & 4 & 9","cols":"ccccc"}
+        answers: ["sha256:272d97728b53443a4eae33e831b0c5526f63edad38b821e144c545500f095378","sha256:2fa9509e35cd5764819c135512ca0036e9143699750da0025103eb5c6fe42376","sha256:19d21ab1723c455580e3794311fefe8d893ee8b1b6ea5903ee719e289e285bf3"]
+      - values: {"x":"10 & 11 & 12 & 13","f":"4 & 8 & 3 & 1","cols":"ccccc"}
+        answers: ["sha256:85dec6a6e0653d00d0746c8a88fc7016c279e3f0a466085f5f7db53c9fa05e37","sha256:55dc113e6efb3551046a04b526935d7e73a43c3ad6964887579b79c2d61ac30d","sha256:ba275d2f80ee5ce23eb79ff7e3e5b71c401d48cc0016e31a9266520226ad3861"]
+      - values: {"x":"5 & 6 & 7 & 8 & 9","f":"1 & 4 & 4 & 6 & 1","cols":"cccccc"}
+        answers: ["sha256:7ee174feda3ed3ebba85496eb2280ef1349cf51b3bd09ac7bfd5b7135f52ec68","sha256:4efdf0df93de55ac164e075a3e3fa6637d4cbe099d17a15816b15cf34727b44a","sha256:74bcadd48032ab13d896019455f8a7691b3216059aaa337b9cc413bc25a60a1b"]
+      - values: {"x":"0 & 1 & 2 & 3","f":"7 & 3 & 3 & 1","cols":"ccccc"}
+        answers: ["sha256:7efa35dd07f2e585742a01b56f707cf99a60ca4136210e047c246a173d7abbea","sha256:7e9cf34da0b3ad48ec67e3ba5ffa0c0b489481994a0fa78197b8aa47a90cf67c","sha256:497469c7f4d3b4c3364107216bb5049871a719c2bf010e92abec755a2cf589ba"]
+      - values: {"x":"2 & 4 & 6 & 8","f":"2 & 3 & 5 & 2","cols":"ccccc"}
+        answers: ["sha256:f73bdd40719409a139244e3a4aee38ed903346c43acc1f4617c8ee5584b0843f","sha256:da7601303da59331db4929cd2c8071cce1024bac6ae10f2a67c4747e4a65c41c","sha256:3815f7a8aaf37dabdf4cccbef94eb6f58915fe2c41e54550914c60435c02f524"]
+  - id: percentil
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Para los datos ${{L}}$, calcula el percentil ${{p}}$ con el criterio del nodo: ordena los datos y toma el primero cuya posición $i$
+      cumple $i \ge \frac{p \cdot N}{100}$.
+    variants:
+      - values: {"L":"12,\\ 15,\\ 9,\\ 22,\\ 18,\\ 30,\\ 25,\\ 11,\\ 14,\\ 20,\\ 16,\\ 27,\\ 19,\\ 13,\\ 24","p":80}
+        answers: ["sha256:baf44b804f43f2787f7c47101dd7ca03e67bd74ed7149ec6ff5b9ecadef095eb","sha256:a83ddfb8a8a5a5a8aef459966eb87eb56e80edfa2349f3062480d9b9e930aa3e","sha256:466d685a8570c53992c8cc203fca8040ee408c46a3a961d8d78ed410f06835ed"]
+      - values: {"L":"3{,}2,\\ 4{,}1,\\ 2{,}8,\\ 5,\\ 3{,}9,\\ 4{,}4,\\ 3{,}5,\\ 4{,}8,\\ 2{,}9,\\ 3{,}7","p":30}
+        answers: ["sha256:a4bfaeea2f888967087b6aedadf9ddfca70bf1c87a8fd33af7cf3b765548e7e9","sha256:0bb878bc9472e63243e868bb571db3ddfd4568cc25cf46554b71d69bf89260d3","sha256:035b25aabc21e3fa3b72beb8384937ed9fb1c0e7f35fe5ef333848d4da04089e"]
+      - values: {"L":"45,\\ 60,\\ 52,\\ 38,\\ 70,\\ 66,\\ 49,\\ 55,\\ 58,\\ 62,\\ 41,\\ 73,\\ 50,\\ 64,\\ 57,\\ 47,\\ 68,\\ 53,\\ 59,\\ 44","p":90}
+        answers: ["sha256:ff61796d81cbf6794ba049ede1c5caea377a27f23493d0a9eb878fd96c63e34f","sha256:f9325907fbc79d038a200c0c54982519022427dce57fcc7c1ef1ffe0ed5a195b","sha256:87b18a80e338072fe46bf64b278ded91d8660b6c5302116f3f67ab12228f48f6"]
+      - values: {"L":"7,\\ 7,\\ 8,\\ 9,\\ 10,\\ 10,\\ 10,\\ 11,\\ 12,\\ 13,\\ 15,\\ 18","p":40}
+        answers: ["sha256:1ec909bb867a7fd1df6654edc61cd3935565592c9fd5d302ea8f245f08e10f47","sha256:bef2aca93f4e03186426b54a590c478e975cd29e7ce6b00cc65842d6c585f9b0","sha256:2eb2adc4054fa30722d09ae8154ef4092fbf5e82416f174e06da1b129753a467"]
+      - values: {"L":"101,\\ 98,\\ 105,\\ 110,\\ 95,\\ 99,\\ 103,\\ 107","p":25}
+        answers: ["sha256:76572a3e87baf3fcce5c3984b7610a70a95f65428e3ddc4c22bda9b693e77cdb","sha256:3e2aaff2845349c326d9de6323b3b47d8bfb8790561789c6c45d642866d5e730","sha256:cf067c3920da5892019f78ba3ab8d18f91f496418c78379e1b9568cf6e9d68da"]
+      - values: {"L":"0,\\ 1,\\ 1,\\ 2,\\ 2,\\ 3,\\ 3,\\ 3,\\ 4,\\ 5,\\ 6,\\ 8,\\ 9,\\ 12,\\ 20,\\ 25","p":75}
+        answers: ["sha256:72d9520f77f0e25e09e35446e9b6980981a2e5aedb91852ce7e4527b65bfbd4b","sha256:7b0f3f554f1e6ab216449af72524fe84435ca74c30590bc7371b6653ec29cd93","sha256:80cdd9fcbc1fccbafae71e0dac9c03465f2c5df55bb43271739dd3743a531846"]
+  - id: limite-de-atipicos
+    tier: 3
+    type: numero
+    sig: 10
+    prompt: |
+      Para los datos ${{L}}$, calcula $Q_1$ y $Q_3$ con el criterio del nodo y después el límite superior a partir del cual un dato se considera
+      atípico en un diagrama de caja: $Q_3 + 1{,}5 \cdot RIC$. Da ese límite.
+    variants:
+      - values: {"L":"4,\\ 6,\\ 7,\\ 8,\\ 9,\\ 10,\\ 12,\\ 13,\\ 15,\\ 30"}
+        answers: ["sha256:2bb61d7fcc8e305f6b7ba864f2b831b6a1df315ac3f25350fca7fef3033ec67e","sha256:5e6370083500781c2b762531dc747906b957cb7939967be89f4288f52e5095c9","sha256:05f2e6e1c856e867bdb5f13f9e03dc57d875ae832f174bad8954fb5a5b56653e"]
+      - values: {"L":"21,\\ 25,\\ 26,\\ 28,\\ 30,\\ 31,\\ 33,\\ 35,\\ 36,\\ 60"}
+        answers: ["sha256:581eff1626f2227a0b0f9fcd1b19f6d206ffc6a36e379d98b25572a41f19f9e1","sha256:881f04bf0c8620f8bf8007d27c20f9095fa5faa4416e3bd985c2a7b75d0663a2","sha256:6b44bbfc52739cde6bd8d4b9f5023b4a35545464742a1d2f4dcc694522e8687a"]
+      - values: {"L":"1,\\ 2,\\ 2,\\ 3,\\ 3,\\ 4,\\ 5,\\ 5,\\ 6,\\ 7,\\ 8,\\ 15"}
+        answers: ["sha256:da2dfb821f1f2387968ad337cc5f5adc312d737e3f3d052a6636d25f5a1551ed","sha256:382fb0c9806f9876a13809a795517b0b6b017d2b0a52341aa198da0cd40659d8","sha256:6815fc9e97027ccf37fc6337972842540ad1d4fe9b015293ece76e0523bbba6d"]
+      - values: {"L":"50,\\ 52,\\ 55,\\ 55,\\ 58,\\ 60,\\ 61,\\ 63,\\ 64,\\ 66,\\ 70,\\ 95"}
+        answers: ["sha256:daca854c00b042b40a3bcb0ad7dc469b863d65161b2a189584c528f6936f5ee1","sha256:2d3fbdc17a81aa41778b0940db741435d3bea0bee44dcd2388ef5d145ac6c54c","sha256:cb506d0d74320881323828abf7f8fbf893af3ad1d30fb3515f79b9ebcb27296c"]
+      - values: {"L":"10,\\ 12,\\ 13,\\ 15,\\ 16,\\ 18,\\ 19,\\ 22"}
+        answers: ["sha256:1e0fe953a74b7775c99d5756b9851102300648038d1e1cfbc6643190237c6b79","sha256:92483c52dde43f1d857e15aacea2d4f84f42dd478283b2e7a3a41150f7178b6b","sha256:362a601f07abf96bb05fb4c5576b95f217659c1c8bf4bd6d4d77ae3a5f9e6ae9"]
+      - values: {"L":"100,\\ 104,\\ 107,\\ 111,\\ 115,\\ 118,\\ 120,\\ 160"}
+        answers: ["sha256:a733a81a1aeb698c5cb6843a17be3c938837c7e33bd80309ea6befcf1f38027d","sha256:2e7a392c501d800d3fc93ce9a9dfb18889de9619cb40a16042fc1b4fe98057cc","sha256:3bbf3f83d16db5fdf6ae57dfba454ae0b0e5885a9906c241c174cb8100dacfe9"]
   - id: media-mediana-y-atipicos
     tier: 2
     type: desarrollo
@@ -378,9 +441,9 @@ Al terminar sabrás:
 
 1. Distinguir población, muestra, individuo y tipos de variables.
 2. Construir tablas de frecuencias (absolutas, relativas y acumuladas), también con datos agrupados.
-3. Elegir y leer gráficos (barras, histogramas, sectores, líneas) y detectar gráficos engañosos.
-4. Calcular e interpretar media, mediana, moda, cuartiles y media ponderada.
-5. Calcular e interpretar rango, rango intercuartílico, varianza, desviación típica y coeficiente de variación.
+3. Elegir y leer gráficos (barras, histogramas, sectores, líneas, diagramas de caja) y detectar gráficos engañosos.
+4. Calcular e interpretar media, mediana, moda, cuartiles, percentiles y media ponderada, también a partir de una tabla.
+5. Calcular e interpretar rango, rango intercuartílico, varianza, desviación típica y coeficiente de variación, y justificar sus fórmulas.
 
 ## Qué debes dominar antes
 
@@ -425,8 +488,20 @@ Para $N$ datos:
 - **Frecuencia relativa** $h_i = \frac{f_i}{N}$ (suman $1$; multiplicadas por $100$, son porcentajes).
 - **Frecuencias acumuladas** $F_i$, $H_i$: suma de las frecuencias hasta ese valor (solo tienen sentido si los valores se pueden ordenar).
 
+*Ejemplo resuelto 1.* Se pregunta a $20$ alumnos cuántos hermanos tienen:
+
+| $x_i$ (hermanos) | $f_i$ | $h_i$ | $F_i$ |
+| --- | --- | --- | --- |
+| $0$ | $5$ | $0{,}25$ | $5$ |
+| $1$ | $8$ | $0{,}40$ | $13$ |
+| $2$ | $5$ | $0{,}25$ | $18$ |
+| $3$ | $2$ | $0{,}10$ | $20$ |
+
+La última frecuencia acumulada es $N = 20$ y las relativas suman $1$: dos comprobaciones que conviene hacer siempre. El $40\,\%$ tiene un
+hermano, y $13$ alumnos (el $65\,\%$) tienen como mucho uno.
+
 Con muchos valores distintos (variables continuas) se **agrupan en intervalos** o clases, $[a, b)$, y cada uno se representa por su **marca de
-clase** $\frac{a + b}{2}$.
+clase** $\frac{a + b}{2}$. Agrupar pierde información: dentro de cada intervalo ya no se sabe dónde estaba cada dato.
 
 ## 4. Gráficos estadísticos
 
@@ -436,11 +511,14 @@ clase** $\frac{a + b}{2}$.
 | histograma | datos agrupados en intervalos; rectángulos contiguos cuya **área** es proporcional a la frecuencia absoluta |
 | diagrama de sectores | partes de un todo; el ángulo de cada sector es $\frac{f_i}{N} \cdot 360^\circ$ |
 | polígono de frecuencias, gráfico de líneas | evolución o forma de la distribución |
+| diagrama de caja y bigotes | resumen de posición y dispersión, y datos atípicos (sección 5) |
 
-*Ejemplo:* si $8$ de $20$ alumnos son del grupo A, su sector mide $\frac{8}{20} \cdot 360^\circ = 144^\circ$.
+*Ejemplo:* si $8$ de $20$ alumnos son del grupo A, su sector mide $\frac{8}{20} \cdot 360^\circ = 144^\circ$. En el histograma lo que cuenta es el área: si un
+intervalo es el doble de ancho que los demás, su rectángulo debe tener la mitad de altura para la misma frecuencia.
 
 **Gráficos engañosos**: ejes que no empiezan en $0$, escalas desiguales, dibujos en 3D que deforman áreas, sectores que no suman el $100\,\%$, o
-pictogramas que agrandan en dos dimensiones algo que solo se dobla en una.
+pictogramas que agrandan en dos dimensiones algo que solo se dobla en una (una moneda dibujada el doble de alta y el doble de ancha
+ocupa cuatro veces más papel).
 
 ## 5. Medidas de centralización y de posición
 
@@ -449,15 +527,52 @@ pictogramas que agrandan en dos dimensiones algo que solo se dobla en una.
 > del alumno de en medio cuando se ordenan ($7$) y la **moda**, la más repetida ($7$). Si un alumno hubiera sacado un $0$ en vez de $4$, la media
 > bajaría bastante y la mediana nada.
 
-- **Media aritmética**: $\bar x = \dfrac{\sum x_i}{N}$, o con frecuencias, $\bar x = \dfrac{\sum x_i f_i}{N}$. Es el «punto de equilibrio» de los datos, pero la
-  arrastran los datos extremos (**atípicos**).
+- **Media aritmética**: $\bar x = \dfrac{\sum x_i}{N}$, o con frecuencias, $\bar x = \dfrac{\sum x_i f_i}{N}$ (cada valor cuenta tantas veces como aparece). Es el «punto
+  de equilibrio» de los datos, pero la arrastran los datos extremos (**atípicos**).
 - **Media ponderada**: si cada dato tiene un peso $w_i$, $\dfrac{\sum x_i w_i}{\sum w_i}$ (notas que valen distinto).
 - **Mediana** $Me$: el valor central de los datos ordenados (con un número par de datos, la media de los dos centrales). Deja la mitad de los
   datos a cada lado y es **robusta** frente a atípicos: por eso se usa para sueldos y precios de vivienda.
 - **Moda** $Mo$: el valor más frecuente. Puede haber varias; es la única que sirve para variables cualitativas.
-- **Cuartiles** $Q_1$, $Q_2 = Me$, $Q_3$: dividen los datos ordenados en cuatro partes iguales. Un criterio habitual: $Q_1$ es el primer dato cuya
-  frecuencia acumulada alcanza o supera $\frac N4$, y $Q_3$, el que alcanza o supera $\frac{3N}{4}$. Los **percentiles** generalizan la idea
-  (el percentil $90$ deja por debajo el $90\,\%$).
+
+*Ejemplo resuelto 2 (número par de datos).* Con $3, 8, 5, 10, 4, 6$: ordenados, $3, 4, 5, 6, 8, 10$; los centrales son el 3.º y el 4.º, y la
+mediana es $\frac{5 + 6}{2} = 5{,}5$ (no tiene por qué ser uno de los datos).
+
+*Ejemplo resuelto 3 (con la tabla de hermanos).* Media: $\bar x = \frac{0 \cdot 5 + 1 \cdot 8 + 2 \cdot 5 + 3 \cdot 2}{20} = \frac{24}{20} = 1{,}2$ hermanos. Mediana: con $N = 20$ los
+centrales son los datos 10.º y 11.º; la columna $F_i$ dice que los datos 6.º a 13.º valen $1$, así que $Me = 1$. Moda: $1$ (la frecuencia más
+alta, $8$).
+
+*Ejemplo resuelto 4 (datos agrupados).* Tiempos de espera en una consulta, en minutos: $[0, 5)$ con $6$ personas, $[5, 10)$ con $9$, $[10, 15)$ con $4$ y
+$[15, 20)$ con $1$. Con las marcas de clase $2{,}5$; $7{,}5$; $12{,}5$; $17{,}5$:
+$\bar x \approx \frac{2{,}5 \cdot 6 + 7{,}5 \cdot 9 + 12{,}5 \cdot 4 + 17{,}5 \cdot 1}{20} = \frac{150}{20} = 7{,}5$ minutos. Es una **estimación**: supone que cada dato está en el centro
+de su intervalo.
+
+*Ejemplo resuelto 5 (media ponderada).* El examen vale el $40\,\%$, los trabajos el $30\,\%$ y las prácticas el $30\,\%$; con notas $7$, $5$ y $8$:
+$\frac{7 \cdot 40 + 5 \cdot 30 + 8 \cdot 30}{100} = \frac{280 + 150 + 240}{100} = 6{,}7$. La media sin pesos, $\frac{20}{3} \approx 6{,}67$, sería otra.
+
+**Cuartiles y percentiles.** Los **cuartiles** $Q_1$, $Q_2 = Me$, $Q_3$ dividen los datos ordenados en cuatro partes con el mismo número de datos;
+los **percentiles** generalizan la idea: el percentil $90$ deja por debajo el $90\,\%$ (si tu hijo está en el percentil $90$ de estatura, solo el
+$10\,\%$ de los niños de su edad es más alto). Criterio que se usa en este nodo: $Q_1$ es el primer dato cuya posición alcanza o supera $\frac N4$, y
+$Q_3$, el que alcanza o supera $\frac{3N}{4}$.
+
+*Ejemplo resuelto 6.* Datos ordenados $2, 3, 5, 7, 8, 9, 12, 15$ ($N = 8$): $\frac N4 = 2$, así que $Q_1$ es el 2.º dato, $3$; $\frac{3N}{4} = 6$, así que $Q_3$ es el
+6.º, $9$. La mediana es $\frac{7 + 8}{2} = 7{,}5$. Entre $Q_1$ y $Q_3$ queda la mitad central de los datos.
+
+> [!formal] Con rigor: definición de percentil y por qué cumple lo que promete
+> Sean $x_{(1)} \le x_{(2)} \le \dots \le x_{(N)}$ los datos ordenados y $0 < p < 100$. El **percentil** $P_p$ es $x_{(i)}$, donde $i$ es el menor entero tal que
+> $i \ge \frac{pN}{100}$. Así $Q_1 = P_{25}$ y $Q_3 = P_{75}$.
+>
+> **Propiedad.** Al menos el $p\,\%$ de los datos es $\le P_p$, y al menos el $(100 - p)\,\%$ es $\ge P_p$.
+>
+> *Demostración.* Los datos $x_{(1)}, \dots, x_{(i)}$ son $\le x_{(i)}$: son $i \ge \frac{pN}{100}$ datos. Los datos $x_{(i)}, \dots, x_{(N)}$ son $\ge x_{(i)}$: son $N - i + 1$. Como $i$ es el
+> *menor* entero que alcanza $\frac{pN}{100}$, el anterior no llega: $i - 1 < \frac{pN}{100}$. Entonces $N - i + 1 > N - \frac{pN}{100} = \frac{(100 - p)N}{100}$. $\blacksquare$
+>
+> Hay otros criterios (algunos interpolan entre dos datos, y cada hoja de cálculo usa el suyo); con pocos datos dan resultados algo
+> distintos, y con muchos casi coinciden. Por eso en un ejercicio se indica siempre el criterio.
+
+**Diagrama de caja y bigotes.** Resume los datos con cinco números: mínimo, $Q_1$, $Me$, $Q_3$ y máximo. La caja va de $Q_1$ a $Q_3$ (contiene la mitad
+central), con una raya en la mediana; los bigotes llegan hasta el dato más pequeño y el más grande que no sean atípicos. Un criterio muy
+usado (el de Tukey) considera **atípico** todo dato fuera de $[\,Q_1 - 1{,}5 \cdot RIC,\ Q_3 + 1{,}5 \cdot RIC\,]$, con $RIC = Q_3 - Q_1$ (sección 6), y lo marca con un
+punto suelto. En el ejemplo 6, $RIC = 6$ y los límites son $3 - 9 = -6$ y $9 + 9 = 18$: el $15$ no es atípico; un $25$ sí lo sería.
 
 ## 6. Medidas de dispersión
 
@@ -473,24 +588,42 @@ pictogramas que agrandan en dos dimensiones algo que solo se dobla en una.
   $$
 - **Desviación típica** $\sigma = \sqrt{\sigma^2}$, en las mismas unidades que los datos. *Ejemplo:* $2$, $4$, $6$: media $4$, varianza $\frac{4 + 0 + 4}{3} = \frac83$,
   $\sigma \approx 1{,}63$.
-- **Coeficiente de variación** $CV = \frac{\sigma}{\bar x}$: dispersión relativa, sin unidades; sirve para comparar grupos con medias o unidades muy
-  distintas.
+- **Coeficiente de variación** $CV = \frac{\sigma}{\bar x}$ (para datos positivos): dispersión relativa, sin unidades; sirve para comparar grupos con medias o
+  unidades muy distintas.
+
+*Ejemplo resuelto 7 (varianza de una tabla, por los dos caminos).* En la tabla de hermanos, $\bar x = 1{,}2$.
+Por la definición: $\frac{(-1{,}2)^2 \cdot 5 + (-0{,}2)^2 \cdot 8 + 0{,}8^2 \cdot 5 + 1{,}8^2 \cdot 2}{20} = \frac{7{,}2 + 0{,}32 + 3{,}2 + 6{,}48}{20} = \frac{17{,}2}{20} = 0{,}86$.
+Por la fórmula abreviada: $\frac{0 \cdot 5 + 1 \cdot 8 + 4 \cdot 5 + 9 \cdot 2}{20} - 1{,}2^2 = 2{,}3 - 1{,}44 = 0{,}86$. Coinciden; $\sigma = \sqrt{0{,}86} \approx 0{,}93$ hermanos.
+
+*Ejemplo resuelto 8 (coeficiente de variación).* Los recién nacidos de un hospital pesan de media $3{,}4$ kg con $\sigma = 0{,}5$ kg; los adultos de un
+estudio, $70$ kg con $\sigma = 8$ kg. En kilos, los adultos varían mucho más; en proporción a su tamaño, no:
+$CV_{\text{bebés}} = \frac{0{,}5}{3{,}4} \approx 0{,}147$ y $CV_{\text{adultos}} = \frac{8}{70} \approx 0{,}114$. Relativamente, los pesos de los bebés son más dispersos.
 
 (Cuando los datos son una muestra y se quiere estimar la varianza de la población, se divide entre $N - 1$ en lugar de $N$; se explica en
 [[mat-estadistica-inferencia]]. Aquí siempre se divide entre $N$.)
 
-> [!formal] Con rigor: por qué se usan cuadrados y la fórmula abreviada
-> Las desviaciones suman siempre cero: $\sum (x_i - \bar x) = \sum x_i - N\bar x = 0$; por eso su media no mide la dispersión, y se elevan al cuadrado.
-> Desarrollando, $\sum (x_i - \bar x)^2 = \sum x_i^2 - 2\bar x \sum x_i + N \bar x^2 = \sum x_i^2 - N\bar x^2$, y dividiendo entre $N$ sale
-> $\sigma^2 = \overline{x^2} - \bar x^2$. Consecuencia: si se transforman los datos con $y = ax + b$, entonces $\bar y = a\bar x + b$ y $\sigma_y = |a|\,\sigma_x$ (sumar una
-> constante mueve los datos sin separarlos). $\blacksquare$
+> [!formal] Con rigor: por qué se usan cuadrados, la fórmula abreviada y la media como «mejor centro»
+> **Las desviaciones suman cero:** $\sum (x_i - \bar x) = \sum x_i - N\bar x = 0$, porque $N \bar x = \sum x_i$. Por eso su media no mide la dispersión, y se elevan al cuadrado.
+>
+> **Fórmula abreviada.** Desarrollando, $\sum (x_i - \bar x)^2 = \sum x_i^2 - 2\bar x \sum x_i + N \bar x^2 = \sum x_i^2 - 2N\bar x^2 + N\bar x^2 = \sum x_i^2 - N\bar x^2$, y dividiendo
+> entre $N$ sale $\sigma^2 = \overline{x^2} - \bar x^2$ (la media de los cuadrados menos el cuadrado de la media). Con frecuencias, igual, contando cada valor $f_i$
+> veces. $\blacksquare$
+>
+> **La media es el número más cercano a todos los datos, medido con cuadrados.** Para cualquier número $a$,
+> $$ \sum (x_i - a)^2 = \sum \bigl((x_i - \bar x) + (\bar x - a)\bigr)^2 = \sum (x_i - \bar x)^2 + 2(\bar x - a)\sum (x_i - \bar x) + N(\bar x - a)^2 = \sum (x_i - \bar x)^2 + N(\bar x - a)^2 , $$
+> porque la suma del centro es $0$. El último sumando es $\ge 0$ y solo vale $0$ si $a = \bar x$: la suma de cuadrados es mínima exactamente en la media.
+> $\blacksquare$
+>
+> **Cambio de escala.** Si se transforman los datos con $y = ax + b$, entonces $\bar y = a\bar x + b$ e $y_i - \bar y = a(x_i - \bar x)$, así que $\sigma_y^2 = a^2 \sigma_x^2$ y
+> $\sigma_y = |a|\,\sigma_x$: sumar una constante mueve los datos sin separarlos; multiplicar por $a$ estira las distancias $|a|$ veces.
 
 ## 7. Errores típicos
 
-- Calcular la mediana sin ordenar los datos.
+- Calcular la mediana sin ordenar los datos, o con una tabla, sin mirar las frecuencias acumuladas.
 - Usar la media cuando hay datos atípicos y lo que interesa es el valor típico.
 - Olvidar multiplicar por las frecuencias en una tabla.
 - Confundir varianza y desviación típica, o dividir entre $N - 1$ cuando se pide la poblacional.
+- Olvidar que la media de datos agrupados es una estimación.
 - Sacar conclusiones de una muestra no representativa, o confundir correlación con causa ([[mat-estadistica-bidimensional]]).
 - Leer un gráfico sin mirar dónde empiezan los ejes.
 
@@ -498,17 +631,17 @@ pictogramas que agrandan en dos dimensiones algo que solo se dobla en una.
 
 - Población, muestra (representativa), individuo; variables cualitativas, discretas y continuas.
 - Frecuencias absolutas, frecuencias relativas y frecuencias acumuladas; datos agrupados y marcas de clase.
-- Barras, histograma, sectores ($\frac{f_i}{N}\cdot 360^\circ$); cuidado con los gráficos engañosos.
-- Media (sensible), mediana (robusta), moda; cuartiles; media ponderada.
-- Rango, RIC, varianza $\overline{x^2} - \bar x^2$, desviación típica, coeficiente de variación.
+- Barras, histograma (área), sectores ($\frac{f_i}{N}\cdot 360^\circ$), caja y bigotes; cuidado con los gráficos engañosos.
+- Media (sensible; minimiza la suma de cuadrados), mediana (robusta), moda; cuartiles y percentiles; media ponderada.
+- Rango, RIC, varianza $\overline{x^2} - \bar x^2$, desviación típica, coeficiente de variación; atípicos fuera de $Q_1 - 1{,}5\,RIC$ y $Q_3 + 1{,}5\,RIC$.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. La diferencia entre población y muestra y por qué la muestra debe elegirse al azar.
 2. Cuándo conviene la mediana en vez de la media.
-3. Cómo se calcula la media de una tabla de frecuencias.
-4. Qué mide la desviación típica y la fórmula abreviada de la varianza.
-5. Para qué sirve el coeficiente de variación.
+3. Cómo se calculan la media y la mediana de una tabla de frecuencias.
+4. Qué mide la desviación típica y por qué la fórmula abreviada de la varianza es cierta.
+5. Para qué sirven el coeficiente de variación y el diagrama de caja.
 
 ## Siguiente
 
