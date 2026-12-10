@@ -5,7 +5,7 @@ area: matematicas
 trunk_level: 3
 prerequisites: [mat-funciones-graficas, mat-ecuaciones-segundo-grado, mat-sistemas-dos-incognitas]
 academic_sources:
-  - "Matemáticas 4.º de ESO, opción B (LOMLOE), capítulo 11: «Funciones lineales, cuadráticas y de proporcionalidad inversa», secciones 1.1-1.4 (proporcionalidad directa, rectas y = mx e y = mx + n, pendiente), 2.1-2.3 (parábolas, traslaciones, y = ax² + bx + c), 3.1-3.2 (proporcionalidad inversa, hipérbolas) y 4 (funciones definidas a trozos). Apuntes Marea Verde, autor David Miranda Suárez. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/11_funciones_lineales_cuadraticas.pdf"
+  - "Matemáticas orientadas a las enseñanzas académicas 4.º B de ESO, capítulo 11: «Funciones polinómicas, definidas a trozos y de proporcionalidad inversa», secciones 1.1-1.4 (proporcionalidad directa, rectas y = mx e y = mx + n, pendiente), 2.1-2.3 (parábolas, traslaciones, y = ax² + bx + c), 3.1-3.2 (proporcionalidad inversa, hipérbola y = k/(x − a) + b) y 4 (funciones definidas a trozos). Apuntes Marea Verde, autor David Miranda Suárez, revisora María Molero. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/11_funciones_lineales_cuadraticas.pdf"
   - "Matemáticas 3.º de ESO (LOMLOE), capítulo 11: «Funciones y gráficas», sección 2.3 (función afín y cuadrática). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/11%20Funciones%203.pdf"
   - "Matemáticas 2.º de ESO (LOMLOE), capítulo 11: «Funciones y gráficas», sección 3.3 (la función lineal o de proporcionalidad directa). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_11_graficas.pdf"
 hints:
@@ -76,7 +76,7 @@ exercises:
       - values: {"r":"2x - 3","Q":"(1, 5)"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"r":"-x + 4","Q":"(3, 1)"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
       - values: {"r":"0{,}5x + 2","Q":"(6, 3)"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"r":"3x","Q":"(-2, 6)"}
@@ -84,11 +84,11 @@ exercises:
       - values: {"r":"-4x + 1","Q":"(-1, -3)"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"r":"1{,}5x - 2","Q":"(4, 4)"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
   - id: vertice-de-la-parabola
     tier: 2
     prompt: |
-      ¿Cuál es el vértice de la parábola $y = {{f}}$? Respuesta: `x;y`.
+      ¿Cuál es el vértice de la parábola $y = {{f}}$? Respuesta: `x;y` (solo los números, con punto decimal si hace falta).
     variants:
       - values: {"f":"x^{2} - 8x + 10"}
         answers: ["sha256:c5d4fe9a89dea9156eb3d2afa8138b9799fd326eb3c318b0a8a7c1624293028a"]
@@ -105,7 +105,8 @@ exercises:
   - id: cortes-de-la-parabola
     tier: 2
     prompt: |
-      ¿En qué puntos corta la parábola $y = {{f}}$ al eje $X$? Escribe sus abscisas de menor a mayor: `x1;x2`.
+      ¿En qué puntos corta la parábola $y = {{f}}$ al eje $X$? Escribe sus abscisas de menor a mayor: `x1;x2` (solo los números, con punto decimal si
+      hace falta).
     variants:
       - values: {"f":"x^{2} - 8x + 12"}
         answers: ["sha256:6355d91d8f5e1a96483239e451524953c412f4ca952c24cde3c78175c6cc3e32"]
@@ -160,7 +161,7 @@ exercises:
   - id: hiperbola
     tier: 2
     prompt: |
-      Para $f(x) = {{f}}$: calcula $f({{x}})$, y da la asíntota vertical ($x = \dots$) y la horizontal ($y = \dots$). Respuesta: `valor;asíntota vertical;asíntota horizontal`.
+      Para $f(x) = {{f}}$: calcula $f({{x}})$, y da la asíntota vertical ($x = \dots$) y la horizontal ($y = \dots$). Respuesta: `valor;a;b`, donde las asíntotas son $x = a$ e $y = b$ (solo los números, con punto decimal si hace falta).
     variants:
       - values: {"f":"\\dfrac{6}{x - 2} + 1","x":"5"}
         answers: ["sha256:b88d018e44835e5070e3737f2d4ca7f2c93a7a21c7d77c5fb7e789ec8f2023fa"]
@@ -212,14 +213,70 @@ exercises:
         answers: ["sha256:7b2d49cef6b2e8ca5b402caf780c5c477fe2507243b46ec688e870cdbe9274dc"]
       - values: {"h":"0{,}5","dir1":"a la derecha","k":"0{,}75","dir2":"hacia arriba"}
         answers: ["sha256:0fb6cfb21a559369b7285fab68096966b9835b190c99b3918a5b808aca6f04b7"]
+  - id: corte-de-dos-rectas
+    tier: 2
+    prompt: |
+      ¿En qué punto se cortan las rectas $y = {{r}}$ e $y = {{s}}$? Respuesta: `x;y` (con punto decimal si hace falta).
+    variants:
+      - values: {"r":"3x - 1","s":"-x + 11"}
+        answers: ["sha256:688f28fc79dc3a786afef03cc18d185e47e71d5c677b4827e3d7ab51a3105338"]
+      - values: {"r":"0{,}5x + 2","s":"2x - 4"}
+        answers: ["sha256:a144b4de125e0a4ee175a67a2ec1015e77d0aca4ba9105341519344aafccc184"]
+      - values: {"r":"-2x + 5","s":"x - 4"}
+        answers: ["sha256:f2f65cb33cc34b632dc25dba55cd86f9cfb769b206ba6fb4561982e69fd4a6ad"]
+      - values: {"r":"4x","s":"x + 9"}
+        answers: ["sha256:bec2445892bdc52e10421e359429d2d07c3cd6190e089037d140cda2c39166af"]
+      - values: {"r":"-x - 2","s":"3x + 6"}
+        answers: ["sha256:cf7658449d48372050528143acb8a1b7ee1ae714c0183ec82d665c157ce5f684"]
+      - values: {"r":"1{,}5x + 1","s":"-0{,}5x + 5"}
+        answers: ["sha256:5c062f977e5d0e39b746d58304e9711596badda6c7fa054f415a197c006080d5"]
+  - id: hiperbola-por-un-punto
+    tier: 3
+    type: numero
+    sig: 10
+    prompt: |
+      Una hipérbola $y = \dfrac{k}{x - a} + b$ tiene como asíntotas las rectas ${{av}}$ e ${{ah}}$, y pasa por el punto ${{Q}}$. ¿Cuánto vale $k$?
+    variants:
+      - values: {"av":"x = 2","ah":"y = 1","Q":"(4, 4)"}
+        answers: ["sha256:5d463f210427b466a386fbaa829441daa0a735c718f3183a77cf7d966f333fc2","sha256:66b320f5b7469773a0803ae25573b3ba45c1632a128d0c37f8ae4521e39e599e","sha256:41a1d6473cf5869121022c7e9f88b6b65f57a3011b1add3675dae7cc7e1044b2"]
+      - values: {"av":"x = -3","ah":"y = 2","Q":"(-1, 6)"}
+        answers: ["sha256:ad58b0cb752be528a92b649358a729e50bc6c1c8af862757728789688d912bc1","sha256:75dc01b916082abb88bef6f9a99218e3ae3024a561090086aa31b7d0edcff72d","sha256:10ae890fad5a4b89c0ef52a322b9aeaf96f02d37268c57bef594be0f8c174d27"]
+      - values: {"av":"x = 1","ah":"y = -2","Q":"(3, -1)"}
+        answers: ["sha256:0abf618cac1130ca927d46164fb5680faf92665f8871f7bbabe38b62343d763f","sha256:780f014af9721817dcea055bc85e4a2d215a9a53b954a8e671526734a9e94c3d","sha256:0391cb76924a7a07d5e74edb9691be476658f06f31342e6ac295e335f9032275"]
+      - values: {"av":"x = 0","ah":"y = 4","Q":"(-2, 7)"}
+        answers: ["sha256:d8609bb21bf1fe3f9d812dfd428d8d5e597564d0b1732cbc7edd7548e314d9b2","sha256:74f199364c15c6fbee3127087368463b53cf538fd0b163ce5f1fbd412cb50357","sha256:35638df79830107d2ab4ad9bd9f98e7775e49ea58bd662c532b83a6da9bf5d87"]
+      - values: {"av":"x = -2","ah":"y = -1","Q":"(2, -2)"}
+        answers: ["sha256:99c80873084be6c062e75d3094c2911d9b9cc62ee9592c1220ee3028af3dc528","sha256:ae10ef4b8339ee8396ab0c8801cc480912b7c2a31ea5688df902b6d4f71fea26","sha256:c00445400f710aca75f704e07fe399389ed05e60bd0e21771e226d5eac454a41"]
+      - values: {"av":"x = 3","ah":"y = 0","Q":"(1, 5)"}
+        answers: ["sha256:8bbcbaffaebc078492d36d25707a1e07f5cac93a159038f8ffb8df95f9b40e88","sha256:2cfacb6f69f3acc8b33f3cf207edb7b99f796af98ffb3deb4953fef1630620bd","sha256:520636714331cfd7fb722b65b2dffee356a1c9d1152011f2cb87705a5dcb2c38"]
+  - id: eje-por-simetria
+    tier: 2
+    type: numero
+    sig: 10
+    prompt: |
+      Una parábola pasa por los puntos ${{A}}$ y ${{B}}$, que están a la misma altura. ¿Cuál es su eje de simetría $x = \dots$? Da el número.
+    variants:
+      - values: {"A":"(-1, 7)","B":"(5, 7)"}
+        answers: ["sha256:d62265f89e7769a36093d993f8a0d9f5011e500fe6f2f7a8037e9531b7d91691","sha256:135eb919c755d26397cd2ee1b9e7ba2cda7ea017d07e8614d4151909883df78a","sha256:4c0312b8356fe4355ef3e46b97b0968a04c3dd1fad44f063de93253091ea2755"]
+      - values: {"A":"(2, -3)","B":"(8, -3)"}
+        answers: ["sha256:2a04f6027b84f3ab8f8a6c1c70ca690f1f226c470a74a78af3984a2258761a43","sha256:94a83da5398332620bad3d918e8f6943a22ccb87cd5b417ecc6cd1e35a23d4a7","sha256:582ce4d4c16fd3635e7e7821f2594107fa8f14944ae34bc336d180e814ca682c"]
+      - values: {"A":"(-6, 0)","B":"(1, 0)"}
+        answers: ["sha256:f40d651d1cf67ab81743862def643e8437ab3342396256bf9c6df6baed992735","sha256:b044ed87f68cab145e96a5c9e9425e4ce78bd334598a9b82c62d18ef817d4fbe","sha256:5b3fe312cf19b9e32e9eccfca8469620e86a11074c1177d9fb304c03ae1e94d7"]
+      - values: {"A":"(0, 4)","B":"(-7, 4)"}
+        answers: ["sha256:2b8911ae72fe59f91dbebbca2e5462affc75b1d277dec7883277d53914bb2549","sha256:0788131795b073b60f37c505fabeac3012d0409a385eb9bc810cb36619a60211","sha256:3c152303d8f4896e081028ee114879bf714852bdc17c78667d64fd25423442d6"]
+      - values: {"A":"(3{,}5, 10)","B":"(-0{,}5, 10)"}
+        answers: ["sha256:143afa0e338ccc6997d7fa8173392445ffb7f118812aefa737bc74c78e89a2ee","sha256:7672f037c4bc0d784b0b232c16514a0f88127006708f81ae8228cf5f9dfceb62","sha256:41b64e806f4b5060e39ef35b7886f12da1a9fc685218ad244a16e3275d44df44"]
+      - values: {"A":"(-7, -2)","B":"(-2, -2)"}
+        answers: ["sha256:2981caa6e87d451e63bf7e57f32c310a8f1344fe15f0d04bc1c74cfd8f2a7f87","sha256:a201cc5c837585a3e6ed373142c0610ac6fdcf8f69bebaa02e3b4fb93434cd30","sha256:9ca8c4dc94d9a642a999d916dbced8e8cb14b8c36b8bf37e0932e400ecd23407"]
   - id: pendiente-y-forma
     tier: 2
     type: desarrollo
     prompt: |
-      **Desarrollo.** (a) Explica qué significa la pendiente de una recta, por qué es la misma entre cualesquiera dos de sus puntos y qué
-      indica su signo; interprétala en $C(x) = 25 + 0{,}18x$ (coste de un alquiler de coche en euros según los km). (b) Explica, completando el
-      cuadrado, por qué el vértice de $y = ax^2 + bx + c$ está en $x = -\frac{b}{2a}$ y por qué es un mínimo si $a > 0$ y un máximo si $a < 0$.
-    sealed: "gz64:H4sIAAAAAAACCn1TwW4bNxD9lYcFD5IsG7bQAIUa9ZL2UKC3HLONMeKOZLrkUCa5wW4EXfonOgZNTrmlt+yf5EsCUoosA0ZvS87yvZn33myr6G2bjJdqXk0mIxpPJviTsGFpDEtiKKfAEdbjoWVQ61gSQfUKuiVpPFSnTtcsUDdqDuWwQF2vAultfzvDJfrbm922K5/d7c1OXeF3geqxgOtwAVFTsKTAaHzEppXkYyawHB9aw4FqUSeg/Gh0whqrKSgOn0p/bKG9PnQeDbtNRqQyxGjjAzh6WMI6DPuV0ZQna4UQWCea58rXf41oa4S0GT7L1/8gHprc0tAvsD4iBTPsZd1aH2vJjCsfHEF7AUdN1gtHRC+I7PieJHEcX+G1yZL8imuVOQobYrvkKWKpvMyVJd0T+uPNIt9wxJ0P5r2XRPag2KtRN8YCsxe4wPV2urv5uVNzaGoIf7tadMsx23MoKXz75yPcsI8YnRwdo8cd9VCzF4f6ytz7iJEPDUvGYcky+mDWLOOrWmqZTEbLHAxF3dsZLrDMlmksQHVteZVG+Xy0e7nbzmhX18Gs79K4/K5xeaq+ne22P1Hx32aDm0CNz4Oqul5zHrrHO7IMda0QvfUlUx0WuHxCoA6iUhF1mhveBOM4ILYux7KWM8yzgKge5fK5nqbFRrNuyTbUHHV4N3wIyWie5ybZwg2fxDj/g/7l8/THiexxojOcE8y+yzC15G2jMOyX3pY8RuOGDynkdAaOG9bJo+HH3DwrRjWtQrsMRlfzN9tKB5M4GF/Nq994ZaS8flxp7Z1/XJOGYUQHzhvsI3rctzGZsh1lo2JWJaYc5Uxz2M1qPttNnxD9IYnDJnA6Z+rxbKqOB+0lcVfGsyD70BrL4f84Xnm3sZmBz7LTI9B7L3RmDvwPfRF5PXwpbNGspSipSD0l+Wv3HXPI4dUHBQAA"
+      **Desarrollo.** (a) Demuestra que la parábola $f(x) = ax^2 + bx + c$ es simétrica respecto de la recta $x = x_V$, con $x_V = -\frac{b}{2a}$: es decir,
+      que $f(x_V + t) = f(x_V - t)$ para todo número $t$. (b) Usa la simetría: una parábola $y = x^2 + bx + c$ corta al eje $X$ en $x = -2$ y en $x = 6$.
+      ¿Dónde está su eje, cuál es su vértice y cuánto valen $b$ y $c$? (c) Interpreta la pendiente y la ordenada en el origen de
+      $C(x) = 25 + 0{,}18x$ (coste de un alquiler de coche en euros según los km recorridos).
+    sealed: "gz64:H4sIAAAAAAACCnVUy47TMBT9laPIi6STVDSU0ahSV8ACCQkkHhvCjG6c244Zx+7YDmpVdcOfzBIJfoBt/4QvQU46Q4uGnR8359x7znG2ibe6C8qaZJaMRilloxGe23alOZBpLFhDdtQ4amwOsUjXGeagdI0C66uP2WWJM9wISGsgbjCHRIGqWjiS2/qy3G2ntBNjvDTBGsm+MhHi6iPOEHqgqsrDPcYGh8vi72VahAPHP9U5VtbddgxxKJkjXJZijHfWQC070uyxIkcItrEQQcygrceqM8F6eBU6aqwHQRNa5VuqTKN8ICMVoWEN/sI5CJ2BpsZiA4INzuZgH/Z35uhLkA6dozFEVdWa5I2/7cixQPqe2lrtvxt4xqrjhnFNkh28MpAHld2JxpVp2JNzVute/2O9CpzoM6VoAQLOUNYBc5QhKlYOx2eoY9GTI6UON3MUtRhnlanMaJTW0fHX1iOqIa0L7P87IVKx6TGzHOT3PxFhB6mwIk+RCb4bREbLjbIziDXm95Eoonnnu225i+2KMV5TNGl/V1tN6PMRCdJ1nCnrU3Yep1hfligwjftJKWYQdZxiKnIIGVeTUuTYxFa+7r+7oCSDPURa5likZRYh4nqKAhc9xv1JMTnPxPgghYxSvGXTKDaBIZ5s893kQswgqSHctHAsrXOqsZAd+0APJfj97Qfa/Z0f441r2MR6NrEf69SSDUT5rA9gr1gMAy2pT8EAyQ5GmeX+l4k0qe5VCVyZhfoypJH0bac0u2yc5InraqdkMvu0TaRTgZ2yySx5wW3syhFOH9nf0IjTF4FUPv7SYXGSwp50eDnJ7OkuP6H94PuceNVycPufNHBck9ZDtGM4+gxEj44dEg8G5A+Gxp/AvaPHpOU/pK9MYLdyHAirB8M2sI+KP2ykNYHXwZ7Iecwx2X3e/QEbyUNHEAUAAA=="
   - id: r-paralelas-pendiente
     tier: 1
     type: opcion
@@ -321,25 +378,26 @@ exercises:
 # Funciones lineales, afines y cuadráticas: rectas y pendiente, parábolas y vértice, proporcionalidad inversa y funciones a trozos
 
 Las rectas describen todo lo que cambia a ritmo constante: un precio por kilo, un depósito que se llena con un grifo, una tarifa con
-cuota fija. Las parábolas describen la trayectoria de un balón, el área de un rectángulo de perímetro fijo o un beneficio que primero
+cuota fija. Las parábolas describen la trayectoria de un balón, el área de un rectángulo de perímetro fijo o un ingreso que primero
 crece y luego cae. Las hipérbolas, las magnitudes inversamente proporcionales. Este nodo estudia estas tres familias de funciones (las
-más usadas de todas), cómo se reconocen sus parámetros en la fórmula y en la gráfica, y cómo se usan para resolver problemas de
-máximos y mínimos sin cálculo.
+más usadas de todas): cómo se reconocen sus parámetros en la fórmula y en la gráfica, por qué funcionan las fórmulas que se usan con
+ellas y cómo resuelven problemas de máximos y mínimos sin cálculo.
 
 ## Objetivos
 
 Al terminar sabrás:
 
-1. Interpretar la pendiente y la ordenada en el origen y escribir la recta que pasa por dos puntos o por un punto con una pendiente.
-2. Reconocer rectas paralelas y comprobar si un punto está en una recta.
-3. Dibujar parábolas: vértice, eje, cortes y traslaciones de $y = x^2$.
+1. Interpretar la pendiente y la ordenada en el origen, demostrar que la pendiente no depende de los puntos elegidos y escribir la recta
+   por dos puntos o por un punto con una pendiente.
+2. Reconocer rectas paralelas, comprobar si un punto está en una recta y hallar el corte de dos rectas.
+3. Dibujar parábolas: vértice, eje, cortes, efecto de $a$ y traslaciones de $y = x^2$.
 4. Resolver problemas de máximos y mínimos con parábolas.
-5. Manejar la proporcionalidad inversa (hipérbolas) y las funciones definidas a trozos.
+5. Manejar la proporcionalidad inversa (hipérbolas, asíntotas) y las funciones definidas a trozos.
 
 ## Qué debes dominar antes
 
-[[mat-funciones-graficas]] (concepto de función y sus características), [[mat-ecuaciones-segundo-grado]] (cortes de la parábola) y
-[[mat-sistemas-dos-incognitas]] (corte de dos rectas).
+[[mat-funciones-graficas]] (concepto de función, completar el cuadrado y características), [[mat-ecuaciones-segundo-grado]] (cortes de la
+parábola) y [[mat-sistemas-dos-incognitas]] (corte de dos rectas).
 
 > [!question] Test de entrada
 > 1. Si $f(x) = 3x - 2$, ¿cuánto vale $f(4)$?
@@ -351,7 +409,7 @@ Al terminar sabrás:
 ## 1. Para qué sirve
 
 - **Economía**: costes fijos más variables (rectas), ingresos y beneficios máximos (parábolas), tarifas por tramos.
-- **Física**: movimiento uniforme (recta posición-tiempo), caída libre y tiros (parábolas), la ley de Boyle $PV = k$ (hipérbola)
+- **Física**: movimiento a velocidad constante (recta posición-tiempo), caída libre y tiros (parábolas), la ley de Boyle $PV = k$ (hipérbola)
   ([[fis-medida-movimiento]]).
 - **Modelización y estadística**: una recta que pasa «entre» los puntos de una nube resume su tendencia ([[mat-estadistica-bidimensional]]).
 - **Ingeniería**: los cables de puentes colgantes y las antenas parabólicas tienen forma de parábola.
@@ -360,20 +418,42 @@ Al terminar sabrás:
 
 > [!practico]
 > Un taxi cobra $2$ € al subir y $1$ € por km: con $0$ km pagas $2$, con $1$ km $3$, con $2$ km $4$… Cada km sube el precio lo mismo. Esa subida
-> constante por unidad es la **pendiente**, y los $2$ € de partida son el punto donde la recta corta al eje vertical.
+> constante por unidad es la **pendiente**, y los $2$ € de partida son el punto donde la recta corta al eje vertical. Si dibujas los puntos,
+> quedan en línea recta porque «cada paso a la derecha sube lo mismo»: como una escalera con todos los peldaños iguales.
 
 - **Función lineal** (de proporcionalidad directa): $y = mx$. Su gráfica es una recta que pasa por el origen ([[mat-proporcionalidad]]).
-- **Función afín**: $y = mx + n$. Su gráfica es una recta; $n$ es la **ordenada en el origen** (corta al eje $Y$ en $(0, n)$) y $m$ es la **pendiente**:
+- **Función afín**: $y = mx + n$. Su gráfica es una recta; $n$ es la **ordenada en el origen** (corta al eje $Y$ en $(0, n)$, porque $f(0) = n$) y $m$
+  es la **pendiente**:
   $$
-  m = \frac{y_2 - y_1}{x_2 - x_1} \quad \text{para dos puntos cualesquiera de la recta.}
+  m = \frac{y_2 - y_1}{x_2 - x_1} \quad \text{para dos puntos cualesquiera } (x_1, y_1),\ (x_2, y_2) \text{ de la recta.}
   $$
-  Si $m > 0$ la recta es creciente; si $m < 0$, decreciente; si $m = 0$, horizontal ($y = n$, una **función constante**). Las rectas verticales $x = k$
-  no son funciones.
-- **Recta por dos puntos**: se calcula $m$ y luego $n$ sustituyendo uno de ellos. *Ejemplo:* por $(1, 3)$ y $(4, 9)$: $m = \frac{6}{3} = 2$; $3 = 2 \cdot 1 + n$, $n = 1$;
-  la recta es $y = 2x + 1$.
-- **Punto-pendiente**: la recta de pendiente $m$ por $(x_0, y_0)$ es $y - y_0 = m(x - x_0)$.
-- **Rectas paralelas**: tienen la misma pendiente. (Las perpendiculares tienen pendientes $m$ y $-\frac1m$: [[mat-geometria-analitica]].)
-- **Corte de dos rectas**: se resuelve el sistema que forman ([[mat-sistemas-dos-incognitas]]).
+  Es la tasa de variación media de [[mat-funciones-graficas]], que en una recta vale siempre lo mismo. Si $m > 0$ la recta es creciente; si
+  $m < 0$, decreciente; si $m = 0$, horizontal ($y = n$, una **función constante**). Las rectas verticales $x = k$ no son funciones.
+
+*Ejemplo resuelto 1 (recta por dos puntos).* Por $(1, 3)$ y $(4, 9)$: $m = \frac{9 - 3}{4 - 1} = \frac63 = 2$; sustituyendo el primer punto en $y = 2x + n$,
+$3 = 2 + n$, así que $n = 1$: la recta es $y = 2x + 1$. Comprobación con el otro punto: $2 \cdot 4 + 1 = 9$ ✓.
+
+**Punto-pendiente.** La recta de pendiente $m$ que pasa por $(x_0, y_0)$ es $y - y_0 = m(x - x_0)$: es decir que, para cualquier punto $(x, y)$ de la
+recta, la pendiente calculada con $(x_0, y_0)$ da $m$. *Ejemplo:* pendiente $-3$ por $(2, 5)$: $y - 5 = -3(x - 2)$, $y = -3x + 11$.
+
+**Rectas paralelas**: tienen la misma pendiente. *Ejemplo:* la paralela a $y = 4x - 1$ por $(-2, 3)$ tiene $m = 4$ y $3 = 4 \cdot (-2) + n$, así que
+$n = 11$: $y = 4x + 11$. (Las perpendiculares tienen pendientes $m$ y $-\frac1m$: [[mat-geometria-analitica]].)
+
+**Un punto está en una recta** si cumple su ecuación: $(3, 10)$ está en $y = 4x - 2$ porque $4 \cdot 3 - 2 = 10$; $(1, 1)$ no, porque $4 - 2 = 2$.
+
+**Corte de dos rectas**: el punto común cumple las dos ecuaciones; se resuelve el sistema ([[mat-sistemas-dos-incognitas]]). *Ejemplo:*
+$y = 2x + 1$ e $y = -x + 7$: igualando, $2x + 1 = -x + 7$, $3x = 6$, $x = 2$ e $y = 5$. Se cortan en $(2, 5)$.
+
+> [!formal] Con rigor: la pendiente no depende de los puntos, y las paralelas no se cortan
+> **La pendiente está bien definida.** Si $(x_1, y_1)$ y $(x_2, y_2)$ son dos puntos distintos de la gráfica de $f(x) = mx + n$, entonces $y_1 = mx_1 + n$ e
+> $y_2 = mx_2 + n$. Restando, $y_2 - y_1 = m(x_2 - x_1)$, y como $x_2 \neq x_1$ (si no, sería el mismo punto),
+> $$ \frac{y_2 - y_1}{x_2 - x_1} = m . $$
+> El cociente da $m$ sean cuales sean los dos puntos: por eso se puede hablar de «la» pendiente. $\blacksquare$
+>
+> **Dos rectas no verticales se cortan en un solo punto si y solo si tienen distinta pendiente.** Sean $y = m_1x + n_1$ e $y = m_2x + n_2$. Un punto
+> común cumple $m_1x + n_1 = m_2x + n_2$, es decir, $(m_1 - m_2)\,x = n_2 - n_1$. Si $m_1 \neq m_2$, hay una sola solución, $x = \frac{n_2 - n_1}{m_1 - m_2}$. Si
+> $m_1 = m_2$, la ecuación queda $0 = n_2 - n_1$: si las ordenadas son distintas no hay solución (son **paralelas**), y si son iguales es la misma
+> recta. $\blacksquare$
 
 ## 3. Funciones cuadráticas: la parábola
 
@@ -381,43 +461,86 @@ Al terminar sabrás:
 > Si lanzas una pelota, sube cada vez más despacio, se para arriba y baja cada vez más deprisa: su altura frente al tiempo dibuja
 > una parábola. Es simétrica: tarda lo mismo en subir que en bajar desde la misma altura. El punto más alto es el **vértice**.
 
-Una **función cuadrática** es $y = ax^2 + bx + c$ con $a \neq 0$; su gráfica es una **parábola**.
+Una **función cuadrática** es $y = ax^2 + bx + c$ con $a \neq 0$; su gráfica es una **parábola**. La más sencilla es $y = x^2$:
 
-- **Forma**: si $a > 0$ se abre hacia arriba (tiene un mínimo); si $a < 0$, hacia abajo (tiene un máximo). Cuanto mayor es $|a|$, más cerrada.
+| $x$ | $-3$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $y = x^2$ | $9$ | $4$ | $1$ | $0$ | $1$ | $4$ | $9$ |
+
+Es par (simétrica respecto del eje $Y$), tiene su mínimo en $(0, 0)$ y crece cada vez más deprisa al alejarse del $0$.
+
+- **El papel de $a$**: si $a > 0$ se abre hacia arriba (tiene un mínimo); si $a < 0$, hacia abajo (tiene un máximo). Cuanto mayor es $|a|$,
+  más cerrada: en $y = ax^2$, para el mismo $x$ la altura es $|a|\,x^2$, así que con $|a|$ mayor los puntos suben más deprisa. En $x = 1$, $y = 2x^2$
+  ya vale $2$ y $y = \frac12 x^2$ solo $0{,}5$: la primera es más estrecha.
 - **Vértice**: en $x_V = -\dfrac{b}{2a}$, $y_V = f(x_V)$. El **eje de simetría** es la recta vertical $x = x_V$.
-- **Cortes**: con el eje $Y$ en $(0, c)$; con el eje $X$, las soluciones de $ax^2 + bx + c = 0$ (dos, una o ninguna, según el discriminante).
-- *Ejemplo:* $y = x^2 - 6x + 5$: $a = 1 > 0$ (mínimo); vértice en $x = 3$, $y = 9 - 18 + 5 = -4$, es decir $(3, -4)$; cortes con $X$ en $1$ y $5$
-  (simétricos respecto de $x = 3$); corte con $Y$ en $(0, 5)$.
+- **Cortes**: con el eje $Y$ en $(0, c)$; con el eje $X$, las soluciones de $ax^2 + bx + c = 0$: dos, una (el vértice toca el eje) o ninguna, según el
+  discriminante $b^2 - 4ac$ sea positivo, cero o negativo.
+
+*Ejemplo resuelto 2.* $y = x^2 - 6x + 5$: $a = 1 > 0$ (mínimo); vértice en $x = \frac{6}{2} = 3$, $y = 9 - 18 + 5 = -4$, es decir $(3, -4)$; cortes con $X$ en $1$ y
+$5$ (simétricos respecto de $x = 3$: los dos están a $2$ unidades); corte con $Y$ en $(0, 5)$.
+
+*Ejemplo resuelto 3 (abierta hacia abajo).* $y = -2x^2 + 4x + 6$: $a = -2 < 0$ (máximo); $x_V = -\frac{4}{2 \cdot (-2)} = 1$, $y_V = -2 + 4 + 6 = 8$: vértice $(1, 8)$.
+Cortes con $X$: dividiendo entre $-2$, $x^2 - 2x - 3 = 0$, con soluciones $x = 3$ y $x = -1$ (a $2$ unidades del eje $x = 1$). Corte con $Y$: $(0, 6)$.
 
 **Traslaciones**: $y = (x - h)^2 + k$ es la parábola $y = x^2$ desplazada $h$ unidades en horizontal (a la derecha si $h > 0$) y $k$ en vertical; su
-vértice es $(h, k)$. Toda parábola se puede escribir como $y = a(x - h)^2 + k$ completando el cuadrado.
+vértice es $(h, k)$. *Por qué:* si $(x_0, x_0^2)$ es un punto de $y = x^2$, el punto movido $(x_0 + h,\ x_0^2 + k)$ cumple $y = (x - h)^2 + k$, porque
+$\bigl((x_0 + h) - h\bigr)^2 + k = x_0^2 + k$. Por eso «$x - 3$» mueve a la **derecha**: hay que llegar a $x = 3$ para obtener lo que antes daba $x = 0$.
+*Ejemplo:* $y = x^2$ movida $3$ a la derecha y $2$ arriba es $y = (x - 3)^2 + 2 = x^2 - 6x + 11$, de vértice $(3, 2)$.
+
+Toda parábola se puede escribir como $y = a(x - h)^2 + k$ completando el cuadrado. Y al revés: con el vértice y un punto más se halla $a$.
+*Ejemplo resuelto 4.* Vértice $(2, -1)$ y pasa por $(5, 26)$: $26 = a(5 - 2)^2 - 1$, $9a = 27$, $a = 3$: $y = 3(x - 2)^2 - 1$.
 
 > [!formal] Con rigor: por qué el vértice está en $-\frac{b}{2a}$
-> Completando el cuadrado, $ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 + c - \frac{b^2}{4a}$. El paréntesis al cuadrado es $\ge 0$ y vale $0$ solo en
-> $x = -\frac{b}{2a}$. Si $a > 0$, $y \ge c - \frac{b^2}{4a}$ para todo $x$, con igualdad solo en ese punto: es el mínimo. Si $a < 0$ ocurre lo contrario y es el
-> máximo. Además $f(x_V + t) = f(x_V - t)$ para todo $t$: la gráfica es simétrica respecto de $x = x_V$. $\blacksquare$
+> Completando el cuadrado (sacando $a$ factor común y usando $x^2 + \frac ba x = \left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a^2}$),
+> $$ ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 + c - \frac{b^2}{4a} . $$
+> El paréntesis al cuadrado es $\ge 0$ y vale $0$ solo en $x = -\frac{b}{2a}$. Si $a > 0$, $y \ge c - \frac{b^2}{4a}$ para todo $x$, con igualdad solo en ese punto: es
+> el mínimo. Si $a < 0$, el primer sumando es $\le 0$ y el vértice es el máximo. Además $f(x_V + t) = f(x_V - t)$ para todo $t$: la gráfica es simétrica
+> respecto de $x = x_V$ (en el ejercicio de desarrollo se demuestra). $\blacksquare$
 
-**Problemas de máximos y mínimos**: si una magnitud se expresa como una función cuadrática, su máximo o mínimo está en el vértice. *Ejemplo:*
-con $20$ m de valla, un rectángulo de lado $x$ tiene el otro lado $10 - x$ y área $A = x(10 - x) = -x^2 + 10x$; el vértice está en $x = 5$: el área
-máxima es $25$ m² (un cuadrado).
+**Problemas de máximos y mínimos**: si una magnitud se expresa como una función cuadrática, su máximo o mínimo está en el vértice.
+
+*Ejemplo resuelto 5 (valla).* Con $20$ m de valla, un rectángulo de lado $x$ tiene el otro lado $10 - x$ y área $A = x(10 - x) = -x^2 + 10x$; el vértice
+está en $x = 5$: el área máxima es $25$ m² (un cuadrado).
+
+*Ejemplo resuelto 6 (ingreso).* Si un artículo se vende a $p$ €, se venden $200 - 4p$ unidades. El ingreso es $I(p) = p\,(200 - 4p) = -4p^2 + 200p$,
+una parábola hacia abajo con vértice en $p = -\frac{200}{2 \cdot (-4)} = 25$ €: se venden $100$ unidades y el ingreso máximo es $2\,500$ €. Subir el precio
+por encima de $25$ € pierde más ventas de lo que gana por unidad.
 
 ## 4. Proporcionalidad inversa: la hipérbola
 
-Si $x \cdot y = k$, entonces $y = \dfrac{k}{x}$ ($x \neq 0$): **función de proporcionalidad inversa**. Su gráfica es una **hipérbola** con dos ramas, que se acercan
-cada vez más a los ejes sin tocarlos: los ejes son sus **asíntotas**. *Ejemplo:* $y = \frac{12}{x}$ (el ancho de un rectángulo de área $12$ según su
-largo). Si $k > 0$ las ramas están en los cuadrantes 1.º y 3.º; si $k < 0$, en el 2.º y el 4.º.
+> [!practico]
+> Un regalo de $24$ € entre amigos: si son $2$, cada uno paga $12$; si son $4$, $6$; si son $8$, $3$. Al doble de amigos, la mitad cada uno.
+> Por muchos que sean, cada uno paga algo (nunca $0$), y con muy pocos la cuota se dispara. Esa curva que baja deprisa y luego se
+> aplana sin llegar nunca a tocar el eje es una hipérbola.
 
-La hipérbola $y = \dfrac{k}{x - a} + b$ es la anterior trasladada: su asíntota vertical es $x = a$ y la horizontal, $y = b$.
+Si $x \cdot y = k$ (con $k \neq 0$), entonces $y = \dfrac{k}{x}$ ($x \neq 0$): **función de proporcionalidad inversa**. Su gráfica es una **hipérbola** con dos ramas,
+que se acercan cada vez más a los ejes sin tocarlos: los ejes son sus **asíntotas** (rectas a las que la curva se acerca tanto como se
+quiera sin llegar a ellas). *Por qué no las toca:* $\frac kx = 0$ es imposible, porque $0 \cdot x = 0 \neq k$; y $x = 0$ no está en el dominio. Pero
+$\frac{k}{x}$ se hace tan pequeño como se quiera al crecer $x$ ($\frac{12}{1\,000} = 0{,}012$) y tan grande como se quiera al acercarse $x$ a $0$
+($\frac{12}{0{,}001} = 12\,000$). *Ejemplo:* $y = \frac{12}{x}$ (el ancho de un rectángulo de área $12$ según su largo). Si $k > 0$ las ramas están en los
+cuadrantes 1.º y 3.º; si $k < 0$, en el 2.º y el 4.º.
+
+La hipérbola $y = \dfrac{k}{x - a} + b$ es la anterior trasladada $a$ en horizontal y $b$ en vertical (igual que con las parábolas): su asíntota
+vertical es $x = a$ y la horizontal, $y = b$.
+
+*Ejemplo resuelto 7.* $y = \dfrac{4}{x + 1} - 3$: asíntotas $x = -1$ (el denominador se anula) e $y = -3$ (lo que queda cuando la fracción se hace casi
+$0$). En $x = 1$: $y = \frac42 - 3 = -1$. Y al revés: si una hipérbola $y = \frac{k}{x - a} + b$ tiene asíntotas $x = -1$ e $y = -3$ y pasa por $(1, -1)$,
+$-1 = \frac{k}{2} - 3$ da $k = 4$: es la misma.
 
 ## 5. Funciones definidas a trozos
 
-Algunas funciones usan una fórmula distinta en cada intervalo: tarifas por tramos, impuestos por escalones, el valor absoluto
-($|x| = x$ si $x \ge 0$ y $-x$ si $x < 0$). *Ejemplo:* una tarifa de móvil cuesta $10$ € hasta $5$ GB y $2$ € por cada GB extra:
+> [!practico]
+> Muchas tarifas cambian de regla según cuánto consumes: «hasta $5$ GB, precio fijo; a partir de ahí, tanto por GB». O un envío: gratis
+> si el pedido pasa de cierta cantidad. Cada trozo tiene su propia fórmula, y lo primero es averiguar en qué trozo estás.
+
+Algunas funciones usan una fórmula distinta en cada intervalo: tarifas por tramos, impuestos por escalones, el **valor absoluto**
+($|x| = x$ si $x \ge 0$ y $-x$ si $x < 0$: $|{-4}| = 4$). *Ejemplo:* una tarifa de móvil cuesta $10$ € hasta $5$ GB y $2$ € por cada GB extra:
 $$
 P(g) = \begin{cases} 10 & \text{si } 0 \le g \le 5 \\ 10 + 2(g - 5) & \text{si } g > 5 \end{cases}
 $$
-Para evaluarla, primero se decide en qué tramo está $x$. En los puntos de cambio de tramo hay que mirar si la función salta (si es
-continua).
+Para $8$ GB se usa el segundo tramo: $P(8) = 10 + 2 \cdot 3 = 16$ €. En el punto de cambio, $g = 5$, los dos tramos dan $10$: la gráfica no salta
+(es continua). *Ejemplo con salto:* una tienda cobra $4$ € de envío en pedidos de menos de $50$ € y nada a partir de $50$ €; lo que se paga es
+$C(x) = x + 4$ si $x < 50$ y $C(x) = x$ si $x \ge 50$. Un pedido de $49$ € cuesta $53$ € y uno de $50$ €, solo $50$: la función salta en $x = 50$.
 
 ## 6. Errores típicos
 
@@ -430,20 +553,21 @@ continua).
 
 ## 7. Resumen
 
-- Recta $y = mx + n$: $m = \frac{\Delta y}{\Delta x}$ (pendiente), $n$ (ordenada en el origen); paralelas, misma pendiente.
-- Parábola $y = ax^2 + bx + c$: abre según el signo de $a$; vértice $x = -\frac{b}{2a}$; eje de simetría; cortes.
-- $y = (x - h)^2 + k$: traslación de $y = x^2$, vértice $(h, k)$.
+- Recta $y = mx + n$: $m = \frac{\Delta y}{\Delta x}$ (pendiente, la misma con cualesquiera dos puntos), $n$ (ordenada en el origen); punto-pendiente
+  $y - y_0 = m(x - x_0)$; paralelas, misma pendiente; distinta pendiente, un único corte.
+- Parábola $y = ax^2 + bx + c$: abre según el signo de $a$, más cerrada cuanto mayor $|a|$; vértice $x = -\frac{b}{2a}$; eje de simetría; cortes.
+- $y = a(x - h)^2 + k$: vértice $(h, k)$; traslación de $y = ax^2$.
 - Máximos y mínimos en el vértice.
 - Hipérbola $y = \frac{k}{x - a} + b$, asíntotas $x = a$, $y = b$.
 - Funciones a trozos: elegir el tramo y vigilar los saltos.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
-1. Qué significan $m$ y $n$ en $y = mx + n$ y cómo se halla la recta por dos puntos.
+1. Qué significan $m$ y $n$ en $y = mx + n$, por qué la pendiente no depende de los puntos y cómo se halla la recta por dos puntos.
 2. Cómo se calcula el vértice de una parábola y por qué ahí está el máximo o el mínimo.
-3. Cómo afecta el signo de $a$ a la parábola.
+3. Cómo afectan el signo y el tamaño de $a$ a la parábola.
 4. Cómo se lee una traslación $y = (x - h)^2 + k$.
-5. Qué son las asíntotas de una hipérbola.
+5. Qué son las asíntotas de una hipérbola y por qué la curva no las toca.
 
 ## Siguiente
 
