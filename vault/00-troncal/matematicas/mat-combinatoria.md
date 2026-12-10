@@ -265,6 +265,45 @@ exercises:
         answers: ["sha256:12c5efe53197182051c937b4915321e6446801730a324f8280cf5d1af8b33ce4","sha256:580e5682994931d3cce692c7ec23d7558729877d3ab379f727e6541774281d44","sha256:ff7180548868697c635f21a95e053184540323a5fc2a81dfe1943e71541da9a0"]
       - values: {"n":18}
         answers: ["sha256:7370ccfbb8b5551b0ab9207503b9fca85d86e9706582897bfd3b8905dab1139b","sha256:75bae71a101b6cfd13298542c1d4c97f3bbfd5089a6cc9167c3db723096a36d1","sha256:ec3ae2f791a2db1c6effa996b55dac84d1701e24edf0c048247f60851959b028"]
+  - id: numeros-con-cifras-distintas
+    tier: 2
+    type: numero
+    sig: 12
+    prompt: |
+      ¿Cuántos números de ${{k}}$ cifras tienen todas sus cifras distintas? (Un número de ${{k}}$ cifras no puede empezar por $0$.)
+    variants:
+      - values: {"k":2}
+        answers: ["sha256:04b1daf94340953e3d8068f57e5588c41a3df0994b76bbd7fa0fac80eb33a9bb","sha256:0bede7e8134a99717e89fc493d89f8660e76a0e5ac74944da3a49464261157a3","sha256:fcebcaec8af1143a7df233d9527c3a63c1a7e1f1bfc599006206427428c6eba0"]
+      - values: {"k":4}
+        answers: ["sha256:224e0fcf1ec25aae082f421c9627b4dcef4663b59f534dfe24af3b2ea683be4b","sha256:298deb6c36195bb1e734e7ff9c6ebfc75dadbc714ed5d4d426f16a75e1ab4dca","sha256:4aa55441aa280d9ba71b10153c353628fdfb319c47a708077dec9b439d2b5009"]
+      - values: {"k":5}
+        answers: ["sha256:3b0cd6e1f95b15c36a36e19701701d56144f7d77564cefa8181b52dec09a85c0","sha256:f4193ae478a727aafd86f12c0848a95af5a220ba361e14b968a216b1b45cc82c","sha256:13b0ef29f86cb73e657ccddcc30a6dbea788b8f0dc5a0b25c432e0c17dd423cc"]
+      - values: {"k":6}
+        answers: ["sha256:42617885975a1f2777cff3d747c4650f8a8579e8c0df72606e2d3f7e6668e34c","sha256:985d395116536030da67a4ab619348472181392820ee18c2c626a0e05d9eadc8","sha256:ad3949e2ebc2168245172f96ba61517f5a94e3721f67a6f7d4670d1338da6426"]
+      - values: {"k":7}
+        answers: ["sha256:3cfaf3c07b6b24c0fb86fb470b1bfab645855c5db365fb51a1251af7debfd49d","sha256:ffc87b3862e66f0ce795861285b6446dbb7ca18d1081984773bab1986c874acb","sha256:21e11753d229032f946a663aaff30b0984aca42fc399ead67a2597ee1622c059"]
+      - values: {"k":8}
+        answers: ["sha256:1cd40c36fcc7b3dcf5681f374ef9507541c5ae9782e57a57cd6ea09cfc917ed1","sha256:036492cff5995a85d93ee00d4c151f886a0ee75896682707a189593b919e3915","sha256:3e7623818936fc1c0890fcac7cce339d2eb79a53042b41bdbd63260455dad6b6"]
+  - id: contrasenas-con-alguna-cifra
+    tier: 3
+    type: numero
+    sig: 12
+    prompt: |
+      Una contraseña tiene ${{n}}$ caracteres, y cada carácter puede ser una de ${{L}}$ letras o una de ${{D}}$ cifras (${{tot}}$ símbolos en total; se pueden
+      repetir). ¿Cuántas contraseñas tienen al menos una cifra?
+    variants:
+      - values: {"L":26,"D":10,"n":2,"tot":36}
+        answers: ["sha256:cfb1b5c4d9f7267713f8cc29f2c20050b1ae10bd5c0108308956e03ab75fbfa1","sha256:5e9b3b061dff82ecee52b599887292f5afbe6c42ab5b78f5d6382da5ec092268","sha256:268be8cc3decdaebcd9a7e1409a87784ae6b295c29fd4e8f9ca8f79602a4d068"]
+      - values: {"L":26,"D":10,"n":3,"tot":36}
+        answers: ["sha256:6a780b6d33605cb29a84a6451fbb916195029897991ee842cda76e9b53fac860","sha256:18585b642f2eeb2dc36a1fe09ccbbb33b0fd6bdc1e3e388e800362efd3ee4bc2","sha256:7ad2d9a451c9bc578768b665e6d1fcce5444894c30730ed7e8cea81cafe23fe7"]
+      - values: {"L":26,"D":10,"n":5,"tot":36}
+        answers: ["sha256:2a6118bb8c0d9c8f3060d20388c2aede737cb2c261a258259a51816f83993636","sha256:f415e960f1a713d371128f0df5577fcec35420def7e79fee2e875a85fe43fe79","sha256:cc1fe9f9287e144edc3f3ba7159c1580214f02c5302904bb184b1498c67d4f32"]
+      - values: {"L":26,"D":10,"n":6,"tot":36}
+        answers: ["sha256:cb8d8415bf40fa9d064d62e61acb7f2465da140553235789a108905cb0afbd72","sha256:6e287df98e8a2d4a124b83e490947ea553e6d42917a52031cb706422c0810137","sha256:7696fe146c59f852c096aba7220531952001c82f9d3708f0f050229b14efc385"]
+      - values: {"L":5,"D":3,"n":4,"tot":8}
+        answers: ["sha256:92b2c17b518bfc1733c0f6c547dd3e65751531ad23867ceb6edf1a0e6d6237b0","sha256:2ef88c6ce7e21d3a2be8ae5e011a944a8c577ecd926a71ea243bb8f411ecfe12","sha256:0afdb79c006d5338ca7b158b11b32140a77575c7c26b50814f99cb258c31ba1c"]
+      - values: {"L":52,"D":10,"n":3,"tot":62}
+        answers: ["sha256:8d4a9f760ac7081c40a66e419832c47df3a873f93f23d969cc4a4706de464867","sha256:96369fc5f6d8f6e95f2ba624b576b253c7187bb85269a1ea58874947864f2747","sha256:eb2806470546ee71615d2218c3e1501e7f721aab1b29fe5fae04b938b4cac2c4"]
   - id: elegir-el-modelo
     tier: 2
     type: desarrollo
@@ -407,8 +446,17 @@ Al terminar sabrás:
 > postres: $3 \cdot 4 \cdot 2 = 24$ menús. Si lo dibujas como un árbol (una rama por cada opción en cada paso), el número de hojas es el producto.
 
 **Principio del producto**: si una tarea se hace en pasos sucesivos y el paso $i$ tiene $n_i$ opciones (sea cual sea la elección anterior), el
-número total de formas es $n_1 \cdot n_2 \cdots n_k$. **Principio de la suma**: si hay que elegir entre opciones que no se solapan, se suman. Un
-**diagrama de árbol** dibuja todas las posibilidades y sirve para comprobar recuentos pequeños.
+número total de formas es $n_1 \cdot n_2 \cdots n_k$. *Por qué:* en el árbol, cada una de las $n_1$ ramas del primer paso se abre en $n_2$, así que tras dos
+pasos hay $n_1$ grupos de $n_2$ ramas, es decir $n_1 n_2$; y así sucesivamente. **Principio de la suma**: si hay que elegir entre opciones que no se
+solapan, se suman. Un **diagrama de árbol** dibuja todas las posibilidades y sirve para comprobar recuentos pequeños.
+
+*Ejemplo resuelto 1 (producto y suma juntos).* De A a B hay $3$ carreteras y de B a C, $2$; además hay $4$ carreteras directas de A a C. Pasando por B
+hay $3 \cdot 2 = 6$ rutas (pasos sucesivos: se multiplica); directas, $4$. Como una ruta no puede ser de los dos tipos a la vez, el total es
+$6 + 4 = 10$.
+
+*Ejemplo resuelto 2 (con una restricción).* ¿Cuántos números de $3$ cifras tienen todas sus cifras distintas? La primera cifra no puede ser $0$: $9$
+opciones; la segunda, cualquiera menos la primera: $9$; la tercera, cualquiera menos las dos anteriores: $8$. Total: $9 \cdot 9 \cdot 8 = 648$. Truco: se
+empieza por la casilla con más restricciones.
 
 ## 3. Permutaciones y variaciones
 
@@ -421,6 +469,12 @@ número total de formas es $n_1 \cdot n_2 \cdots n_k$. **Principio de la suma**:
 - **Variaciones sin repetición** (elegir $k$ de $n$ **en orden**, sin repetir): $V_{n,k} = n(n - 1)\cdots(n - k + 1) = \dfrac{n!}{(n - k)!}$.
 - **Variaciones con repetición** (en orden, pudiendo repetir): $VR_{n,k} = n^k$. *Ejemplo:* un PIN de $4$ cifras: $10^4 = 10\,000$.
 
+*Ejemplo resuelto 3.* Un código de $3$ letras distintas elegidas entre $26$: importa el orden (ABC no es CBA) y no se repite: $V_{26,3} = 26 \cdot 25 \cdot 24 = 15\,600$.
+Si se pudieran repetir letras, $26^3 = 17\,576$: la diferencia, $1\,976$, son los códigos con alguna letra repetida.
+
+*Ejemplo resuelto 4 (por qué $0! = 1$).* La fórmula $V_{n,k} = \frac{n!}{(n-k)!}$ con $k = n$ debe dar $P_n = n!$, así que $\frac{n!}{0!} = n!$ obliga a $0! = 1$. También tiene
+sentido directo: hay exactamente una forma de ordenar cero objetos (no hacer nada).
+
 ## 4. Combinaciones y números combinatorios
 
 > [!practico]
@@ -432,7 +486,14 @@ $$
 C_{n,k} = \binom{n}{k} = \frac{n!}{k!\,(n - k)!} .
 $$
 **Propiedades**: $\binom n0 = \binom nn = 1$; $\binom nk = \binom{n}{n - k}$ (elegir los que entran es elegir los que quedan fuera);
-$\binom nk = \binom{n-1}{k-1} + \binom{n-1}{k}$ (regla de Pascal); $\sum_{k=0}^n \binom nk = 2^n$ (número de subconjuntos de un conjunto de $n$ elementos).
+$\binom nk = \binom{n-1}{k-1} + \binom{n-1}{k}$ (regla de Pascal); $\sum_{k=0}^n \binom nk = 2^n$ (número de subconjuntos de un conjunto de $n$ elementos: cada
+elemento está o no está, $2 \cdot 2 \cdots 2 = 2^n$ posibilidades, y agrupándolas por tamaño salen los $\binom nk$).
+
+*Ejemplo resuelto 5 (la lotería primitiva).* Se eligen $6$ números de $49$ sin orden: $\binom{49}{6} = \frac{49 \cdot 48 \cdot 47 \cdot 46 \cdot 45 \cdot 44}{6!} = \frac{10\,068\,347\,520}{720} = 13\,983\,816$.
+Con una sola apuesta se acierta una combinación entre casi $14$ millones.
+
+*Ejemplo resuelto 6 (usar la simetría).* $\binom{20}{18} = \binom{20}{2} = \frac{20 \cdot 19}{2} = 190$: elegir los $18$ que entran es elegir los $2$ que se quedan fuera, y la cuenta
+es mucho más corta.
 
 **Triángulo de Pascal** (o de Tartaglia): cada número es la suma de los dos de encima; la fila $n$ contiene $\binom n0, \dots, \binom nn$.
 
@@ -448,12 +509,20 @@ $\binom nk = \binom{n-1}{k-1} + \binom{n-1}{k}$ (regla de Pascal); $\sum_{k=0}^n
 ## 5. Recuentos con repetición y otras situaciones
 
 - **Permutaciones con repetición** (ordenar elementos con repeticiones): $\dfrac{n!}{a!\,b!\cdots}$, si un elemento aparece $a$ veces, otro $b$… *Ejemplo:* anagramas de
-  CASA: $\frac{4!}{2!} = 12$.
+  CASA: $\frac{4!}{2!} = 12$. *Por qué:* si las dos A fueran distintas ($A_1$, $A_2$), habría $4! = 24$ ordenaciones; pero cada palabra, como CASA,
+  sale dos veces ($CA_1SA_2$ y $CA_2SA_1$), así que hay $\frac{24}{2} = 12$. Otro ejemplo: MISSISSIPPI tiene $11$ letras con la I $4$ veces, la S $4$ y la P $2$:
+  $\frac{11!}{4!\,4!\,2!} = \frac{39\,916\,800}{24 \cdot 24 \cdot 2} = 34\,650$.
 - **Permutaciones circulares** ($n$ personas en una mesa redonda, sin distinguir giros): $(n - 1)!$; se fija a una persona y se ordenan las demás.
   Con $6$ personas, $120$.
-- **Combinaciones con repetición** (elegir $k$ objetos de $n$ tipos, sin orden y pudiendo repetir): $\binom{n + k - 1}{k}$.
-- **Elementos que van juntos**: se pegan en un bloque, se ordenan los bloques y luego el interior del bloque.
-- **«Al menos uno»**: se cuentan todos y se restan los que no tienen ninguno.
+- **Combinaciones con repetición** (elegir $k$ objetos de $n$ tipos, sin orden y pudiendo repetir): $\binom{n + k - 1}{k}$ (se justifica en el recuadro de
+  abajo). *Ejemplo:* $6$ caramelos a elegir entre $3$ sabores (limón, fresa y menta): $\binom{8}{6} = 28$ bolsas distintas.
+- **Elementos que van juntos**: se pegan en un bloque, se ordenan los bloques y luego el interior del bloque. *Ejemplo:* $6$ personas en fila, de
+  las que $3$ hermanos quieren ir juntos: el bloque de hermanos y las otras $3$ personas son $4$ elementos, $4! = 24$ órdenes, y dentro del bloque
+  los hermanos se ordenan de $3! = 6$ formas: $24 \cdot 6 = 144$.
+- **«Al menos uno»**: se cuentan todos y se restan los que no tienen ninguno (el **complementario**), porque contar directamente obliga a
+  separar muchos casos. *Ejemplo:* comités de $3$ entre $5$ chicos y $4$ chicas con al menos una chica: en total $\binom93 = 84$, sin ninguna chica
+  $\binom53 = 10$; quedan $84 - 10 = 74$. (Por casos: $1$ chica, $\binom41\binom52 = 40$; $2$ chicas, $\binom42\binom51 = 30$; $3$ chicas, $\binom43 = 4$; suman $74$ ✓.)
+  *Otro:* contraseñas de $4$ caracteres entre $26$ letras y $10$ cifras con al menos una cifra: $36^4 - 26^4 = 1\,679\,616 - 456\,976 = 1\,222\,640$.
 - **Caminos en una cuadrícula** de $(0, 0)$ a $(a, b)$ con pasos a la derecha o arriba: hay que elegir cuáles de los $a + b$ pasos son a la derecha:
   $\binom{a + b}{a}$.
 
@@ -469,14 +538,25 @@ repetición). Ante la duda, hacer un ejemplo pequeño y contarlo a mano.
 $$
 (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^{k} = \binom n0 a^n + \binom n1 a^{n-1} b + \dots + \binom nn b^n .
 $$
-*Ejemplo:* $(x + 1)^4 = x^4 + 4x^3 + 6x^2 + 4x + 1$. Con signos o coeficientes, se sustituye $a$ y $b$ con sus paréntesis: en $(2x - 3)^n$ los términos
-alternan de signo.
+*Ejemplo:* $(x + 1)^4 = x^4 + 4x^3 + 6x^2 + 4x + 1$. Con signos o coeficientes, se sustituyen $a$ y $b$ con sus paréntesis: con $a = 2x$ y $b = -1$,
+$$ (2x - 1)^3 = (2x)^3 + 3(2x)^2(-1) + 3(2x)(-1)^2 + (-1)^3 = 8x^3 - 12x^2 + 6x - 1 , $$
+y los términos alternan de signo. Con $a = b = 1$ sale $2^n = \sum_k \binom nk$: la suma de cada fila del triángulo.
 
 > [!formal] Con rigor: por qué $\binom nk = \frac{n!}{k!(n-k)!}$ y la regla de Pascal
 > Las variaciones $V_{n,k}$ cuentan selecciones ordenadas; cada selección sin orden (combinación) aparece en $k!$ órdenes distintos, así que
 > $V_{n,k} = \binom nk \cdot k!$ y se despeja la fórmula. Para Pascal, se fija un elemento $A$: los grupos de $k$ que contienen a $A$ son $\binom{n-1}{k-1}$ y los que no,
 > $\binom{n-1}{k}$; juntos son todos. Es un ejemplo de **doble recuento**: contar lo mismo de dos maneras da una igualdad
 > ([[mat-matematica-discreta]]). $\blacksquare$
+>
+> **Permutaciones con repetición.** Sea una palabra de $n$ letras en la que una letra aparece $a$ veces, otra $b$ veces, etc. Si se ponen subíndices a las
+> letras repetidas, todas son distintas y hay $n!$ ordenaciones. Cada palabra sin subíndices corresponde exactamente a $a!\,b!\cdots$ de ellas (las formas
+> de repartir los subíndices entre las posiciones de cada letra, por el principio del producto). Luego hay $\frac{n!}{a!\,b!\cdots}$ palabras. $\blacksquare$
+>
+> **Combinaciones con repetición («estrellas y barras»).** Elegir $k$ objetos de $n$ tipos equivale a escribir una fila de $k$ estrellas separadas en $n$
+> grupos por $n - 1$ barras: las estrellas antes de la primera barra son los objetos del tipo 1, las de entre la 1.ª y la 2.ª, del tipo 2, etc.
+> (con $k = 6$ y $n = 3$, ★★|★★★|★ es $2$ de limón, $3$ de fresa y $1$ de menta; ★★★★★★|| son $6$ de limón). Cada elección da una fila distinta y cada
+> fila da una elección: hay tantas elecciones como filas. Una fila tiene $k + n - 1$ huecos, y basta decidir cuáles $k$ llevan estrella:
+> $\binom{n + k - 1}{k}$. $\blacksquare$
 
 ## 7. Errores típicos
 
@@ -491,7 +571,9 @@ alternan de signo.
 
 - Principio del producto; diagramas de árbol.
 - $P_n = n!$; $V_{n,k} = \frac{n!}{(n-k)!}$; $VR_{n,k} = n^k$; $\binom nk = \frac{n!}{k!(n-k)!}$.
-- Con repetición: $\frac{n!}{a!b!\cdots}$; circulares $(n - 1)!$; combinaciones con repetición $\binom{n+k-1}{k}$.
+- Con repetición: $\frac{n!}{a!b!\cdots}$ (dividir por las ordenaciones indistinguibles); circulares $(n - 1)!$; combinaciones con repetición $\binom{n+k-1}{k}$
+  (estrellas y barras).
+- Bloques para «juntos»; complementario para «al menos uno».
 - Propiedades de $\binom nk$ y triángulo de Pascal; $\sum \binom nk = 2^n$.
 - Binomio de Newton.
 
