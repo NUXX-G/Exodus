@@ -230,6 +230,65 @@ exercises:
         answers: ["sha256:d5dd54922f124139096b19ee3a274b37d0813ae94e999192eafab9c26254720a","sha256:a2f299804a00831dba8bd77cb67e262f6b60606ec0443a7e37c5dbfa05003934","sha256:652dd6b2764598c6648603bd996c35c5360f6c12683553151913b3e1acde85d0"]
       - values: {"n":30,"c":2,"p":"3"}
         answers: ["sha256:2908f51654375d51d992713329abb9c032a738163b75024f55adda69903b43d9","sha256:d59ce0002bc252f6f33b2c82c854920b339b0b69f4119ce490f1106dd4a35135","sha256:8403c5168a52ae61c1b407aecb4c06a7b7c2fe02f55f5bd587d3613d7611d799"]
+  - id: probabilidad-entre-dos-valores
+    tier: 2
+    type: numero
+    sig: 4
+    prompt: |
+      Si $X \sim B({{n}}; {{p}})$, ¿cuánto vale $P({{a}} \le X \le {{b}})$? (Suma las probabilidades de cada valor, incluidos los dos extremos.)
+    variants:
+      - values: {"n":10,"p":"0{,}4","a":3,"b":5}
+        answers: ["sha256:9ca3551adf757d3bc704f85215bb1d3739b216f5a28ce7481cbb681e4073d136","sha256:2d092e3e68948623fec9db3f868ec9c7698f2d3c09c28087c3cdd27af360fa44","sha256:5c54fd9984dc40ce9c05f953e64012dd5f28dc3464dbee65ecac52b62e19f1f4"]
+      - values: {"n":8,"p":"0{,}5","a":2,"b":4}
+        answers: ["sha256:43c386572d9a24be726bb0bd631a0aeb0357a5429cb639aaff03e6f92105a5ab","sha256:dbe8b832c54f10bf3b5bd084ff70603ab87f15d003e683b7636dea7a3abef5f5","sha256:2402ca84f6f0c0f995a44fc4ee34d54bd0701a0cacfb5d9d91ebddab87dca974"]
+      - values: {"n":12,"p":"0{,}25","a":2,"b":4}
+        answers: ["sha256:c7cc718d31dab14fd7d0b93fb6ee876ee923f603bb7b001b6f12dd749d593510","sha256:4ed5cb8f4cb62c52e52c788bdaa9756d8479bd7cef1ea8a3de23baad3adad902","sha256:fb2bedf94f7146115f735efcbb279b9d06da319df675077dafb5a2c80bcf3c69"]
+      - values: {"n":15,"p":"0{,}6","a":8,"b":10}
+        answers: ["sha256:bea642d93e463a962a5c26dd2fe66121f74ce48846fb3225a55e2615c10f3ebb","sha256:2d3a1e8ba39d777ad3db73be8dba04a1acaf4c2e788c18245e0ff024aa8e1729","sha256:0056fa6e85a013d9a16ecea87ada7ea06a603d0c436e6334c88c7590109bfce3"]
+      - values: {"n":6,"p":"0{,}3","a":1,"b":2}
+        answers: ["sha256:a932a69746bfa627a6169e3c617340ba6dfc9509a9f5386e005d09c7336e3c64","sha256:b7652caf54f0fd315507d3e37c331a49fd26c63e7e368217358dbab2f9885d17","sha256:2902406e44cef07b53f3abe2555e0093e7a411bb9a98987ca39449ea8a560f74"]
+      - values: {"n":20,"p":"0{,}1","a":1,"b":3}
+        answers: ["sha256:fe1ffa8931bd0d85aba9eff602ebf4b7cad21b57beb75be7b54a966f8ca0f8d2","sha256:84edbabb0c5fea83096b9df0615cebbc60515e633462a576ee79b8c044390d1f","sha256:f37650e1fb50c3d7a7b671d1fdb9dcad6671cc396461147ee88fb2a7e2a4236f"]
+  - id: chebyshev-con-una-distancia
+    tier: 2
+    type: numero
+    sig: 6
+    prompt: |
+      Una variable aleatoria tiene media ${{mu}}$ y desviación típica ${{s}}$; no se sabe nada más de su distribución. Según la desigualdad de Chebyshev,
+      ¿cuál es la cota inferior que se puede garantizar para la probabilidad de que tome un valor estrictamente entre ${{lo}}$ y ${{hi}}$?
+    variants:
+      - values: {"mu":50,"s":"5","lo":40,"hi":60}
+        answers: ["sha256:e0ee99a371d80ac44bb70678ada737de6a4f5e9a69586415842722cb716e8353","sha256:188fb59276abe2327e180f600eede57fd5f46187e6519ee6558715f66c4dcce3","sha256:3ee94927eee8e1ba4d436c3a332967b20ec75c1d2bce50d86df0853760d03ac1"]
+      - values: {"mu":100,"s":"8","lo":80,"hi":120}
+        answers: ["sha256:b95893b07003119b35505e251958bbabfa588bea9c08e3aa0c55d041f2acc0ba","sha256:8c1e92bbe00b3e088709b9f3b57745c136473deb783cf709e964dfee95201f5c","sha256:89ed69e23159687ab96855719ac84c65628ee270b8b463f3eb0a68b85e47c0a1"]
+      - values: {"mu":20,"s":"2","lo":14,"hi":26}
+        answers: ["sha256:5863edf06067d50cd4f4de1593e609383801e3123717378fec18cf5a3c991066","sha256:51bb64c24a4a0bc87d06a6a01e808b2682b7de1c018e14f49fd779449659843c","sha256:74c8e6bdf854c64eaf265593020d5804fe8e9a05ef52ab6048b56a8c7524cd43"]
+      - values: {"mu":70,"s":"6","lo":61,"hi":79}
+        answers: ["sha256:545a099141d8dbc1c5208914f4b8ac673758d6e9a10c18562939a5b24bc4220d","sha256:e5aa308216d7de91f9ba5818ee246793e64e722a82a71193814cf9d3824d555d","sha256:beea67da65e087116aa3949efad59041323a2964b5b34881c4907cff510b5156"]
+      - values: {"mu":12,"s":"1{,}5","lo":8,"hi":16}
+        answers: ["sha256:632a882a5ecc37ed3d1936f57fe4836c17b0a0270f2a4794f00e3e7bc1e4427a","sha256:0f16b959830b667ed8a9ba89004f3d954b7ef0a397af17572057a5a67fca3d15","sha256:b3789faccb903a473f2e8a341a645e9fd47d6d32c171aeb9d0c8f6ec843ff5ec"]
+      - values: {"mu":200,"s":"15","lo":150,"hi":250}
+        answers: ["sha256:cd9cff0438826c0f8d3860fe5e25754100e68470c6e1057fd143ec5f75d8b6e9","sha256:91abef61a694125f2bd00bb691a31e154f4ac7672879bacdf0ba1ebb987b2412","sha256:bab7ab445875456083085a2377e82650b0b5b8b828c5f710a6b9422ed5046c57"]
+  - id: premio-justo
+    tier: 2
+    type: numero
+    sig: 6
+    prompt: |
+      Jugar cuesta ${{c}}$ € (se pagan siempre) y, si {{s}}, se recibe un premio. ¿Cuántos euros debe valer el premio para que el juego sea justo
+      (ganancia esperada $0$)?
+    variants:
+      - values: {"c":"2","s":"sale un $6$ al lanzar un dado"}
+        answers: ["sha256:35fbf8eaabb2b2921d1d86b2f51b4d236401bd62de6ac172ad0e41eddc8fe285","sha256:f6e7f54fcfe88e8b2827101ebe9cd934052651d8e5f0243d1f83ee7b1eebebfe","sha256:f9b6e5cd205b3063efeb987d2acda3cf2f6987273e8526474cdc98819bedddbc"]
+      - values: {"c":"1","s":"sale una carta de copas de la baraja española"}
+        answers: ["sha256:eb1f89bade5c00ce110955035e5fcb5fedb1234b72da6a693d63f497b9baa2c4","sha256:ec50905ae9f12fcdd3d8310a0071315341b6792de1cc735da8a811deec02eb73","sha256:dcc6d372f9112a26c14c5fb1e62bf22ad91c7698c8bef4b999336325d8ed8d84"]
+      - values: {"c":"3","s":"la suma de dos dados es $10$"}
+        answers: ["sha256:b9d7ef5d7713f9ad58a48cae71c7d7e20db4ce88d73582ef587574c4375a36e1","sha256:6b1ffe8e63c29a268b70503a570a0062b504ab99a7a3e27617136bdfbcf6575f","sha256:c30ff068875b6949290d959a8588abe54f9413baf6be14af3693cf3168c7c047"]
+      - values: {"c":"5","s":"salen tres caras al lanzar tres monedas"}
+        answers: ["sha256:a7dd4d95e0333b5712d6250cf4215567241c7d50e3692210cf44e80af9a18844","sha256:049a344c7262424b0be93ba0b5c8c874044de062da8b6f03dbaabfb067fb9c13","sha256:5174591d74e853b7192e68c2cc8daf5c3186b1aa41e05c9c724b87dbf98b047a"]
+      - values: {"c":"0{,}5","s":"sale tu número en una ruleta de $37$ casillas"}
+        answers: ["sha256:9bb8d33fb9efff0313f0475901e91a3525e420d22a03781c14b6fb64eace109d","sha256:f17bb738fc2012a84bb1413046fd5dcef88177b6c23966c3c2347dd555f6d2bf","sha256:4a4fe9146bc6306b7c3105397bd728ec6129dbde50c9965b43b18b2ad872aa94"]
+      - values: {"c":"2{,}5","s":"aciertas la última cifra de un número de lotería"}
+        answers: ["sha256:020a06925c5cedbdd9c72bb603cdf73c6c777044f3b4f63499582156581a9064","sha256:dff7a8f66bf1658131b677f8ffb473c06417c492c9ea6b4c9bec500210e06df6","sha256:2ecf0570bb37659f5c3cbb8bf446c50f9022005726125b160b7a3ddbcafb94dc"]
   - id: por-que-binomial
     tier: 3
     type: desarrollo
@@ -399,14 +458,33 @@ $$
 - **Valor más probable** (moda): el entero $\lfloor (n + 1)p \rfloor$ (si $(n + 1)p$ es entero, hay dos modas: él y el anterior).
 - Para $P(X \le k)$ se suman las probabilidades (o se usan tablas o la calculadora).
 
+*Ejemplo resuelto 1 (acumulada).* El $20\,\%$ de las piezas de una máquina salen con defecto. En una caja de $6$, ¿probabilidad de que haya como mucho
+una defectuosa? $X \sim B(6; 0{,}2)$ y $P(X \le 1) = P(X = 0) + P(X = 1) = 0{,}8^6 + 6 \cdot 0{,}2 \cdot 0{,}8^5 = 0{,}262144 + 0{,}393216 = 0{,}65536$. «Como mucho una» incluye
+el $0$; «menos de una» sería solo $P(X = 0)$.
+
+*Ejemplo resuelto 2 (cuántos intentos hacen falta).* Si cada intento sale bien con probabilidad $0{,}1$, ¿cuántos hacen falta para que la probabilidad
+de al menos un éxito sea como mínimo $0{,}95$? Hay que conseguir $1 - 0{,}9^n \ge 0{,}95$, es decir, $0{,}9^n \le 0{,}05$. Como $0{,}9^n$ baja al crecer $n$, basta
+probar con la calculadora: $0{,}9^{28} \approx 0{,}0523$ (aún no) y $0{,}9^{29} \approx 0{,}0471$ (ya sí). Hacen falta $29$ intentos. (La tecla $\log$ de la calculadora
+despeja el exponente de golpe: $n \ge \frac{\log 0{,}05}{\log 0{,}9} \approx 28{,}4$, y se redondea hacia arriba. Esa operación se estudia en
+[[mat-exponenciales-logaritmos]]; aquí basta con probar valores.)
+
+*Ejemplo resuelto 3 (valor más probable).* En $B(12; 0{,}6)$, $(n + 1)p = 7{,}8$, así que la moda es $7$. El recuadro de abajo explica por qué.
+
 **Cuándo no es binomial**: si las extracciones son sin devolución en una población pequeña (la $p$ cambia), si los intentos no son independientes o si $n$ no
 está fijado de antemano.
 
 > [!formal] Con rigor: de dónde salen la fórmula, la media y la varianza
 > Cada secuencia concreta de $k$ éxitos y $n - k$ fracasos tiene probabilidad $p^k(1 - p)^{n-k}$ (independencia), y hay $\binom nk$ secuencias distintas, incompatibles
 > entre sí. Para la media y la varianza, $X = X_1 + \dots + X_n$ con $X_i \in \{0, 1\}$ el resultado del intento $i$: $E[X_i] = p$ y $\operatorname{Var}X_i = p - p^2 = p(1 - p)$. La esperanza de
-> una suma es la suma de esperanzas, y, al ser independientes, también se suman las varianzas: $E[X] = np$, $\operatorname{Var}X = np(1 - p)$. Que las probabilidades suman $1$ es
-> el binomio de Newton: $\sum\binom nk p^k(1 - p)^{n-k} = (p + 1 - p)^n = 1$. $\blacksquare$
+> una suma es la suma de esperanzas, y, al ser independientes, también se suman las varianzas (estas dos propiedades se admiten aquí; se demuestran
+> en [[mat-probabilidad]]): $E[X] = np$, $\operatorname{Var}X = np(1 - p)$. Que las probabilidades suman $1$ es el binomio de Newton:
+> $\sum\binom nk p^k(1 - p)^{n-k} = (p + 1 - p)^n = 1$. $\blacksquare$
+>
+> **La moda.** Escribiendo $P_k = P(X = k)$ y simplificando los números combinatorios, para $0 \le k < n$ y $0 < p < 1$,
+> $$ \frac{P_{k+1}}{P_k} = \frac{\binom{n}{k+1}}{\binom nk} \cdot \frac{p}{1 - p} = \frac{n - k}{k + 1} \cdot \frac{p}{1 - p} . $$
+> Este cociente es mayor que $1$ si y solo si $(n - k)p > (k + 1)(1 - p)$, es decir, $np - kp > k + 1 - kp - p$, que se reduce a $k + 1 < (n + 1)p$. Así, las
+> probabilidades **suben** mientras el índice $k + 1$ es menor que $(n + 1)p$ y **bajan** cuando lo supera: el máximo está en el mayor entero $\le (n + 1)p$, que es
+> $\lfloor (n + 1)p \rfloor$. Si $(n + 1)p$ es entero, el cociente vale $1$ justo ahí y hay dos modas, $(n + 1)p$ y $(n + 1)p - 1$. $\blacksquare$
 
 ## 4. Desigualdad de Chebyshev
 
@@ -415,7 +493,19 @@ $$
 P(|X - \mu| \ge k\sigma) \le \frac{1}{k^2} .
 $$
 Es decir, como mucho un $25\,\%$ de la probabilidad está a $2$ o más desviaciones típicas de la media, y como mucho un $11\,\%$ a $3$ o más. Es una cota
-general (para distribuciones concretas suele ser mucho menor) y es la base de la ley de los grandes números.
+general (para distribuciones concretas suele ser mucho menor) y es la base de la **ley débil de los grandes números** (la frecuencia relativa de
+éxitos se acerca a $p$ al crecer $n$: [[mat-probabilidad]]). Dicho al revés: $P(|X - \mu| < k\sigma) \ge 1 - \frac{1}{k^2}$, o, con una distancia $d = k\sigma$,
+$P(|X - \mu| < d) \ge 1 - \frac{\sigma^2}{d^2}$.
+
+*Ejemplo resuelto 4.* Se lanza un dado $600$ veces; el número de seises es $B(600; \frac16)$, con $\mu = 100$ y $\sigma^2 = 600 \cdot \frac16 \cdot \frac56 \approx 83{,}33$. La probabilidad de
+obtener entre $81$ y $119$ seises (a menos de $d = 20$ de la media) es al menos $1 - \frac{83{,}33}{400} \approx 0{,}79$. Sin calcular ni una probabilidad binomial,
+sabemos que es muy probable quedar cerca de $100$.
+
+> [!formal] Con rigor: demostración de la desigualdad de Chebyshev
+> Sea $X$ con valores $x_i$, probabilidades $p_i$, media $\mu$ y desviación $\sigma > 0$, y sea $k > 0$. Separamos la suma de la varianza en los valores «lejanos»,
+> con $|x_i - \mu| \ge k\sigma$, y los demás. Quitar los demás (todos sus términos son $\ge 0$) solo puede bajar la suma, y en los lejanos $(x_i - \mu)^2 \ge k^2\sigma^2$:
+> $$ \sigma^2 = \sum_i (x_i - \mu)^2 p_i \;\ge \sum_{|x_i - \mu| \ge k\sigma} (x_i - \mu)^2 p_i \;\ge\; k^2\sigma^2 \sum_{|x_i - \mu| \ge k\sigma} p_i = k^2 \sigma^2\, P(|X - \mu| \ge k\sigma) . $$
+> Dividiendo entre $k^2\sigma^2 > 0$: $P(|X - \mu| \ge k\sigma) \le \frac{1}{k^2}$. $\blacksquare$
 
 ## 5. Errores típicos
 
