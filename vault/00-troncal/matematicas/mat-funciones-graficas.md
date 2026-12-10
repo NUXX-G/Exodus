@@ -5,9 +5,10 @@ area: matematicas
 trunk_level: 2
 prerequisites: [mat-numeros-enteros, mat-proporcionalidad, mat-expresiones-algebraicas]
 academic_sources:
-  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 12: «Tablas y gráficas», secciones 1 (plano cartesiano y coordenadas) y 2 (tablas de valores, gráficas, situaciones reales, interpretación, la función lineal). Apuntes Marea Verde, autores Concha Fidalgo y Javier Brihuega. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2012%20graficas.pdf"
-  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 11: «Funciones y gráficas», sección 3 (la función como relación entre variables; tabla, gráfica, expresión verbal y algebraica). Apuntes Marea Verde. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_11_graficas.pdf"
+  - "Matemáticas 1.º de ESO (LOMLOE), capítulo 12: «Tablas y gráficas. Funciones», secciones 1 (plano cartesiano y coordenadas) y 2 (tablas de valores, gráficas, situaciones reales, interpretación). Apuntes Marea Verde, autores Concha Fidalgo y Javier Brihuega. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2012%20graficas.pdf"
+  - "Matemáticas 2.º de ESO (LOMLOE), capítulo 11: «Tablas y gráficas. Funciones», secciones 2.4 (interpretación y lectura de gráficas) y 3 (la función como relación entre variables; tabla, gráfica, expresión verbal y algebraica). Apuntes Marea Verde, autores Concha Fidalgo y Javier Brihuega. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_11_graficas.pdf"
   - "Matemáticas 3.º de ESO (LOMLOE), capítulo 11: «Funciones y gráficas», secciones 1 (sistemas de representación), 2.1-2.2 (concepto y gráfica de una función) y 3 (continuidad, monotonía, extremos, simetría, periodicidad). Apuntes Marea Verde, autor José Gallegos Fernández. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/3ESO/11%20Funciones%203.pdf"
+  - "Matemáticas orientadas a las enseñanzas académicas 4.º B de ESO, capítulo 10: «Funciones y gráficas», secciones 1.1-1.4 (concepto de función, gráfica, formas de definirla, dominio y recorrido) y 2.1-2.5 (continuidad, monotonía y extremos, simetrías, periodicidad). Apuntes Marea Verde, autores Andrés García y Javier Sánchez. https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/10_Funciones_4B.pdf"
 hints:
   - "Concepto: una función asigna a cada valor de la variable independiente (x) un único valor de la dependiente (y). Se puede dar con palabras, con una tabla, con una gráfica o con una fórmula; las cuatro dicen lo mismo."
   - "Herramienta: para leer una gráfica, mira primero qué hay en cada eje y en qué unidades; para estudiar una fórmula, haz una tabla de valores (incluye negativos y el 0) y dibuja los puntos. Las características (crece, decrece, máximos, cortes) se ven recorriendo la gráfica de izquierda a derecha."
@@ -57,17 +58,17 @@ exercises:
       La relación está formada por los pares $(x, y)$: ${{pares}}$. ¿Es $y$ una función de $x$? Responde `si` o `no`.
     variants:
       - values: {"pares":"(1, 2), (2, 4), (3, 6), (4, 8)"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
       - values: {"pares":"(1, 5), (2, 5), (1, 7), (3, 9)"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"pares":"(0, 0), (1, 1), (-1, 1), (2, 4)"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
       - values: {"pares":"(3, 1), (3, 2), (4, 3), (5, 4)"}
         answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
       - values: {"pares":"(-2, 0), (-1, 0), (0, 0), (1, 0)"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
-      - values: {"pares":"(5, 1), (6, 2), (7, 3), (5, 1)"}
-        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8"]
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"pares":"(5, 1), (6, 2), (7, 3), (5, 4)"}
+        answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
   - id: dominio
     tier: 2
     type: numero
@@ -224,6 +225,59 @@ exercises:
         answers: ["sha256:1c842c84ba4361a0dffa7f259de4ef4047ab3d3fe95bb680a3047957fe2c648f","sha256:5245b896ed08847e90d7b9caef289a60173653f8c1bccfd007f8897a550ee027","sha256:7684c9ff575c66bb158c31797c72b78bdb0b9003c70ff179be3a6bdf354a0d3b"]
       - values: {"f":"x^{2} - 12x + 33{,}5"}
         answers: ["sha256:77d3b15e50edb1a91c2e4af7e37bf939af71bbcc031f30e3bdd058b25a1390e4","sha256:be3d03fa222e0e8b5d2f18bda911a443ce9c3c6ea7c3d5df96932b2ab20e8b19","sha256:14d01b131a6c9491efed5c0968f44a2a5ead155ef072d6b249c6cf8d12c18002"]
+  - id: dominio-dos-exclusiones
+    tier: 2
+    prompt: |
+      ¿Qué dos números **no** pertenecen al dominio de $f(x) = \dfrac{1}{x^2 - {{c}}}$? Respuesta: `menor;mayor`.
+    variants:
+      - values: {"c":16}
+        answers: ["sha256:25bda20b1dd30c82d28bc1ee73e46668b5cd1cf51c0951796208fb8e71217d3a"]
+      - values: {"c":25}
+        answers: ["sha256:f2f90a75ea2c0922eaddce9c6f8723528d9000a93ac08ccb22082781ca5f1805"]
+      - values: {"c":49}
+        answers: ["sha256:84fff0413e7d5cd1569623c61de2cfbb2b7484dc8eb3b12ce564b3537730fd41"]
+      - values: {"c":1}
+        answers: ["sha256:0fb6cfb21a559369b7285fab68096966b9835b190c99b3918a5b808aca6f04b7"]
+      - values: {"c":36}
+        answers: ["sha256:26772f139a7ac296df03971a12b0f85ecdb43a28404a24ecb6502934bf2aea56"]
+      - values: {"c":64}
+        answers: ["sha256:bde70a671087d3edd127acafba90878028163f3866d46dfc32fc1c550160929f"]
+  - id: crecimiento-de-una-parabola
+    tier: 3
+    type: numero
+    sig: 10
+    prompt: |
+      La función $f(x) = {{f}}$ crece hasta un valor de $x$ y a partir de él decrece. ¿Cuál es ese valor? (Completa el cuadrado.)
+    variants:
+      - values: {"f":"-x^{2} + 6x + 1"}
+        answers: ["sha256:01c7a421754cf142af031223dbade0a5aa4ce5cc656a088360953a297f130273","sha256:0b336894a4ad6770eddec9b32ec3291d678b98217825a98036fea36c4e27a697","sha256:c8d998846ea817ac7c3232aed97652469c74c0f2a3109b96ac59a3044677e6f7"]
+      - values: {"f":"-x^{2} - 4x + 4"}
+        answers: ["sha256:ed62e1941f5d01c6bfff4dd176ad2698884a4ebb2f2fa4f70eabb28e3a4dcb29","sha256:e1d480cfc22fd9242bcdc254b2ef8c046cd1419925199549bccf5bae0c6a00b6","sha256:c917c860857f5dfdef774e0a6d9c652d94567f07a9dfea9da72c94a7af4bfd02"]
+      - values: {"f":"-x^{2} + 10x - 3"}
+        answers: ["sha256:989760280e23348b44f21d5f8c77d2d98a45ccc7cc29399d00337bd469787c3e","sha256:cfb5cc51bbefe6e0c834e9ed9034f6a21b5d1db2ae2fbf5b588619305192b3f2","sha256:96e33b1afa22a349f70188925bad38563255dcc636b173dba2ce8e0c16b7fde6"]
+      - values: {"f":"-x^{2} + x + 2"}
+        answers: ["sha256:4bdcc532d49de31e66202b373643f10544c3e7e75a383be6b58a86eea0ba53a7","sha256:8522dd98c8c8f9feca7ed1146197a6df3105d484f63f0495e4c2b1b9891b0aee","sha256:3c874c777d235e895785d6f7ca8c55c07f7d754957af544497f0367245a32ab3"]
+      - values: {"f":"-x^{2} - 8x"}
+        answers: ["sha256:5e2d0dd22c21e845307a8cd54e076c24904bdb3f8e0c29c531fffd17b399b44a","sha256:c7086e6d60f4f1536a6519a85efac62754d7adce7c71750175217cbd4f5f43fa","sha256:ee9305611aa5d620a4c8ad9ca96e16a329aac01cbc9db26938291343809ed0bf"]
+      - values: {"f":"-x^{2} + 14x - 10"}
+        answers: ["sha256:86bad687d908eaba6633c2f7d9322e25cd6e3d4499fa3df8ef4d299c725d844e","sha256:b12b8d83f18772e6600ec6d396787d9c832aecf235d5300f3a2452d65898d336","sha256:11f06cec5013fbda7440ee3594f4aa2c74d885dcbf8dcb1b24db3b43982813d7"]
+  - id: punto-de-la-grafica
+    tier: 1
+    prompt: |
+      ¿Pertenece el punto ${{P}}$ a la gráfica de $f(x) = {{f}}$? Responde `si` o `no`.
+    variants:
+      - values: {"f":"x^{2} - 3x + 2","P":"(4, 6)"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"f":"2x^{3} - x","P":"(-1, -1)"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"f":"-x^{2} + 5","P":"(3, -3)"}
+        answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
+      - values: {"f":"x^{2} + x","P":"(-2, 2)"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"f":"3x - 7","P":"(2{,}5, 0{,}5)"}
+        answers: ["sha256:97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8","sha256:4f87498b67d58967fc51a193a9f1ceb8e08836c299fcba8dec9a9111403d063c"]
+      - values: {"f":"x^{2} - 2x","P":"(-3, 3)"}
+        answers: ["sha256:9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"]
   - id: funcion-y-sus-formas
     tier: 2
     type: desarrollo
@@ -344,29 +398,31 @@ exercises:
 La temperatura a lo largo del día, el precio de un viaje según los kilómetros, la altura de un balón según el tiempo, la factura de la
 luz según el consumo: muchas cantidades **dependen** de otras. Para estudiarlas se usan tablas, fórmulas y, sobre todo, **gráficas**, que
 permiten ver de un vistazo cuándo algo sube, cuándo baja, dónde es máximo o cuándo se repite. Este nodo enseña a manejar el plano
-cartesiano, a leer e interpretar gráficas y a usar con precisión el concepto que hay detrás de todas ellas: la **función**.
+cartesiano, a leer e interpretar gráficas y a usar con precisión el concepto que hay detrás de todas ellas: la **función**. Empieza con
+ejemplos de la vida diaria y termina con las definiciones exactas que se usan en cálculo.
 
 ## Objetivos
 
 Al terminar sabrás:
 
 1. Representar y leer puntos en el plano cartesiano.
-2. Construir tablas y gráficas a partir de situaciones, y leer gráficas reales.
+2. Construir tablas y gráficas a partir de situaciones, leer gráficas reales y detectar las engañosas.
 3. Decidir si una relación es una función y expresarla con palabras, tabla, gráfica y fórmula.
-4. Hallar el dominio, el recorrido y los cortes con los ejes.
-5. Estudiar continuidad, crecimiento, extremos, simetría y periodicidad, y calcular tasas de variación media.
+4. Escribir conjuntos de números con intervalos y hallar el dominio, el recorrido y los cortes con los ejes.
+5. Estudiar continuidad, crecimiento, extremos, simetría y periodicidad, con sus definiciones formales, y calcular tasas de variación media.
 
 ## Qué debes dominar antes
 
 [[mat-numeros-enteros]] (números negativos y la recta), [[mat-proporcionalidad]] (magnitudes que dependen unas de otras) y
-[[mat-expresiones-algebraicas]] (valor numérico de una expresión).
+[[mat-expresiones-algebraicas]] (valor numérico de una expresión e identidades como $(a + b)^2 = a^2 + 2ab + b^2$).
 
 > [!question] Test de entrada
 > 1. ¿Qué número es mayor, $-3$ o $-7$?
 > 2. Valor de $2x^2 - 1$ para $x = -2$.
 > 3. Si $1$ kg cuesta $3$ €, ¿cuánto cuestan $x$ kg?
+> 4. Desarrolla $(x + 5)^2$.
 >
-> Respuestas: $-3$; $7$; $3x$ €.
+> Respuestas: $-3$; $7$; $3x$ €; $x^2 + 10x + 25$.
 
 ## 1. Para qué sirve
 
@@ -381,53 +437,123 @@ Al terminar sabrás:
 
 > [!practico]
 > Para decir dónde está un punto en un mapa basta con dos números: cuánto hay que ir a la derecha (o a la izquierda) y cuánto hacia
-> arriba (o hacia abajo) desde un punto de partida. Es como el juego de los barcos o las casillas de un tablero de ajedrez.
+> arriba (o hacia abajo) desde un punto de partida. Es como el juego de los barcos o las casillas de un tablero de ajedrez: «B4» dice
+> primero la columna y después la fila, y cambiar el orden lleva a otra casilla.
 
 Dos rectas numéricas perpendiculares, los **ejes**, se cortan en el **origen** $O(0, 0)$: el horizontal es el **eje de abscisas** ($X$) y el
-vertical, el **eje de ordenadas** ($Y$). Cada punto se describe con un par ordenado $P(x, y)$: primero la **abscisa** (horizontal) y después la
-**ordenada** (vertical). Los ejes dividen el plano en cuatro **cuadrantes**, numerados en sentido contrario a las agujas del reloj:
+vertical, el **eje de ordenadas** ($Y$). Cada punto se describe con un **par ordenado** $P(x, y)$: primero la **abscisa** (cuánto se mueve en
+horizontal: positiva a la derecha, negativa a la izquierda) y después la **ordenada** (en vertical: positiva hacia arriba, negativa hacia
+abajo). «Ordenado» quiere decir que el orden importa: $(2, 5)$ y $(5, 2)$ son puntos distintos. Los ejes dividen el plano en cuatro
+**cuadrantes**, numerados en sentido contrario a las agujas del reloj:
 
-| cuadrante | signos |
-| --- | --- |
-| 1.º | $x > 0$, $y > 0$ |
-| 2.º | $x < 0$, $y > 0$ |
-| 3.º | $x < 0$, $y < 0$ |
-| 4.º | $x > 0$, $y < 0$ |
+| cuadrante | signos | ejemplo |
+| --- | --- | --- |
+| 1.º | $x > 0$, $y > 0$ | $(2, 5)$ |
+| 2.º | $x < 0$, $y > 0$ | $(-3, 4)$ |
+| 3.º | $x < 0$, $y < 0$ | $(-1, -6)$ |
+| 4.º | $x > 0$, $y < 0$ | $(3, -2)$ |
 
-*Ejemplo:* $(3, -2)$ está en el cuarto cuadrante: $3$ a la derecha y $2$ hacia abajo. Los puntos de los ejes no están en ningún cuadrante.
+*Ejemplo:* $(3, -2)$ está en el cuarto cuadrante: $3$ a la derecha y $2$ hacia abajo. Los puntos de los ejes no están en ningún
+cuadrante: los del eje $X$ tienen ordenada $0$, como $(4, 0)$, y los del eje $Y$ tienen abscisa $0$, como $(0, -5)$.
 
 ## 3. Tablas y gráficas
 
 > [!practico]
 > Si apuntas cada hora la temperatura y dibujas los puntos (hora, temperatura), obtienes una gráfica. Si la temperatura cambia de
-> forma continua, tiene sentido unir los puntos; si son datos sueltos (el número de alumnos de cada curso), no.
+> forma continua, tiene sentido unir los puntos; si son datos sueltos (el número de alumnos de cada curso), no: entre «2.º» y «3.º» no
+> hay ningún curso intermedio.
 
 Una **tabla de valores** recoge parejas de valores de dos magnitudes relacionadas; al representarlas se obtiene una **gráfica**. Para
 **leer** una gráfica: (1) mirar qué magnitud hay en cada eje y en qué unidades; (2) localizar puntos concretos; (3) describir tramos
 (sube, baja, se mantiene); (4) buscar máximos, mínimos y valores extremos; (5) interpretar todo en la situación.
 
-**Gráficas engañosas**: un eje que no empieza en $0$ o con escalas desiguales puede exagerar o esconder cambios. Leer siempre las escalas.
+*Ejemplo resuelto 1 (una salida en bicicleta).* La tabla da la distancia a casa, en km, de una ciclista en varios instantes, en minutos.
+Entre dos instantes seguidos, o pedalea a ritmo constante o está parada.
+
+| $t$ (min) | $0$ | $10$ | $17$ | $30$ | $36$ | $60$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $d$ (km) | $0$ | $3$ | $3$ | $7$ | $7$ | $0$ |
+
+Lectura tramo a tramo: de $0$ a $10$ min se aleja $3$ km; de $10$ a $17$ la distancia no cambia (parada de $7$ min); de $17$ a $30$ se aleja otros
+$4$ km; de $30$ a $36$, otra parada ($6$ min); de $36$ a $60$ vuelve a casa ($7$ km en $24$ min). En total estuvo parada $7 + 6 = 13$ min y recorrió
+$3 + 4 + 7 = 14$ km. El punto más lejano, $7$ km, es el **máximo** de la distancia, y se alcanza durante toda la segunda parada.
+
+**Gráficas engañosas**: un eje que no empieza en $0$ o con escalas desiguales puede exagerar o esconder cambios. *Ejemplo:* unas ventas
+pasan de $98$ a $102$ millones. Si el eje vertical empieza en $96$, la primera barra mide $2$ y la segunda $6$: parece que las ventas se han
+triplicado, cuando han subido $\frac{4}{98} \approx 4{,}1\,\%$. Leer siempre las escalas antes que los dibujos.
 
 ## 4. El concepto de función
 
 > [!practico]
 > Una máquina en la que metes un número y sale otro. Si cada vez que metes el $2$ sale siempre lo mismo, la máquina es una función.
-> Si al meter el $2$ unas veces sale $5$ y otras $7$, no lo es.
+> Si al meter el $2$ unas veces sale $5$ y otras $7$, no lo es. Que dos números distintos den el mismo resultado no importa: la
+> máquina «elevar al cuadrado» da $9$ tanto para $3$ como para $-3$, y es una función.
 
-Una **función** $f$ es una relación entre dos variables que asigna a cada valor de la **variable independiente** $x$ (de un conjunto llamado
-**dominio**) **un único** valor de la **variable dependiente** $y = f(x)$, la **imagen** de $x$. Se escribe $f: x \mapsto f(x)$. *Ejemplo:* si
-$f(x) = x^2 - 4x + 1$, entonces $f(3) = 9 - 12 + 1 = -2$.
+Una **función** $f$ es una relación entre dos variables que asigna a cada valor de la **variable independiente** $x$ **un único** valor de la
+**variable dependiente** $y = f(x)$, la **imagen** de $x$. Se lee «$f$ de $x$». *Ejemplo:* si $f(x) = x^2 - 4x + 1$, entonces $f(3) = 9 - 12 + 1 = -2$
+y $f(-1) = 1 + 4 + 1 = 6$ (con el paréntesis: $(-1)^2 = 1$ y $-4 \cdot (-1) = 4$).
 
 **Formas de dar una función:** con palabras, con una tabla, con una gráfica o con una fórmula. *Ejemplo:* «un taxi cobra $3{,}50$ € de bajada
-de bandera y $1{,}10$ € por km»; la fórmula es $P(x) = 3{,}50 + 1{,}10\,x$; para $10$ km, $P(10) = 14{,}50$ €.
+de bandera y $1{,}10$ € por km»; la fórmula es $P(x) = 3{,}50 + 1{,}10\,x$; para $10$ km, $P(10) = 14{,}50$ €. Y al revés: si se pagaron $18{,}90$ €,
+$1{,}10\,x = 18{,}90 - 3{,}50 = 15{,}40$, así que $x = 14$ km.
 
 **Prueba de la recta vertical**: una curva del plano es la gráfica de una función de $x$ si ninguna recta vertical la corta en más de un
-punto. Una circunferencia no lo es.
+punto (dos cortes serían dos valores de $y$ para el mismo $x$). Una circunferencia no lo es.
 
-- **Dominio** $\operatorname{Dom} f$: los $x$ para los que existe $f(x)$. Con una fórmula, se quitan los valores que anulan un denominador o
-  hacen negativo lo de dentro de una raíz cuadrada: $\sqrt{x - 2}$ exige $x \ge 2$; $\frac{1}{x + 3}$ exige $x \neq -3$. En una situación real, además,
-  solo valen los $x$ con sentido (tiempos positivos, cantidades enteras…).
-- **Recorrido** (o imagen) $\operatorname{Im} f$: los valores que toma $y$. Como $(x - 2)^2 \ge 0$, $f(x) = (x - 2)^2 + 1$ tiene recorrido $[1, +\infty)$.
+**Un punto está en la gráfica** de $f$ exactamente cuando sus coordenadas cumplen la fórmula: $(a, b)$ pertenece a la gráfica si $f(a) = b$.
+*Ejemplo:* $(2, -3)$ está en la gráfica de $f(x) = x^2 - 4x + 1$, porque $f(2) = 4 - 8 + 1 = -3$; $(0, 2)$ no, porque $f(0) = 1$.
+
+### 4.1 Intervalos: cómo se escriben los trozos de la recta
+
+Para decir qué números valen hace falta nombrar trozos de la recta numérica. Un **intervalo** es el conjunto de los números que hay
+entre dos extremos; el corchete $[\ ]$ indica que el extremo **entra** y el paréntesis $(\ )$ que **no entra**:
+
+| intervalo | qué números son | ejemplo |
+| --- | --- | --- |
+| $[a, b]$ | $a \le x \le b$ | $[1, 4]$: del $1$ al $4$, los dos incluidos |
+| $(a, b)$ | $a < x < b$ | $(1, 4)$: entre $1$ y $4$, sin ellos |
+| $[a, b)$ | $a \le x < b$ | $[0, 60)$: de $0$ a $60$ minutos, sin llegar a $60$ |
+| $[a, +\infty)$ | $x \ge a$ | $[2, +\infty)$: el $2$ y todos los mayores |
+| $(-\infty, b)$ | $x < b$ | $(-\infty, 0)$: los negativos |
+
+El símbolo $\infty$ («infinito») no es un número: indica que el intervalo no tiene fin por ese lado, y por eso siempre lleva paréntesis.
+Para juntar dos trozos se usa $\cup$ («unión»): $(-\infty, 3) \cup (3, +\infty)$ son todos los números menos el $3$. Las desigualdades se
+estudian a fondo en [[mat-inecuaciones]].
+
+### 4.2 Dominio y recorrido
+
+- **Dominio** $\operatorname{Dom} f$: los $x$ para los que existe $f(x)$. Con una fórmula, se quitan los valores que anulan un denominador (no se
+  divide entre $0$) o hacen negativo lo de dentro de una raíz cuadrada (ningún número al cuadrado es negativo). En una situación real,
+  además, solo valen los $x$ con sentido (tiempos positivos, cantidades enteras…).
+- **Recorrido** (o imagen) $\operatorname{Im} f$: los valores que toma $y$.
+
+*Ejemplo resuelto 2 (tres dominios).*
+- $f(x) = \sqrt{x - 2}$: hace falta $x - 2 \ge 0$, es decir, $x \ge 2$: $\operatorname{Dom} f = [2, +\infty)$.
+- $g(x) = \dfrac{1}{x^2 - 9}$: el denominador se anula si $x^2 = 9$, es decir, en $x = 3$ y en $x = -3$ (los dos al cuadrado dan $9$).
+  $\operatorname{Dom} g = (-\infty, -3) \cup (-3, 3) \cup (3, +\infty)$: todos los números menos esos dos.
+- $h(x) = \dfrac{\sqrt x}{x - 4}$: la raíz pide $x \ge 0$ y el denominador $x \neq 4$. Hay que cumplir las dos: $\operatorname{Dom} h = [0, 4) \cup (4, +\infty)$.
+
+*Ejemplo resuelto 3 (recorrido).* $f(x) = (x - 2)^2 + 1$: como un cuadrado nunca es negativo, $(x - 2)^2 \ge 0$ y $f(x) \ge 1$; además el $1$ se
+alcanza en $x = 2$ y, al alejarse $x$ de $2$, el cuadrado crece sin límite. El recorrido es $[1, +\infty)$, y el **valor mínimo** de $f$ es $1$.
+
+**Completar el cuadrado.** Si la fórmula viene desarrollada, como $f(x) = x^2 + 8x + 10$, se reescribe en la forma $(x - h)^2 + k$ para ver su
+mínimo. La idea sale de la identidad $(x + m)^2 = x^2 + 2mx + m^2$: los dos primeros términos, $x^2 + 8x$, son el principio de $(x + 4)^2 = x^2 + 8x + 16$,
+al que le sobra el $16$. Así
+$$
+x^2 + 8x + 10 = (x^2 + 8x + 16) - 16 + 10 = (x + 4)^2 - 6 .
+$$
+El mínimo es $-6$ (en $x = -4$) y el recorrido, $[-6, +\infty)$. En general, $x^2 + bx + c = \left(x + \frac b2\right)^2 + c - \frac{b^2}{4}$ (desarrollando el
+cuadrado se comprueba). Si delante de $x^2$ hay un signo menos, se saca factor común: $-x^2 + 2x + 5 = -(x^2 - 2x) + 5 = -\bigl((x - 1)^2 - 1\bigr) + 5 = -(x - 1)^2 + 6$.
+Ahora el cuadrado **resta**, así que el valor más alto es $6$, en $x = 1$: es un **máximo**.
+
+> [!formal] Con rigor: función, dominio e imagen
+> Sean $D$ y $C$ conjuntos de números. Una **función** $f: D \to C$ es una regla que asigna a **cada** $x \in D$ **exactamente un** elemento
+> $f(x) \in C$. ($x \in D$ se lee «$x$ pertenece a $D$».) $D$ es el **dominio**; el **recorrido** o **imagen** es el conjunto de valores que se
+> alcanzan, $\operatorname{Im} f = \{ f(x) : x \in D \}$, que puede ser más pequeño que $C$. La notación $x \mapsto f(x)$ («$x$ se transforma en $f(x)$») describe
+> la regla. Dos funciones son iguales si tienen el mismo dominio y la misma regla: $f(x) = x$ con dominio $[0, 5]$ y con dominio todos los
+> números son funciones distintas. Cuando solo se da la fórmula, se sobrentiende como dominio el mayor conjunto de números en el que
+> la fórmula tiene sentido. La **gráfica** de $f$ es el conjunto de puntos $\{ (x, f(x)) : x \in D \}$: por eso «$(a, b)$ está en la gráfica» significa
+> exactamente $a \in D$ y $f(a) = b$.
 
 ## 5. Características de una función
 
@@ -435,47 +561,114 @@ punto. Una circunferencia no lo es.
 > Recorre la gráfica con el dedo de izquierda a derecha, como si caminaras por una montaña: dónde subes, dónde bajas, dónde está
 > la cima y el fondo del valle, dónde cruzas el nivel del mar (el eje $X$), si hay algún salto y si el paisaje se repite.
 
-- **Cortes con los ejes**: con el eje $Y$, el punto $(0, f(0))$ (si $0$ está en el dominio); con el eje $X$, los puntos $(x, 0)$ con $f(x) = 0$ (los
-  **ceros** de la función).
-- **Continuidad**: una función es continua en un intervalo si su gráfica se puede dibujar sin levantar el lápiz. Una tarifa por tramos
-  o una división por cero producen saltos o rupturas.
-- **Crecimiento** (monotonía): $f$ es **creciente** en un intervalo si al aumentar $x$ aumenta $f(x)$, y **decreciente** si disminuye.
-- **Extremos**: un **máximo relativo** es un punto donde la función pasa de crecer a decrecer (una cima); un **mínimo relativo**, donde pasa de
-  decrecer a crecer. El **máximo absoluto** es el mayor valor de toda la función.
-- **Simetría**: $f$ es **par** si $f(-x) = f(x)$ (gráfica simétrica respecto del eje $Y$, como $x^2$) e **impar** si $f(-x) = -f(x)$ (simétrica
-  respecto del origen, como $x^3$).
-- **Periodicidad**: $f$ es **periódica** de periodo $T$ si $f(x + T) = f(x)$ para todo $x$: la gráfica se repite (las mareas, los latidos, las
-  estaciones).
+### 5.1 Cortes con los ejes
 
-**Tasa de variación media** en $[a, b]$: $\dfrac{f(b) - f(a)}{b - a}$, lo que cambia $y$ por cada unidad de $x$, en promedio. Para $f(x) = x^2$ en $[1, 3]$:
-$\frac{9 - 1}{2} = 4$. Si $x$ es el tiempo y $f$ la posición, es lo que se avanza por unidad de tiempo en promedio. Es la idea que, llevada al
-límite, da la tasa de cambio instantánea ([[mat-derivadas]]).
+Con el eje $Y$, el punto $(0, f(0))$ (si $0$ está en el dominio); con el eje $X$, los puntos $(x, 0)$ con $f(x) = 0$ (los **ceros** de la función).
+
+*Ejemplo resuelto 4.* $f(x) = 2x - 6$: $f(0) = -6$, corte con el eje $Y$ en $(0, -6)$; $2x - 6 = 0$ da $x = 3$, corte con el eje $X$ en $(3, 0)$.
+Para $g(x) = (x - 1)(x + 4)$: $g(0) = (-1) \cdot 4 = -4$, corte $(0, -4)$. Un producto vale $0$ solo si algún factor vale $0$ (si $a \cdot b = 0$ y $a \neq 0$,
+dividiendo entre $a$ queda $b = 0$), así que los ceros son $x = 1$ y $x = -4$: cortes $(1, 0)$ y $(-4, 0)$.
+
+### 5.2 Continuidad
+
+Una función es **continua** en un intervalo si su gráfica se puede dibujar sin levantar el lápiz. *Ejemplos:* un aparcamiento cobra $2$ € la
+primera hora o fracción y $3{,}50$ € hasta las dos horas: el precio da un **salto** en $t = 1$ h. $f(x) = \frac1x$ se rompe en $x = 0$, que no está en su
+dominio. La definición exacta de continuidad necesita límites y se da en [[mat-limites-continuidad]].
+
+### 5.3 Crecimiento y extremos
+
+$f$ es **creciente** en un intervalo si al aumentar $x$ aumenta $f(x)$, y **decreciente** si disminuye. Un **máximo relativo** es un punto
+donde la función pasa de crecer a decrecer (una cima); un **mínimo relativo**, donde pasa de decrecer a crecer (el fondo de un valle). El
+**máximo absoluto** es el mayor valor de toda la función, y puede no existir.
+
+*Ejemplo resuelto 5.* $f(x) = -(x - 1)^2 + 6$ (la del apartado 4.2) crece en $(-\infty, 1]$, decrece en $[1, +\infty)$ y tiene en $x = 1$ un máximo,
+relativo y absoluto, de valor $6$. Ojo con las dos cosas: el máximo **vale** $6$ (la $y$) y **se alcanza en** $x = 1$ (la $x$).
+
+> [!formal] Con rigor: monotonía y extremos
+> Sea $I$ un intervalo contenido en el dominio de $f$.
+> - $f$ es **estrictamente creciente** en $I$ si para todo $x_1, x_2 \in I$ con $x_1 < x_2$ se cumple $f(x_1) < f(x_2)$; **creciente** (en sentido amplio)
+>   si se cumple $f(x_1) \le f(x_2)$ (puede haber tramos planos). Igual con decreciente, invirtiendo la desigualdad de las imágenes.
+> - $f$ tiene un **máximo relativo** en $a$ si hay un intervalo abierto $(a - \delta, a + \delta)$ alrededor de $a$ (un **entorno** de $a$; $\delta$, «delta», es un
+>   número positivo, tan pequeño como haga falta) en el que $f(x) \le f(a)$. **Mínimo relativo**: $f(x) \ge f(a)$. **Máximo absoluto**: $f(x) \le f(a)$ para
+>   **todo** $x$ del dominio.
+>
+> *Ejemplo de demostración:* $f(x) = x^2$ es estrictamente creciente en $[0, +\infty)$. Si $0 \le x_1 < x_2$,
+> $$ f(x_2) - f(x_1) = x_2^2 - x_1^2 = (x_2 - x_1)(x_2 + x_1) > 0, $$
+> porque $x_2 - x_1 > 0$ y $x_2 + x_1 > 0$ (al menos $x_2$ es positivo). En $(-\infty, 0]$ es estrictamente decreciente: si $x_1 < x_2 \le 0$, ahora
+> $x_2 + x_1 < 0$ y el producto es negativo. Por eso tiene en $0$ un mínimo absoluto. $\blacksquare$
+
+### 5.4 Simetría
+
+$f$ es **par** si $f(-x) = f(x)$: la gráfica es simétrica respecto del eje $Y$ (doblando el papel por el eje, las dos mitades coinciden).
+Es **impar** si $f(-x) = -f(x)$: simétrica respecto del origen (girando la gráfica media vuelta alrededor de $O$, queda igual). Con
+potencias se ve rápido, porque $(-x)^n = x^n$ si $n$ es par y $(-x)^n = -x^n$ si $n$ es impar (regla de los signos, [[mat-numeros-enteros]]).
+
+*Ejemplo resuelto 6.*
+- $f(x) = x^4 - 3x^2$: $f(-x) = (-x)^4 - 3(-x)^2 = x^4 - 3x^2 = f(x)$: **par**.
+- $g(x) = x^3 - 5x$: $g(-x) = -x^3 + 5x = -(x^3 - 5x) = -g(x)$: **impar**.
+- $h(x) = x^3 + 1$: $h(1) = 2$ y $h(-1) = 0$, que no es ni $2$ ni $-2$: **ninguna** de las dos. Un solo valor que falle basta para decir que no.
+
+> [!formal] Con rigor: paridad
+> La definición pide además que el dominio sea **simétrico**: si $x$ está en él, $-x$ también. Entonces $f$ es par si $f(-x) = f(x)$ para **todo**
+> $x$ del dominio, e impar si $f(-x) = -f(x)$ para todo $x$. Para probar que es par hay que comprobarlo con una $x$ cualquiera (con letras, no
+> con unos cuantos números); para probar que no lo es basta un contraejemplo. Si $f$ es impar y $0$ está en el dominio, $f(0) = -f(0)$, así que
+> $f(0) = 0$: la gráfica pasa por el origen. La única función que es par e impar a la vez es la que vale siempre $0$ (de $f(x) = f(-x) = -f(x)$
+> sale $f(x) = 0$).
+
+### 5.5 Periodicidad
+
+$f$ es **periódica** de periodo $T$ si $f(x + T) = f(x)$ para todo $x$: la gráfica se repite cada $T$ unidades (las mareas, los latidos, las
+estaciones). Para calcular $f$ en un valor grande, se le quitan periodos enteros: se divide entre $T$ y se mira el resto.
+
+*Ejemplo resuelto 7.* Un semáforo repite un ciclo de $90$ s: verde de $0$ a $40$ s, ámbar de $40$ a $45$ y rojo de $45$ a $90$. ¿De qué color está a
+los $1\,000$ s? $1\,000 = 90 \cdot 11 + 10$: han pasado $11$ ciclos completos y $10$ s del siguiente, así que está en **verde**. Otro: si $f$ tiene periodo $3$ y
+$f(0) = 2$, $f(1) = 5$, $f(2) = 1$, entonces $f(20) = f(2) = 1$, porque $20 = 3 \cdot 6 + 2$.
+
+> [!formal] Con rigor: periodo
+> $f$ es periódica si existe $T > 0$ con $f(x + T) = f(x)$ para todo $x$ del dominio (y $x + T$ también en él). Si $T$ sirve, también $2T$, $3T$…:
+> $f(x + 2T) = f\bigl((x + T) + T\bigr) = f(x + T) = f(x)$. Por eso se llama **periodo** al **menor** $T$ positivo que funciona. Repitiendo el argumento,
+> $f(x + kT) = f(x)$ para cualquier natural $k$, que es lo que justifica «quitar periodos» con la división entera.
+
+### 5.6 Tasa de variación media
+
+La **tasa de variación media** en $[a, b]$ es
+$$
+\operatorname{TVM}[a, b] = \frac{f(b) - f(a)}{b - a},
+$$
+lo que cambia $y$ por cada unidad de $x$, en promedio. Para $f(x) = x^2$ en $[1, 3]$: $\frac{9 - 1}{2} = 4$. Positiva: en conjunto, $f$ sube; negativa,
+baja.
+
+*Ejemplo resuelto 8.* Una piedra cae y a los $t$ segundos ha recorrido $s(t) = 5t^2$ metros (aproximadamente). Entre $t = 2$ y $t = 4$:
+$\frac{s(4) - s(2)}{4 - 2} = \frac{80 - 20}{2} = 30$ m/s: en ese tramo recorre, en promedio, $30$ metros por segundo. Entre $0$ y $1$ sale $\frac{5 - 0}{1} = 5$ m/s: la piedra va cada vez más
+rápido. Si se acerca $b$ a $a$ todo lo posible se obtiene la velocidad en un instante: es la idea con la que empieza el cálculo diferencial ([[mat-derivadas]]).
 
 ## 6. Errores típicos
 
 - Cambiar el orden de las coordenadas ($(x, y) \neq (y, x)$).
 - Leer una gráfica sin mirar las unidades ni dónde empieza cada eje.
 - Pensar que toda relación es una función, o que una función tiene que venir dada por una fórmula.
+- Escribir $[2, +\infty]$: el infinito siempre va con paréntesis.
+- Olvidar uno de los dos valores que anulan $x^2 - 9$, o una de las dos condiciones del dominio cuando hay raíz y denominador.
 - Decir que una función es par «porque sale $x^2$», sin comprobar $f(-x)$ con todos los términos.
 - Confundir el valor máximo (la $y$) con el punto donde se alcanza (la $x$).
 - Unir con líneas puntos que corresponden a datos sueltos.
 
 ## 7. Resumen
 
-- Plano cartesiano: ejes, origen, $(x, y)$, cuatro cuadrantes.
-- Tablas y gráficas; leer ejes y unidades primero.
-- Función: a cada $x$ del dominio, un único $y$; palabras, tabla, gráfica, fórmula; prueba de la recta vertical.
-- Dominio, recorrido, cortes con los ejes.
-- Continuidad, crecimiento, máximos y mínimos, par e impar, periodicidad.
+- Plano cartesiano: ejes, origen, par ordenado $(x, y)$, cuatro cuadrantes.
+- Tablas y gráficas; leer ejes y unidades primero; cuidado con los ejes que no empiezan en $0$.
+- Función: a cada $x$ del dominio, un único $y$; palabras, tabla, gráfica, fórmula; prueba de la recta vertical; $(a, b)$ en la gráfica si $f(a) = b$.
+- Intervalos $[a, b]$, $(a, b)$, $[a, +\infty)$ y uniones; dominio (denominadores y raíces), recorrido; completar el cuadrado para el mínimo o el máximo.
+- Cortes con los ejes, continuidad, crecimiento (con $x_1 < x_2$), extremos (con entornos), par e impar (dominio simétrico), periodo.
 - Tasa de variación media $\frac{f(b) - f(a)}{b - a}$.
 
 ## Repaso: lo que debe quedarte dentro de un mes
 
 1. Los signos de las coordenadas en cada cuadrante.
 2. La definición de función y la prueba de la recta vertical.
-3. Cómo se halla el dominio de una fórmula con raíces o denominadores.
-4. Qué significan creciente, máximo relativo, par y periódica.
-5. Qué mide la tasa de variación media.
+3. Cómo se halla el dominio de una fórmula con raíces o denominadores, y cómo se escribe con intervalos.
+4. Qué significan creciente, máximo relativo, par y periódica, con sus definiciones.
+5. Cómo se completa el cuadrado y qué mide la tasa de variación media.
 
 ## Siguiente
 

@@ -276,6 +276,11 @@ frontmatter; la respuesta se normaliza y se compara por hash. Detalle en `docs/H
    *Por qué*: en la segunda revisión del bloque 1, cuatro copias de trabajo estaban desfasadas y al reinstalarlas deshicieron
    arreglos ya guardados («Propiedad» en lugar de «Teorema», un ejemplo que coincidía con el desarrollo…). Se detectó comparando
    con `git diff` y se restauró. Tras cada reinstalación se revisan las líneas borradas del diff.
+30. **2026-12-10 · Las issues abiertas de GitHub (#211 «Nueva funciones» y #212 «Cambios en Repaso», de Petter5-5) ya están en el plan.**
+   #212 es el punto 1 de la «Ampliación del 2026-11-20» (repaso con otros datos y preguntas distintas: fases 1 y 2, hechas, y cada tema
+   reescrito trae banco de repaso y variantes). #211 son los puntos 2-4 (escalera práctico → formal: fase 8A y la reescritura 9B en curso;
+   libreta con dibujo exportable a Obsidian y calculadora: 8B; comodidad: 8C). *Por qué no se cierran*: comentar o cerrar una issue es
+   publicar en GitHub, y eso lo decide el usuario.
 
 ## 7. Preguntas abiertas
 
