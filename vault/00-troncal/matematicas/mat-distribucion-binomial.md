@@ -69,7 +69,7 @@ exercises:
       - values: {"c":"2","g":10,"s":"sale una carta de oros de la baraja española"}
         answers: ["sha256:2a5e6f12d556c3d69d024ef5f7fbc363a07b4569ced0f915b2eaa24bf2d5e3fd","sha256:ae89d2039bbc5128c88ed7e3a17fd188e0579ae8b60284befa6324375a76ae70","sha256:bc02447cd6aea2c94fc53fdae0ed7a065b5e9a18ed3736b3dfdc6cbbc8178ff7"]
       - values: {"c":"5","g":30,"s":"la suma de dos dados es $10$ u $11$"}
-        answers: ["sha256:d650f9692afa6683e24997e860c9ff10f3abca061d19c8c1ca4bf8ea86c74cbd","sha256:5742ad05a021c98a7c19464493b22134172563de5cc33d1ead50be8b2b0e5ab5","sha256:42801b472c43f2114545df3c72f94980345806ee0bd94033b0d68afbf1617452"]
+        answers: ["sha256:ad573c382fc831ef86437ab2816b3346e409919c9e454d8ddffda81dd4411c60","sha256:02d35e43b0191d73ea1c5dcd0b8b31c6fe938afa4d0d3dd18ea82e2c43c60ab4","sha256:915091f0daa0a73d1c9333e2f0517a0d2c0af1fa4edb2ddabb7d1d499942d996"]
       - values: {"c":"1","g":3,"s":"salen exactamente dos caras al lanzar tres monedas"}
         answers: ["sha256:eeaef73775571be011e261211f9cd4a0d34b4fc5624fda131b2e50ffceefe57d","sha256:78ef5faf4b9417852f645f5c7c97314472b3f07f5c6e84f9ca049bdacbf9304e","sha256:5d20d75cadcd0dfb601384b50c3ec8eef975a0c7fa2711114219d91990675902"]
       - values: {"c":"3","g":100,"s":"salen dos seises al lanzar dos dados"}

@@ -309,10 +309,10 @@ exercises:
       - |
         $\binom{12}{3}$
       - |
-        $\binom{15}{12}$ y $\binom{15}{3}$ son iguales
+        $\binom{15}{13}$
       - |
         $15 \cdot 3$
-    answers: ["sha256:730e5a2678efc8ea299d14dc8eceef7acee5fd32828e86acb80c2073fdb34bef"]
+    answers: ["sha256:f7e1fcbd2a032d4cd63ff993d01130dd469ac1a36eed728b447fbee6f7683e7e"]
   - id: r-suma-fila
     tier: 2
     type: numero
