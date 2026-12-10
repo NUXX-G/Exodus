@@ -31,9 +31,10 @@ registro de sesiones (una línea) o a `docs/`.
   2. **Bloques revisados en 9B d**: 2 y 4 cerrados. **Bloque 1 (aritmética)**:
      - ✅ **Cerrado el 2026-12-10**: 10 temas reescritos (15-19 ejercicios cada uno) y dos revisiones independientes aplicadas
        (la segunda en `hallazgos-arit2-a/b/c.md`); anotado en `docs/contenido/troncal-temas.md` §f.
-     - **Siguiente**: aplicar los hallazgos medios de `hallazgos-bloque-funciones-estadistica.md` (6 temas: gráficas, lineales y
-       cuadráticas, descriptiva, combinatoria, probabilidad elemental, binomial; la normal ya está), reescribir esos cuerpos con la
-       escalera completa hasta ≥ 15 ejercicios y hacer la segunda revisión.
+     - **Bloque de funciones y estadística**: los 6 temas (gráficas, lineales y cuadráticas, descriptiva, combinatoria, probabilidad
+       elemental, binomial; la normal ya estaba) reescritos el 2026-12-10 con los hallazgos medios aplicados y 15-16 ejercicios cada uno
+       (commits `84bfd80` a `ec8ac4a`). **Siguiente**: aplicar la segunda revisión (`hallazgos-funest2-a.md` y `-b.md`, encargada
+       el 2026-12-10) y anotar el cierre en `docs/contenido/troncal-temas.md` §f.
      - Los hallazgos están en `.soluciones/revision-9b/`, sin versionar porque traen respuestas: `hallazgos-bloque-aritmetica.md`.
      - En la misma carpeta están la revisión del bloque de funciones y estadística (`hallazgos-bloque-funciones-estadistica.md`, sin aplicar) y la plantilla del revisor (`revisor-plantilla.md`).
      - Después: bloques 3 y 5-12.
